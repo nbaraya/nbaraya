@@ -1,0 +1,312 @@
+id: APL-060
+label: "Nadia Ferreira (fictional) — gap-year applicant choosing most meaningful experiences"
+fictional: true
+used_in: [WAA-004]
+
+background: |
+  Nadia Ferreira, 23. Grew up in a small former mill city in southeastern New England.
+  Portuguese-speaking household (parents emigrated from the Azores before she was born);
+  Nadia is fully bilingual, reads and writes Portuguese at a functional but not formal level.
+  Father works maintenance on the city's commercial docks. Mother is a home health aide who
+  works weekday day shifts. One younger brother (Rafael, now 19).
+  Paternal grandmother, Lurdes ("Avó"), diagnosed with Parkinson's disease in 2017, moved
+  into the family's three-bedroom apartment in 2019 and lived there until February 2024,
+  when she moved into a skilled nursing facility about ten minutes away. She is still living.
+  Nadia attended Lakeshore State University (fictional large public university, ~25 minutes
+  away) from September 2022 to May 2026 and lived at home and commuted all four years, partly
+  to save money and partly to help with Avó's care.
+  Graduated May 2026, B.S. Biology, minor in Portuguese. Currently in a gap year (fall 2026),
+  working full time as an ED scribe, planning to submit an AMCAS application in the next cycle.
+  No physicians in the family.
+
+academics:
+  institution: "Lakeshore State University (fictional), large public"
+  major: Biology (B.S.)
+  minor: Portuguese
+  gpa_overall: 3.71
+  gpa_science: 3.62
+  trend: "Freshman year 3.48 (B in General Chemistry II, B- in Calculus I); 3.80+ every semester after."
+  thesis: "Honors thesis in biology, defended April 2026: iron limitation and biofilm biomass in clinical Pseudomonas aeruginosa isolates."
+
+mcat:
+  date: "June 2026"
+  score: "511 (127/128/128/128)"
+  retake_planned: false
+
+experiences:
+  - id: E1
+    name: Emergency department scribe
+    org_type: "Paid clinical employment; community hospital ED (Harbor County Medical Center, fictional), through a scribe staffing company"
+    dates: "June 2024 – present (part time during school; full time since June 2026)"
+    hours: 1450
+    responsibilities: |
+      Real-time documentation in the EHR for ED attendings and PAs: HPI, review of systems,
+      exam as dictated, results, reassessments, medical decision-making as dictated, discharge
+      instructions as selected by the clinician. Pre-charts on arrival, tracks pending labs and
+      imaging and reminds the clinician of them. Since August 2025 trains new scribes on her
+      shift (has trained five).
+    accomplishments: |
+      Chart-accuracy audits consistently in the top tier of her site (no exact figure known).
+      Asked by the site lead to train new hires.
+    interactions: |
+      - Spring 2025: a Portuguese-speaking man in his sixties being discharged after a
+        kidney stone workup nodded through English discharge instructions. While walking the
+        printed instructions out, Nadia heard him ask his wife, in Portuguese, whether "the
+        stone is gone." It was not; he had been told to strain his urine and return if fever
+        developed. Nadia did not explain the instructions herself. She went back and told the
+        PA, Dana, that she did not think he had understood. Dana called the phone interpreter
+        line and re-did the discharge. Afterward Dana told her she had done the right thing by
+        not translating it herself. Nadia had been tempted to.
+      - Has watched Dr. Okafor (attending) use the interpreter line even when a bilingual
+        adult child was present, explaining to families that "I want you to be her daughter
+        today, not her interpreter."
+      - Learned to write medical decision-making sections that reflect the clinician's actual
+        reasoning ("why not a CT") rather than a list of tests; says this is where she learned
+        how emergency physicians think.
+    challenges: |
+      Night shifts during senior year while finishing her thesis; once fell asleep in the
+      parking garage before driving home and afterward cut to two shifts a week until graduation.
+
+  - id: E2
+    name: Language assistance volunteer (Portuguese), free clinic
+    org_type: "Volunteer, community free clinic (Riverside Free Clinic, fictional)"
+    dates: "September 2023 – present (Saturday mornings, roughly twice a month)"
+    hours: 260
+    responsibilities: |
+      Not a certified medical interpreter and does not interpret clinical conversations; the
+      clinic uses a phone interpreter service for those. Helps Portuguese-speaking patients
+      complete intake and eligibility paperwork, explains how the clinic works (pharmacy
+      vouchers, follow-up scheduling, what to bring), makes reminder calls in Portuguese,
+      and translated (with staff review) a one-page "what to expect at your first visit" sheet.
+    accomplishments: "Translated first-visit sheet, now handed to every Portuguese-speaking new patient."
+    interactions: |
+      - Once a busy volunteer physician asked her to "just quickly tell her to take this twice
+        a day." She said she wasn't allowed to interpret medication instructions and dialed the
+        phone line instead. The physician was briefly annoyed, then thanked her at the end of the
+        session. Nadia says she was shaking a little.
+      - Has noticed many patients bring adult children to translate and that the children
+        often answer for the parent.
+    challenges: "Felt underused at first; says the paperwork work turned out to matter more than she expected."
+
+  - id: E3
+    name: Undergraduate research, microbiology lab
+    org_type: "Research; university microbiology lab (PI: Dr. Halvorsen, fictional)"
+    dates: "January 2023 – May 2026"
+    hours: 1100
+    responsibilities: |
+      Independent honors project testing whether iron limitation increases biofilm biomass in
+      Pseudomonas aeruginosa clinical isolates (crystal violet microtiter assays, growth curves,
+      iron-chelator conditions). Maintained the lab's frozen strain collection from fall 2024.
+    accomplishments: |
+      Poster at the university's undergraduate research symposium (April 2025). Honors thesis
+      defended April 2026; awarded the Biology Department Undergraduate Research Award (2026).
+      No publication.
+    interactions: |
+      - Fall 2024: discovered that several freezer stocks she had used for three months were
+        mislabeled (two isolates swapped). Three months of data had to be discarded. She told her
+        PI the same day. She then re-streaked and sequence-verified (16S, through a core facility)
+        the lab's 40-isolate collection and built a spreadsheet inventory with box/position and
+        verification dates that the lab still uses.
+      - Her main hypothesis was not supported: iron limitation did not consistently increase
+        biofilm biomass; the effect varied by isolate. Her PI pushed her to write the thesis
+        around the variability rather than "rescue" the hypothesis with subgroup analyses.
+    challenges: "Lost three months to the mislabeled stocks; describes the thesis defense on a null result as 'the most honest thing I've written.'"
+
+  - id: E4
+    name: Family caregiving for grandmother with Parkinson's disease
+    org_type: "Family responsibility / caregiving"
+    dates: "August 2022 – present (daily care at home until February 2024; weekly visits since)"
+    hours: 1600
+    responsibilities: |
+      August 2022 – February 2024 (while commuting to college): weekday mornings before class,
+      gave Avó her medication on schedule (timing mattered for her mobility), helped with
+      transfers from bed and toilet, prepared breakfast, and stayed with her until her brother
+      or a neighbor took over. Accompanied Avó to most neurology appointments and translated,
+      because her mother could not take time off. Kept a notebook of "off" periods and falls to
+      bring to appointments.
+      Since February 2024: visits most Sundays (about three hours), attends care-plan meetings
+      when her parents cannot, and translates in those meetings.
+    accomplishments: ""
+    interactions: |
+      - Neurology appointment, spring 2023 (THIS IS THE PERSONAL STATEMENT STORY): the
+        neurologist said the disease would keep progressing and that falls would likely become
+        more frequent. Nadia translated it as "things will change slowly." On the bus home Avó
+        asked her, "What did he really say?" Nadia told her. She has thought since about the
+        fact that she had decided, alone, what her grandmother was allowed to hear.
+      - Two falls in fall 2023; after the second (at night, Nadia found her on the bathroom
+        floor; no fracture) the family met in January 2024. Her uncle wanted to keep Avó at
+        home with a paid aide some hours. Nadia was the one who said out loud that the family
+        could not do nights safely. She researched and toured three facilities with her father,
+        and argued for the one ten minutes away so the family could visit often.
+      - After the move, watched aides at the facility transfer Avó with a gait belt and a
+        two-person technique; realized she had been doing transfers in a way that was unsafe for
+        both of them for over a year. Asked the aide to show her the technique.
+      - Her mother, who does the same work for other families all day, said little about the
+        move; months later told Nadia she had been relieved and had felt she was not allowed to
+        say so.
+    challenges: |
+      Guilt about the move; still feels "I was the one who said it first." Avó was angry for
+      the first several weeks and has since settled; Nadia does not know what Avó really thinks
+      of the decision now.
+
+  - id: E5
+    name: Prep cook and counter staff, family-friend bakery and restaurant
+    org_type: "Paid employment; small Portuguese bakery-restaurant"
+    dates: "June 2022 – August 2024 (full time summers, Saturdays during school year)"
+    hours: 1300
+    responsibilities: |
+      Opened at 5 a.m. on Saturdays: proofed and baked malasadas and sweet bread from the
+      owner's recipes, prepped the lunch line, ran the register. By summer 2023 trusted to open
+      alone. Trained two high school summer hires.
+    accomplishments: "Opened the shop alone from summer 2023."
+    interactions: |
+      - The owner, Sr. Medeiros, a friend of her father, told her she was the first employee he
+        did not have to check on. She says that sentence mattered more to her than any grade.
+    challenges: "Left in August 2024 to take more scribe shifts, which paid slightly more and were clinical."
+
+  - id: E6
+    name: General Chemistry laboratory teaching assistant
+    org_type: "Paid campus employment; teaching"
+    dates: "September 2024 – May 2026"
+    hours: 380
+    responsibilities: |
+      Ran two General Chemistry lab sections per semester (about 24 students each): pre-lab
+      safety briefings, supervising technique, grading reports, office hour each week.
+    accomplishments: ""
+    interactions: |
+      - Says she was a good TA for struggling students because she got a B in General
+        Chemistry II and remembers what confused her (limiting reagents, significant figures).
+    challenges: ""
+
+  - id: E7
+    name: Adult ESL conversation tutor
+    org_type: "Volunteer; public library adult English program"
+    dates: "September 2022 – May 2024"
+    hours: 150
+    responsibilities: "Weekly one-hour conversation sessions with adult English learners, mostly Portuguese and Cape Verdean Creole speakers."
+    accomplishments: ""
+    interactions: "Mostly practiced job-interview and doctor's-appointment phrases at learners' request."
+    challenges: "Stopped when the library changed the program to weekday mornings."
+
+  - id: E8
+    name: Hospice companion volunteer
+    org_type: "Volunteer; community hospice program (home and facility visits)"
+    dates: "October 2024 – present (about two hours every other week)"
+    hours: 90
+    responsibilities: |
+      Companion visits to hospice patients after an orientation training: sitting with patients,
+      reading, providing respite so family members can leave the house. No hands-on care.
+    accomplishments: ""
+    interactions: |
+      - Visited one patient, a retired machinist, for about five months in 2025. He liked to
+        watch baseball with the sound off and rarely talked. For the first several visits Nadia
+        filled the silence with questions; a hospice nurse suggested she stop. She did, and he
+        started talking more, mostly about engines. She says she learned she talks when she is
+        uncomfortable, not when the other person needs it.
+    challenges: "Low hours; she worries it looks like a checkbox. Plans to continue through the application year."
+
+  - id: E9
+    name: Physician shadowing, family medicine
+    org_type: "Shadowing"
+    dates: "May 2025 – August 2025"
+    hours: 48
+    responsibilities: "Shadowed two family physicians at a community health center outpatient clinic, one half-day per week over a summer."
+    accomplishments: ""
+    interactions: "Noticed how much of each visit was medication reconciliation and insurance navigation."
+    challenges: ""
+
+  - id: E10
+    name: Biology Department Undergraduate Research Award
+    org_type: "Honors / award"
+    dates: "April 2026"
+    hours: 0
+    responsibilities: "Departmental award (fictional) given to one or two graduating seniors for an honors thesis."
+    accomplishments: "Recipient, 2026."
+    interactions: ""
+    challenges: ""
+
+  - id: E11
+    name: Club rowing
+    org_type: "Extracurricular / athletics"
+    dates: "September 2022 – May 2024"
+    hours: 400
+    responsibilities: "Novice then varsity-squad rower; 5:30 a.m. practices five days a week in season; two regattas per season."
+    accomplishments: ""
+    interactions: ""
+    challenges: "Quit after sophomore year to take scribe shifts; says she misses it."
+
+  - id: E12
+    name: Food pantry shift lead
+    org_type: "Volunteer; parish food pantry"
+    dates: "January 2023 – June 2025"
+    hours: 180
+    responsibilities: "Monthly Saturday distribution shifts; from 2024 led the shift: assigned volunteers to stations, handled intake line in Portuguese and English."
+    accomplishments: ""
+    interactions: ""
+    challenges: "Stopped when free clinic Saturdays and scribe shifts conflicted."
+
+  - id: E13
+    name: Treasurer, Lusophone Student Association
+    org_type: "Leadership; student organization"
+    dates: "September 2023 – May 2025"
+    hours: 120
+    responsibilities: "Managed the club's student-government budget (about $3,000 a year), reimbursements, and vendor payments for an annual spring festival attended by several hundred people."
+    accomplishments: "Club passed its annual budget audit both years."
+    interactions: ""
+    challenges: ""
+
+observations: |
+  - In the ED and at the free clinic, Nadia repeatedly sees patients nod along without
+    understanding and family members answer for patients.
+  - In the lab, she learned that a careful process (verification, inventory) matters more than
+    a clever hypothesis.
+  - At the skilled nursing facility she saw that professional caregivers had skills she had
+    assumed came from love and effort alone.
+
+motivations: |
+  Her interest in medicine grew out of years of sitting in exam rooms translating for Avó, then
+  watching emergency physicians make decisions under uncertainty as a scribe. She is drawn to
+  primary care or emergency medicine but says she does not know yet. She likes the diagnostic
+  reasoning she documents and the idea of being the person responsible for what a patient
+  understands. She does not describe a single "moment" of deciding.
+
+reflections: |
+  - On interpreting: "I thought being bilingual made me the right person in the room. Sometimes
+    it made me the wrong one."
+  - On the move to the nursing facility: "I thought caring for someone meant doing it yourself.
+    The hardest care decision I've made was admitting we couldn't."
+  - On research: "Nothing I found was what I predicted. I'm prouder of the inventory spreadsheet
+    than of the poster."
+  - On her own MME choice (what she actually thinks): the scribe job and the thesis are the two
+    things she could talk about for an hour. For the third she is torn between caregiving, which
+    she says is honestly the most meaningful thing she has done, and the free clinic or hospice,
+    because she worries caregiving "is already the whole personal statement."
+
+personality: |
+  Reserved, precise, dryly funny once comfortable. Undersells herself. Takes responsibility
+  quickly (told her PI about the mislabeled stocks the same day). Uncomfortable with silence
+  (by her own account). Steady under pressure in the ED.
+
+writing_characteristics: |
+  Short declarative sentences; plain vocabulary; tends to list tasks when unsure what to say;
+  overuses "I think" and "I realized"; good at concrete detail when prompted; avoids emotional
+  language to the point of sounding flat; occasional Portuguese words (Avó) used naturally.
+
+personal_statement_summary: |
+  (Drafted, not final.) Opens on the spring 2023 neurology appointment where she softened the
+  neurologist's words when translating and Avó asked on the bus, "What did he really say?"
+  Middle section: years of translating at appointments, the realization that she had been
+  deciding what her grandmother heard, and the free clinic's rule against volunteers
+  interpreting clinical content (one sentence). Final third: as a scribe, watching Dr. Okafor
+  insist on the interpreter line even with family present; connects this to wanting to be the
+  person responsible for what a patient understands. Does NOT discuss the falls, the move to the
+  nursing facility, the family decision, research, or the bakery.
+
+open_questions:
+  - "What does Avó think of the move now? (Nadia says she does not know.)"
+  - "Has Nadia ever seen a measurable outcome from the first-visit sheet she translated (e.g., fewer missed visits)? Unknown."
+  - "Exact chart-audit results as a scribe — not known."
+  - "Does she want to talk about the night she found Avó after the fall in interviews? Not asked."
+  - "Which specialties interest her and why beyond 'primary care or emergency medicine' — unclear."
+  - "Did the thesis variability findings lead to any follow-up work in the lab after she left? Unknown."
+  - "How her letters of recommendation are distributed (PI, PA Dana, TA supervisor?) — not known."

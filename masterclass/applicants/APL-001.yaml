@@ -1,0 +1,211 @@
+id: APL-001
+label: "Lena Hartwell (fictional) — phlebotomist and free-clinic intake volunteer, applying after four working years"
+fictional: true
+used_in: [PS-001]
+locked: true
+
+background: |
+  Fictional composite. Age 26 at time of application (applying in the 2027 cycle).
+  Grew up in a small Midwestern city. Father is an HVAC technician; mother is a
+  dispatcher for the school district's bus service. First in her family to finish a
+  four-year degree. One younger brother (an electrician's apprentice). No family members
+  in medicine. No significant illness or hospitalization in her own childhood; she does
+  not have and does not claim a childhood origin story for medicine.
+  Lives alone in an apartment twelve minutes from her job; works full-time throughout.
+
+academics:
+  undergraduate: "B.S. Kinesiology, Merritt State University (fictional), 2018–2022"
+  gpa_overall: 3.58
+  gpa_science: 3.49
+  notable_grades:
+    - "C+ in Organic Chemistry I (sophomore fall, 2019); B+ in Organic Chemistry II"
+    - "A in Exercise Physiology; A- in Human Anatomy"
+  post_baccalaureate:
+    - "Biochemistry (A), evening section, Merritt State extension (fictional), spring 2024"
+    - "Biostatistics (A-), evening section, Merritt State extension (fictional), fall 2024"
+    - "Cell Biology (A), evening section, spring 2025"
+  notes: |
+    Took the evening courses while working the 6:30 a.m. opening shift. Decided to pursue
+    medicine in spring 2024 (see motivations). Did not take a formal postbacc program.
+
+mcat:
+  score: "512 (127/128/129/128)"
+  date: "September 2026, first attempt"
+
+experiences:
+  - name: Phlebotomist, outpatient patient service center ("draw station")
+    org_type: Regional commercial clinical laboratory — Tri-County Clinical Labs (fictional)
+    dates: "August 2022 – present"
+    hours: |
+      Full-time, about 38 hours/week. Approximately 7,600 hours through November 2026.
+      She estimates "roughly thirty thousand" venipunctures in total; she stopped
+      counting in 2023.
+    responsibilities: |
+      - Completed a 10-week phlebotomy certificate course at a community college in
+        summer 2022; certified phlebotomy technician.
+      - Draws 40–60 patients on a typical morning; adult, geriatric and pediatric draws.
+      - Verifies two patient identifiers and the requisition; checks fasting status;
+        follows the order of draw; labels at the chair in front of the patient (never
+        pre-labels — site policy and her own insistence); centrifuges and processes
+        specimens for courier pickup.
+      - Runs three-hour oral glucose tolerance tests, mostly for pregnant patients
+        referred by obstetric offices; schedules them first thing in the morning.
+      - Weekly INR draws for several regular patients on warfarin; results are sent to
+        their anticoagulation clinics. Draw-station staff do not see results.
+      - Since 2024 trains new hires: has trained six new phlebotomists (shadow days,
+        then supervised draws).
+      - Since 2025, opening shift lead (opens the site at 6:30 a.m., starts the
+        centrifuges, checks the courier log).
+    accomplishments: |
+      - Became the person colleagues call for "difficult sticks" (rolling veins,
+        dehydrated patients, small children).
+      - Wrote a one-page "first-day" checklist for new hires that the site manager now
+        uses (covers labeling at the chair, how to handle a patient who is about to faint,
+        and how to explain a redraw).
+    interactions: |
+      - The INR regular (composite): a man in his seventies on warfarin who came every
+        Thursday for about a year and a half, did the newspaper crossword in pen while
+        waiting, and after a few months began asking her what last week's number had
+        been. She did not know and could not know; results went to his anticoagulation
+        clinic. She told him to ask the clinic. He kept asking anyway, good-naturedly.
+      - Glucose tolerance test patients: pregnant patients waiting three hours in the
+        waiting room. One (composite) asked her, in chair two, what happens if she fails.
+        Lena said she didn't know the specifics and that her OB would explain. Lena now
+        tells all GTT patients to bring a book because the chairs are uncomfortable.
+      - Children: she gets young children to watch the blood fill the tube ("watch the
+        bubble") instead of watching the needle.
+      - Patients frequently ask on the way out some version of "So when do I find out
+        what it means?" She has a standard, accurate answer (your ordering provider will
+        contact you or post results) and dislikes how little it says.
+      - Redraws: patients called back because a specimen hemolyzed or was rejected are
+        often annoyed; she learned to explain plainly and apologize without blaming the
+        courier or another site.
+      - A vasovagal (fainting) episode in an older woman in 2023: Lena followed protocol
+        (reclined the chair, stopped the draw, cold compress, monitored, called her
+        supervisor). Unremarkable outcome. Not a defining moment for her.
+    challenges: |
+      - Early-morning volume and pressure; patients who are fasting and irritable.
+      - Frustration at being unable to answer patients' questions about meaning of
+        tests; she understands why it is not her role.
+      - She noticed some patients have the same large panels drawn repeatedly; she does
+        not know the clinical reasons and does not presume they are unnecessary.
+
+  - name: Intake volunteer, free clinic
+    org_type: Volunteer-run free clinic — Eastside Community Health Night (fictional), held Tuesday evenings in a community center multipurpose room
+    dates: "January 2024 – present"
+    hours: "Tuesdays 5–9 p.m.; attended about 115 nights; approximately 460 hours through November 2026"
+    responsibilities: |
+      - Vitals (blood pressure, pulse, weight), intake questionnaire.
+      - "Brown-bag" medication review: patients bring every bottle they take; she records
+        drug, dose, prescriber and pharmacy for the physician.
+      - Point-of-care fingerstick glucose and A1c under clinic protocol.
+      - Since 2025 draws the clinic's send-out labs (a partner lab processes a fixed
+        number of free tests per month — the clinic has a limited monthly send-out budget).
+    accomplishments: |
+      - Changed her own medication-review method after an error (below); has since caught
+        duplicate-drug situations twice.
+    interactions: |
+      - Medication error (her second month, February 2024): she recorded a woman's
+        medications quickly and missed that two bottles from two different pharmacies,
+        under a brand name and a generic name, were the same blood pressure medication
+        (lisinopril). Dr. Brandt caught it before the patient left. Dr. Brandt did not
+        reprimand her or make a point of it. Lena now lines up the bottles, reads each
+        generic name aloud with the patient, and asks who prescribed it; it adds about
+        four minutes. She has found the same kind of duplicate twice since.
+      - Dr. Paula Brandt (fictional): semi-retired internist who staffs every other
+        Tuesday. Lena works mostly on Brandt's nights.
+      - The line cook (composite): middle-aged man with type 2 diabetes, first seen by
+        Lena in spring 2024 with a fingerstick A1c of 9.8. Lena expected a new medication.
+        Dr. Brandt instead asked when his shifts started, when he actually ate, and where
+        he kept his pills. He worked double shifts, ate his first meal around 2 p.m., and
+        took his metformin irregularly, mostly missing it on work days. Brandt changed him
+        to once-daily extended-release metformin taken with the 2 p.m. meal and ordered a
+        single send-out lab (a kidney function test) rather than the broader panel Lena
+        had already pulled tubes for. After clinic Lena asked why. Brandt said: "Every
+        test should be able to change what I do. Otherwise I'm just collecting." The
+        clinic's fixed send-out budget was part of the reason; Lena understood it was not
+        the whole reason. About three months later Lena did his repeat fingerstick A1c:
+        8.1. Improvement, not resolution.
+    challenges: |
+      - Limited time per patient on busy nights; language barriers handled with a phone
+        interpreter line.
+
+  - name: Shadowing, family medicine
+    org_type: Riverside Family Practice (fictional), small community practice
+    dates: "Three days, June 2025"
+    hours: "24"
+    responsibilities: "Observed outpatient visits."
+    interactions: |
+      - Observed routine visits (hypertension follow-ups, a well-child check). Lena found
+        it useful but says the free clinic taught her more because she was working, not
+        only watching. Not used in the personal statement.
+    challenges: ""
+
+  - name: Front desk attendant, campus recreation center
+    org_type: Merritt State University (fictional)
+    dates: "2019 – 2022"
+    hours: "About 15 hours/week during semesters"
+    responsibilities: "Check-in, equipment checkout, opening and closing shifts."
+    interactions: ""
+    challenges: ""
+
+  - name: Volunteer mechanic, community bike co-op
+    org_type: Neighborhood nonprofit bike co-op (fictional)
+    dates: "2023 – present, about one Saturday a month"
+    hours: "About 100"
+    responsibilities: "Rebuilds donated bicycles; teaches basic repairs to visitors."
+    interactions: ""
+    challenges: ""
+
+observations: |
+  - The draw station generates data it never sees; she describes it as being at the start
+    of "a sentence someone else finishes."
+  - Every test costs the patient something small: a morning off work, a skipped
+    breakfast, a bruise, sometimes worry about the result.
+  - Dr. Brandt's plan for the line cook was built around his actual day, not only the
+    guideline; the result was a better number, not a cure.
+  - Biostatistics (fall 2024) gave her vocabulary for what she had seen: sensitivity,
+    pretest probability, the idea that a test result is only as useful as the question
+    behind it. She connected this to Brandt's question, "what would make me do something
+    different?"
+
+motivations: |
+  - Wants to be the person who takes the data (a number, a medication list, a patient's
+    schedule) and decides what to do — and is accountable for that decision.
+  - Wants to be able to answer the question patients ask on the way out ("what does it
+    mean?") with real training and responsibility behind the answer.
+  - Decided on medicine in spring 2024, after about a year and a half at the draw station
+    and her first months at the free clinic; enrolled in evening courses that semester to
+    test whether she could do the academics.
+
+reflections: |
+  - She likes phlebotomy and is good at it; she does not describe it as beneath her or as
+    a stepping stone only.
+  - "I don't think those costs are reasons not to test. I think they are reasons to know why."
+  - She does not romanticize the free clinic; she says it is crowded and loud and that she
+    likes it because things get done.
+  - Her medication error taught her that speed borrowed from one task (labeling tubes) can
+    be wrong for another (reconciling medications).
+
+personality: |
+  Dry, precise, unsentimental but warm in person. Prefers procedures and checklists.
+  Uncomfortable with self-promotion; tends to understate. Good with nervous patients and
+  small children. Reliable — has missed two scheduled clinic nights in almost three years.
+
+writing_characteristics: |
+  Short declarative sentences; occasional fragment for emphasis. Concrete procedural
+  detail (sequences, times, numbers). Dry humor ("because the chairs are bad"). Uses
+  technical terms correctly without explaining them at length. Rarely names her own
+  feelings. Avoids abstraction and avoids words like "passion" and "journey."
+
+open_questions:
+  - Why physician rather than physician assistant, nurse practitioner, or clinical
+    laboratory scientist? (She has not articulated this in writing; unknown.)
+  - What is her emotional response to patients' fear or bad news? She has not described
+    one; unknown whether she has a specific experience to draw on.
+  - Any specialty interests? Unknown (she has not said).
+  - What specifically did she change or notice when training the six new hires, beyond
+    the checklist?
+  - Has she ever disagreed with a clinical decision she observed, and what did she do?
+  - Any research exposure? None documented.
+  - What did she think of the 24 shadowing hours beyond "useful"? Not documented.

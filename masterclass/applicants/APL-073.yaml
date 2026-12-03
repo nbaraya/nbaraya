@@ -1,0 +1,78 @@
+id: APL-073
+label: "Elliot Marchetti (fictional applicant; used in SEC-002)"
+fictional: true
+background: |
+  Age 24. First in his family to attend a four-year university; father owns a small
+  landscaping business, mother is a medical receptionist at a dermatology office. Grew up
+  in a suburb; attended a large public university, B.S. in Neuroscience, graduated May
+  2024. Now working as a clinical research coordinator.
+academics: |
+  Freshman fall 2020: 2.9 semester GPA. Freshman spring 2021: 1.86 semester GPA (F in
+  General Chemistry II, W in Calculus II, C- in Intro Psychology). Placed on academic
+  probation for fall 2021. From fall 2021 on: 3.78 semester average. Retook General
+  Chemistry II (A-). Cumulative GPA 3.41; science GPA 3.32.
+mcat: "511 (128/127/128/128), taken March 2025"
+experiences:
+  - name: The freshman spring (context for adversity essay)
+    org_type: Personal / academic
+    dates: "Jan 2021 - May 2021"
+    hours: "n/a"
+    responsibilities: |
+      Classes were mostly remote. He lived at home, worked about 25 hours a week for his
+      father's landscaping business (he volunteered for the hours; his father did not
+      require them), stopped attending live lectures in February, told himself he would
+      catch up on recordings, and did not. Never went to office hours. Did not open the
+      midterm grade email for chemistry for two weeks. Told his parents things were "fine"
+      until grades posted.
+    accomplishments: ""
+    interactions: |
+      - The probation letter required a meeting with an academic advisor. The advisor,
+        Ms. Okonjo (fictional), asked him to bring his calendar from the semester. He had
+        none. She had him reconstruct one week; he realized he had no time blocked for
+        studying at all.
+      - His father, when told, was quiet and then asked whether he wanted to keep working
+        for him. Elliot said yes but cut to 10 hours a week.
+    challenges: Shame; avoided telling friends.
+  - name: Peer academic coach
+    org_type: University academic success center
+    dates: "Aug 2022 - May 2024"
+    hours: "about 380"
+    responsibilities: |
+      Weekly one-on-one meetings with students on academic probation (caseload of 6-8 per
+      semester), helping them build weekly calendars and plan office-hour visits.
+    accomplishments: Recruited by Ms. Okonjo; trained 4 new coaches in his last year.
+    interactions: |
+      A student told him he was the first coach who did not seem to judge her; Elliot told
+      her about his own F.
+    challenges: Some students stopped showing up; he learned not to take it personally.
+  - name: Clinical research coordinator
+    org_type: Academic medical center, sleep medicine department
+    dates: "Jul 2024 - present"
+    hours: "about 2,500"
+    responsibilities: Consenting participants, scheduling, data entry, regulatory binders.
+    accomplishments: ""
+    interactions: ""
+    challenges: ""
+  - name: Landscaping crew member
+    org_type: Family business
+    dates: "summers 2016 - 2023; part-time during school"
+    hours: "about 3,000"
+    responsibilities: Mowing, planting, irrigation repairs; later crew lead for 3 people.
+    accomplishments: ""
+    interactions: ""
+    challenges: ""
+observations: |
+  - Avoidance compounds; each unopened email made the next harder.
+  - Structure (a written calendar) was not a personality trait but a tool he lacked.
+motivations: |
+  Clinical research job confirmed interest in patient-facing work; interested in
+  psychiatry or neurology.
+reflections: |
+  Fully owns the semester; does not blame remote learning. Worries that he talks about it
+  too much and that it defines him. Proud of coaching.
+personality: |
+  Earnest, organized now, quick to apologize.
+writing_characteristics: |
+  Direct, confessional, a little repetitive; tends to over-apologize and restate the lesson.
+open_questions:
+  - Was there anything else going on that spring (health, family)? (Elliot says no.)

@@ -1,0 +1,219 @@
+id: APL-010
+label: "Nadia Haddad (fictional) — pharmacy technician applying after two gap years"
+fictional: true
+used_in: [PS-003]
+locked: true
+note: |
+  Fictional composite created for teaching. All people, places and patients are invented.
+  "Carver Falls", "Linden Street Pharmacy", "Western Plains State University",
+  "St. Brendan Regional Hospital", "Mercer Valley Medical Center" and "Hollow Creek
+  Family Health" are fictional. Patients are composites with no identifying details.
+
+background:
+  age_at_application: 24
+  hometown: |
+    Carver Falls, a fictional town of about 9,000 people in the rural Midwest. Grew up
+    and still lives there. Lives with her parents to save money.
+  family: |
+    Father runs a small auto body shop; mother is an elementary school secretary with an
+    associate degree. One younger brother (19, works at the body shop). Father's parents
+    emigrated from Lebanon before he was born; Nadia understands some Arabic but is not
+    fluent and does not use it at work.
+  grandfather_event: |
+    In 2014, when Nadia was 12, her paternal grandfather had a heart attack and was
+    treated at Mercer Valley Medical Center. What she actually remembers: sitting in the
+    waiting room with her brother for most of an evening, the vending machine, and her
+    father being very quiet. At some point a doctor came out to talk to the adults; she
+    does not remember what was said. Her grandfather recovered and lived another six years.
+    Nadia, when asked by the editor: "Honestly, I put it first because every essay I read
+    online starts with a family member in the hospital. It's not really why I want to do this."
+  application_cycle: "Applying in the 2027 cycle, after two years working full-time."
+
+academics:
+  school: Western Plains State University (fictional public university, commuter campus 35 minutes from home)
+  degree: B.S. Biology, May 2024
+  gpa_overall: 3.58
+  gpa_science: 3.49
+  trend: |
+    C+ in Organic Chemistry I (fall 2021), the semester she started working at the
+    pharmacy. After that grade she asked Gail to move her to evening and weekend shifts so
+    she could keep weekday afternoons for a study group. B+ in Organic Chemistry II (spring
+    2022), A- in Biochemistry (fall 2022). Junior and senior year GPA 3.78.
+  work_during_school: "20-25 hours per week at Linden Street Pharmacy from August 2021 through May 2024."
+
+mcat:
+  total: 512
+  sections: "128 / 127 / 129 / 128"
+  date: April 2026
+
+experiences:
+  - name: Pharmacy technician
+    org_type: Independent community pharmacy (Linden Street Pharmacy, Carver Falls; two pharmacists, four technicians)
+    dates: "August 2021 – present (part-time Aug 2021–May 2024; full-time since June 2024)"
+    hours: "About 2,700 part-time + about 4,600 full-time through December 2026 (her estimate)"
+    responsibilities: |
+      Prescription data entry, counting and filling, insurance rejections, faxing and
+      calling prescriber offices about refills and prior authorizations, inventory,
+      register and will-call. Nationally certified as a pharmacy technician in March 2022.
+      Technicians at Linden Street do not counsel patients; clinical questions go to the
+      pharmacist.
+    med_sync: |
+      Gail Brenner, PharmD (fictional owner and lead pharmacist), started a medication
+      synchronization ("med sync") program in October 2024 to line up each patient's
+      refills to one pickup day per month. Gail asked Nadia to help. Nadia built the
+      spreadsheet and calendar, and since October 2024 she has owned the monthly calls:
+      5-7 days before each patient's sync date she calls to ask about new medications,
+      dose changes, hospital stays, or problems, and flags anything clinical to Gail. The
+      list grew from 22 patients (October 2024) to about 70 (fall 2026). Gail decides who
+      is enrolled; Nadia runs the list and the calls.
+    accomplishments: |
+      Rewrote the opening question of the sync call script in spring 2025, with Gail's
+      approval (see interactions). No formal outcome data exist. Nadia's own estimate:
+      "a few people a month" now mention a skipped, cut or stopped medication that they had
+      not mentioned before. She has not counted and says so.
+    interactions:
+      - id: blood-pressure-refills
+        when: Spring 2025
+        what: |
+          While adding a woman in her seventies (composite) to the sync list, Nadia lined
+          up her fill history and saw that a blood pressure medication dispensed as a 30-day
+          supply was being refilled roughly every 50 days. Nadia's first assumption: the
+          patient was forgetting doses. She flagged it to Gail. Gail asked her to ask about
+          it on the sync call. Nadia asked whether she was taking it every day. The patient
+          said she took half a pill on days she "felt fine," because the full pill made her
+          lightheaded when she stood up in the morning, and she had not told her doctor
+          because she "didn't want to bother him." Nadia passed this to Gail, who called the
+          prescriber's office; the prescriber lowered the dose. On the next month's call
+          the patient said "the new ones are fine." Her refills have been on schedule since.
+          Nadia does NOT know whether the patient's blood pressure improved.
+        what_she_changed: |
+          Before: the script opened with "Are you taking everything as prescribed?" — the
+          answer was almost always "yes." After (Gail approved): "Are there any pills you
+          skip or cut, even sometimes?"
+        what_she_thinks: |
+          "The fill history was the only place that showed up. Nobody had asked her in a way
+          where the true answer was easy to say." She used to use the word "noncompliant" the
+          way people at the counter do — as if it meant the patient didn't care. She no
+          longer assumes that, but she also says: "Sometimes people really do just forget.
+          Not every gap is a story."
+      - id: gail-remark
+        when: Summer 2025
+        what: |
+          After Nadia asked Gail (again) why a prescriber had chosen one drug over another,
+          Gail said: "You always want to know why the doctor picked it. I just want to know
+          if it's safe." Gail said it as an observation, laughing, not as career advice.
+          Nadia had been seriously considering pharmacy school (PharmD) in 2024-25; she
+          describes this remark as the moment she admitted to herself she wanted to be on the
+          prescribing side. Gail is the person she most admires at work.
+      - id: quantity-error
+        when: 2022
+        what: |
+          Nadia entered the wrong quantity on a prescription during data entry. Gail caught
+          it at final verification; it never reached the patient. Since then Nadia reads
+          quantities out loud before handing a prescription to verification. Her coworkers
+          tease her about it. She says it taught her why the checks exist.
+      - id: rude-customer
+        when: 2023
+        what: |
+          A customer upset about a prior authorization delay told her "you're just the tech,
+          get me someone who matters." Minor; she mentions it with a shrug. Not significant
+          to her.
+    challenges: |
+      Hours of hold time with prescriber offices over prior authorizations; the limits of
+      her role (she cannot counsel or make clinical decisions; her job is to notice and
+      hand things to the pharmacist).
+
+  - name: Family medicine shadowing
+    org_type: Rural family medicine clinic (Hollow Creek Family Health, in a neighboring town)
+    dates: January – March 2025
+    hours: 46
+    responsibilities: Observation only (Tuesday afternoons and two Saturday clinics).
+    physician: Dr. Hollis Reyes, DO (fictional), family physician; she/her.
+    interactions:
+      - id: night-shift-visit
+        what: |
+          A man with type 2 diabetes admitted he was not checking his blood sugar and was
+          missing doses. Dr. Reyes did not lecture. She asked what a normal day looked like,
+          learned he worked night shifts at a distribution warehouse, and changed the timing
+          of his medication to fit his sleep schedule. Nadia: "I recognized the conversation.
+          It was the one I try to have on the phone, except she was in the room and could
+          actually change the plan."
+      - id: brown-bag
+        what: |
+          A patient brought every pill bottle she owned in a grocery bag; Dr. Reyes went
+          through them one by one with her and found two duplicates. Nadia found this
+          familiar from the pharmacy side.
+    accomplishments: none (observation)
+    challenges: none notable
+
+  - name: Cardiology shadowing
+    org_type: Hospital (Mercer Valley Medical Center), arranged through a family friend
+    dates: June – July 2022
+    hours: 24
+    responsibilities: Observation in clinic and from the cardiac catheterization lab viewing room.
+    what_she_remembers: |
+      Watching catheterizations mostly on monitors from the viewing room; the
+      cardiologist's calm. "It was impressive, but I mostly watched screens. I couldn't tell
+      you much about any of the patients." She included it in her first draft because it
+      "sounded like real medicine."
+
+  - name: Hospital volunteer (patient transport and discharge)
+    org_type: Hospital (St. Brendan Regional Hospital)
+    dates: September 2022 – April 2023
+    hours: about 90 (3 hours per week)
+    responsibilities: Wheelchair transport to discharge pickup, restocking, delivering paperwork.
+    what_she_remembers: |
+      Pleasant, low responsibility. One man asked her to slow down by the windows so he
+      could look outside. She does not consider it formative.
+
+  - name: Undergraduate research
+    org_type: University developmental biology lab (zebrafish fin regeneration)
+    dates: January 2023 – May 2024
+    hours: about 350
+    responsibilities: Fish husbandry, genotyping by PCR, imaging regenerating fins.
+    accomplishments: Poster at the university undergraduate research symposium, April 2024. No publication.
+    what_she_thinks: |
+      "I liked troubleshooting the PCR more than I liked the questions." Glad she did it;
+      does not see research as central to her future.
+
+observations:
+  - "Refill histories show patterns patients don't say out loud."
+  - "Most people answer 'yes' to 'are you taking everything as prescribed.'"
+  - "In clinic, the doctor can change the plan in the room; at the pharmacy, we can only notice and pass it on."
+
+motivations: |
+  Wants to be the person who makes and adjusts the treatment plan with the patient, not
+  only the person who checks it. Considered pharmacy school seriously in 2024-25; decided
+  on medicine after shadowing Dr. Reyes and Gail's remark. Interested in family medicine
+  or internal medicine but says she is undecided and that 46 hours of shadowing is not
+  enough to be sure. Drawn to practicing in a small town like Carver Falls; not certain.
+
+reflections: |
+  - Changed her assumption about "noncompliance": a gap in refills often has a reason the
+    patient hasn't said; but not every gap is a story.
+  - Learned the value of layered checks from her own error.
+  - Is clear-eyed about her role's limits.
+  - Does not claim to have improved any patient's health outcome; she does not know.
+
+personality: |
+  Methodical, list-maker, dry humor, a little reserved. Understates her own initiative
+  ("Gail let me help with the sync list" when in fact she runs it). Says "honestly" often
+  in speech.
+
+writing_characteristics: |
+  In conversation: plain, specific, short sentences, workplace vocabulary ("fill
+  history," "will-call," "the sync list," "verification"). Funny in a deadpan way.
+  In her first draft: imitates essays she read online — grand opening, abstract nouns,
+  stock phrases ("lifelong dream," "transformative power of medicine," "passion for
+  helping others"), a lesson sentence at the end of each paragraph, a skills list.
+  Voice sample from the editor conversation: "The sync calls are the part of my job I'd
+  keep if I could only keep one. Mostly it's people telling me their grandson is visiting.
+  Every so often it's something."
+
+open_questions:
+  - "Did the patient's blood pressure improve after the dose change? Unknown."
+  - "How many patients disclosed something because of the new question? No count; only her estimate ('a few a month')."
+  - "Applying MD only, DO only, or both? Not stated."
+  - "Any specific schools or regions besides a general wish for small-town practice? Unknown."
+  - "Did she train other technicians on the sync calls? Unknown; do not claim."
+  - "What exactly did the cardiologist say or do with any individual patient? She does not remember."

@@ -1,0 +1,68 @@
+id: APL-074
+label: "Samir Vale (fictional applicant; used in SEC-002)"
+fictional: true
+background: |
+  Age 23. Senior at a state university, English and Biology double major. Lives at home
+  with his mother (a hospital unit clerk working evening shifts) and his maternal
+  grandmother, Nani, who was diagnosed with Alzheimer's disease in 2021. Parents divorced
+  when he was ten; father lives in another state.
+academics: |
+  Cumulative GPA 3.82; science GPA 3.74.
+mcat: "516 (129/128/129/130), taken August 2025"
+experiences:
+  - name: Family caregiving for grandmother
+    org_type: Family
+    dates: "Sep 2022 - present"
+    hours: "about 3 evenings per week, 5 p.m. to midnight, during the school year"
+    responsibilities: |
+      On his mother's work nights: made dinner, gave Nani her evening medications from a
+      weekly pill organizer his mother filled, helped her wash up, sat with her until she
+      slept, handled the nights she woke confused. In spring 2024, Nani began "sundowning"
+      (late-afternoon agitation); she would ask to "go home" while in her own house.
+    accomplishments: |
+      Learned from a caregiver-support group handout (his mother attended; he went twice)
+      to stop correcting Nani and instead to ask about "home." Started a habit of playing
+      the Hindi film songs she liked from the 1960s on his phone around 6 p.m., which
+      seemed to settle her on many nights (not all).
+    interactions: |
+      - One night she called him by his late grandfather's name, and he answered as if he
+        were him, and then felt unsure whether that was kind or dishonest. He still does
+        not know.
+      - He missed a study group before an organic chemistry exam because Nani had a bad
+        night; he did not tell the group why.
+    challenges: |
+      Fatigue; reduced social life; guilt about wanting to leave for medical school.
+  - name: Writing center tutor
+    org_type: University writing center
+    dates: "Jan 2023 - present"
+    hours: "about 400"
+    responsibilities: One-on-one tutoring on essays.
+    accomplishments: ""
+    interactions: ""
+    challenges: ""
+  - name: Memory care facility volunteer
+    org_type: Assisted living memory care unit
+    dates: "Jun 2024 - present"
+    hours: "about 120"
+    responsibilities: Leads a weekly music hour.
+    accomplishments: ""
+    interactions: ""
+    challenges: ""
+observations: |
+  - The "person" and the "patient" don't separate cleanly; identity persists in fragments.
+  - Correction rarely helps a person with dementia; entering their reality sometimes does.
+motivations: |
+  Interested in geriatrics or neurology. Caregiving drew him to medicine more than any
+  shadowing did.
+reflections: |
+  Thinks a lot about memory and identity; reads widely on it. Tends toward philosophical
+  framing; has said he finds it easier to write about "what dementia is" than about what
+  he did.
+personality: |
+  Introspective, gentle, literary.
+writing_characteristics: |
+  Graceful sentences, abstract nouns, literary allusions; sometimes floats above the
+  concrete; underuses "I did."
+open_questions:
+  - Has Nani or his mother been consulted about being written about? (Unknown.)
+  - How has caregiving affected his academic performance? (No visible effect on GPA.)

@@ -1,0 +1,174 @@
+id: APL-002
+label: "Theo Lindqvist (fictional) — English major, hospice vigil volunteer, crisis-text counselor"
+fictional: true
+used_in: [PS-002]
+locked: true
+
+background: |
+  Fictional composite. Age 21; senior at Calder College (fictional), a small liberal arts
+  college in New England. Graduating May 2027; plans to apply in the 2027 cycle and work
+  during one gap year (plans for that year not yet set). Grew up in a suburb of
+  Minneapolis; parents are a high school chemistry teacher (mother) and an insurance
+  claims adjuster (father). One older sister, a public defender.
+  In fall 2021 (his junior year of high school) his paternal grandmother, who lived with
+  the family, died at home under hospice care after about seven weeks. A hospice nurse
+  (called Ruth in his writing; composite) visited three times a week and taught Theo and
+  his mother to give mouth care with a small pink sponge swab once his grandmother could
+  no longer drink. Ruth talked to his grandmother throughout, even after she stopped
+  responding. The family also had visits from a hospice social worker and chaplain; Theo
+  does not remember a physician visit (he does not know whether one occurred).
+
+academics:
+  major: "English (B.A. expected May 2027), with premedical coursework and a biology minor"
+  gpa_overall: 3.86
+  gpa_science: 3.78
+  notable: |
+    - Senior honors thesis in English on hospital memoirs (in progress).
+    - Organic chemistry I/II: A-/A. Physics I/II: B+/A-. Biochemistry: A.
+
+mcat:
+  score: "515 (128/128/130/129)"
+  date: "August 2026, first attempt"
+
+experiences:
+  - name: Hospice volunteer and vigil volunteer
+    org_type: Stillwater Hospice (fictional) — inpatient hospice house plus home visits
+    dates: "September 2023 – present"
+    hours: "Saturday shifts, about 3 hours; approximately 300 hours through November 2026"
+    responsibilities: |
+      - Completed volunteer training (which included how to enter a room: knock even if
+        the door is open, say your name even if the patient cannot answer, sit down so as
+        not to loom).
+      - Companionship visits: reading aloud, conversation, hand massage with lotion
+        (permitted under the volunteer program), getting coffee for families.
+      - Since spring 2024, vigil volunteer: sits with actively dying patients when family
+        cannot be present.
+      - Legacy project: audio-recorded life stories for four patients, edited for families.
+      - Once (fall 2024) attended the interdisciplinary team (IDT) meeting as the
+        volunteer representative.
+    accomplishments: |
+      - Has visited "a few hundred" rooms over three years of Saturday shifts.
+    interactions: |
+      - Walt (composite name), a retired machinist, asked only that Theo read the baseball
+        box scores aloud every Saturday (spring–fall 2024). When Walt stopped speaking,
+        Theo kept reading. A hospice nurse told him that hearing is often thought to
+        persist late. Walt died on a Thursday in October 2024. The next Saturday Theo went
+        to the room out of habit before remembering; it had a new patient.
+      - Noticing distress: during one visit in summer 2024 Walt was grimacing and
+        restless; Theo could only call the nurse, who gave an as-needed dose. Theo told a
+        friend afterward that he wanted to understand why the nurse gave that drug and
+        how anyone knew what dose was right. (Recorded in his journal.)
+      - IDT meeting (fall 2024): watched Dr. Imani Cole (fictional), the hospice medical
+        director, discuss a patient with terminal agitation. She chose to lower one
+        medication rather than add another, explaining that the agitation might be a side
+        effect of the drug the team was escalating. Theo's journal: "I didn't understand
+        half of it, but I understood that she was the one who had to decide."
+    challenges: |
+      - Early vigils were difficult; he describes learning to tolerate not knowing
+        whether his presence was perceived.
+
+  - name: Shadowing, palliative care consult service
+    org_type: St. Brendan Medical Center (fictional), community hospital; physician Dr. Imani Cole (fictional)
+    dates: "July 2025"
+    hours: "32"
+    responsibilities: "Observed consults, rounds and family meetings."
+    interactions: |
+      - Family meeting: a man in his eighties with advanced kidney failure and dementia.
+        Dr. Cole explained to his three adult children that dialysis would likely extend
+        his life somewhat but would not restore the things they had said he valued
+        (recognizing family, being at home), and that it would mean three sessions a week
+        in a center. She recommended not starting dialysis and focusing on comfort. When
+        a son asked "how long," she gave a range of weeks to a few months and explained
+        why she could not be more precise. The family asked for a day; at a second
+        meeting they agreed.
+      - Theo noticed that she had to understand the kidney disease well enough to make a
+        recommendation and then say it plainly. He told his pre-health advisor afterward
+        that it was "the first time I saw that the kind thing and the technical thing were
+        the same act."
+      - Between consults Dr. Cole looked up a drug interaction and talked through, out
+        loud, why she was switching a patient from one opioid to another because of the
+        patient's kidney function.
+    challenges: ""
+
+  - name: Crisis text line volunteer
+    org_type: Harbor Line (fictional), regional crisis text service
+    dates: "January 2024 – December 2025"
+    hours: "Tuesday nights, 4 hours; approximately 280 hours"
+    responsibilities: |
+      - 30 hours of training in active listening and risk assessment.
+      - Text conversations with people in distress; reflective listening; escalation to a
+        supervisor when risk protocol required it.
+    interactions: |
+      - Learned to read pauses and message length in the absence of faces.
+      - Trained "not to fix, but to reflect" — hand people's words back to them.
+      - Hardest conversations were ones where he had nothing to offer but attention.
+    challenges: "Stopped in December 2025 to make time for thesis and research."
+
+  - name: Undergraduate research
+    org_type: Biology department lab, Calder College (fictional); PI Dr. Anand Ruiz (fictional)
+    dates: "June 2025 – present"
+    hours: "Full-time summer 2025 (10 weeks); about 8 hours/week during semesters; approximately 600 hours"
+    responsibilities: |
+      - Zebrafish larvae: lateral line hair cell regeneration after chemical damage.
+      - Confocal imaging; counting regenerated hair cells; blinded scoring.
+    accomplishments: "Poster at the Calder College summer research symposium, September 2025."
+    interactions: |
+      - Enjoys the rigor; describes "a question becomes a protocol and a protocol becomes
+        an answer, however partial." Describes the patience of counting as familiar from
+        hospice.
+    challenges: ""
+
+  - name: Writing center tutor
+    org_type: Calder College (fictional)
+    dates: "September 2024 – present"
+    hours: "About 6 hours/week"
+    responsibilities: "One-on-one tutoring for undergraduate writers."
+    interactions: ""
+    challenges: ""
+
+observations: |
+  - Much of caring for a person happens in the first seconds of entering a room.
+  - Presence may matter even when it cannot be confirmed that it is received.
+  - Attention in science (patient looking at small things) and attention at the bedside
+    feel related to him.
+  - From Dr. Cole: the recommendation required technical understanding (kidney disease,
+    dialysis burden, prognosis) and plain speech; the decision about medications was
+    hers to make.
+
+motivations: |
+  - He says he wants a career that combines scientific rigor with "staying in the room"
+    with people at hard moments.
+  - In conversation with his advisor he named Dr. Cole's family meeting and the IDT
+    medication decision as the moments that made him want the physician's role
+    specifically, but he left them out of his draft because shadowing "felt like
+    something I watched rather than something I did."
+  - His interest in medicine began during his grandmother's hospice care, but the person
+    he admired then was the nurse.
+
+reflections: |
+  - "I have learned to live with not knowing" (about whether Walt heard him).
+  - "The kind thing and the technical thing were the same act" (about Dr. Cole).
+  - He wanted to understand why the nurse gave Walt that drug and dose (journal).
+
+personality: |
+  Reflective, gentle, verbally gifted, somewhat reserved. Comfortable with silence.
+  Prefers depth to breadth. Can be abstract when uncertain.
+
+writing_characteristics: |
+  Polished, rhythmic, lyrical; long sentences balanced by short ones; strong concrete
+  images (the pink sponge, the box scores). Tends to resolve paragraphs with an elegant
+  abstraction ("presence is a kind of offering"). Avoids obvious cliches but drifts toward
+  general statements about care. Comfortable with first person and humility.
+
+open_questions:
+  - Why physician rather than nurse, given that the clinician he admired most closely
+    (Ruth) was a nurse? He has not addressed this in writing.
+  - Has he considered palliative care nursing, hospice social work, or chaplaincy? Unknown.
+  - What did he do after the Dr. Cole family meeting — did he read about kidney failure,
+    ask her questions, change anything about how he volunteers? Unknown.
+  - What specifically about the physician's responsibility draws him (deciding, being
+    accountable, diagnostic reasoning)? Only the two journal/advisor quotes exist.
+  - Did he ever disagree with or feel uncertain about a medical decision he observed? Unknown.
+  - What does he want to do in his gap year? Unknown.
+  - Has he had any clinical exposure outside end-of-life settings (e.g., acute care,
+    outpatient, settings where patients get better)? None documented.

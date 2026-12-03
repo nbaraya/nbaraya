@@ -1,0 +1,202 @@
+URL: https://www.hudexchange.info/programs/hdx/pit-hic/
+FINAL: https://www.hudexchange.info/programs/hdx/pit-hic/#2026-pit-count-and-hic-guidance
+STATUS: 200
+TITLE: Point-in-Time Count and Housing Inventory Count - HUD Exchange
+
+
+Skip to main content
+NEED HOUSING ASSISTANCE?
+Email Updates
+Log In
+HUD Exchange
+Search
+Toggle navigation
+Search
+Form title
+Search
+Log In
+Programs
+Programs & Related Topics
+CDBG Program
+Continuum of Care Program
+Community Project Funding
+Emergency Solutions Grants Program
+Environmental Review
+HOME Program
+HOPWA Program
+Housing Counseling Program
+Public Housing and Voucher Programs
+DRGRLog In
+e-snapsLog In
+Housing Counseling SystemLog In
+IDISLog In
+SageLog In
+View All Programs & Related Topics
+Resources
+Resource Library
+Explore featured publications and browse regulations, policy guidance, toolkits, and other resources.
+FAQ Collections
+Find answers to frequently asked questions.
+Trainings
+Upcoming Training
+Register for upcoming training, webinars, conferences, and more.
+Learning Pathways
+Explore collections of guided learning opportunities on a variety of topics.
+On-Demand Training
+Learn through self-paced online trainings, recorded webinars, and more.
+View All Trainings
+Program Support
+Ask a Question
+Ask a basic policy or reporting system question.
+Request In-Depth Assistance
+Request in-depth assistance with implementing a HUD-funded program.
+View All Program Support
+Grantees
+Find a Grantee Page
+Search for a specific grantee and view its awards, contact information, and reports, and more.
+Awards & Allocations
+Find award and allocation amounts for grantees by year, program, and state.
+Contact Information
+Find point of contact information for HUD's grantees.
+Reports & Plans
+Browse the library of grantee reports and plans, organized by program.
+Project Descriptions
+Learn about what HUD grantees are doing across the nation.
+Find Information About HUD Grantees
+News
+Home
+Log-in
+Programs
+Resources
+Resource Library
+FAQ Collections
+Trainings
+Upcoming Training
+Learning Pathways
+On-Demand Training
+Program Support
+Ask a Question
+Request In-Depth Assistance
+Grantees
+Find a Grantee
+Awards and Allocations
+Contact Information
+Reports & Plans
+Project Descriptions
+News
+Email Updates
+Need Housing Assistance?
+Homelessness Assistance
+X
+Homelessness Assistance
+Strategic Priorities
+Coordinated Entry
+Youth Homelessness
+All Strategic Priorities
+Programs
+CoC
+ESG
+HOPWA
+Title V
+YHDP
+All Homelessness Programs
+Systems
+e-snaps
+HDX
+HMIS
+IDIS
+Sage
+All Systems
+Data
+Data Strategy and Usability
+HIC and PIT Count
+HMIS Data Standards
+LSA
+Stella and System Modeling
+All Homelessness Data and Reports
+HomeProgramsHomelessness Data Exchange (HDX)Point-in-Time Count and Housing Inventory Count
+Point-in-Time Count and Housing Inventory Count
+The Point-in-Time (PIT) Count is a count of sheltered and unsheltered people experiencing homelessness on a single night in January. HUD requires that CoCs conduct an annual count of people experiencing homelessness who are sheltered in emergency shelter, transitional housing, and Safe Havens on a single night. CoCs also must conduct a count of unsheltered people experiencing homelessness every other year (odd numbered years). Each count is planned, coordinated, and carried out locally.
+The Housing Inventory Count (HIC) is a point-in-time inventory of provider programs within a CoC that provide beds and units dedicated to serve people experiencing homelessness (and, for permanent housing projects, where homeless at entry, per the HUD homeless definition), categorized by five Program Types: Emergency Shelter; Transitional Housing; Rapid Re-housing; Safe Haven; and Permanent Supportive Housing.
+Data for the PIT count and HIC are submitted to HUD via the online data submission Homelessness Data Exchange (HDX). New users of the HDX should view the HUD HDX Training Modules, a series of six user-friendly HDX training modules to help communities use the HDX and gain the most out of their data.
+Questions?
+Direct planning/implementation questions to HICPITCount@hud.gov.
+Direct questions related to TA tools or how to submit your data in HDX to the HDX Ask A Question portal.
+2026 PIT Count and HIC Guidance
+2026 PIT Count and HIC Guidance
+2026 HIC and PIT Count Data Submission Guidance
+This document provides information to CoCs on how to successfully submit their 2026 HIC and PIT Count data to HUD via HDX 2.0. Staff should review this guidance and use it as a reference when preparing their data for submission.
+Notice CPD-23-11: HIC and PIT Count Data Collection for CoC and ESG Programs
+This Notice informs CoCs, or eligible entities intending to form a CoC (including Tribes and Tribally-Designated Housing Entities), of the information that must be collected to successfully complete the HIC and PIT Count for 2024 and future counts to which this Notice applies.
+PIT Count Office Hours
+PIT Count Office Hours
+2025 PIT Count Office Hours - December 4, 2024
+The session focuses on location requirements and abilities for innovative connections for the purpose of the count and answering community questions
+View training materials.
+2025 PIT Count Office Hours - November 6, 2024
+This session focuses on reminders from lessons learned in 2024, especially regarding the Homelessness Data Exchange (HDX 2.0) issues, and community questions.
+View training materials.
+View additional PIT Count Office Hours from previous years.
+PIT Count and HIC Data and Reports
+PIT Count and HIC Data and Reports
+PIT Count and HIC Data and Reports
+HUD provides PIT Count reports of sheltered and unsheltered persons experiencing homelessness, by household type and subpopulation. This data is available at the national and state level, and for each CoC. HUD also provides HIC reports, which provide a snapshot of a CoC’s inventory of beds and units available on the night designated for the count by program type, and include beds dedicated to serve persons who are homeless as well as persons in Permanent Supportive Housing.
+View CoC Homeless Populations and Subpopulations Reports, Based on PIT Count Information
+View HIC Data and Reports
+View PIT and HIC Data Since 2007 (Once on HUD User, select a specific year and the corresponding AHAR Part 1 report)
+View PIT Estimates of Veterans Homelessness (Once on HUD User, select a specific year and the corresponding AHAR Part 1 report)
+Using ArcGIS to Reduce Homelessness
+This resource highlights how people can use HUD’s GIS Toolkit to analyze CoC boundaries and information about people living in those boundaries. Additionally, this resource highlights tools that Esri has developed to help communities end homelessness.
+PIT Count Tools
+PIT Count Tools
+PIT Count Methodology Guide
+This guide provides CoCs with standards and guidance concerning acceptable methodologies and approaches to conducting PIT Counts of homeless people. This guide replaces the Guide to Counting Sheltered Homeless People.
+PIT Count Standards and Methodologies Training
+This training is intended for anyone involved in planning and implementing the PIT Count. Participants can expect to gain an understanding of key concepts including HUD's PIT Count minimum standards, the PIT Count Methodology Guide and its supplementary tools, and approved methodologies for conducting sheltered and unsheltered PIT Counts.
+PIT Count Implementation Tools
+This resource page provides CoCs access to several tools to help them effectively implement their PIT Counts of people experiencing homelessness.
+PIT Count Supplementary Guidance
+PIT Count Supplementary Guidance
+How to Use Sampling within a CoC to Conduct an Unsheltered PIT Count
+This guide describes how CoCs can use a sampling approach to estimate a total count of the number of people within their communities who are experiencing unsheltered homelessness on the night of the PIT Count.
+PIT Mobile Application: A Guide for Using Mobile Applications for PIT Counts
+HUD created this resource based on its experience with its beta test of the HUD PIT Count Mobile Application (Mobile App). This document outlines how the process for implementing the Mobile App in communities and the lessons learned.
+Counting People in Structures for the PIT Count
+This guide provides CoCs with guidance for conducting PIT Counts of people experiencing homelessness in low visibility structures like recreational vehicles (RVs), tents, or other locations.
+Recording and Reporting Bed and Unit Inventory for RRH Projects
+This guide provides CoCs and HMIS Leads with guidance concerning recording and reporting Rapid Rehousing (RRH) bed inventories for available and occupied RRH beds, both for HMIS participating and non-HMIS participating projects.
+Paying for HIC and PIT Count Activities with ESG and ESG-CV Funding
+ESG program recipients are required to work with the CoCs in their jurisdiction to collect and report homeless data, including the PIT Count and HIC data. ESG recipients are required to report the PIT and HIC data as part of their Consolidated Plan to outline homelessness needs and resources. This resource outlines how ESG funds can be used to support the HIC and PIT Count efforts.
+Resources for Counting Specific Populations
+Resources for Counting Specific Populations
+Domestic Violence
+Guidance for Domestic Violence Partners and CoCs on Participating in the PIT Count
+These resources were developed to inform domestic violence (DV) providers and CoCs about the changes for the 2018 PIT Count, the importance of including individuals and families fleeing domestic violence in the Count, and the need to partner to better understand and serve survivors of domestic violence. These resources focus on activities that can be conducted during the actual counting process (e.g., best practices for discussing domestic violence experience with persons who are counted on the night of the count) with one document focused on what CoCs can do to better conduct the Count and another document focused on how DV providers can assist with the PIT Count.
+Youth Experiencing Homelessness
+HUD has published the resources below to assist communities to better count youth experiencing homelessness. While these tools are optional, they are designed to provide unique insights from communities and experts across the country about how to better plan and conduct a count of youth experiencing homelessness, in the context of PIT Counts.
+Crosswalk of Key Federally-funded Child and Youth Homeless Contacts
+This file contains a crosswalk of CoC primary contacts, Homeless Liaison (LEA) contact information for schools, and Runaway and Homeless Youth (RHY) providers. The goal of this file is to make it easier for stakeholders that serve children and youth experiencing homelessness that receive federal funding to know how to contact each other.
+Youth Count!
+Youth Count! is an initiative to help develop strategies so that communities can better count and understand their homeless youth population.
+Veterans Experiencing Homelessness
+Veterans HIC/PIT Count Data Guidance Tool
+This tool aims to foster a better understanding between homeless CoC and U.S. Department of Veteran Affairs (VA) staff in their local HIC and PIT Count roles, provide basic guidance on what projects and persons should be included, and help readers to learn about how veterans’ HIC and PIT Count data is reported.
+2026 PIT Count and HIC Guidance
+2026 HIC and PIT Count Data Submission Guidance
+This document provides information to CoCs on how to successfully submit their 2026 HIC and PIT Count data to HUD via HDX 2.0. Staff should review this guidance and use it as a reference when preparing their data for submission.
+Notice CPD-23-11: HIC and PIT Count Data Collection for CoC and ESG Programs
+This Notice informs CoCs, or eligible entities intending to form a CoC (including Tribes and Tribally-Designated Housing Entities), of the information that must be collected to successfully complete the HIC and PIT Count for 2024 and future counts to which this Notice applies.
+HUD EXCHANGE
+Program delivery support for HUD's local partners
+Connect with Us
+HUD.gov
+No Fear Act
+FOIA
+Privacy
+Accessibility
+Web Policies
+Contact Us
+© 2026 U.S. Department of Housing and Urban Development. All Rights Reserved.
+Website Disclaimer 
+Note: This material is based upon work supported by funding under an award with the U.S. Department of Housing and Urban Development. The substance and findings of the work are dedicated to the public. Neither the United States Government, nor any of its employees, makes any warranty, express or implied, or assumes any legal liability or responsibility for the accuracy, completeness, or usefulness of any information, apparatus, product, or process disclosed, or represents that its use would not infringe privately-owned rights. Reference herein to any specific commercial product, process, or service by trade name, trademark, manufacturer, or otherwise does not necessarily constitute or imply its endorsement, recommendation, or favoring by the U.S. Government or any agency thereof. Opinions expressed on the HUD Exchange are those of the authors and do not necessarily reflect the official position of, or a position that is endorsed by, HUD or by any HUD program.
+Login

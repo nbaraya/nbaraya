@@ -1,0 +1,110 @@
+id: APL-070
+label: "Dana Lindqvist (fictional applicant; used in SEC-001 and INT-002)"
+fictional: true
+background: |
+  Age 25. Grew up in a mid-sized suburb of a large Midwestern metro area; has never lived
+  in a rural area. Parents: father is an HVAC technician, mother is an elementary-school
+  front-office manager. One younger brother. Attended a large public university, B.S. in
+  Public Health (minor in Biology), graduated May 2023. After graduation completed post-
+  baccalaureate coursework part-time (Organic Chemistry II and Biochemistry) while working
+  full-time as an EMT. Applying in the upcoming cycle after two gap years.
+academics: |
+  Cumulative GPA 3.58; science GPA 3.49. Post-bacc coursework (Organic Chemistry II, A-;
+  Biochemistry, A) taken in evenings, 2023-2024. One C+ in General Physics I (sophomore
+  year). Senior-year public health capstone on emergency-call data (see research entry).
+mcat: "512 (127/128/128/129), taken April 2025"
+experiences:
+  - name: Emergency Medical Technician (Basic)
+    org_type: County ambulance service (public, mixed suburban and outlying township coverage)
+    dates: "Aug 2023 - present"
+    hours: "about 2,300 (full-time, 12-hour shifts, three to four per week)"
+    responsibilities: |
+      911 response and interfacility transfers on a two-person crew with a paramedic
+      partner. Patient assessment, vitals, splinting, oxygen, assisting with medication
+      administration within scope, documentation in the electronic patient care report.
+      About one shift in four is assigned to the transfer unit, which moves patients from
+      two small critical-access hospitals at the edge of the county to the regional trauma
+      and cardiac center, a 55-75 minute drive.
+    accomplishments: |
+      Became a field training officer's "ride-along partner" for new EMT hires in 2025
+      (informal role: shows new hires the truck checks and documentation habits).
+    interactions: |
+      - A transfer patient in her 70s, being moved for a cardiac catheterization, asked
+        Dana three times during the drive how her husband would get to the city, because
+        he did not drive on highways. Dana did not know; at the receiving hospital she asked
+        the charge nurse, who gave her a social work number to pass along. She has thought
+        about how many transfer patients arrive without a plan for their family.
+      - A frequent 911 caller (composite: older man, living alone, COPD) whom her crew saw
+        roughly monthly. On one call he said the ambulance was "the only doctor that comes
+        to me." Dana's partner explained the county had no community paramedic program.
+      - On a long transfer, a patient asked Dana to explain what "cath lab" meant; she
+        realized she had been using the word with him for 40 minutes without checking.
+    challenges: |
+      Night-shift fatigue while taking post-bacc classes. First year she found the
+      documentation slow and stayed late finishing reports.
+  - name: Medication assistance desk volunteer
+    org_type: Free clinic (volunteer-run, church basement location)
+    dates: "Sep 2021 - May 2023 (weekly), occasional Saturdays since"
+    hours: "about 260"
+    responsibilities: |
+      Helped uninsured patients complete pharmaceutical manufacturer patient-assistance
+      applications and track renewals; kept a paper renewal calendar, later moved to a
+      shared spreadsheet that Dana set up in her second year.
+    accomplishments: |
+      The renewal spreadsheet reduced missed renewals; the coordinator told her lapses
+      dropped "noticeably" (no exact figure is known).
+    interactions: |
+      A patient on insulin missed a renewal because the paperwork was mailed to an old
+      address; he rationed insulin for about two weeks before telling anyone. That episode
+      led Dana to propose the spreadsheet with phone-reminder dates.
+    challenges: Forms differ by manufacturer; she found the process tedious and says so.
+  - name: Undergraduate research assistant / capstone
+    org_type: University public health department (faculty mentor in epidemiology)
+    dates: "Jan 2022 - May 2023"
+    hours: "about 400"
+    responsibilities: |
+      Cleaned and coded three years of de-identified county EMS call records for a faculty
+      project on response times; her capstone compared response times for township versus
+      suburban addresses. Used R; learned basic data cleaning and mapping.
+    accomplishments: |
+      Capstone poster at the department's undergraduate symposium. Not published.
+    interactions: |
+      Her mentor pushed her on whether longer response times in townships reflected
+      distance or staffing; Dana could not answer from the data and wrote that as a
+      limitation.
+    challenges: Missing address data in about a fifth of records; she had to decide how to handle it.
+  - name: Grocery store cashier and shift lead
+    org_type: Regional grocery chain
+    dates: "Jun 2019 - Jul 2023"
+    hours: "about 2,000 (part-time through college)"
+    responsibilities: Cashier, later weekend shift lead scheduling six cashiers.
+    accomplishments: Promoted to shift lead in 2021.
+    interactions: ""
+    challenges: Balanced 15-20 hours per week with coursework.
+observations: |
+  - Transfers from the edge of the county show her a version of distance in medicine she
+    did not grow up with: patients separated from family, care decisions shaped by drive
+    time.
+  - The frequent caller made her wonder whether EMS is being used as primary care.
+  - From the medication desk: systems fail people at the paperwork level more often than
+    at the clinical level.
+motivations: |
+  Wants to be the clinician who is there before and after the emergency, not only during
+  it. Interested in emergency medicine and family medicine; undecided. Interested in care
+  for people far from hospitals but honest that her exposure is from the back of an
+  ambulance, not from living in a small town.
+reflections: |
+  Thinks she has a habit of fixing systems (spreadsheets, checklists) and wonders whether
+  that is a strength or a way to avoid harder conversations with patients. Does not know
+  whether she would be happy living in a small town; has never tried.
+personality: |
+  Practical, dry humor, low-key. Uncomfortable with grand statements. Likes logistics.
+writing_characteristics: |
+  Short declarative sentences; specific nouns; tends to understate; occasionally too
+  terse, leaving reflection implied rather than stated. Does not use metaphors much.
+open_questions:
+  - Has she visited or researched any specific rural community, or spoken with rural physicians? (Unknown.)
+  - What happened with the transfer patient's husband? (Unknown; Dana never learned.)
+  - Exact reduction in missed renewals at the free clinic. (Unknown.)
+  - Any experience in clinic-based (non-emergency) primary care? (None documented.)
+  - Spanish or other language skills? (None documented.)

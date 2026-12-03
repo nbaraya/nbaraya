@@ -1,0 +1,96 @@
+id: APL-072
+label: "Hana Kowalczyk (fictional applicant; used in SEC-002)"
+fictional: true
+background: |
+  Age 23. Grew up in a small city; parents are both public school teachers. Graduated May
+  2025 with a B.S. in Chemistry from a mid-sized private university. Currently working
+  full-time as a pharmacy technician at a hospital outpatient pharmacy while applying.
+academics: |
+  Cumulative GPA 3.71; science GPA 3.66. Withdrew (W) from Organic Chemistry I lab in fall
+  2022 (sophomore year); retook it in summer 2023 (A-). Organic Chemistry I lecture: B
+  that same fall.
+mcat: "514 (128/129/128/129), taken May 2025"
+experiences:
+  - name: The wrist fracture (context for adversity essay)
+    org_type: Personal
+    dates: "Oct 2022 - Feb 2023"
+    hours: "n/a"
+    responsibilities: |
+      Fractured the scaphoid in her right (dominant) wrist after slipping on wet stairs in
+      early October of sophomore year. Initially diagnosed as a sprain at an urgent care;
+      the fracture was found on a repeat X-ray about ten days later. Thumb-spica cast for
+      about 12 weeks, then a removable splint for another month.
+    accomplishments: ""
+    interactions: |
+      - At the orthopedic follow-up, the physician assistant explained cast care and warned
+        that scaphoid fractures can heal slowly. Hana nodded along. Afterward she realized
+        she remembered almost none of it; she got the cast wet twice in the first two weeks
+        and had to have it replaced once.
+      - For about three weeks she did not tell her professors, tried to take notes with her
+        left hand, fell behind in organic chemistry, and scored a 58 on the first exam.
+      - Her lab TA noticed she could not handle glassware safely and told her she needed to
+        talk to the instructor. Hana was embarrassed and briefly angry with the TA.
+      - She then went to the disability services office, which arranged a peer note-taker,
+        extended time, and a scribe for exams. She learned to use dictation software and
+        recorded lectures (with permission).
+      - She withdrew from the lab section after talking with the instructor and retook it
+        that summer.
+    challenges: |
+      Lost most of her hours at her campus coffee-shop job for the semester (could not
+      steam milk one-handed). Felt like she was "failing at something that wasn't even a
+      real problem."
+  - name: Pharmacy technician
+    org_type: Hospital outpatient pharmacy
+    dates: "Jun 2024 - present (part-time senior year, full-time since Jun 2025)"
+    hours: "about 1,700"
+    responsibilities: |
+      Prescription intake, filling, insurance processing, discharge prescriptions for
+      patients leaving the hospital, patient pickup counter.
+    accomplishments: |
+      Asked the pharmacist if she could add a short "what questions do you have?" check
+      plus asking patients to repeat back key instructions at pickup for new discharge
+      prescriptions; the pharmacist agreed and it became her routine. (Teach-back is the
+      pharmacist's counseling responsibility; Hana does logistics and flags questions to
+      the pharmacist.)
+    interactions: |
+      A man picking up a new blood thinner after discharge said "they told me all that
+      upstairs" when offered counseling. Hana asked him what he remembered; he could not
+      say how often to take it. She brought the pharmacist over. Hana recognized her own
+      nodding at the orthopedic PA.
+    challenges: ""
+  - name: Undergraduate research (physical chemistry lab)
+    org_type: University chemistry department
+    dates: "Jan 2023 - May 2025"
+    hours: "about 650"
+    responsibilities: Spectroscopy measurements and data analysis on a thin-film project.
+    accomplishments: Co-author on a regional conference poster.
+    interactions: ""
+    challenges: "Started while still in the splint; first month was data analysis only."
+  - name: Hospital volunteer (surgical waiting room)
+    org_type: Community hospital
+    dates: "Sep 2023 - May 2025"
+    hours: "about 150"
+    responsibilities: Updating families on patient status board, wayfinding.
+    accomplishments: ""
+    interactions: ""
+    challenges: ""
+observations: |
+  - Being a patient taught her that understanding instructions is different from hearing
+    them; she nodded to seem competent.
+  - Asking for help felt like admitting weakness; the accommodations were not "special
+    treatment" but the thing that let her do the work.
+motivations: |
+  Interested in medicine after seeing pharmacists and physicians negotiate discharge
+  plans; wants the patient-facing work, not only the chemistry. Unsure of specialty.
+reflections: |
+  Insists the fracture was minor compared to what other people go through; the real
+  lesson was her delay in asking for help and how little she retained as a patient.
+  Still occasionally waits too long to ask for help at work, but now notices it.
+personality: |
+  Precise, self-deprecating, a bit stubborn.
+writing_characteristics: |
+  Clear, plain, slightly wry. Uses specific numbers. Avoids drama, sometimes to the point
+  of underselling.
+open_questions:
+  - Did the delayed diagnosis affect healing? (Healed normally; no lasting problems documented.)
+  - Exact number of discharge pickups where she flags questions? (Not tracked.)

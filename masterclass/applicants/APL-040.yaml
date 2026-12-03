@@ -1,0 +1,334 @@
+id: APL-040
+label: "Applicant APL-040 (fictional) — CNA with a 510 MCAT, pre-submission review"
+fictional: true
+used_in: [APP-002]
+locked: true
+
+background:
+  age_at_review: 23
+  pronouns: she/her
+  hometown: |
+    A mid-sized manufacturing town in a large Midwestern state (state deliberately
+    unnamed). She is a legal resident of that state and has lived there her whole life.
+  family: |
+    Mother is a dental hygienist (associate degree); father is a shift supervisor at a
+    regional distribution warehouse (high-school diploma). One younger brother, 19, in an
+    electrician apprenticeship. Not first-generation college. Family is financially
+    stable but could not fully cover college; she paid rent and part of tuition herself.
+  undergraduate: |
+    A regional public university in her home state, about 40 minutes from home
+    (fictional, unnamed). Commuted freshman year; lived in a shared apartment near campus
+    from sophomore year on. B.S. Biology, minor in Psychology. Graduated May 2026.
+  current_status_dec_2026: |
+    Graduated. Working full time (about 36 hours/week, three 12-hour shifts) as a CNA at
+    the same skilled nursing facility where she has worked since May 2023. Has NOT yet
+    applied. Plans to submit the primary application in the application cycle that opens
+    in late spring/summer 2027 (for matriculation in 2028).
+  why_gap_year: |
+    She did not feel ready to take the MCAT during senior year while working ~18
+    hours/week and taking 16 credits; she chose to graduate, take the MCAT in summer 2026,
+    and apply the following cycle. She describes this as "not wanting to cram it in," not
+    as a setback.
+  work_hours_during_school: |
+    About 16-20 hours/week during academic terms from May 2023 (start of sophomore-to-junior
+    summer) through May 2026; about 36 hours/week during summers. Before May 2023 she worked
+    ~10 hours/week at a campus dining hall (freshman and sophomore year; not listed in
+    activities).
+
+academics:
+  cumulative_gpa: 3.75
+  science_gpa: 3.62
+  by_year:
+    - {year: "Freshman (2022-23)", gpa: 3.58, science_gpa: 3.40, credits: 31}
+    - {year: "Sophomore (2023-24)", gpa: 3.71, science_gpa: 3.55, credits: 32}
+    - {year: "Junior (2024-25)", gpa: 3.82, science_gpa: 3.72, credits: 32}
+    - {year: "Senior (2025-26)", gpa: 3.89, science_gpa: 3.80, credits: 31}
+  notable_grades: |
+    General Chemistry I: B- (freshman fall; she says she "studied like it was high school").
+    General Chemistry II: B+. Calculus I: B. Organic Chemistry I: B; Organic Chemistry II: B+
+    (sophomore year, first year working as a CNA). Physics I (algebra-based): B; Physics II: B+.
+    Biochemistry: A-. Human Physiology: A. Genetics: A-. Immunology: B+. Cell Biology: A.
+    Statistics: A. Research Methods in Psychology: A. Health Psychology: A.
+    Medical Sociology (elective): A.
+  rigor_notes: |
+    Took 15-17 credits every term; no withdrawals; no repeated courses; no summer
+    coursework (summers were full-time work). All prerequisites taken at the four-year
+    university (no community college). Spring 2025 microbiology section was a course-based
+    research experience (CURE): semester-long project isolating soil bacteria and testing
+    antibiotic activity; group poster at the department's end-of-semester session. No
+    independent/faculty-lab research.
+  honors: |
+    Dean's list 5 of 8 semesters (fall 2023 onward, missing freshman fall, freshman
+    spring, and sophomore fall). Employee of the Quarter at her facility, Q3 2025
+    (nominated by the night charge nurse).
+
+mcat:
+  attempts: 1
+  date: "August 2026"
+  total: 510
+  sections: {chem_phys: 126, cars: 129, bio_biochem: 128, psych_soc: 127}
+  preparation: |
+    About 11 weeks of study (mid-May to early August 2026) while working 30-36
+    hours/week. Used a commercial prep book set and an online question bank; took 6 full-
+    length practice exams. Practice scores in order: 503, 506, 508, 511, 512, 510. Weakest
+    practice area was physics and general chemistry calculations; she ran out of time on
+    chem/phys passages on two practice tests.
+  applicant_view: |
+    She thinks she "could probably get a couple more points in chem/phys" with fewer work
+    hours but worries about losing income and about delaying her application. She has
+    read online forums that call 510 "below average for MD" and is anxious about it.
+
+experiences:
+  - name: Certified Nursing Assistant (CNA)
+    org_type: "Skilled nursing and rehabilitation facility, ~110 beds (fictional, unnamed); long-term care hall + short-term rehab hall"
+    dates: "May 2023 - present"
+    hours: "~3,950 to date (Dec 2026); expects ~4,800 by a June 2027 submission"
+    experience_type: Paid Employment - Clinical
+    responsibilities: |
+      Assigned 10-14 residents per day shift (up to 18 on nights). Bathing, toileting,
+      transfers with gait belt and mechanical lift, feeding assistance (including residents
+      on modified-texture diets), vital signs, weights, intake/output charting, turning and
+      repositioning on schedule, post-mortem care. Reports changes in condition to the
+      charge nurse (LPN or RN). Attends quarterly care-plan meetings for her residents
+      when scheduled on day shift (about 6-8 times total), where she is sometimes asked
+      what she has observed.
+    accomplishments: |
+      Moved to day-shift rehab hall in 2024 at her request. Became a designated new-hire
+      trainer in January 2025 (see separate entry). Employee of the Quarter Q3 2025.
+      Facility asked her to help revise the shower-day checklist for residents with
+      fall history (summer 2025); her suggestions (shower chair by default for anyone with
+      a fall in the past 90 days; giving the resident the handheld sprayer) were adopted
+      on her hall.
+    interactions: |
+      (1) A retired machinist on the long-term hall (composite, no name) refused showers
+      for nearly two weeks and was charted as "noncompliant." She noticed he gripped the
+      grab bar and would not let go when standing; after asking him directly, he said he
+      had fallen in a shower at home before admission. She started offering a seated
+      shower, explaining each step before doing it, and letting him hold the sprayer. He
+      accepted showers on her shifts from then on; she told the charge nurse what she had
+      learned and it was added to his care plan. This is what led to the checklist revision.
+      (2) A resident on the long-term hall who usually finished breakfast left most of it
+      two days in a row and seemed "a little off, slower to answer." She reported it to the
+      charge nurse; the resident was evaluated and treated for a urinary tract infection.
+      She does not know whether her report changed the timing — the nurse may already have
+      been watching — and she says so.
+      (3) At a care-plan meeting in fall 2024, the attending physician (an internist who
+      covers the facility) asked her, before the family arrived, what the resident was
+      like at night and whether he was eating. The physician then used her observation
+      (he was awake and agitated most nights after a medication change) in explaining a
+      plan to the resident's daughter and adjusted the evening medication. She describes
+      this as the first time she understood how a physician puts together information from
+      many people and has to own the decision.
+      (4) Night shifts: she has been with residents at the end of life several times and
+      performed post-mortem care; she writes about this little and says she "doesn't want
+      to make it about me."
+    challenges: |
+      Short staffing: on some shifts she covers 16-18 residents and cannot do everything
+      she was trained to do; she has had to decide what waits. Physical toll (back strain
+      in 2024, missed one week). Balancing 12-hour weekend shifts with Monday exams.
+
+  - name: New-Hire CNA Trainer (designated preceptor)
+    org_type: "Same facility"
+    dates: "January 2025 - present"
+    hours: "~180 (these hours are ALSO included in the CNA total; she listed them in both places in her draft)"
+    experience_type: Leadership
+    responsibilities: |
+      Precepts newly hired CNAs for their first 3-4 shifts (has trained 11 people as of
+      Dec 2026). Shows them the hall routine, lift use, how to chart in the facility's
+      electronic system, and how to report changes to the nurse. Gives a short verbal
+      readiness check-in to the staff development coordinator after each trainee.
+    accomplishments: |
+      Created a one-page "first week on the rehab hall" sheet (which residents need
+      two-person assists, where supplies are kept, which nurses prefer texts vs. in-person
+      reports) that is now given to new hires on her hall.
+    interactions: |
+      One trainee, a recent high-school graduate, froze during her first lift transfer;
+      the applicant took over, then had the trainee practice the lift on her (the
+      applicant) during a quiet hour. She says she remembers how scared she was in her own
+      first week.
+    challenges: |
+      Two of the 11 trainees quit within a month; she does not know why and wonders whether
+      the training could have helped.
+
+  - name: Adult Literacy Tutor
+    org_type: "County public library adult literacy program (volunteer)"
+    dates: "September 2022 - present"
+    hours: "~310 (about 2 hours/week, with breaks during finals and summers when her shifts conflicted)"
+    experience_type: Community Service/Volunteer - Not Medical/Clinical
+    responsibilities: |
+      Completed the library's tutor training (about 10 hours). Meets one adult learner
+      weekly for 90 minutes at the library, plus prep time. Uses the program's phonics and
+      reading-for-life materials; keeps progress notes for the program coordinator.
+    accomplishments: |
+      Has worked with two learners. Learner 1 (Sept 2022 - May 2024): a woman in her 40s
+      who worked in a commercial laundry and wanted to read her children's school notices
+      and her own prescription labels; progressed two program reading levels. Learner 2
+      (Sept 2024 - present): a man in his late 50s, recently laid off from a factory job,
+      working toward reading well enough to study for a written certification exam for a
+      new job (forklift/warehouse certification). Not yet passed; still working.
+    interactions: |
+      Learner 1 brought a pharmacy printout to a session and asked what "take with food"
+      and "may cause drowsiness" meant; they spent the session on it. The applicant
+      realized the learner had been nodding at the pharmacy counter rather than ask. Early
+      on, the applicant corrected every mistake while the learner read aloud; the learner
+      became quiet and missed a session. The coordinator suggested letting the learner
+      finish a passage before correcting and asking her to explain it back. The
+      applicant changed her approach and later started using the same "say it back to me"
+      check with residents at work. With Learner 2, she has learned he hates being called
+      a "student"; he calls it "the reading thing."
+    challenges: |
+      Inconsistent attendance by learners; her own schedule conflicts after she started
+      the CNA job (missed several weeks in summers).
+
+  - name: Campus Food Pantry Volunteer
+    org_type: "University student-run food pantry"
+    dates: "September 2022 - April 2023 (her draft activity list mistakenly says January 2022 - April 2023, which predates her enrollment)"
+    hours: "~60"
+    experience_type: Community Service/Volunteer - Not Medical/Clinical
+    responsibilities: |
+      Stocked shelves, checked students in, helped with a monthly produce distribution.
+    accomplishments: "None notable; stopped when she started the CNA job."
+    interactions: "Little to say; she describes it as 'a good thing to do, not a big part of my life.'"
+    challenges: ""
+
+  - name: Physician Shadowing
+    org_type: "Family medicine clinic (2024) and hospitalist service at a community hospital (2025)"
+    dates: "June 2024 (family medicine); March 2025 (hospitalist)"
+    hours: "40 (family medicine) + 24 (hospitalist) = 64"
+    experience_type: Physician Shadowing/Clinical Observation
+    responsibilities: "Observation only."
+    accomplishments: ""
+    interactions: |
+      Family medicine: watched the physician manage several diabetes visits in one
+      afternoon and noticed how much of the visit was negotiation about what the patient
+      would realistically do. Hospitalist: watched a discharge-planning conversation
+      about whether a patient could go home or needed a skilled nursing facility — she
+      recognized the facility-side of that decision from her own job.
+    challenges: ""
+
+  - name: Hospital Volunteer (front desk / wayfinding)
+    org_type: "Community hospital volunteer services"
+    dates: "October 2022 - April 2023"
+    hours: "~45"
+    experience_type: Community Service/Volunteer - Medical/Clinical
+    responsibilities: "Escorted visitors, delivered flowers/mail, staffed the information desk."
+    accomplishments: ""
+    interactions: "Minimal patient contact."
+    challenges: ""
+
+  - name: Course-Based Research (Microbiology CURE)
+    org_type: "Coursework at her university"
+    dates: "January 2025 - May 2025"
+    hours: "~90 (lab sections + project time)"
+    experience_type: Research/Lab
+    responsibilities: |
+      Group project isolating soil bacteria and screening for antibiotic activity against
+      safe test strains; she ran the plate assays and wrote the methods section of the
+      group poster.
+    accomplishments: "Group poster at the department's end-of-semester session."
+    interactions: ""
+    challenges: "Two of her isolates were contaminated; group re-isolated."
+
+  - name: Furniture Refinishing (hobby)
+    org_type: "Personal"
+    dates: "2020 - present"
+    hours: "~400 (estimate)"
+    experience_type: Hobbies
+    responsibilities: |
+      Buys secondhand dressers/tables at estate sales, strips, repairs and refinishes them
+      in her parents' garage; has sold about 15 pieces, kept a few. Learned from her
+      grandfather (a retired carpenter, alive) and from videos.
+    accomplishments: "Sold ~15 pieces; covered part of her MCAT prep costs with sales."
+    interactions: ""
+    challenges: "Patience; ruined a veneer top early on by sanding through it."
+
+  - name: Dean's List / Employee of the Quarter
+    experience_type: Honors/Awards
+    dates: "Fall 2023 - Spring 2026 (Dean's list, 5 semesters); Q3 2025 (Employee of the Quarter)"
+    hours: "n/a"
+
+observations: |
+  - Residents' "noncompliance" is often fear, pain, embarrassment or not understanding.
+  - In short-staffed shifts, the CNA triages without the title or authority to do so.
+  - The physician at the facility is present for brief periods but makes decisions that
+    depend on observations from CNAs and nurses who are there all day.
+  - Health literacy: people nod when they don't understand (pharmacy counter; residents).
+
+motivations: |
+  She considered nursing seriously (many coworkers encouraged her; her charge nurses are
+  role models). Her stated reasons for medicine instead: she wants to be the person who
+  integrates the information and is responsible for the diagnostic and treatment decision
+  (the care-plan meeting moment), and she likes the science of why things happen (she
+  enjoyed physiology and biochemistry most). She worries this sounds dismissive of
+  nurses, so in her draft she mostly avoids the comparison. She is interested in
+  primary care/internal medicine and geriatrics but says she is "open."
+
+reflections: |
+  - Learned to ask "what's making this hard for you?" before assuming refusal is attitude.
+  - Learned (from literacy tutoring) to let people finish before correcting; uses teach-back.
+  - Believes she is better with people than with tests; somewhat insecure about chemistry.
+
+personality: |
+  Steady, practical, dry sense of humor, understated; uncomfortable self-promoting;
+  observant; tends to credit others (nurses, coordinator). Organized (made the checklist,
+  the one-page sheet).
+
+writing_characteristics: |
+  Plain, clear sentences; good concrete detail when describing work; tends to under-claim
+  and to stop a paragraph right before saying what she learned; occasionally falls into
+  stock phrases at the end of paragraphs ("This experience showed me..."). Avoids
+  dramatic language. Weak at "why medicine" explanation because she avoids the nurse
+  comparison. Her "why this school" writing is generic because she has not researched
+  schools deeply.
+
+recommendations_planned:
+  - writer: Director of Nursing at her facility
+    relationship: "Has supervised her since 2023; approved her trainer role and her checklist suggestions; signed off on the Employee of the Quarter award (nominated by the night charge nurse)."
+    what_is_known: "Has agreed to write; asked the applicant for a resume and a list of things she's proud of. The applicant has waived her right to see letters; contents unknown."
+  - writer: Biochemistry professor
+    relationship: "Large lecture (~90 students); she attended office hours about 6 times; earned A-."
+    what_is_known: "Agreed; said 'I'll write you a good letter, but it'll mostly be about the class.'"
+  - writer: Psychology professor (Research Methods + Health Psychology)
+    relationship: "Two small classes (~25 students); she was in the professor's discussion section; professor knew about her CNA job from a class assignment."
+    what_is_known: "Agreed enthusiastically."
+  - writer: Family medicine physician she shadowed (40 hours, June 2024)
+    relationship: "Two weeks of afternoons, 2.5 years ago; no contact since."
+    what_is_known: "Not yet asked. She is considering asking because 'schools want a physician letter.'"
+  - note: "Her university does not offer a committee letter (per the applicant). Unknown: whether any of her target schools require or prefer a specific letter mix."
+
+school_list_draft:
+  total: 27
+  composition: |
+    - 3 in-state public MD programs (all of her state's public MD schools, per her).
+    - 1 in-state private MD program.
+    - 11 out-of-state private MD programs she describes as "top research schools," chosen
+      mostly from rankings lists and name recognition.
+    - 7 out-of-state public MD programs; she has not checked whether they accept
+      many out-of-state applicants.
+    - 3 out-of-state private MD programs with stated community/primary-care missions.
+    - 2 DO programs (one in-state, one in a neighboring state), added "as backups."
+  reasoning_she_gives: "More schools = better odds; aim high because you never know."
+  budget: "Has saved money for application fees for roughly 25-30 schools. She believes she does not qualify for fee assistance (her understanding; not verified here)."
+
+timing_plan: |
+  Planned primary submission: early June 2027, with transcripts requested in May.
+  Secondary pre-writing started December 2026. If she retakes the MCAT, the test date
+  would be in spring 2027 and she would either submit the primary in June before the score
+  is released or wait. She does not know the official score-release dates (not stated here;
+  check the official MCAT calendar).
+
+decision_problem_hypothetical: |
+  She asks: (1) Should I retake the MCAT in spring 2027? (2) Should I join a research lab
+  for a few months so I have "real research"? (3) Is my school list okay?
+
+open_questions:
+  - "Her draft lists the food pantry start as January 2022, before she enrolled; the true start is September 2022. She has not yet noticed the typo."
+  - "Exactly why did she leave the hospital front-desk role after ~6 months (likely the CNA job, but she hasn't said)?"
+  - "What did the internist at the care-plan meeting actually say to the daughter? She remembers the gist, not words."
+  - "Has she had any conversation with a physician about why she should choose medicine over nursing or PA? Unknown."
+  - "Does she want primary care/geriatrics specifically, or is that an assumption from her job? She says 'open.'"
+  - "What specific features of any particular school does she care about? Not researched yet."
+  - "Would her employer let her drop to ~24 hours/week for 8-10 weeks for a retake? Unknown; she hasn't asked."
+  - "Is she willing to attend school out of state, or would she strongly prefer to stay near family? She says 'probably fine with either' but hasn't thought it through."
+  - "Has she considered how DO programs' philosophy fits her (osteopathic principles), beyond 'backup'? Unknown."
+  - "Learner 2's outcome (exam) is unknown."

@@ -1,0 +1,264 @@
+id: APL-020
+label: "Ten mini profiles (lightweight fact sheets) for PS-004 — fictional"
+fictional: true
+note: |
+  MINI PROFILES. PS-004 shows only the opening paragraph of ten different fictional
+  applicants' personal statements, so each applicant gets a lightweight locked sheet:
+  enough to judge whether the rest of the essay could deliver what the opening promises,
+  and to support the two demonstration rewrites (profiles A and G). All people, patients,
+  facilities and organizations are fictional; patients are composites. Any facility name
+  below is invented.
+profiles:
+  - key: A
+    name: Kendra Okafor
+    age: 22
+    background: |
+      Senior, B.S. biology at a large public university. First in her family to apply to
+      medical school; mother is a pharmacy technician.
+    experiences:
+      - name: Emergency department scribe
+        org_type: Community hospital ED (unnamed), via a scribe company
+        dates: "June 2024 – present"
+        hours: "About 1,100 (two 10-hour shifts most weeks during school, more in summers)"
+        responsibilities: |
+          Documents HPI, exam and ED course in real time for attendings; queues orders for
+          signature; tracks pending labs/imaging.
+        interactions: |
+          Was present (charting at the doorway) for one cardiac arrest in which the patient
+          died; she did not participate in care. The shift she thinks about most is
+          different: by her fourth month she could type an attending's exam as fast as it
+          was dictated, but could not predict which tests the attending would order. One
+          attending (Dr. M., fictional) explained after a shift why she ordered fewer tests
+          for a frequently returning patient with heart failure: more tests would not
+          change what she did that night, and the patient's real problem was that he
+          could not afford his diuretic and was rationing it.
+    planned_essay_body: |
+      Clinical reasoning under uncertainty; patients who return repeatedly; her interest
+      in chronic disease and continuity (she is leaning toward internal medicine but is
+      not sure). The code is not mentioned again after the opening.
+    reflections: |
+      Says privately that the code scared her and that she felt useless; she chose it for
+      the opening because "it's the most dramatic thing I've seen."
+    open_questions:
+      - Did she ever see the heart-failure patient again, or learn what happened?
+      - What did she do differently as a scribe after the conversation with Dr. M.?
+  - key: B
+    name: Marisol Vega
+    age: 25
+    background: |
+      Took a postbaccalaureate pre-health program after a B.A. in sociology. Has worked as
+      a certified nursing assistant since 2023.
+    experiences:
+      - name: Certified nursing assistant
+        org_type: Skilled nursing facility ("Linden Court", fictional)
+        dates: "March 2023 – present"
+        hours: "About 3,000 (full-time first year, ~24 hrs/week since starting postbac)"
+        responsibilities: |
+          ADLs for 10–12 residents per shift: bathing, toileting, transfers, feeding
+          assistance, vitals, intake/output and flow-sheet documentation.
+        interactions: |
+          A resident in room 14 (composite; referred to only by room) refused his Tuesday
+          shower for her first two weeks; she charted "resident declined." In week three
+          she asked why; he said the bathroom on that hall was "a meat locker." The exhaust
+          fan ran constantly and the vent blew onto the shower chair. Maintenance said the
+          fan could not be switched off. She began bringing two towels warmed in the
+          laundry dryer and draping one over his shoulders before he undressed. He
+          showered that Tuesday and most Tuesdays afterward.
+    planned_essay_body: |
+      The gap between documentation and what is happening with a person; two later
+      examples (a resident whose "agitation" at dinner turned out to be a hearing-aid
+      battery; learning to chart precisely rather than defensively); why she wants
+      diagnostic responsibility rather than continuing toward nursing (she considered it
+      seriously).
+    open_questions:
+      - Did she share the towel approach with other aides or change the care plan?
+  - key: C
+    name: Ethan Liu
+    age: 21
+    background: Junior applying straight through; B.S. microbiology.
+    experiences:
+      - name: Undergraduate research, antibiotic resistance lab
+        org_type: University microbiology lab
+        dates: "Sept 2023 – present"
+        hours: "About 700"
+        responsibilities: |
+          Runs minimum inhibitory concentration assays; spent roughly five months
+          troubleshooting an assay that gave inconsistent results, eventually traced to an
+          incubator with uneven temperature.
+      - name: Hospital volunteer, patient transport
+        org_type: "Bayview Regional Medical Center (fictional)"
+        dates: "Jan 2023 – present"
+        hours: "About 180"
+        responsibilities: Wheelchair transport between units and to discharge.
+    planned_essay_body: |
+      Alternates lab and hospital paragraphs to argue that medicine needs "both science
+      and humanity." The incubator story is currently one sentence in paragraph four.
+    open_questions:
+      - What did the five months of troubleshooting feel like, and what did he do?
+      - Any specific transport conversation he remembers?
+  - key: D
+    name: Joaquín Herrera
+    age: 24
+    background: |
+      Grew up in a rural county; B.S. kinesiology; works as an EMT while finishing
+      prerequisites.
+    experiences:
+      - name: Emergency medical technician
+        org_type: County volunteer-then-paid rural ambulance service
+        dates: "Aug 2022 – present"
+        hours: "About 2,400"
+        responsibilities: |
+          BLS calls, transports averaging long drive times to the nearest hospital; he
+          became the crew member who explains to family members what is happening.
+    childhood_fact: |
+      At age eight his younger brother had a severe asthma attack at night. His mother
+      called the nurse line and repeated their address twice. A paramedic knelt down and
+      explained each piece of equipment to him while the partner treated his brother.
+      His brother was fine by morning. Joaquín remembers the whistle of the breathing and
+      the paramedic's explaining; he does not remember the paramedic's name or face.
+    planned_essay_body: |
+      Long transports and what he does with the time; explaining to families; deciding
+      he wants the decisions that come after the hand-off at the ED doors.
+    open_questions:
+      - How much of the childhood memory is reconstructed? (He acknowledges it is hazy.)
+  - key: E
+    name: Nadia Kowalczyk
+    age: 22
+    background: Senior, B.S. public health.
+    experiences:
+      - name: Community health worker intern, diabetes outreach
+        org_type: Community health center (unnamed)
+        dates: "May 2024 – present"
+        hours: "About 650"
+        responsibilities: |
+          Appointment reminder calls; helping patients complete insurance renewals; home
+          visits with a supervising CHW where patients describe managing diabetes in
+          households with, for example, one car and two jobs.
+    planned_essay_body: |
+      Three body sections matching her three reasons (chronic disease biology; social
+      context; wanting to act on both). Her most interesting idea — what medicine can and
+      cannot do — is in her conclusion.
+    open_questions:
+      - What specifically has she concluded medicine cannot do?
+  - key: F
+    name: Devon Mitchell
+    age: 22
+    background: Senior, B.S. biochemistry.
+    experiences:
+      - name: High school robotics team, drive coach
+        org_type: High school competitive robotics
+        dates: "2018 – 2021"
+        responsibilities: |
+          As drive coach, made strategy calls during matches. In a quarterfinal his
+          senior year the robot's arm failed four minutes before the match; teammates
+          tried to fix it; he chose to compete with one arm rather than forfeit. They lost
+          41–38.
+      - name: Undergraduate research, protein biochemistry
+        dates: "2022 – present"
+        hours: "About 900"
+      - name: Hospice volunteer
+        dates: "2023 – present"
+        hours: "About 120"
+    planned_essay_body: |
+      Paragraphs on lab research and hospice visits. Robotics is not mentioned again.
+    open_questions:
+      - Did any decision in lab or hospice resemble the one-arm decision?
+  - key: G
+    name: Caroline Park
+    age: 23
+    background: Graduated with B.A. in English; completing prerequisites.
+    experiences:
+      - name: Hospice volunteer
+        org_type: "Harbor Hospice (fictional)"
+        dates: "Oct 2023 – present"
+        hours: "About 200 (weekly 3-hour visits)"
+        responsibilities: Companionship visits in patients' homes and an inpatient unit.
+        interactions: |
+          Visited one patient (composite; a retired machinist) weekly for about three
+          months. He had been a lifelong baseball fan and asked her to read him the box
+          scores from the newspaper. For the first several visits she talked constantly to
+          fill silence; she was uncomfortable. A volunteer coordinator told her that
+          silence was allowed. She started reading the box scores and then simply sitting.
+          On one visit he slept for most of the hour, woke, and said, "You're still here."
+    planned_essay_body: |
+      Her discomfort with silence; what she learned about presence; her English degree
+      and close reading; why she wants medicine rather than chaplaincy or social work
+      (she has considered both).
+    reflections: |
+      Is wary of sounding sentimental; her draft opening uses a big question because she
+      thought that "sounded like an essay."
+    open_questions:
+      - What did she make of "You're still here"? (She has not said.)
+  - key: H
+    name: Benjamin Tran
+    age: 24
+    background: B.S. psychology; working while applying.
+    experiences:
+      - name: Overnight direct support professional
+        org_type: Group home for four adult men with developmental disabilities
+        dates: "Nov 2022 – present"
+        hours: "About 4,500 (10 p.m.–8 a.m., three nights/week)"
+        responsibilities: |
+          Bed checks every two hours; seizure log for one resident; restocking the
+          medication cart for morning staff; making breakfast; incident documentation.
+        interactions: |
+          One resident wakes at 4:30 a.m. and needs to hear, in the same words each time,
+          what day it is and who is coming on shift. Benjamin estimates he has said them
+          more than four hundred times (roughly 150 shifts per year for three years).
+    planned_essay_body: |
+      What the repetition taught him: that reliability is a form of care, and that the
+      resident's routine is clinically relevant (a change in the 4:30 routine preceded
+      a urinary tract infection that the day staff then caught). Neurology interest.
+    open_questions:
+      - How did he communicate the routine change to day staff?
+  - key: I
+    name: Gabriela Sousa
+    age: 28
+    background: |
+      Worked four years in a utility call center after an associate degree; now finishing
+      a B.S. in biology part-time.
+    experiences:
+      - name: Customer service representative, collections and shutoff queue
+        org_type: "Regional electric utility (\"Tri-County Power\", fictional)"
+        dates: "2019 – 2023"
+        hours: "Full-time, four years"
+        responsibilities: |
+          Handled calls from customers facing disconnection after two notices and a door
+          hanger; set up payment arrangements; referred to assistance programs.
+        interactions: |
+          Learned she had roughly ninety seconds before a call became a fight; found that
+          asking "what changed?" (job loss, hospital stay, broken furnace) worked better
+          than explaining policy.
+      - name: Free clinic volunteer, intake
+        dates: "2023 – present"
+        hours: "About 250"
+    planned_essay_body: |
+      Why four years of shutoff calls led her to medicine; a caller whose bill spiked
+      after a hospital stay; the free clinic; what she can and cannot carry over.
+    open_questions:
+      - Was there a particular call that moved her toward medicine, or a gradual shift?
+  - key: J
+    name: Farah Haddad
+    age: 22
+    background: Senior, B.A. linguistics, minor in chemistry.
+    experiences:
+      - name: Volunteer Arabic interpreter
+        org_type: Free clinic ("Eastside Community Clinic", fictional)
+        dates: "Sept 2023 – present"
+        hours: "About 220"
+        responsibilities: |
+          Interprets for Arabic-speaking patients during intake and visits after clinic
+          training on interpreter role boundaries.
+        interactions: |
+          A patient nodded through an explanation of a new insulin dose, said "yes, yes,
+          thank you," and had understood little; this came out when the nurse used
+          teach-back and the patient could not repeat the dose.
+      - name: Conversation analysis seminar
+        dates: "Spring 2023"
+        responsibilities: Transcribed a recorded family dinner frame by frame.
+    planned_essay_body: |
+      Repair in conversation; the teach-back moment; how she changed her interpreting
+      (she now flags apparent agreement to the clinician); why she wants to be the
+      clinician rather than the interpreter.
+    open_questions:
+      - Does she worry about overstepping the interpreter role?

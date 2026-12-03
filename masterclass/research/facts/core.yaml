@@ -1,0 +1,33 @@
+# Core application-mechanics facts. Owned by the data/research agent (R1).
+# Each fact: value, label, source (id in research/sources/*.yaml), cycle, status, note.
+# status: verified | pending_verification | unverifiable
+amcas_personal_statement_chars:
+  value: 5300
+  label: AMCAS personal comments essay limit (characters incl. spaces)
+  source: SRC-AMCAS-GUIDE
+  cycle: "2027 AMCAS"
+  status: pending_verification
+amcas_activity_description_chars:
+  value: 700
+  label: AMCAS Work/Activities experience description limit (characters incl. spaces)
+  source: SRC-AMCAS-GUIDE
+  cycle: "2027 AMCAS"
+  status: pending_verification
+amcas_mme_additional_chars:
+  value: 1325
+  label: AMCAS most-meaningful-experience additional remarks limit (characters incl. spaces)
+  source: SRC-AMCAS-GUIDE
+  cycle: "2027 AMCAS"
+  status: pending_verification
+amcas_max_experiences:
+  value: 15
+  label: Maximum number of AMCAS Work/Activities entries
+  source: SRC-AMCAS-GUIDE
+  cycle: "2027 AMCAS"
+  status: pending_verification
+amcas_max_mme:
+  value: 3
+  label: Maximum number of entries designated most meaningful
+  source: SRC-AMCAS-GUIDE
+  cycle: "2027 AMCAS"
+  status: pending_verification

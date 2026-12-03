@@ -1,0 +1,264 @@
+id: APL-030
+label: "High-stat research applicant (APP-001) — fictional"
+fictional: true
+used_in: [APP-001]
+locked: true
+
+background:
+  summary: |
+    Fictional applicant. 21 years old at submission; applying straight through at the end
+    of her third year (traditional applicant, no gap year planned). Uses she/her.
+    Grew up in a mid-sized city in the same state as her university. Father teaches
+    high-school chemistry; mother is a claims analyst for a regional health insurer.
+    One younger brother (high school). No financial hardship that shaped her choices;
+    she did not need to work during the school year, though her TA position is paid.
+  education: |
+    Large public research university (fictional, unnamed), honors college.
+    B.S. Biochemistry, minor in Statistics; expected graduation at the end of Year 4.
+    Honors thesis in progress (Year 3–4) in the antibiotic-tolerance lab.
+  home_context: |
+    In-state resident. Her home city has a volunteer-run free clinic for uninsured adults
+    where she volunteered the summer after Year 1.
+
+academics:
+  cumulative_gpa: 3.95
+  science_gpa: 3.93
+  by_term:
+    - {term: "Year 1 fall", credits: 16, gpa: 3.86, note: "B+ in General Chemistry I (only grade below A- in Year 1)"}
+    - {term: "Year 1 spring", credits: 17, gpa: 3.94}
+    - {term: "Year 2 fall", credits: 16, gpa: 4.00, note: "Organic Chemistry I, Calculus III"}
+    - {term: "Year 2 spring", credits: 17, gpa: 3.93, note: "A- in Physics II"}
+    - {term: "Year 3 fall", credits: 15, gpa: 4.00, note: "Biochemistry I, graduate-level Microbial Physiology"}
+    - {term: "Year 3 spring", credits: 16, gpa: 3.97, note: "Biochemistry II, Statistical Computing"}
+  science_by_year:
+    - {year: "Year 1", bcpm_gpa: 3.85}
+    - {year: "Year 2", bcpm_gpa: 3.95}
+    - {year: "Year 3", bcpm_gpa: 3.98}
+  notes: |
+    Took one graduate-level course (Microbial Physiology) in Year 3, earned A.
+    Humanities coursework: mostly required distribution courses; one elective in
+    history of science (A). No ethics, sociology or public health coursework.
+
+mcat:
+  attempts:
+    - {when: "Spring of Year 3", total: 523, cpbs: 131, cars: 128, bbls: 132, psbb: 132}
+  notes: Single attempt. CARS is her lowest section; she says reading passages under time pressure "felt like guessing about tone."
+
+experiences:
+  - name: Undergraduate researcher, bacterial antibiotic-tolerance lab
+    org_type: Research (university microbiology department)
+    dates: "Year 1 spring – present"
+    hours: 1600
+    hours_breakdown: "Y1 spring ~96 (8 h/wk); summer after Y1 ~200 (part-time); Y2 ~300 (10 h/wk); summer after Y2 ~400 (full-time, funded fellowship); Y3 ~450 (15 h/wk, thesis); early summer after Y3 ~160 before submission. Reported as 1,600."
+    responsibilities: |
+      Studies persister cells in Pseudomonas aeruginosa (cells that survive antibiotic
+      exposure without genetic resistance). Built a microfluidic time-lapse imaging assay
+      to follow ~200 single cells per field through ciprofloxacin exposure and regrowth.
+      Wrote a Python image-analysis pipeline that segments and tracks cells across frames;
+      it replaced roughly three weeks of manual counting per experiment with an overnight run.
+      Honors thesis: Aim 1 characterizes regrowth timing in lab strains; Aim 2 applies the
+      assay to 12 de-identified clinical isolates from patients with recurrent infections.
+      Trains two newer undergraduates on the imaging rig (since Year 3 fall).
+    accomplishments: |
+      Funded university summer research fellowship (summer after Y2; fictional program).
+      Poster at a regional chapter meeting of a national microbiology society (Y3 fall).
+      First place, life sciences division, university undergraduate research symposium (Y3 spring).
+      Second author on a lab manuscript that is "in preparation" (not yet submitted) at the
+      time of application; she generated the single-cell regrowth data for two figures.
+    interactions: |
+      Her first five months of imaging data (Y2) turned out to be an artifact of uneven flow
+      in the microfluidic channel; cells near the inlet saw more drug. She found it by
+      plotting survival against position in the channel. She redesigned the chip loading
+      protocol and added a fluorescent flow-tracer control. She describes this as the most
+      useful failure of her undergraduate career.
+      After shadowing (see below) she asked her PI whether the assay could be used on
+      patient isolates. The PI says he had considered it but that her question "is why it
+      happened this year." A collaboration with the hospital's clinical microbiology lab now
+      supplies de-identified isolates.
+    challenges: |
+      The flow artifact cost five months. She sometimes struggles to delegate to the
+      undergraduates she trains; she re-checks their segmentation by hand.
+
+  - name: Emergency department volunteer
+    org_type: Clinical volunteer (large academic hospital)
+    dates: "Year 2 October – Year 2 April"
+    hours: 64
+    hours_breakdown: "8-hour orientation + 14 shifts of 4 hours (every other week)"
+    responsibilities: |
+      Restocked supply carts and linen, wiped down stretchers between patients, escorted
+      families to the waiting room or to a patient's bay, brought blankets and water when a
+      nurse approved it. Not permitted to take vitals or touch patients clinically.
+    interactions: |
+      One evening she watched an attending decide quickly whether a febrile older man needed
+      blood cultures drawn before antibiotics; the attending later explained it as weighing
+      the cost of waiting against the cost of not knowing.
+      She sat for about twenty minutes with a teenage girl waiting alone while her mother was
+      being evaluated; they talked about a TV show. She does not consider this notable.
+    challenges: |
+      She privately describes ED shifts as "being furniture" — she often had nothing to do
+      and felt in the way. She stopped in April of Year 2 to prepare for the MCAT and expand
+      thesis hours and did not return.
+
+  - name: Free clinic intake volunteer
+    org_type: Clinical volunteer (volunteer-run free clinic for uninsured adults, home city)
+    dates: "Summer after Year 1 (six Saturdays)"
+    hours: 36
+    responsibilities: |
+      Checked patients in, took blood pressure and weight under a nurse's supervision,
+      recorded the chief complaint on the intake form, and walked patients to exam rooms.
+    interactions: |
+      A man in his fifties came in for what he called a routine blood-pressure check for a
+      job form. His reading was 178/104. When the nurse asked him to stay to see the
+      volunteer physician, he became frustrated because his ride was leaving in fifteen
+      minutes and he could not afford to miss the shift he had been offered. The nurse
+      called his daughter to arrange a later pickup, and he stayed. The applicant took the
+      repeat reading. She remembers thinking that she had recorded a "correct number" and
+      that the number was not a plan — the plan depended on a ride and a phone call.
+    challenges: |
+      Only six Saturdays; she left when the summer ended and has not volunteered in a
+      comparable role since.
+
+  - name: Physician shadowing
+    org_type: Shadowing
+    dates: "Year 2 winter break (ID); Year 3 spring (pediatric hospitalist)"
+    hours: 48
+    breakdown: "Infectious disease physician, teaching hospital: 32 h (inpatient consults + 2 clinic afternoons). Pediatric hospitalist: 16 h."
+    interactions: |
+      ID clinic: a woman in her sixties with a urinary tract infection that had recurred four
+      times in a year, each time sensitive to the antibiotic that had cleared it. After the
+      visit the physician showed the applicant the culture reports and said nothing in them
+      explained the recurrences. The patient had asked, during the visit, "I just want to
+      know if this is going to keep happening." This visit prompted her question to her PI.
+      Pediatric hospitalist: little she recalls in specific detail beyond family-centered
+      rounds feeling "slow but kind."
+
+  - name: Teaching assistant, organic chemistry laboratory
+    org_type: Paid employment (university chemistry department)
+    dates: "Year 3 fall – Year 3 spring"
+    hours: 240
+    responsibilities: |
+      Led one 3-hour lab section of 22 students weekly, graded lab reports, held one office
+      hour weekly. Rewrote the TLC troubleshooting handout after noticing that most errors
+      came from spotting too much sample.
+    interactions: |
+      A student who had failed the first practical came to every office hour afterward; the
+      applicant had her narrate each step aloud before doing it. The student passed the
+      second practical. The applicant says this taught her that "most mistakes are made
+      one step before the one you notice."
+
+  - name: Middle-school math tutor
+    org_type: Community service (after-school program)
+    dates: "Year 2 fall"
+    hours: 30
+    responsibilities: Weekly 90-minute sessions with small groups of seventh graders, plus training.
+    challenges: Stopped after one semester when research hours increased.
+
+  - name: Food bank volunteer
+    org_type: Community service (regional food bank warehouse)
+    dates: "Year 1 – Year 3, episodic"
+    hours: 22
+    responsibilities: Sorting and boxing donations with a campus group, roughly once per semester.
+
+  - name: Cellist, university community orchestra
+    org_type: Artistic / extracurricular
+    dates: "Year 1 fall – present"
+    hours: 280
+    responsibilities: |
+      Section cellist (second cello section, third stand). Weekly 3-hour rehearsals, two
+      concerts per year. Played since age eight.
+    interactions: |
+      Says her job is "to be exactly as loud as the person next to me," and that orchestra is
+      the only place she is not trying to be the best person in the room. Helped organize a
+      chamber reading session for section members in Year 3.
+
+  - name: Honors and awards
+    org_type: Honors
+    items:
+      - "Dean's list, every term"
+      - "Departmental scholarship, biochemistry (Year 2)"
+      - "Funded summer research fellowship (summer after Year 2)"
+      - "First place, life sciences, university undergraduate research symposium (Year 3)"
+
+recommendations:
+  - writer: Principal investigator (microbiology)
+    summary: |
+      Very strong. Calls her one of the two best undergraduates in his lab's history and
+      says her work is comparable to a second-year graduate student's. Credits her with
+      the timing of the clinical-isolate collaboration. Writes that she "would be an
+      outstanding physician-scientist" and that he has "encouraged her to consider
+      whether a PhD belongs in her training." Says little about interpersonal qualities
+      beyond reliability and training undergraduates.
+  - writer: Infectious disease physician (shadowing)
+    summary: |
+      Short, positive. Notes she asked unusually informed questions about antibiotic
+      stewardship. States the observation period was limited to about four days.
+  - writer: Organic chemistry faculty / TA supervisor
+    summary: |
+      Strong. Describes the rewritten TLC handout and her patience with struggling students.
+  - writer: Premedical committee letter (university)
+    summary: |
+      "Highly recommended" (the committee's top category). Notes in one sentence that at
+      her committee interview the committee "encouraged her to continue developing
+      patient-facing experience," and that she responded thoughtfully.
+
+application:
+  submitted: "Early in the cycle (within the first weeks AMCAS accepted submissions)"
+  secondaries: "Returned most within about two weeks of receipt"
+  school_list:
+    total: 22
+    composition: |
+      All fictional/generic. 16 among the most selective research-intensive medical
+      schools (mostly private, mostly in large cities, several in other regions); 4
+      mid-sized private schools with research emphasis; 2 in-state public schools,
+      including Harrow Ridge School of Medicine (fictional), whose stated mission emphasizes
+      training physicians for the state's rural and underserved communities.
+    mdphd: "Applied MD only. Did not apply to any MD-PhD program."
+  mme_choices: [Research, Teaching assistant, Emergency department volunteer]
+  hypothetical_status: |
+    FICTIONAL / HYPOTHETICAL, as of mid-February of the cycle: 7 interview invitations
+    (6 at highly selective research-intensive schools, 1 at a mid-sized private school);
+    interviewed at 5 so far; 1 post-interview waitlist; others pending. 8 pre-interview
+    rejections, including both in-state public schools (one of which is Harrow Ridge).
+    7 schools with no decision. No feedback from any school.
+    The applicant reports that in two interviews she was asked to describe a meaningful
+    patient interaction and both times described the ED attending's reasoning. One
+    interviewer asked, "Why not an MD-PhD?" and she says she "gave a vague answer about
+    wanting to see patients."
+
+observations:
+  - The free clinic blood-pressure encounter is her most concrete patient-level memory and appears nowhere in the application.
+  - The teenage girl in the ED waiting room is a memory she does not value.
+  - She notices systems details (flow artifacts, TLC spotting errors) quickly.
+
+motivations: |
+  What she actually thinks (from conversation with an advisor, fictional): she likes that
+  in medicine "the question has a person attached." She enjoyed research but has watched
+  her PI spend much of his time writing grants and is unsure she wants that life. She
+  has not decided how much of her career she wants to spend in research; she guesses
+  "maybe a quarter." She has never spoken at length with an MD-PhD student or a
+  physician-scientist about their week. She chose MD-only partly because she assumed a
+  PhD would "add years of doing what I already know I can do."
+
+reflections:
+  - "A correct number is not a plan." (free clinic)
+  - "Most mistakes are made one step before the one you notice." (TA)
+  - ED volunteering felt like "being furniture."
+
+personality: |
+  Precise, private, dry sense of humor, competitive with herself, uncomfortable writing
+  about feelings, warmer in person than on paper. Prefers to be useful. Underrates
+  experiences in which she did not produce something.
+
+writing_characteristics: |
+  Clean declarative sentences; strong on technical narration and specific numbers;
+  vivid when describing data (frame numbers, cell counts). Tends to describe other
+  people's reasoning instead of her own feelings. Occasional dry humor (orchestra entry).
+  Uses "patients" as a category rather than as individuals.
+
+open_questions:
+  - What exactly did she do or think during the twenty minutes with the teenage girl in the ED? (Unknown beyond "talked about a TV show.")
+  - Did she ever follow up on what happened to the man at the free clinic? (Unknown.)
+  - What fraction of her career does she actually want in research, after talking to physician-scientists? (Unknown; she guesses a quarter.)
+  - Why did she not seek a clinical role with more patient contact after leaving the ED? (She cites time; whether she considered alternatives is unknown.)
+  - Is the second-author manuscript likely to be submitted before interviews end? (Unknown.)
+  - Does she have any connection to rural or underserved communities in her state beyond the free clinic summer? (Unknown; none documented.)
