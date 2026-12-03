@@ -1,0 +1,614 @@
+id: OPP-001
+series: Premed Opportunity Database
+subseries: Research internships and research employment
+title: Paid undergraduate summer research programs
+format: opportunity_directory
+stage: [exploration, development]
+status: in_review
+fictional: false
+applicants: []
+sources: [SRC-OPP-NIH-SIP, SRC-OPP-NCI-SIP, SRC-OPP-AMGEN-US, SRC-OPP-AMGEN-HOME, SRC-OPP-NSF-REU,
+          SRC-OPP-NSF-REU-SOLIC, SRC-OPP-NSF-REU-SEARCH, SRC-OPP-REU-PURDUE-BIOCHEM, SRC-OPP-REU-MBL,
+          SRC-OPP-HHMI-CECH, SRC-OPP-HHMI-PROGRAMS, SRC-OPP-CDC-LEWIS, SRC-OPP-STJUDE-POE,
+          SRC-OPP-JAX-SSP, SRC-OPP-MDA-CURE, SRC-OPP-MDA-SPCR, SRC-OPP-CSHL-URP,
+          SRC-OPP-FREDHUTCH-SURP, SRC-OPP-MAYO-SURF, SRC-OPP-MAYO-CRISP, SRC-OPP-ROCKEFELLER-SURF,
+          SRC-OPP-MSK-MBSP, SRC-OPP-LA-SREIP, SRC-OPP-MIT-MSRPBIO, SRC-OPP-BCM-SMART,
+          SRC-OPP-UTSW-SURF, SRC-OPP-CCHMC-SURF, SRC-OPP-NYU-SURP, SRC-OPP-BTAA-SROP,
+          SRC-OPP-BROAD-BSRP, SRC-OPP-VSSA]
+summary: |
+  A verified directory of 26 paid summer research programs and networks for undergraduates
+  (official pages loaded 2026-12-03, mostly describing summer 2027), with the eligibility
+  fine print that actually decides who can apply: citizenship, class year, institution type,
+  career intent (many programs are built for future PhD and MD-PhD students), and what the
+  stipend does and does not cover. Includes how to use the NSF REU directory and a short
+  application strategy.
+
+metadata:
+  alt_titles:
+    - "26 Paid Summer Research Programs (and the Fine Print That Decides Who Can Apply)"
+    - "Paid Undergraduate Research: How to Read the Eligibility Before You Write a Word"
+  thumbnail: "A stack of program flyers with one line circled in red on each: 'U.S. citizen or permanent resident', 'not designed for clinical medicine', 'housing not provided'."
+  youtube_description: |
+    A verified directory of paid summer research programs for undergraduates: NIH SIP,
+    Amgen Scholars, NSF REU sites, the HHMI Cech Fellows Program, CDC Lewis Scholars, St. Jude
+    POE, Jackson Laboratory, Cold Spring Harbor, Fred Hutch, Mayo Clinic, MD Anderson, and more.
+    Every entry was checked against the program's official page on December 3, 2026, and most
+    describe summer 2027. We go through the fine print that decides who can apply: citizenship,
+    class year, school type, and career intent. Many of these programs were built for students
+    heading to PhD or MD-PhD programs, not for premeds in general. We also cover what a stipend
+    really covers once housing is counted, how to use the NSF REU directory, and how to apply
+    without spreading yourself across 20 identical applications.
+
+    Deadlines and stipends change every year. Always confirm on the official page before
+    applying. Nothing here is a ranking, and none of these programs is required for medical
+    school.
+  duration_min: 28
+  audience: "First- through third-year undergraduates looking for paid summer research, including premeds deciding whether research programs fit their goals"
+  objective: "Students can find paid summer research programs they are actually eligible for, read the eligibility and compensation fine print accurately, and apply strategically."
+  related: [OPP-002, OPP-003, OPP-004, WAA-001, PLAN-001]
+
+presenter_notes:
+  hook: "Three programs on this list say, in writing, that they are not designed for students headed for clinical practice. Would you have noticed before writing your essay?"
+  objective: "Teach students to filter by eligibility and program purpose before investing in applications, and to compare compensation net of housing and travel."
+  discussion_points:
+    - "Verification date matters: every entry is dated 2026-12-03 and most describe summer 2027; some pages were not yet updated (MBL, Howard row on Amgen)."
+    - "Citizenship splits the list: NSF REU, NIH SIP, Leadership Alliance, St. Jude, Fred Hutch and NYU require U.S. citizenship or permanent residency (Leadership Alliance also lists non-citizen nationals); CSHL, Rockefeller, Mayo SURF and MD Anderson CPRIT CURE explicitly allow some international students."
+    - "Career-intent language is real eligibility, not marketing: Mayo SURF, Leadership Alliance, Amgen, UT Southwestern and Broad name PhD/MD-PhD goals."
+    - "Stipend is not take-home pay: Fred Hutch pays $7,304 but housing is about $3,400; JAX pays $7,500 plus room, board and travel."
+    - "Class-year language is precise: 'summer before final year' (Fred Hutch) is not the same as 'completed sophomore year' (Mayo SURF)."
+    - "NSF REU is a directory of independent sites, not one program."
+  highlight:
+    - "Leadership Alliance: 'not designed for students pursuing professional training for careers in ... clinical medicine'."
+    - "Mayo SURF: 'as opposed to a fulltime practicing physician' and the pointer to CRISP."
+    - "Cincinnati Children's 2027 rule: do not contact faculty before or during initial selection."
+    - "NIH SIP: no centralized selection; you must contact PIs yourself."
+    - "Fred Hutch compensation versus housing cost."
+  reveal_sequence:
+    - "Opening caution callout and how the list was built."
+    - "Viewer questions: ask what they would check first."
+    - "Filter the directory live by type, then by location; open three contrasting entries (NIH SIP, Mayo CRISP, Leadership Alliance)."
+    - "Reveal 'Reading the eligibility fine print' with the worked examples."
+    - "Reveal the stipend-versus-cost table."
+    - "Walk the NSF REU directory instructions."
+    - "Reveal the application strategy and close on the principle."
+  caveats:
+    - "Programs, deadlines and stipends change yearly; verified 2026-12-03 only."
+    - "Several well-known programs (Harvard SHURP, UCSF SRTP, Scripps SURF) were left out because their official pages could not be loaded this session, not because they are lower quality."
+    - "HHMI's former EXROP URL now redirects to a program list that does not include EXROP; the Cech Fellows Program is HHMI's current summer program for undergraduates."
+    - "Acceptance figures quoted (CDC Lewis about 5%; Rockefeller about 25 of 700+) come from the programs themselves and are not comparable across programs."
+    - "None of these programs is required for medical school, and research is not required for every applicant."
+  key_lessons:
+    - "Read eligibility and program purpose before writing anything."
+    - "Compare compensation net of housing, travel and the jobs you must give up."
+    - "PI-selected programs (NIH SIP) reward outreach; centrally matched programs may forbid it."
+    - "A few well-matched applications beat many generic ones."
+    - "If a program is built for future PhD students and you are not one, say so to yourself before you say otherwise to them."
+
+sections:
+  - type: callout
+    kind: caution
+    body: |
+      **Verified 2026-12-03, mostly for summer 2027.** Every entry below was checked against the
+      program's official page on that date. Deadlines, stipends and eligibility change every
+      year, and some pages had not been updated yet. Confirm on the official page before you
+      apply. This is not a ranking, and these programs were not designed to help anyone get into
+      medical school. Several are explicitly built for students planning PhD or MD-PhD careers.
+
+  - type: text
+    heading: How this list was built
+    step: present
+    body: |
+      **Included:** paid (stipend, salary or fully funded) summer research programs for
+      undergraduates whose official page loaded this session and described a current or upcoming
+      cycle. Where a program is a network (NSF REU, CDC Lewis Scholars, Big Ten SROP, Leadership
+      Alliance, Vanderbilt VSSA), it is listed once with an explanation of how the network works.
+      Two NSF REU sites are included only as examples of what a site page looks like.
+
+      **Left out:** programs whose official pages could not be loaded (Harvard SHURP, UCSF SRTP and
+      Scripps SURF returned errors), programs found only on aggregator or university-advising
+      pages, and HHMI EXROP. HHMI's former EXROP address now redirects to a program list that does
+      not include it. HHMI's current undergraduate summer program is the Cech Fellows Program.
+
+      **"Unknown"** means the official page did not state the detail, not that it doesn't exist.
+
+  - type: questions
+    heading: Before you scroll through the list
+    step: reason
+    items:
+      - "Before reading a single program description, which three facts about yourself would rule programs in or out? (Think citizenship, class year next summer, school type.)"
+      - "If a program says it is for students 'seriously considering a biomedical research career as a Ph.D. or M.D.-Ph.D.', should a student who wants to be a practicing physician apply? What would they have to write in the essay?"
+      - "A $7,304 stipend with no housing versus a $7,500 stipend with room, board and travel: how different are these really?"
+      - "Some programs ask you to email faculty; one asks you not to. Why might programs differ on this?"
+
+  - type: directory
+    heading: Paid summer research programs (verified 2026-12-03)
+    step: present
+    fields: [organization, program, link, type, location, eligibility, compensation, application,
+             deadline, commitment, responsibilities, value, accessibility, verified]
+    filter_fields: [type, location]
+    entries:
+      - organization: "National Institutes of Health (OITE)"
+        program: "NIH Summer Internship Program (SIP)"
+        link: "https://www.training.nih.gov/research-training/pb/sip/"
+        type: "Federal research internship"
+        location: "Multiple sites (NIH campuses, main campus Bethesda, MD)"
+        eligibility: "U.S. citizen or permanent resident (PRs must attend or be accepted to U.S. institutions); 18 by Sept 30, 2027; enrolled at least half-time as an undergraduate, graduate or professional student (or a graduating high school senior / accepted to graduate school, with conditions). NIH nepotism policy applies."
+        compensation: "Paid; stipend 'adjusted annually and based on educational level' (amount not published on the page). NIH does not provide housing; proof of health insurance required."
+        application: "NIH Application Center: coursework list, CV, personal statement, two references. No centralized selection: individual PIs choose interns, so you must contact PIs and point them to your application. NCI and other institutes run SIP subprograms."
+        deadline: "Application closes Jan 26, 2027, 12 pm ET; references due Feb 2, 2027 (2027 cycle). PIs interview from early November; selection done by April 1."
+        commitment: "Full-time, in person, between May 10 and Aug 31, 2027; dates set with the PI; no vacations; NCI notes at least eight weeks."
+        responsibilities: "Research in a PI's group in basic, translational, clinical, behavioral or social science; poster day; graduate and professional school fair."
+        value: "Very broad range of fields, including clinical research groups; strong professional development programming."
+        accessibility: "Citizenship/PR required. No housing support, which matters for students not living near an NIH campus. Outreach-driven selection rewards students who are comfortable emailing PIs."
+        verified: "2026-12-03 (official OITE page; NCI SIP page also checked)"
+      - organization: "Amgen Foundation (14 U.S. host institutions)"
+        program: "Amgen Scholars Program, U.S."
+        link: "https://amgenscholars.com/us-program/"
+        type: "Multi-site network"
+        location: "Multiple sites (14 U.S. universities and medical centers)"
+        eligibility: "U.S. citizen or PR; enrolled at an accredited four-year college in the U.S., Puerto Rico or territories; sophomore (with four quarters or three semesters), junior or non-graduating senior; cumulative GPA 3.2+; interest in a Ph.D. or M.D.-Ph.D."
+        compensation: "Unknown on the main U.S. page (housing, food and travel are addressed in host FAQs; check each host's page)."
+        application: "Each host institution has its own application; you may apply to as many hosts as you like."
+        deadline: "Feb 1, 2027 at all U.S. hosts (summer 2027)."
+        commitment: "About 8–11 weeks; dates differ by host (e.g., Caltech Jun 14–Aug 20, 2027; Duke May 17–Jul 25, 2027) plus a North America Symposium in southern California."
+        responsibilities: "Hands-on lab research with faculty, seminars, symposium presentation."
+        value: "Research at a major university plus exposure to drug discovery and development."
+        accessibility: "Four-year-college students only; PhD/MD-PhD intent is a stated eligibility criterion, not a preference. Hosts are Caltech, Columbia, Duke, Harvard, Howard, Johns Hopkins, Stanford, UC Berkeley, UCLA, UCSF, UNC Chapel Hill, UT Southwestern, WashU and Yale."
+        verified: "2026-12-03 (official Amgen Scholars page; Howard row still showed 2026 dates)"
+      - organization: "U.S. National Science Foundation"
+        program: "NSF Research Experiences for Undergraduates (REU) Sites"
+        link: "https://www.nsf.gov/funding/initiatives/reu/search"
+        type: "Multi-site network"
+        location: "Multiple sites (U.S. and some international)"
+        eligibility: "Undergraduates in associate or bachelor's programs who are U.S. citizens, U.S. nationals or permanent residents. Individual sites can add criteria."
+        compensation: "Stipends, and in many cases help with housing, meals and travel; amounts set by each site."
+        application: "Apply directly to each site (NSF does not select students). Many sites use NSF ETAP; not all are listed there, so also search the Directory of REU Sites."
+        deadline: "Set by each site; most summer sites have deadlines January–March."
+        commitment: "Set by each site; most run in summer. A site typically hosts about 10 students."
+        responsibilities: "Authentic research with faculty in any NSF-funded field, often in a cohort on a shared theme."
+        value: "Hundreds of sites across disciplines, including biology, chemistry, bioengineering and social science; often designed for students with few research options at home."
+        accessibility: "Citizenship/PR/national rule applies to all NSF-funded participants. The directory search page blocked automated access this session; see the section below on using it."
+        verified: "2026-12-03 (NSF REU program and student-information pages)"
+      - organization: "Purdue University, Department of Biochemistry (NSF REU site example)"
+        program: "REU: Genetic and Biochemical Analysis of Proteins"
+        link: "https://ag.purdue.edu/department/biochem/research/reu-program-information.html"
+        type: "NSF REU site (example)"
+        location: "Indiana (West Lafayette)"
+        eligibility: "Enrolled in a degree program at a U.S. college; GPA 3.0+; at least 4 semesters completed by the start; at least one semester remaining after summer; NSF citizenship requirements. Purdue West Lafayette students unlikely to be selected."
+        compensation: "$7,000 stipend plus meal allowance; round-trip transportation (2027 page)."
+        application: "Online application with career-goals statement, unofficial transcript, two faculty letters."
+        deadline: "Applications Nov 15, 2026 – Feb 15, 2027."
+        commitment: "Ten weeks, May 24 – Jul 30, 2027."
+        responsibilities: "Individual project in a biochemistry lab; protein analysis and experimental design training; career sessions."
+        value: "A typical single-discipline REU site; useful model for what site pages contain."
+        accessibility: "Explicitly prioritizes students from outside the host campus."
+        verified: "2026-12-03 (official program page)"
+      - organization: "Marine Biological Laboratory (NSF REU site example)"
+        program: "NSF REU: Biological Discovery in Woods Hole"
+        link: "https://www.mbl.edu/education/internships/nsf-reu-biological-discovery-woods-hole/nsf-reu-program-details"
+        type: "NSF REU site (example)"
+        location: "Massachusetts (Woods Hole)"
+        eligibility: "Undergraduates in a bachelor's degree program; U.S. citizens or permanent residents (NSF funds); not those graduating before the program."
+        compensation: "2026 page: stipend of approximately $7,000, room and board, travel allowance. 2027 amount Unknown."
+        application: "Online application (2027 materials not posted when checked)."
+        deadline: "Unknown for 2027. The 2026 cycle had a Feb 15, 2026 priority deadline and a Mar 10, 2026 final deadline."
+        commitment: "9–10 weeks, mid-June to mid-August (2026 description)."
+        responsibilities: "Individual project with an MBL scientist; seminars; symposium."
+        value: "Molecular, cellular and physiological research with marine and non-marine models."
+        accessibility: "States encouragement for students from small colleges. Included partly as an example of a page not yet updated for the next cycle."
+        verified: "2026-12-03 (official page; describes 2026 program)"
+      - organization: "Howard Hughes Medical Institute"
+        program: "HHMI Cech Fellows Program"
+        link: "https://www.hhmi.org/programs/cech-fellows"
+        type: "Research institute / medical center program"
+        location: "Multiple sites (HHMI labs nationwide, symposium at Janelia, VA)"
+        eligibility: "Rising juniors or seniors enrolled full-time at an accredited institution in the U.S. or a U.S. territory; life sciences interest; no prior research experience required. (Citizenship not stated on the page loaded; check the 2027 FAQ PDF.)"
+        compensation: "Paid; stipend for housing, travel, meals and incidentals plus travel to the end-of-summer symposium. Amount not stated on the page."
+        application: "Online competition; info webinar and 2027 FAQ linked on the page."
+        deadline: "Applications close Thu Dec 17, 2026, 5 PM ET (2027 program)."
+        commitment: "Nine weeks, Jun 14 – Aug 12, 2027."
+        responsibilities: "Hands-on fundamental research with an HHMI scientist."
+        value: "Placement with HHMI investigators at universities and Janelia; national cohort."
+        accessibility: "Very early deadline compared with most programs. HHMI's former EXROP is no longer listed."
+        verified: "2026-12-03 (official HHMI page)"
+      - organization: "CDC Office of Minority Health (seven partner institutions)"
+        program: "CDC John R. Lewis Undergraduate Public Health Scholars Program"
+        link: "https://www.cdc.gov/minority-health/student-programs/internships-fellowships.html"
+        type: "Public health program"
+        location: "Multiple sites (partner programs at Columbia, Kennedy Krieger, Morehouse, Southern Plains Tribal Health Board, Michigan, Pittsburgh, UCLA)"
+        eligibility: "Undergraduate and recently graduated students; detailed criteria set by each partner program (not on the CDC page)."
+        compensation: "Unknown on the CDC page; check each partner program."
+        application: "Apply through the chosen partner program's own web page."
+        deadline: "Applications open each fall; exact dates vary by partner program."
+        commitment: "Set by each partner program."
+        responsibilities: "Projects in minority health and health equity (e.g., maternal and child health, occupational health, social determinants of health)."
+        value: "Public health and health equity exposure rather than bench science; CDC reports 67% of 2020 evaluation respondents were in advanced health-related degree programs (self-reported, not causal)."
+        accessibility: "CDC reports about 1,600 accepted from more than 35,000 applicants since 2011 (5%). Partner criteria differ; one partner is a Tribal health board."
+        verified: "2026-12-03 (official CDC page dated Sept 21, 2026)"
+      - organization: "St. Jude Children's Research Hospital"
+        program: "Pediatric Oncology Education (POE) Program"
+        link: "https://www.stjude.org/education-training/research-training/undergraduate/poe.html"
+        type: "Research institute / medical center program"
+        location: "Tennessee (Memphis)"
+        eligibility: "U.S. citizen, non-citizen national or permanent resident (student visa not sufficient); full-time student at a U.S. school; GPA 3.4+ in science/math and overall; relevant research experience outside the classroom already; 18+ and finished at least sophomore year by the start. Pre-doctoral only."
+        compensation: "$600/week subsistence allowance (before taxes); free group housing for students from outside the Memphis area; travel not covered."
+        application: "Online application; letters can follow, but all credentials are due by the deadline (program advises submitting by mid–late December)."
+        deadline: "Feb 1, 2027 (2027 program)."
+        commitment: "11 weeks full-time for non-medical students; must start May 10, 17, 24 or June 1, 2027. Final talk and journal-style written report."
+        responsibilities: "Laboratory or computational research with a faculty mentor (clinical research matches are reserved for medical students); daily lunch-and-learn series."
+        value: "Cancer research training; program states a goal of encouraging careers in cancer research."
+        accessibility: "Requires prior research, so it is not an entry-level program. The 2025 class average GPA was 3.88 (program-reported)."
+        verified: "2026-12-03 (official St. Jude page)"
+      - organization: "The Jackson Laboratory"
+        program: "JAX Summer Student Program (SSP)"
+        link: "https://www.jax.org/education-and-learning/high-school-students-and-undergraduates/learn-earn-and-explore/admission"
+        type: "Research institute / medical center program"
+        location: "Maine (Bar Harbor) and Connecticut (Farmington)"
+        eligibility: "Undergraduates; see the program's eligibility FAQ (citizenship rules not stated on the pages loaded)."
+        compensation: "$7,500 stipend for 10 weeks plus room and board and round-trip travel (2027)."
+        application: "Two-part: NSF ETAP application, then JAX SSP application; no supplemental materials."
+        deadline: "Jan 25, 2027, 5:00 p.m. ET; decisions by Mar 31."
+        commitment: "10 weeks, 40 hours/week in person: Bar Harbor Jun 5 – Aug 13 (residential); Farmington May 31 – Aug 8 (non-residential). No other job, internship or summer classes."
+        responsibilities: "Mentored independent project in genetics/genomics; weekly professional development and journal club; final presentation."
+        value: "One of the more complete packages (stipend plus room, board and travel)."
+        accessibility: "Housing included at the Bar Harbor campus; the Farmington program is non-residential."
+        verified: "2026-12-03 (official JAX pages)"
+      - organization: "UT MD Anderson Cancer Center"
+        program: "CPRIT CURE Summer Undergraduate Program (CATALYST)"
+        link: "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/cprit-cure.html"
+        type: "Research institute / medical center program"
+        location: "Texas (Houston)"
+        eligibility: "Students who have completed freshman, sophomore or junior year by June 2027 (fifth-year seniors returning fall 2027 may apply); good standing; all majors; international students may apply if they hold a visa valid through the program."
+        compensation: "Up to $7,200 for 10 weeks, which includes housing, living and travel allowances (no additional allowances)."
+        application: "CATALYST uniform application: transcript(s), statement of research experience and interests, two letters (one from a science or math professor). No research experience required to apply."
+        deadline: "Applications Nov 16 – Jan 13, 11:59 pm CST (2027 program)."
+        commitment: "Full-time (40 hours/week), on campus, 10 weeks; no course credit."
+        responsibilities: "Lab research with a faculty mentor; didactics; poster session."
+        value: "Cancer research across disciplines; recruits physics, math and CS backgrounds for some labs."
+        accessibility: "Open to first-year completers and some international students, unlike many programs here."
+        verified: "2026-12-03 (official MD Anderson page)"
+      - organization: "UT MD Anderson Cancer Center"
+        program: "Summer Program in Cancer Research (SPCR)"
+        link: "https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/summer-program-in-cancer-research.html"
+        type: "Research institute / medical center program"
+        location: "Texas (Houston)"
+        eligibility: "Undergraduate freshman, sophomore or junior in the spring of the program year, enrolled in a U.S. degree program in spring and fall. Not eligible: graduating seniors, high school students, gap-year students. (Citizenship not stated in the text loaded.)"
+        compensation: "Up to $7,200 pre-tax for 10 weeks; students pay for housing from this (no on-site student housing)."
+        application: "CATALYST uniform application: résumé, transcript(s), research statement, two letters (one from a STEM professor)."
+        deadline: "Nov 16, 2026 – Jan 13, 2027; decisions late February."
+        commitment: "Jun 7 – Aug 13, 2027, full-time; no partial, early or late participation; no other summer jobs or courses."
+        responsibilities: "Hypothesis-driven project in cancer genetics/epigenetics; weekly lectures; symposium."
+        value: "NIH/NCI R25-supported research training; program reports over 100 applications for a limited number of positions."
+        accessibility: "Housing is your cost in Houston; strict full-period attendance."
+        verified: "2026-12-03 (official MD Anderson page)"
+      - organization: "Cold Spring Harbor Laboratory"
+        program: "Undergraduate Research Program (URP)"
+        link: "https://www.cshl.edu/education/undergraduate-research-program/"
+        type: "Research institute / medical center program"
+        location: "New York (Cold Spring Harbor, Long Island)"
+        eligibility: "Current sophomores and juniors returning to an undergraduate program (first-years only exceptionally); any nationality (foreign students enrolled full-time at a U.S. school on a student visa, or at certain partner universities). NSF-funded REU slots require U.S. citizenship or PR. No minimum GPA."
+        compensation: "$7,000 stipend; room and board covered (on-campus housing)."
+        application: "Online application with 500-word personal statement (may name 2–3 mentors) and two letters from professors; no official transcripts."
+        deadline: "Jan 15, 11:59 pm PST (for June 7 – Aug 7, 2027)."
+        commitment: "Full summer cohort on site, Jun 7 – Aug 7, 2027."
+        responsibilities: "Original project in a CSHL lab; programming and bioinformatics workshops; two research talks; written manuscript."
+        value: "About 20 students; strong scientific-communication training."
+        accessibility: "Prior research helps but is not required. Program notes successful applicants generally have about 3.5+ in science/math."
+        verified: "2026-12-03 (official CSHL page)"
+      - organization: "Fred Hutch Cancer Center"
+        program: "Summer Undergraduate Research Program (SURP)"
+        link: "https://www.fredhutch.org/en/education-training/undergraduate-students/summer-undergraduate-research-program.html"
+        type: "Research institute / medical center program"
+        location: "Washington (Seattle)"
+        eligibility: "U.S. citizen or permanent resident; entering the summer before your final year (or semester/quarter); strong science background."
+        compensation: "$7,304 (minus taxes); round-trip travel up to $450. Housing, meals and local transport are the intern's cost (UW or Seattle University housing about $3,400 for the program)."
+        application: "Online application and letters of recommendation."
+        deadline: "Jan 8, 2027 (midnight PST); letters by Jan 15, 2027; decisions by mid-March 2027."
+        commitment: "Nine weeks, full-time."
+        responsibilities: "Independent project with a faculty mentor; weekly seminars; competitive poster session."
+        value: "Biomedical research at a cancer center."
+        accessibility: "Narrow class-year window: only the summer before your final year."
+        verified: "2026-12-03 (official Fred Hutch page)"
+      - organization: "Mayo Clinic Graduate School of Biomedical Sciences"
+        program: "Summer Undergraduate Research Fellowship (SURF)"
+        link: "https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/application-process/"
+        type: "Research institute / medical center program"
+        location: "Multiple sites (Rochester, MN; Scottsdale/Phoenix, AZ; Jacksonville, FL)"
+        eligibility: "Completed sophomore year; enrolled at an accredited U.S. college; GPA 3.0+; 'seriously considering a biomedical research career as a Ph.D. or M.D.-Ph.D. (as opposed to a fulltime practicing physician)'. International full-time students at U.S. schools may apply (no visa sponsorship). Not eligible if you graduate before the program."
+        compensation: "$7,000 for 10 weeks, paid bi-weekly. Housing is your cost (options listed by campus)."
+        application: "Online application, 1–2 page personal statement, unofficial transcripts, two letters. One application per season."
+        deadline: "Nov 1, 2026 – Feb 3, 2027; offers mid-February to mid-March."
+        commitment: "Jun 1 – Aug 6, 2027, at least 40 hours/week; must start June 1."
+        responsibilities: "Lab project designed for summer students, with a mentor in your chosen research area."
+        value: "About 180 students a year across three campuses."
+        accessibility: "Mayo directs applicants strongly considering an M.D. to its Clinical Research Internship Study Program (next entry)."
+        verified: "2026-12-03 (official Mayo pages)"
+      - organization: "Mayo Clinic Office of Non-Clinical Education Programs"
+        program: "Clinical Research Internship Study Program (CRISP)"
+        link: "https://college.mayo.edu/academics/non-clinical-education/clinical-research-internship-study-program-florida/"
+        type: "Clinical research internship"
+        location: "Multiple sites (Jacksonville, FL; Scottsdale/Phoenix, AZ; Rochester, MN)"
+        eligibility: "18+ by start; GPA 3.5+; completed freshman year; enrolled at, or graduated within 13 months from, an accredited U.S. college; U.S. citizen, LPR, refugee, asylee or foreign national not needing sponsorship. Not eligible if already matriculated in MD, DO, PhD, etc., or after two CRISP summers."
+        compensation: "$3,500 stipend; no tuition or fees; housing and transportation are your responsibility."
+        application: "Online application, 500-word essay, unofficial transcripts, one letter, 2-minute video, ORCID iD."
+        deadline: "Nov 1 – Jan 15, 11:59 pm EST (summer 2027)."
+        commitment: "Jun 1 – Aug 6, 2027; mandatory in-person orientation on day one. Weekly hours not stated on the pages loaded."
+        responsibilities: "Clinical and translational research projects with faculty and research staff; weekly lectures; final presentation."
+        value: "One of the few programs here built for students exploring healthcare careers, including medicine, and open to recent graduates."
+        accessibility: "Lower stipend than lab programs and no housing support; high GPA threshold."
+        verified: "2026-12-03 (official Mayo CRISP pages)"
+      - organization: "The Rockefeller University"
+        program: "Chemers Neustein Summer Undergraduate Research Fellowship (SURF)"
+        link: "https://www.rockefeller.edu/education-and-training/surf/application-information/"
+        type: "Research institute / medical center program"
+        location: "New York (New York City)"
+        eligibility: "College sophomores and juniors majoring in life or physical sciences; international students eligible."
+        compensation: "$6,500 stipend; free housing for students who cannot commute."
+        application: "Online form, two-page single-spaced statement, official transcript, two letters (ideally from research mentors). Labs are assigned centrally; do not arrange your own."
+        deadline: "Feb 1, 2027; decisions by mid-March 2027; reviewed in order received."
+        commitment: "Ten weeks, Jun 7 – Aug 13, 2027."
+        responsibilities: "Supervised project; weekly journal club presentations; poster session."
+        value: "Program reports more than 700 applicants and about 25 accepted each year."
+        accessibility: "Open to international students; housing provided if needed."
+        verified: "2026-12-03 (official Rockefeller pages)"
+      - organization: "Memorial Sloan Kettering / Gerstner Sloan Kettering"
+        program: "Mechanistic Biology Summer Program (MBSP)"
+        link: "https://www.mskcc.org/education-training/summer-scientific-undergraduate-programs/mechanistic-biology-summer-program"
+        type: "Research institute / medical center program"
+        location: "New York (New York City)"
+        eligibility: "Undergraduates interested in biomedical science careers; detailed eligibility is in the program's FAQ (not loaded this session). COVID-19 vaccination and booster required."
+        compensation: "$6,500 stipend and housing."
+        application: "Online portal (opened Nov 2, 2026)."
+        deadline: "Feb 1, 2027, 8:00 a.m. ET; offers by Mar 15, 2027."
+        commitment: "Jun 1 – Aug 6, 2027."
+        responsibilities: "Biology research with MSK faculty; workshops; summer symposium."
+        value: "MSK runs several sibling summer programs (chemical biology, computational biology, engineering/imaging, immunology, quantitative sciences) with separate pages."
+        accessibility: "Check the FAQ for citizenship and class-year rules before applying."
+        verified: "2026-12-03 (official MSK page)"
+      - organization: "The Leadership Alliance (member institutions)"
+        program: "Summer Research Early Identification Program (SR-EIP)"
+        link: "https://theleadershipalliance.org/summer-research-early-identification-program"
+        type: "Multi-site network"
+        location: "Multiple sites (member research institutions)"
+        eligibility: "U.S. citizen, non-citizen national or PR (F-1 students, asylum seekers and refugees not eligible); full-time at an accredited U.S. college; GPA 3.0+; at least two semesters done and one remaining; committed interest in a PhD or MD-PhD. States it is not designed for students pursuing careers in clinical medicine."
+        compensation: "Stipend plus travel and housing from the host institution (amount not stated)."
+        application: "One application lists up to three host sites; two letters and official transcript(s)."
+        deadline: "Feb 3, 2027 (applications opened Nov 1, 2026)."
+        commitment: "8–10 weeks at a host; presentation at the Leadership Alliance National Symposium."
+        responsibilities: "Mentored research in life/physical sciences, social sciences or humanities."
+        value: "Hosts include Harvard (SROH, SHURP), MIT, Princeton, Penn, Weill Cornell and others; strong graduate-school pathway focus."
+        accessibility: "Explicitly not for students aiming at clinical practice; MD-only premeds should look elsewhere."
+        verified: "2026-12-03 (official Leadership Alliance page)"
+      - organization: "MIT Department of Biology"
+        program: "Bernard S. and Sophie G. Gould MIT Summer Research Program in Biology (BSG-MSRP-Bio)"
+        link: "https://biology.mit.edu/outreach/msrpbio/"
+        type: "Research institute / medical center program"
+        location: "Massachusetts (Cambridge)"
+        eligibility: "STEM majors full-time at a U.S. college; current sophomores, juniors or non-graduating seniors; 3.5+ GPA in STEM courses; interest in basic research and a science career; MIT undergraduates not eligible."
+        compensation: "Housing, travel allowance and bi-weekly stipend (amount not stated on the page)."
+        application: "Unknown on the page loaded (see 'Application and Program Details' link)."
+        deadline: "Unknown on the page loaded."
+        commitment: "May 30 – Aug 7, 2027, full-time."
+        responsibilities: "Research in one of 90+ labs in Biology, Brain & Cognitive Sciences or Chemistry; weekly faculty meetings."
+        value: "Described as for advanced students with an interest in a research career."
+        accessibility: "High STEM GPA threshold."
+        verified: "2026-12-03 (official MIT Biology page)"
+      - organization: "Baylor College of Medicine"
+        program: "Summer Undergraduate Research Training (SMART) Program"
+        link: "https://www.bcm.edu/education/graduate-school-of-biomedical-sciences/degree-programs-and-certificates/smart-program"
+        type: "Research institute / medical center program"
+        location: "Texas (Houston)"
+        eligibility: "Students attending college in the U.S.; non-citizens need work authorization (e.g., CPT); prior research required only for first-year students. Science, math and some non-science majors welcome."
+        compensation: "Approximately $6,000 for nine weeks (salary, or salary plus housing/travel allocation, depending on funding); designated housing near BCM."
+        application: "Application, unofficial transcripts and two letters."
+        deadline: "Jan 22, 2027, 8 a.m. CT; decisions by Apr 30."
+        commitment: "Jun 7 – Aug 6, 2027; nine paid weeks."
+        responsibilities: "Biomedical research project; daily seminars and discussion groups."
+        value: "Wide range of biomedical, bioengineering and computational projects."
+        accessibility: "Admissions page still had a stale '2026 cohort' line; trust the dated 2027 deadline."
+        verified: "2026-12-03 (official BCM pages)"
+      - organization: "UT Southwestern Graduate School of Biomedical Sciences"
+        program: "Summer Undergraduate Research Fellowship (SURF)"
+        link: "https://gsbs.utsouthwestern.edu/research-opportunities/surf/"
+        type: "Research institute / medical center program"
+        location: "Texas (Dallas)"
+        eligibility: "Enrolled in an undergraduate science program; completed freshman year; U.S. citizen or F1 visa holder; career goal of PhD or MD/PhD."
+        compensation: "$5,000 taxable stipend; housing (local hotel) covered if needed; travel not covered."
+        application: "Online application, transcripts, two letters."
+        deadline: "Opens Nov 1, 2026; deadline Feb 1, 2027."
+        commitment: "Jun 1 – Aug 6, 2027; no courses, jobs, volunteering or vacation during the program."
+        responsibilities: "Individual research project; weekly seminars; poster session."
+        value: "About 50 fellows."
+        accessibility: "Note the citizenship rule: U.S. citizens or F1 holders (permanent residents are not named on the page; ask the program)."
+        verified: "2026-12-03 (official UTSW page)"
+      - organization: "Cincinnati Children's Hospital Medical Center"
+        program: "Summer Undergraduate Research Fellowship (SURF)"
+        link: "https://www.cincinnatichildrens.org/education/research/surf/program"
+        type: "Research institute / medical center program"
+        location: "Ohio (Cincinnati)"
+        eligibility: "Freshmen through seniors in fall 2027 with GPA 3.0+; U.S. citizens or permanent residents (limited F-1 option for students at Cincinnati-area schools); interest in biomedical research or medicine."
+        compensation: "$13/hour, 40 hours/week, paid biweekly; housing and health insurance not provided."
+        application: "Online application with essay, résumé, grade reports, one letter (max two). New for 2027: do not contact faculty before or during initial selection; list up to three faculty instead."
+        deadline: "Feb 1, 2027, 5:00 PM EST."
+        commitment: "10 weeks; start May 25 or 27, end Jul 30, 2027; in person."
+        responsibilities: "Lab research with an investigator; courses, journal clubs, poster competition."
+        value: "One of the few programs here that names medicine as well as research as an acceptable interest."
+        accessibility: "Commuting allowed; drug screening required for hiring."
+        verified: "2026-12-03 (official Cincinnati Children's pages)"
+      - organization: "NYU Grossman School of Medicine (Vilcek Institute)"
+        program: "Summer Undergraduate Research Program (SURP)"
+        link: "https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/summer-undergraduate-research-program"
+        type: "Research institute / medical center program"
+        location: "New York (New York City)"
+        eligibility: "U.S. citizens and permanent residents; completed sophomore or junior year; at least one full semester of bench research."
+        compensation: "$5,000 payment, free housing, round-trip travel reimbursement; food is your cost."
+        application: "Selection on research experience, academic record and letters; must show commitment to a biomedical research career."
+        deadline: "Feb 2, 2027, 5 p.m. ET."
+        commitment: "Jun 1 – Jul 30, 2027, full-time."
+        responsibilities: "Lab research; weekly seminars and journal clubs; poster; Leadership Alliance National Symposium."
+        value: "About 30 students."
+        accessibility: "Requires prior bench research."
+        verified: "2026-12-03 (official NYU Langone page)"
+      - organization: "Big Ten Academic Alliance (participating universities)"
+        program: "Summer Research Opportunities Program (SROP)"
+        link: "https://btaa.org/resources-for/students/srop/program-benefits"
+        type: "Multi-site network"
+        location: "Multiple sites (Big Ten universities in the Midwest and Northeast)"
+        eligibility: "Unknown on the pages loaded (set by the shared application and each campus)."
+        compensation: "Stipend listed per campus, from $4,000 to $7,200 (e.g., Iowa $4,000; Northwestern $6,500; Rutgers $6,000–$7,200); housing, meals, travel and credit vary by campus."
+        application: "Shared BTAA application for some campuses, plus campus supplements; Michigan and Nebraska-Lincoln use their own applications."
+        deadline: "Unknown on the pages loaded."
+        commitment: "Dates by campus, e.g., Iowa Jun 3 – Jul 30, 2027; Ohio State May 24 – Jul 23, 2027."
+        responsibilities: "Research with a faculty mentor; graduate-school workshops; campus symposium."
+        value: "Explicitly a gateway to graduate study across many disciplines."
+        accessibility: "Benefits differ a lot by campus; compare before ranking choices."
+        verified: "2026-12-03 (official BTAA pages)"
+      - organization: "Broad Institute of MIT and Harvard"
+        program: "Broad Summer Research Program (BSRP)"
+        link: "https://www.broadinstitute.org/bsrp/broad-summer-research-program-bsrp"
+        type: "Research institute / medical center program"
+        location: "Massachusetts (Cambridge)"
+        eligibility: "Enrolled at an accredited four-year U.S. college (including PR and territories) for fall 2026; graduating December 2027 or later; physical, biological or computer science, engineering or math major; GPA 3.2+; strong interest in a PhD or MD/PhD; legally authorized to work in the U.S. (no sponsorship). No prior research required."
+        compensation: "$5,400 stipend; paid housing; domestic travel to and from Boston."
+        application: "Online application, five short essays, unofficial transcript(s), CV, two letters."
+        deadline: "Jan 10, 2027, 11:59 PM ET; letters Jan 11, 2027."
+        commitment: "Nine weeks, Jun 7 – Aug 6, 2027; no other courses or jobs."
+        responsibilities: "Computational or experimental project; oral and poster presentations."
+        value: "Genomics and computational biology environment."
+        accessibility: "Four-year-college students only."
+        verified: "2026-12-03 (official page read via a text-extraction tool because direct loading was blocked)"
+      - organization: "Vanderbilt University School of Medicine"
+        program: "Vanderbilt Summer Science Academy (VSSA) programs"
+        link: "https://medschool.vanderbilt.edu/vssa/"
+        type: "Multi-site network"
+        location: "Tennessee (Nashville)"
+        eligibility: "Set by each program under the VSSA umbrella (not loaded)."
+        compensation: "Unknown (set by each program)."
+        application: "One VSSA application for several programs (e.g., AHA SURE, MSTP summer program, Undergraduate Clinical Research Internship Program); some programs apply separately."
+        deadline: "Closes between Jan 16 and Feb 15, 2027; most Feb 1, 2027."
+        commitment: "Most programs Jun 1 – Jul 30, 2027."
+        responsibilities: "Research in Vanderbilt labs (or clinical research for UCRIP); seminars."
+        value: "Umbrella that includes both lab and clinical research tracks."
+        accessibility: "Check each program page for pay and eligibility before applying."
+        verified: "2026-12-03 (official VSSA pages; application page still shows some 2026 dates)"
+
+  - type: text
+    heading: Reading the eligibility fine print
+    step: analysis
+    reveal: true
+    body: |
+      Most wasted applications fail on a line the student skimmed. Read these five things in this
+      order, before you read the program description.
+
+      **1. Citizenship and work authorization.** "U.S. citizen or permanent resident" (NIH SIP,
+      Fred Hutch, NYU) is not the same as "citizen, U.S. national or permanent resident" (NSF REU),
+      "citizen, non-citizen national or permanent resident; F-1 not eligible" (Leadership
+      Alliance), "U.S. citizens or F1 visa" (UT Southwestern, which does not name permanent
+      residents), or "any nationality, if enrolled at a U.S. school" (Cold Spring Harbor,
+      Rockefeller, and Mayo SURF with your school's work authorization). One program can contain
+      both rules: at CSHL, NSF-funded slots require citizenship or PR while other fellowships do not.
+
+      **2. Class year, measured the program's way.** "Summer before your final year" (Fred Hutch)
+      excludes rising juniors. "Completed sophomore year" (Mayo SURF) includes rising seniors.
+      "Freshman, sophomore or junior in the spring of the program year" (MD Anderson SPCR)
+      excludes graduating seniors and gap-year students, while Mayo CRISP accepts graduates within
+      13 months. Count by the program's start date, not today.
+
+      **3. Institution type.** Amgen Scholars and the Broad program require a four-year college.
+      The NSF REU explicitly includes associate-degree students. HHMI runs a separate program for
+      two-year college students.
+
+      **4. Career intent.** This is eligibility, not decoration. Mayo SURF asks for applicants
+      "seriously considering a biomedical research career as a Ph.D. or M.D.-Ph.D. (as opposed to
+      a fulltime practicing physician)". The Leadership Alliance says it "is not designed for
+      students pursuing professional training for careers in ... clinical medicine". Amgen,
+      UT Southwestern and Broad name PhD or MD-PhD goals. If you want to practice medicine, you
+      can still be genuinely undecided, and many students are. But you should not pretend to a
+      goal you don't have. Look first at programs that name medicine or healthcare as an
+      acceptable interest: Mayo CRISP, Cincinnati Children's SURF, NIH SIP ("careers in research
+      and healthcare"), and St. Jude POE (which lists medicine among target careers).
+
+      **5. Prerequisites that are easy to miss.** St. Jude and NYU require research experience
+      before you apply. Published GPA floors range from 3.0 (Mayo SURF, Purdue REU, Cincinnati Children's)
+      to 3.4 (St. Jude) and 3.5 (Mayo CRISP; MIT, in STEM courses). Fixed start
+      dates can disqualify quarter-system students (St. Jude requires one of four start dates;
+      UT Southwestern allows quarter-system students up to a week late).
+
+  - type: table
+    heading: A stipend is not take-home pay
+    step: analysis
+    reveal: true
+    caption: "Figures as published on each official page (accessed 2026-12-03; 2027 cycle unless noted). Housing estimates appear only where the program published one. Taxes are not modeled."
+    columns: [Program, Published pay, Housing, Travel, What it means]
+    rows:
+      - ["JAX SSP (Bar Harbor)", "$7,500 / 10 weeks", "Room and board included", "Round trip provided", "Pay is close to spendable"]
+      - ["Fred Hutch SURP", "$7,304 minus taxes / 9 weeks", "Your cost (UW or Seattle U about $3,400)", "Up to $450", "Roughly half goes to program-arranged housing"]
+      - ["MD Anderson SPCR", "Up to $7,200 pre-tax / 10 weeks", "Your cost (no on-site housing)", "Your cost", "Houston housing comes out of the stipend"]
+      - ["Cold Spring Harbor URP", "$7,000", "Room and board covered", "Not stated", "Housing problem solved"]
+      - ["Mayo CRISP", "$3,500", "Your cost", "Your cost", "Most workable if you live near a campus"]
+      - ["Cincinnati Children's SURF", "$13/hour x 40 h/week", "Your cost (commuting allowed)", "Not stated", "Hourly wage; commuting from home makes it work"]
+      - ["NIH SIP", "Stipend by education level (amount not published)", "NIH does not provide housing", "Not provided", "Location near an NIH campus matters a lot"]
+
+  - type: text
+    heading: How to use the NSF REU directory
+    step: improve
+    reveal: true
+    body: |
+      NSF REU is not one program. It is a funding mechanism behind hundreds of independent sites,
+      each with its own theme, application and deadline. NSF does not select students.
+
+      1. **Open the Directory of REU Sites**
+         (https://www.nsf.gov/funding/initiatives/reu/search). NSF says you can search by
+         research area, location and keyword.
+      2. **Search by question, not prestige.** Try keywords for what you want to learn
+         ("neuroscience", "protein", "biomedical engineering", "public health",
+         "computational biology"), then filter by location if travel or family obligations matter.
+      3. **Open each site's own page** and check the cycle year. The MBL entry above still described
+         2026 when checked, which tells you the 2027 details had not been posted yet.
+      4. **Check ETAP, but not only ETAP.** NSF notes that many, but not all, REU opportunities
+         use the NSF Education and Training Application (ETAP). JAX also uses ETAP as step one.
+      5. **Read the site's added rules.** NSF requires U.S. citizenship, nationality or permanent
+         residency. Sites can add GPA floors, class-year windows (Purdue: at least four semesters
+         done, one remaining) or a preference for students from outside the host campus.
+      6. **Ask your own faculty about REU Supplements.** These fund students on existing NSF
+         grants and are often filled by asking, not by applying to a directory.
+
+      Most summer sites have deadlines from January to March, so a December search is on time.
+
+  - type: text
+    heading: A short application strategy
+    step: improve
+    reveal: true
+    body: |
+      - **Filter first, write second.** Make a list of 6–10 programs you meet every hard
+        criterion for. Hard criteria are citizenship, class year, school type, GPA floor and
+        start date.
+      - **Match the stated purpose honestly.** If you are undecided between MD, MD-PhD and PhD,
+        say what you are actually testing this summer. If you are set on clinical practice,
+        prioritize programs that welcome that goal.
+      - **Follow each program's contact rule.** NIH SIP expects you to email PIs. Cincinnati
+        Children's now disqualifies contact before initial selection. Rockefeller assigns labs
+        centrally and does not want you to arrange your own.
+      - **Make letters the long pole.** Most programs need two letters, and some count an
+        application complete only when letters arrive (St. Jude advises getting everything in
+        by mid–late December; Broad's letters are due January 11). Ask in November.
+      - **Write one strong research statement, then adapt it.** Name specific research areas
+        or mentors where the program invites it (MD Anderson, CSHL, Rockefeller). Explain what
+        you did in any prior research and what you don't yet know how to do.
+      - **Budget the summer, not just the stipend.** Use the table above. Some programs forbid
+        other jobs, classes or MCAT courses during the program (JAX, MD Anderson SPCR, Broad,
+        UT Southwestern).
+      - **Expect most applications to fail.** Several programs report acceptance figures of a
+        few percent (CDC Lewis about 5% over its history; Rockefeller about 25 of 700+). A
+        rejection says little about you. Paid research during the school year, an on-campus
+        summer position or paid clinical work are all legitimate alternatives.
+
+  - type: callout
+    kind: principle
+    step: generalize
+    reveal: true
+    body: |
+      **Eligibility and purpose come before prestige.** The best program for you is one you
+      actually qualify for, whose stated purpose matches your honest goals, and whose pay works
+      once housing is counted. None of these programs is a requirement for medical school, and
+      a summer spent in paid clinical work or another job can be just as legitimate.

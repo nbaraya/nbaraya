@@ -1,0 +1,577 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>APP-004 · Reapplicant diagnostic workshop</title><style>/* Masterclass presentation styles — one visual identity for every artifact. */
+:root {
+  --fs: 18px;
+  --bg: #f7f6f3;
+  --paper: #ffffff;
+  --ink: #1d1d1f;
+  --ink-2: #55555a;
+  --ink-3: #85858b;
+  --rule: #e3e1dc;
+  --accent: #1f4e79;
+  --accent-soft: #e8eef5;
+  --good: #1f6f43;
+  --good-soft: #e6f2ea;
+  --bad: #9a3412;
+  --bad-soft: #fbece4;
+  --note: #6b5b00;
+  --note-soft: #fbf6dc;
+  --q: #5b3f8c;
+  --q-soft: #efe9f7;
+  --serif: "Iowan Old Style", "Charter", "Georgia", "Cambria", serif;
+  --sans: -apple-system, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono: "SF Mono", "Menlo", "Consolas", monospace;
+}
+* { box-sizing: border-box; }
+html { font-size: var(--fs); }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans);
+  line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 2rem 6rem; }
+.narrow { max-width: 820px; }
+
+/* top bar */
+.bar { position: sticky; top: 0; z-index: 20; background: rgba(247,246,243,.96);
+  border-bottom: 1px solid var(--rule); backdrop-filter: blur(6px); }
+.bar .wrap { display: flex; align-items: center; gap: .6rem; padding-top: .5rem;
+  padding-bottom: .5rem; flex-wrap: wrap; font-size: .72rem; }
+.bar .crumb { color: var(--ink-3); margin-right: auto; text-decoration: none; }
+.bar button, .btn { font: inherit; font-size: .72rem; border: 1px solid var(--rule);
+  background: var(--paper); color: var(--ink); padding: .3rem .7rem; border-radius: 6px;
+  cursor: pointer; }
+.bar button:hover, .btn:hover { border-color: var(--accent); }
+.bar button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.seg { display: inline-flex; }
+.seg button { border-radius: 0; margin-left: -1px; }
+.seg button:first-child { border-radius: 6px 0 0 6px; }
+.seg button:last-child { border-radius: 0 6px 6px 0; }
+
+/* header */
+header.art { padding: 2.6rem 0 1.2rem; }
+.kicker { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--accent); font-weight: 600; }
+h1 { font-family: var(--serif); font-weight: 600; font-size: 2.1rem; line-height: 1.2;
+  margin: .4rem 0 .6rem; letter-spacing: -.01em; }
+.summary { font-size: 1.02rem; color: var(--ink-2); max-width: 760px; margin: 0; }
+h2 { font-family: var(--serif); font-weight: 600; font-size: 1.45rem; margin: 0 0 .9rem;
+  line-height: 1.25; }
+h3 { font-size: 1rem; margin: 1.2rem 0 .4rem; }
+section.sec { background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+  padding: 1.8rem 2rem; margin: 1.4rem 0; }
+.step-tag { float: right; font-size: .62rem; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; padding: .1rem .55rem; }
+.md p { margin: 0 0 .9rem; }
+.md p:last-child { margin-bottom: 0; }
+.md ul, .md ol { margin: 0 0 .9rem; padding-left: 1.3rem; }
+.md li { margin: .25rem 0; }
+mark { background: #fff1a8; padding: 0 .1em; }
+.md table, table.data { border-collapse: collapse; width: 100%; font-size: .82rem; margin: .4rem 0 1rem; }
+.md th, .md td, table.data th, table.data td { border-bottom: 1px solid var(--rule);
+  padding: .5rem .6rem; text-align: left; vertical-align: top; }
+.md th, table.data th { font-weight: 600; color: var(--ink-2); background: #faf9f6; }
+.caption { font-size: .74rem; color: var(--ink-3); margin-top: .4rem; }
+
+/* reveal mechanics */
+.reveal-gate { display: none; }
+body.recording .sec.revealable:not(.shown) > .sec-body { display: none; }
+body.recording .sec.revealable:not(.shown) > .reveal-gate { display: block; }
+.reveal-gate button { font: inherit; font-size: .8rem; padding: .55rem 1rem;
+  border: 1px dashed var(--accent); color: var(--accent); background: var(--accent-soft);
+  border-radius: 8px; cursor: pointer; }
+
+/* callouts */
+.callout { border-left: 4px solid var(--accent); background: var(--accent-soft);
+  padding: .9rem 1.2rem; border-radius: 0 8px 8px 0; margin: 1.2rem 0; font-size: .9rem; }
+.callout.fiction { border-color: #8a6d1c; background: #fbf6e6; }
+.callout.caution { border-color: var(--bad); background: var(--bad-soft); }
+.callout.principle { border-color: var(--good); background: var(--good-soft); }
+.callout.data { border-color: var(--accent); }
+.callout .lbl { font-weight: 700; font-size: .68rem; text-transform: uppercase;
+  letter-spacing: .07em; display: block; margin-bottom: .2rem; color: var(--ink-2); }
+
+/* questions */
+ol.questions { counter-reset: q; list-style: none; padding: 0; margin: 0; }
+ol.questions li { counter-increment: q; position: relative; padding: .6rem 0 .6rem 2.6rem;
+  border-bottom: 1px solid var(--rule); font-size: 1.02rem; }
+ol.questions li:last-child { border-bottom: 0; }
+ol.questions li::before { content: counter(q); position: absolute; left: 0; top: .55rem;
+  width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--q-soft); color: var(--q);
+  font-weight: 700; font-size: .8rem; display: flex; align-items: center; justify-content: center; }
+
+/* essay */
+.essay-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em;
+  color: var(--ink-3); margin-bottom: .8rem; display: flex; justify-content: space-between; gap: 1rem; }
+.essay-tools { margin: 0 0 1rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+.para-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; position: relative; }
+.essay.annotating .para-row { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.para-text { font-family: var(--serif); font-size: 1.08rem; line-height: 1.75; }
+.para-text p { margin: 0 0 1.1rem; }
+.pnum { position: absolute; left: -1.9rem; top: .25rem; font: 600 .62rem var(--sans);
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; width: 1.35rem;
+  height: 1.35rem; display: flex; align-items: center; justify-content: center; cursor: pointer;
+  background: var(--paper); }
+.pnum.has { color: var(--accent); border-color: var(--accent); }
+.para-notes { display: none; }
+.essay.annotating .para-notes { display: block; }
+.essay.annotating .para-row:not(.open) .para-notes .anno { display: none; }
+.essay.annotating .para-row:not(.open) .para-notes .anno-closed { display: block; }
+.anno-closed { display: none; font-size: .72rem; color: var(--ink-3); padding-top: .3rem; cursor: pointer; }
+.anno { font-size: .8rem; border-left: 3px solid var(--ink-3); padding: .45rem .8rem;
+  margin: 0 0 .8rem; background: #faf9f6; border-radius: 0 6px 6px 0; }
+.anno.strength { border-color: var(--good); background: var(--good-soft); }
+.anno.weakness { border-color: var(--bad); background: var(--bad-soft); }
+.anno.note { border-color: var(--note); background: var(--note-soft); }
+.anno.question { border-color: var(--q); background: var(--q-soft); }
+.anno .t { font-weight: 700; display: block; margin-bottom: .15rem; }
+.anno p { margin: 0 0 .4rem; } .anno p:last-child { margin: 0; }
+mark.hl { background: transparent; }
+.essay.annotating .para-row.open mark.hl.strength { background: #cfe9d8; }
+.essay.annotating .para-row.open mark.hl.weakness { background: #f6d5c3; }
+.essay.annotating .para-row.open mark.hl.note { background: #f4e9a8; }
+.essay.annotating .para-row.open mark.hl.question { background: #e2d7f2; }
+.count { font: .72rem var(--sans); color: var(--ink-3); }
+.count.over { color: var(--bad); font-weight: 700; }
+
+/* rewrite */
+.rw-tools { margin-bottom: 1rem; }
+table.rw { width: 100%; border-collapse: collapse; table-layout: fixed; }
+table.rw th { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3);
+  text-align: left; padding: 0 1rem .6rem 0; }
+table.rw td { vertical-align: top; padding: .9rem 1.2rem .9rem 0; border-top: 1px solid var(--rule);
+  font-family: var(--serif); font-size: 1rem; line-height: 1.7; }
+table.rw td.empty { color: var(--ink-3); font-style: italic; font-family: var(--sans); font-size: .8rem; }
+table.rw tr.note td { border-top: 0; padding-top: 0; font-family: var(--sans); font-size: .78rem;
+  color: var(--ink-2); }
+table.rw tr.note td div { background: var(--note-soft); border-left: 3px solid var(--note);
+  padding: .4rem .7rem; border-radius: 0 6px 6px 0; }
+.rw.hide-notes tr.note { display: none; }
+.rw.only-original .col-rev, .rw.only-revised .col-orig { display: none; }
+.rw.only-original td, .rw.only-revised td { font-size: 1.08rem; }
+
+/* variants */
+.variant { border: 1px solid var(--rule); border-radius: 8px; padding: 1.1rem 1.3rem; margin: 0 0 1rem; }
+.variant .vh { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  margin-bottom: .5rem; }
+.variant .vl { font-weight: 700; font-size: .85rem; }
+.variant .vt { font-family: var(--serif); font-size: 1.03rem; line-height: 1.7; }
+.variant .vt p { margin: 0 0 .8rem; }
+.verdict { display: inline-block; font-size: .68rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .06em; padding: .15rem .55rem; border-radius: 99px; background: var(--accent-soft);
+  color: var(--accent); }
+.v-eval { margin-top: .8rem; padding-top: .8rem; border-top: 1px dashed var(--rule); font-size: .88rem; }
+body.recording .variant:not(.shown) .v-eval, body.recording .variant:not(.shown) .verdict { display: none; }
+.v-btn { display: none; }
+body.recording .variant:not(.shown) .v-btn { display: inline-block; }
+
+/* critique */
+.crit { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.crit:first-child { border-top: 0; padding-top: 0; }
+.crit .passage { font-family: var(--serif); font-style: italic; background: #faf9f6;
+  border-left: 3px solid var(--ink-3); padding: .5rem .9rem; margin-bottom: .6rem; }
+.crit dl { display: grid; grid-template-columns: 9rem 1fr; gap: .35rem 1rem; margin: 0; font-size: .88rem; }
+.crit dt { font-weight: 700; color: var(--ink-2); font-size: .72rem; text-transform: uppercase;
+  letter-spacing: .05em; padding-top: .2rem; }
+.crit dd { margin: 0; }
+body.recording .crit:not(.shown) dl { display: none; }
+.c-btn { display: none; }
+body.recording .crit:not(.shown) .c-btn { display: inline-block; }
+
+/* dossier */
+.metrics { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: .8rem;
+  margin-bottom: 1.2rem; }
+.metric { border: 1px solid var(--rule); border-radius: 8px; padding: .7rem .9rem; }
+.metric .ml { font-size: .66rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); }
+.metric .mv { font-size: 1.05rem; font-weight: 600; margin-top: .1rem; }
+
+/* timeline */
+.tl { border-left: 2px solid var(--rule); margin-left: .5rem; padding-left: 1.4rem; }
+.tl-item { position: relative; margin-bottom: 1.2rem; }
+.tl-item::before { content: ""; position: absolute; left: -1.85rem; top: .45rem; width: .7rem;
+  height: .7rem; border-radius: 50%; background: var(--accent); }
+.tl-when { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--accent);
+  font-weight: 700; }
+.tl-title { font-weight: 600; }
+
+/* decision tree */
+.dt-node { border: 1px solid var(--rule); border-radius: 8px; padding: .8rem 1rem; margin: .5rem 0; }
+.dt-q { font-weight: 600; }
+.dt-opt { margin: .5rem 0 0 1.2rem; }
+.dt-opt > summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.dt-leaf { background: var(--good-soft); border-radius: 6px; padding: .5rem .8rem; margin-top: .4rem; font-size: .9rem; }
+
+/* directory */
+.dir-tools { display: flex; gap: .6rem; flex-wrap: wrap; margin-bottom: .8rem; }
+.dir-tools input, .dir-tools select { font: inherit; font-size: .78rem; padding: .35rem .6rem;
+  border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); }
+.dir-tools input { min-width: 260px; }
+.dir-entry { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.dir-entry h3 { margin: 0 0 .1rem; font-size: 1rem; }
+.dir-entry .org { color: var(--ink-2); font-size: .82rem; }
+.dir-entry dl { display: grid; grid-template-columns: 10rem 1fr; gap: .25rem 1rem; font-size: .82rem;
+  margin: .6rem 0 0; }
+.dir-entry dt { color: var(--ink-3); }
+.dir-entry dd { margin: 0; }
+.dir-count { font-size: .74rem; color: var(--ink-3); align-self: center; }
+
+/* chart */
+.chart-q { font-weight: 600; margin-bottom: .6rem; }
+.chart svg { max-width: 100%; height: auto; font-family: var(--sans); }
+.chart .tip { position: fixed; pointer-events: none; background: #1d1d1f; color: #fff; font-size: .72rem;
+  padding: .35rem .55rem; border-radius: 5px; opacity: 0; transition: opacity .1s; z-index: 50; }
+.chart-anno { font-size: .85rem; margin: .8rem 0 0; padding-left: 1.2rem; }
+details.tableview { margin-top: .8rem; font-size: .78rem; }
+details.tableview summary { cursor: pointer; color: var(--accent); }
+
+/* notes page */
+.notes h2 { margin-top: 2rem; }
+.notes ul { padding-left: 1.2rem; }
+.meta-grid { display: grid; grid-template-columns: 12rem 1fr; gap: .4rem 1rem; font-size: .86rem; }
+.meta-grid dt { color: var(--ink-3); }
+.meta-grid dd { margin: 0; }
+.score { display: inline-block; min-width: 1.6rem; text-align: center; font-weight: 700;
+  border-radius: 5px; padding: 0 .3rem; background: var(--good-soft); color: var(--good); }
+.score.low { background: var(--bad-soft); color: var(--bad); }
+
+footer.art { font-size: .72rem; color: var(--ink-3); margin-top: 3rem; border-top: 1px solid var(--rule);
+  padding-top: 1rem; }
+@media print { .bar, .reveal-gate, .v-btn, .c-btn, .essay-tools, .rw-tools { display: none !important; }
+  body.recording .sec.revealable > .sec-body { display: block !important; } }
+</style></head><body class=""><div class="bar"><div class="wrap"><a class="crumb" href="../dashboard/index.html">← Library</a><a class="btn" href="notes/APP-004.html">Presenter notes</a><span class="seg"><button data-mode="recording">Recording mode</button><button data-mode="study">Study mode</button></span><button id="reveal-all">Reveal all</button><button id="reset-reveals">Reset</button><button data-fs="-1">A−</button><button data-fs="1">A+</button></div></div><div class="wrap"><header class="art"><div class="kicker">Application Clinic · APP-004</div><h1>Reapplicant diagnostic workshop</h1><p class="summary">A fictional applicant with a 514 MCAT, 3.68 GPA and a year of ED scribing applied late
+to 18 MD schools, got one interview and no acceptance. His plan: more hours, an EMT
+card, an MCAT retake and six "higher-ranked" schools. We separate what is documented
+from what is guessed, and build a reapplication plan aimed at the concerns he can
+actually control.</p></header><div class="callout fiction"><span class="lbl">Fictional educational example</span><div class="md"><p><strong>Fictional case.</strong> APL-041, his schools (S1, S2, S3 and the unnamed others), the ED,
+the feedback call and all essays are invented. The prior-cycle outcome is a simulated
+outcome for teaching. <strong>No one — including this analysis — can know the actual
+reasons any committee did not interview or admit him.</strong></p></div></div><section class="sec" id="s1"><span class="step-tag">present</span><h2>Applicant APL-041 (fictional) — reapplicant, reviewed December 2026</h2><div class="sec-body"><div class="metrics"><div class="metric"><div class="ml">Cumulative GPA</div><div class="mv">3.68 (3.52 → 3.61 → 3.74 → 3.85)</div></div><div class="metric"><div class="ml">Science GPA</div><div class="mv">3.58 (3.40 → 3.50 → 3.66 → 3.76)</div></div><div class="metric"><div class="ml">MCAT (1 attempt, late June 2025)</div><div class="mv">514 (128 / 128 / 129 / 129)</div></div><div class="metric"><div class="ml">ED scribe</div><div class="mv">~1,050 hrs at prior submission; ~2,350 now; lead scribe since Oct 2026</div></div><div class="metric"><div class="ml">Research</div><div class="mv">Public health survey analysis, ~400 hrs; poster</div></div><div class="metric"><div class="ml">Prior cycle</div><div class="mv">18 MD / 0 DO; 1 interview; waitlist; no offer</div></div><div class="metric"><div class="ml">Planned reapplication</div><div class="mv">Cycle opening 2027 (matriculation 2028)</div></div></div><div class="md"><p><strong>Background.</strong> 25, he/him. Grew up in a suburb of a large city in a populous Southern
+state; lifelong legal resident. Father is a regional sales manager for an HVAC supply
+company, mother an elementary-school librarian; older sister is a physical therapist.
+When he was 15, his grandfather had a stroke and lived with the family for two years
+with right-sided weakness (he died in 2021 of unrelated causes).</p>
+<p><strong>School.</strong> His state's large public university. B.S. Public Health with all
+premedical prerequisites, graduated May 2024. No withdrawals or repeats; 15–16
+credits per term. Notable: Gen Chem I B, Organic I B, Organic II B+, Biochemistry A-,
+Epidemiology A, Biostatistics A, Physiology A-, Health Policy A.</p>
+<p><strong>Now.</strong> Full-time ED scribe (about 32 hrs/week) at a busy community hospital,
+promoted to lead scribe in October 2026. He chose <strong>not</strong> to reapply in the cycle that
+opened in summer 2026 because his final outcome came late in spring 2026 and he
+"didn't want to throw the same application back out."</p></div></div></section><section class="sec" id="s2"><span class="step-tag">present</span><h2>The prior cycle (opened 2025, for matriculation in 2026)</h2><div class="sec-body"><div class="tl"><div class="tl-item"><div class="tl-when">Late June 2025</div><div class="tl-title">MCAT</div><div class="md"><ol start="514">
+<li>Last four practice exams: 512, 515, 513, 516.</li>
+</ol></div></div><div class="tl-item"><div class="tl-when">Late July 2025</div><div class="tl-title">Score received (his account)</div><div class="md"><p>He waited for it before submitting and kept revising the PS.</p></div></div><div class="tl-item"><div class="tl-when">Aug 19, 2025</div><div class="tl-title">Primary submitted</div><div class="md"><p>Verified mid-September 2025 (his recollection).</p></div></div><div class="tl-item"><div class="tl-when">Sept–Nov 2025</div><div class="tl-title">Secondaries</div><div class="md"><p>Received September–October; returned a median of ~5 weeks after receipt; last few mid-November. One 'core' set of answers adapted for each school.</p></div></div><div class="tl-item"><div class="tl-when">Dec 2025 – Apr 2026</div><div class="tl-title">10 rejections without interview</div><div class="md"><p>Spread across the period.</p></div></div><div class="tl-item"><div class="tl-when">Jan 2026</div><div class="tl-title">Interview at S1 (in-state public)</div><div class="md"><p>Virtual.</p></div></div><div class="tl-item"><div class="tl-when">Mar 2026</div><div class="tl-title">Waitlisted at S1</div><div class="md"></div></div><div class="tl-item"><div class="tl-when">Late spring 2026</div><div class="tl-title">S1 waitlist closes without an offer</div><div class="md"><p>7 other schools never communicated a decision after his secondary; he did not follow up.</p></div></div><div class="tl-item"><div class="tl-when">July 2026</div><div class="tl-title">Feedback call with S1 (fictional school policy)</div><div class="md"><p>15 minutes with an admissions staff member. See his notes below.</p></div></div></div></div></section><section class="sec" id="s3"><span class="step-tag">present</span><h2>Prior school list and results</h2><div class="sec-body"><div style="overflow-x:auto"><table class="data"><tr><th>Category</th><th>Applied</th><th>Interviews</th><th>Result</th></tr><tr><td>In-state public MD (S1, S2, S3)</td><td>3</td><td>1 (S1)</td><td>S1: waitlist, no offer. S2, S3: rejected without interview</td></tr><tr><td>In-state private MD</td><td>1</td><td>0</td><td>Rejected without interview</td></tr><tr><td>Out-of-state private MD, "research-heavy, highly ranked"</td><td>10</td><td>0</td><td>5 rejected; 5 no decision communicated</td></tr><tr><td>Out-of-state public MD (residency policies not checked)</td><td>4</td><td>0</td><td>2 rejected; 2 no decision communicated</td></tr><tr><td>DO</td><td>0</td><td>—</td><td>—</td></tr><tr><td><strong>Total</strong></td><td>18</td><td>1</td><td>1 waitlist (no offer), 10 rejections, 7 no decision communicated</td></tr></table></div><div class="caption">Categories only; schools are unnamed and fictional. He chose schools mostly from rankings and from where friends applied.</div></div></section><section class="sec" id="s4"><span class="step-tag">present</span><h2>Activities at the time of the prior application</h2><div class="sec-body"><div style="overflow-x:auto"><table class="data"><tr><th>Experience</th><th>Dates</th><th>Hours</th><th>MME</th></tr><tr><td>ED scribe, community hospital</td><td>Aug 2024 – present</td><td>~1,050 (at submission)</td><td>Yes</td></tr><tr><td>Undergraduate research assistant, community health survey (R analysis; poster, second author)</td><td>Jan 2023 – May 2024</td><td>~400</td><td>Yes</td></tr><tr><td>Hospital volunteer, surgical waiting room liaison</td><td>Sept 2021 – Dec 2023</td><td>~180</td><td>Yes</td></tr><tr><td>Free clinic volunteer, intake and vitals (intermediate Spanish; phone interpreter used for clinical conversations)</td><td>Jan 2023 – May 2024</td><td>~90</td><td></td></tr><tr><td>Shadowing, orthopedic surgery (family friend)</td><td>Summer 2022</td><td>16</td><td></td></tr><tr><td>Chemistry tutor (paid)</td><td>Sept 2022 – May 2024</td><td>~250</td><td></td></tr><tr><td>Intramural soccer captain</td><td>2021 – 2024</td><td>~200</td><td></td></tr><tr><td>Public Health Student Association treasurer</td><td>Aug 2022 – May 2023</td><td>~60</td><td></td></tr></table></div></div></section><section class="sec" id="s5"><span class="step-tag">present</span><h2>Prior personal statement (submitted August 2025)</h2><div class="sec-body"><div class="essay"><div class="essay-label"><span>Personal statement — APL-041 prior cycle (fictional)</span><span class="count" title="AMCAS Personal Comments Essay limit (characters incl. spaces)">2,662 / 5,300 characters</span></div><div class="essay-tools"><button class="btn" data-act="annotate">Annotations</button><button class="btn" data-act="openall">Open all annotations</button><span class="count">Click a paragraph number to reveal its notes</span></div><div style="padding-left:1.9rem"><div class="para-row"><span class="pnum has">1</span><div class="para-text"><p>The night my grandfather had his stroke, I was fifteen years old, sitting in the emergency department with my family. I remember the neurologist crouching beside his stretcher and explaining to my family, calmly and clearly, why every minute mattered and why the clot-dissolving medication had to be given quickly. Over the next two years, as my grandfather lived with us and <mark class="hl strength">relearned how to button his shirts with his left hand</mark>, <mark class="hl weakness">I developed a deep fascination with the human brain</mark> and with the science that can restore what disease takes away. <mark class="hl weakness">That night planted a seed that has grown into my commitment to becoming a physician.</mark></p></div><div class="para-notes"><div class="anno-closed">¶1 — 3 annotations (click to open)</div><div class="anno strength"><span class="t">The one detail that only he could write</span><div class="md"><p>Specific, unsentimental, and it implies two years of watching recovery at
+home. It deserves more than a subordinate clause.</p></div></div><div class="anno weakness"><span class="t">The family illness becomes a science interest — and then disappears</span><div class="md"><p><strong>Problem:</strong> the paragraph converts a family experience into "fascination with
+the brain," which never returns (he has no neuroscience work). <strong>Why it
+matters:</strong> a reader looks for the thread between motivation and what the
+applicant then did; here it breaks. <strong>Alternative:</strong> keep the scene, drop the
+claimed fascination, and let the neurologist's role — explaining a
+time-sensitive decision to a frightened family — connect to what he later
+watches in the ED. <strong>Principle:</strong> an opening story should set up the
+question the rest of the essay answers, not a theme the essay abandons.</p></div></div><div class="anno weakness"><span class="t">A conclusion asserted in the first paragraph</span><div class="md"><p>The metaphor announces the motivation instead of showing how it formed.</p></div></div></div></div><div class="para-row"><span class="pnum has">2</span><div class="para-text"><p>That fascination guided me through college. In my biology and biochemistry courses, I was <mark class="hl note">captivated by the elegant mechanisms</mark> that underlie both health and disease, from the signaling cascades of the cell to the physiology of the cardiovascular system. <mark class="hl weakness">As a public health major, I also learned how social and environmental factors shape health outcomes</mark>, which gave me a broader perspective on the challenges patients face outside the hospital.</p></div><div class="para-notes"><div class="anno-closed">¶2 — 2 annotations (click to open)</div><div class="anno weakness"><span class="t">His most distinctive asset, in one generic sentence</span><div class="md"><p><strong>Problem:</strong> a public health major with 400 hours analyzing food insecurity and
+blood pressure reduces it to a textbook phrase. <strong>Why it matters:</strong> a reader
+will wonder why a public health student chose clinical medicine rather than a
+public health career — and this essay never answers. <strong>Alternative:</strong> use the
+research finding, the free-clinic patients there for blood pressure refills,
+and the ED "frequent returns" as one argument for why he wants to treat the
+people the data describe. <strong>Principle:</strong> an adjacent career path is the first
+question a reader asks; answer it with your own evidence.</p></div></div><div class="anno note"><span class="t">Vocabulary doing the work of content</span><div class="md"><p>"Captivated," "elegant," "signaling cascades" — impressive words, but nothing a reader learns about him.</p></div></div></div></div><div class="para-row"><span class="pnum has">3</span><div class="para-text"><p>Since August 2024, I have worked as a scribe in a fast-paced emergency department, where I have had a front-row seat to medicine at its most urgent. <mark class="hl weakness">In a single shift, I have documented a trauma activation, a patient with a STEMI</mark> rushed to the catheterization lab within minutes of arrival, and a young child whose asthma attack eased with nebulizer treatments. Working alongside emergency physicians, I have seen how they synthesize information under pressure, lead teams, and make decisions that change the course of a patient's life. Each shift has taught me something new about the <mark class="hl weakness">teamwork, quick thinking, and compassion</mark> that medicine requires.</p></div><div class="para-notes"><div class="anno-closed">¶3 — 2 annotations (click to open)</div><div class="anno weakness"><span class="t">A case list instead of one observation</span><div class="md"><p>Three dramatic cases, no reflection on any. Every ED scribe can write this
+sentence. He has better material in his record: the attending who thinks aloud,
+the panic-attack patient whose relief was about being believed, the daughter
+asking about "the clot medicine." Those show what <em>he</em> noticed.</p></div></div><div class="anno weakness"><span class="t">Competency words as a substitute for evidence</span><div class="md"><p>Three claims, no instance of any.</p></div></div></div></div><div class="para-row"><span class="pnum has">4</span><div class="para-text"><p>My volunteer work has also shaped my understanding of patient care. As a surgical waiting room liaison, I updated anxious families on their loved ones' progress, and at a free clinic I took vital signs and helped Spanish-speaking patients complete their intake forms. These experiences <mark class="hl weakness">taught me the importance of communication and empathy</mark>, and showed me that being a good physician means caring for the whole person, not just the disease.</p></div><div class="para-notes"><div class="anno-closed">¶4 — 1 annotation (click to open)</div><div class="anno weakness"><span class="t">Generic lesson</span><div class="md"><p>His fact sheet has a specific lesson from the waiting room (saying what he did
+and didn't know) and a specific observation from the clinic (many patients there
+for blood-pressure checks and refills — his research topic). Neither appears.</p></div></div></div></div><div class="para-row"><span class="pnum has">5</span><div class="para-text"><p>Medicine offers me the opportunity to <mark class="hl weakness">combine my love of science with my desire to help people</mark>. I am drawn to the intellectual challenge of diagnosis, the privilege of being present for patients at their most vulnerable moments, and the lifelong learning that the profession demands. I am confident that my experiences have prepared me for the rigors of medical school, and I look forward to one day being <mark class="hl strength">the calm, clear voice at a patient's bedside, just as that neurologist was for my family</mark>.</p></div><div class="para-notes"><div class="anno-closed">¶5 — 2 annotations (click to open)</div><div class="anno weakness"><span class="t">The motivation sentence that could end any statement</span><div class="md"><p>This is where the essay was supposed to explain "why medicine." It names two
+traits that also fit nursing, PA, research, public health and teaching. Read it
+next to his feedback note: <em>"make sure the application clearly says why
+medicine."</em> We can't know that the statement is what prompted that comment,
+but the statement does not answer the question.</p></div></div><div class="anno strength"><span class="t">A good return to the opening</span><div class="md"><p>The callback works. It would work better if the body of the essay had earned it.</p></div></div></div></div></div></div></div></section><section class="sec" id="s6"><span class="step-tag">present</span><h2>Prior MME remark — ED scribe</h2><div class="sec-body"><div class="variant"><div class="vh"><span class="vl">MME additional remarks (prior cycle)</span><span><span class="count" title="AMCAS most-meaningful-experience additional remarks limit (characters incl. spaces)">986 / 1,325 characters</span> <span class="verdict">Description, not meaning</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="vt"><p>On one of my busiest shifts, the trauma pager went off and within minutes our department was full: a trauma activation in bay one, a STEMI coming in by ambulance, and a waiting room full of patients. As the scribe for the attending physician, I documented the primary and secondary surveys in real time, tracked the imaging and lab orders, and alerted her as each result returned. When the STEMI patient arrived, she seamlessly transitioned, and I watched the cardiology team take the patient to the catheterization lab. Throughout the shift, I was amazed by how the physicians, nurses, techs and staff worked together as a single team, each person knowing their role.</p><p>Scribing has given me an extraordinary education in clinical medicine. I have learned medical terminology, the structure of a history and physical, and how physicians build a differential diagnosis. Scribing showed me the fast-paced, team-based world of emergency medicine and confirmed that I want to be a physician.</p></div><div class="v-eval md"><p>Most of the space narrates what the <em>team</em> did. His own contribution appears once
+("alerted her as each result returned"). "Confirmed that I want to be a physician"
+is asserted, not shown. The MME prompt asks why the experience was meaningful; the
+answer here is "it was exciting." His fact sheet contains a far better answer —
+learning the most when the attending's first impression was wrong and asking her
+why — which shows intellectual engagement and his relationship with a physician.</p></div></div></div></section><section class="sec" id="s7"><span class="step-tag">present</span><h2>Prior secondary excerpt — &#x27;Why our school?&#x27; (fictional prompt; out-of-state private)</h2><div class="sec-body"><div class="essay"><div class="essay-label"><span>Secondary &#x27;why us&#x27; — prior cycle (fictional)</span><span class="count">734 characters</span></div><div class="essay-tools"><button class="btn" data-act="annotate">Annotations</button><button class="btn" data-act="openall">Open all annotations</button><span class="count">Click a paragraph number to reveal its notes</span></div><div style="padding-left:1.9rem"><div class="para-row"><span class="pnum has">1</span><div class="para-text"><p>I am drawn to your school because of its <mark class="hl weakness">commitment to serving diverse communities and its innovative curriculum</mark>. As a public health major, I believe that physicians must understand the social determinants of health, and your school's emphasis on community engagement aligns perfectly with my values. I am particularly excited about <mark class="hl weakness">your rural health track</mark>, which would allow me to explore care for underserved populations, and your state-of-the-art simulation center, which would help me develop the clinical skills I began building as an emergency department scribe. Finally, your school's collaborative culture and strong research opportunities would allow me to <mark class="hl note">continue the population health research I began as an undergraduate</mark>.</p></div><div class="para-notes"><div class="anno-closed">¶1 — 3 annotations (click to open)</div><div class="anno weakness"><span class="t">Documented error: a program from another school&#x27;s essay</span><div class="md"><p>After the cycle he found that, as far as he can tell, this school has no rural
+health track; the sentence was carried over from another school's essay. This
+is a documented characteristic. Whether any reader noticed it, or whether it
+mattered, is unknown.</p></div></div><div class="anno weakness"><span class="t">Interchangeable phrases</span><div class="md"><p>"Diverse communities," "innovative curriculum," "collaborative culture,"
+"state-of-the-art simulation center" — each fits dozens of schools. The template
+approach is exactly what made the copy-paste error possible.</p></div></div><div class="anno note"><span class="t">The only sentence anchored in his record</span><div class="md"><p>It would be stronger with the actual topic (food insecurity and blood pressure) and a specific reason this school's resources fit it.</p></div></div></div></div></div></div></div></section><section class="sec" id="s8"><span class="step-tag">present</span><h2>Prior letters</h2><div class="sec-body"><div style="overflow-x:auto"><table class="data"><tr><th>Writer</th><th>Relationship</th><th>What is known</th></tr><tr><td>Orthopedic surgeon (family friend)</td><td>16 hours of shadowing, summer 2022; "I didn't really talk to him much"</td><td>Chosen because he is well known regionally</td></tr><tr><td>Organic chemistry professor</td><td>Lecture of ~200; B+; spoke twice</td><td>Agreed; asked for a resume</td></tr><tr><td>Research PI (public health)</td><td>Monthly group meetings; day-to-day supervision by a postdoc</td><td>Said she would "get input from" the postdoc</td></tr><tr><td><em>Not asked:</em> ED attending who talks through her differentials</td><td>Works with him regularly since 2024</td><td>He felt it would be awkward to ask while working for her</td></tr></table></div><div class="caption">He waived his right to see letters; contents are unknown. This table records only the relationships and what writers said to him.</div></div></section><section class="sec" id="s9"><span class="step-tag">present</span><h2>His notes from the S1 feedback call (July 2026)</h2><div class="sec-body"><div class="callout data"><span class="lbl">About the data</span><div class="md"><p><em>(A fictional school's practice — many schools do not offer feedback, and policies
+vary.)</em> His handwritten notes, verbatim:
+"app had many strengths" · "interview was in range" (no detail given) ·
+"<strong>encourage continued clinical engagement</strong>" (underlined twice) ·
+"make sure the application clearly says why medicine"</p></div></div></div></section><section class="sec" id="s10"><span class="step-tag">present</span><h2>What has changed since the prior application</h2><div class="sec-body"><div style="overflow-x:auto"><table class="data"><tr><th>Item</th><th>Then (Aug 2025)</th><th>Now (Dec 2026)</th></tr><tr><td>ED scribe hours</td><td>~1,050</td><td>~2,350</td></tr><tr><td>Scribe role</td><td>Scribe</td><td>Lead scribe since Oct 2026: builds the schedule for 14 scribes, audits new scribes' charts, runs new-hire orientation</td></tr><tr><td>Hospice volunteer (companion visits)</td><td>—</td><td>~40 hrs since Sept 2026; two patients. One, a retired bus driver, mostly wants to watch baseball and not talk about being sick; he has learned to follow that lead</td></tr><tr><td>EMT course</td><td>—</td><td>Enrolled; starts January 2027</td></tr><tr><td>Personal statement, letters, school list</td><td>As above</td><td>Unchanged</td></tr></table></div></div></section><section class="sec" id="s11"><span class="step-tag">present</span><h2>His own reapplication plan (email to his former pre-health advisor, November 2026)</h2><div class="sec-body"><div class="md"><blockquote>
+<p>I've been thinking a lot about what went wrong and I have a plan. S1 told me to keep
+up clinical engagement, so I'm going to get to about 3,500 scribe hours, finish my EMT
+certification and pick up some EMT shifts, and keep doing hospice. I'd also like to
+find a research position if I can. I'm going to retake the MCAT in March and aim for
+518+. I'll apply to the same 18 schools plus about 6 higher-ranked ones, because my
+hours will be way stronger this time. I'm going to keep my personal statement mostly
+the same (you liked it!) and just update the hours. I'll submit as soon as the new
+MCAT score comes back. Does this sound right?</p>
+</blockquote></div></div></section><section class="sec" id="s12"><span class="step-tag">reason</span><h2>Before we analyze — your read</h2><div class="sec-body"><ol class="questions"><li>List what is actually <em>documented</em> about the prior cycle. Now list what he is assuming.</li><li>Rank the items in his plan by (a) how plausibly they address a real concern and (b) how much he controls them.</li><li>Re-read the feedback notes. Which line did he act on? Which line did he not?</li><li>Is a retake likely to change how this file reads? What would make you say yes?</li><li>What is the strongest story in his record that his application never told?</li><li>He interviewed at exactly one school — an in-state public. What might and might not that tell us?</li><li>What would you need to know that nobody can tell him?</li></ol></div></section><section class="sec revealable" id="s13"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: Diagnosis in five categories</button></div><div class="sec-body"><h2>Diagnosis in five categories</h2><div style="overflow-x:auto"><table class="data"><tr><th>Category</th><th>What belongs here for APL-041</th></tr><tr><td><strong>Documented characteristics</strong> (facts in the record)</td><td>Primary submitted Aug 19 after waiting for a late-June MCAT; secondaries returned a median ~5 weeks after receipt; 18 MD / 0 DO from rankings; 4 out-of-state publics with residency policies unchecked; PS motivation sentence = "love of science" + "desire to help people"; public health mentioned in one sentence; one secondary named a program the school apparently doesn't have; letters from a 16-hour shadowing contact, a large-lecture professor, and a PI relying on a postdoc; 1 interview → waitlist → no offer; feedback lines as noted</td></tr><tr><td><strong>Plausible weaknesses</strong> (could have mattered; unprovable)</td><td>Late timing relative to when many files are reviewed at some schools; a statement that doesn't explain why medicine (or why not public health); generic or erroneous secondaries; letters that may say little specific; a list weighted toward schools where his profile may have been less aligned; a thin MME; possibly the interview</td></tr><tr><td><strong>Missing information</strong> (unknown, possibly unknowable)</td><td>Committees' reasons; letter contents; how the S1 interview was scored beyond "in range"; whether files were reviewed before interview slots filled; why 7 schools never communicated; whether the rural-track error was noticed</td></tr><tr><td><strong>Alternative explanations</strong> (not about flaws in his file)</td><td>Limited seats and waitlist movement at S1; out-of-state publics' residency preferences; the sheer number of qualified applicants relative to seats; individual reader variation; chance timing of review</td></tr><tr><td><strong>Actionable improvements</strong> (things he controls)</td><td>Submission and secondary timing; PS and MME rewrite; school-specific secondaries; letter choices; list construction; interview preparation; a clear account of what has changed</td></tr></table></div><div class="caption">The discipline: keep these columns separate. Moving an item from 'plausible' to 'documented' without evidence is how reapplicants fix the wrong things.</div></div></section><section class="sec revealable" id="s14"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 1. Strongest evidence</button></div><div class="sec-body"><h2>1. Strongest evidence</h2><div class="md"><ul>
+<li><strong>Balanced, solid metrics.</strong> A 514 with no section below 128, and a GPA that rose
+  every year (science 3.40 → 3.76). Nothing in the academic record demands an
+  explanation.</li>
+<li><strong>Sustained clinical work with growing responsibility.</strong> ~2,350 ED scribe hours and a
+  promotion to lead scribe (scheduling 14 people, chart audits, orientation). The
+  promotion is better evidence of reliability than the extra 1,300 hours.</li>
+<li><strong>Genuine analytical work.</strong> 400 hours of survey analysis in R on food insecurity and
+  uncontrolled blood pressure, with a poster, and an honest takeaway ("association
+  isn't causation").</li>
+<li><strong>Observations that connect.</strong> Free-clinic patients there for blood-pressure checks
+  and refills; ED patients returning because they couldn't fill prescriptions or get
+  follow-up. Together with his research, this is a coherent, distinctive account of
+  why a public health student wants clinical medicine.</li>
+<li><strong>One interview at an in-state public school.</strong> It suggests that at least one reader
+  found the file worth interviewing; it does not tell us why, or how other schools
+  read it.</li>
+</ul></div></div></section><section class="sec revealable" id="s15"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 2. Potential weaknesses (plausible, not established)</button></div><div class="sec-body"><h2>2. Potential weaknesses (plausible, not established)</h2><div class="md"><ol>
+<li><strong>Timing.</strong> The primary went in August, and secondaries came back about five weeks
+   after receipt. How much this mattered at each school is unknown, but it is
+   documented and entirely within his control.</li>
+<li><strong>Motivation is not explained.</strong> <em>"Combine my love of science with my desire to help
+   people."</em> The statement never says why medicine rather than public health — the
+   obvious question for his major — and the feedback call named "why medicine"
+   explicitly.</li>
+<li><strong>Template secondaries, with one documented error.</strong> "Diverse communities,"
+   "innovative curriculum" and a reference to a "rural health track" the school
+   apparently doesn't have.</li>
+<li><strong>Letters chosen for convenience or name.</strong> A 16-hour shadowing contact he "didn't
+   really talk to much"; a professor he spoke with twice; a PI writing partly
+   secondhand. The physician who knows his work best was not asked. Contents unknown.</li>
+<li><strong>A list built from rankings.</strong> No DO schools, ten research-heavy out-of-state
+   privates, and out-of-state publics whose residency policies he never checked.</li>
+<li><strong>Thin MME and case-list PS.</strong> The ED writing narrates what the team did, not what
+   he noticed.</li>
+<li><strong>Interview.</strong> "In range" is all he knows. He doesn't remember well what he said
+   about why medicine and why not public health.</li>
+</ol></div></div></section><section class="sec revealable" id="s16"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 3. Important vs minor</button></div><div class="sec-body"><h2>3. Important vs minor</h2><div class="md"><p><strong>Important — both plausibly relevant and fully controllable:</strong>
+- Submission timing and secondary turnaround.
+- Personal statement rewritten around motivation (including "why not public health").
+- School-specific, error-checked secondaries.
+- Letters from people who watched him work.
+- A list rebuilt around residency, mission and real DO consideration.</p>
+<p><strong>Moderate:</strong>
+- MME rewrite; interview preparation focused on motivation; a clear "what has changed"
+  account for any reapplicant question.</p>
+<p><strong>Minor:</strong>
+- Intramural soccer and treasurer entries (harmless; keep or trim).
+- Updating hours (necessary, but it changes little about how the file reads).</p>
+<p><strong>Probably not worth his time now:</strong>
+- MCAT retake (see 5 and 9), EMT shifts for hours, a new research position.</p></div></div></section><section class="sec revealable" id="s17"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 4. Missing information</button></div><div class="sec-body"><h2>4. Missing information</h2><div class="md"><p><strong>Unknowable:</strong> any committee's actual reasons; letter contents; whether files were
+read before interview slots filled; what "in range" meant.</p>
+<p><strong>Knowable — he should find out:</strong>
+- Does S1 (or any target school) have published reapplicant guidance or a reapplicant
+  essay? Check each school's own site.
+- Would the ED attending write a letter? Would the postdoc write or co-write?
+- What specialty interests does he actually have? (EM "probably," but he has seen only
+  the ED and an ortho clinic.)
+- How geographically flexible is he really, given cost and family?
+- What does he think of osteopathic medicine after actually learning about it?
+- What is his reapplication budget?
+- What did he say at the S1 interview about why medicine? (He could reconstruct it
+  and see whether it matched his written answer.)</p></div></div></section><section class="sec revealable" id="s18"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 5. Competing interpretations</button></div><div class="sec-body"><h2>5. Competing interpretations</h2><div class="md"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>One reading</th>
+<th>Another reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Feedback: "encourage continued clinical engagement"</td>
+<td>A literal request for more hours</td>
+<td>A standard line given to many reapplicants; the specific line was "why medicine"</td>
+</tr>
+<tr>
+<td>One interview → waitlist → no offer</td>
+<td>His interview was weak</td>
+<td>His file was competitive and the waitlist didn't move far enough</td>
+</tr>
+<tr>
+<td>10 rejections without interview</td>
+<td>Specific weaknesses in his file</td>
+<td>Late review, list composition (residency preferences, mission mismatch), and high volume of applicants</td>
+</tr>
+<tr>
+<td>7 schools never decided</td>
+<td>Files never seriously reviewed</td>
+<td>Schools differ in how and whether they send decisions; unknown</td>
+</tr>
+<tr>
+<td>A 514</td>
+<td>"Not high enough for top schools," so retake</td>
+<td>A balanced score that is unlikely to be what any school found lacking; a retake is unlikely to change how the file reads</td>
+</tr>
+<tr>
+<td>Rural-track error</td>
+<td>It sank that application</td>
+<td>Nobody noticed; it matters mainly as a symptom of template writing</td>
+</tr>
+</tbody>
+</table>
+<p>Every row has at least one reading under which his plan's top items (hours, EMT,
+retake) would not have changed the outcome — and none under which fixing timing,
+motivation and letters would hurt.</p></div></div></section><section class="sec revealable" id="s19"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 6. Did the application communicate his actual strengths?</button></div><div class="sec-body"><h2>6. Did the application communicate his actual strengths?</h2><div class="md"><p><strong>Mostly not.</strong> His record holds a distinctive, coherent argument — a public health
+student who measured food insecurity and blood pressure, met the same patients at a
+free clinic, and now watches them return to the ED, and who wants to be the person
+who acts for one patient at a time. In conversation he says he wants "to treat the
+people the data describe." <strong>None of this appears in the application.</strong> Instead the
+statement offers "fascination with the brain," a case list and "love of science."</p>
+<p>The same is true of his relationship with physicians: the attending who thinks aloud,
+and his habit of asking her why when her first impression was wrong, show curiosity
+and a working relationship — exactly what a letter from her could confirm.</p></div></div></section><section class="sec revealable" id="s20"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 7. Institutional alignment and strategy</button></div><div class="sec-body"><h2>7. Institutional alignment and strategy</h2><div class="md"><ul>
+<li><strong>In-state publics are his core.</strong> He is a lifelong resident; S1 interviewed him.
+  Check each school's own reapplicant guidance and mission.</li>
+<li><strong>Mission over rank.</strong> His evidence fits programs that emphasize population health,
+  community care, or primary care, and research-active schools whose missions include
+  health-services or population-health research — not the generic "highly ranked"
+  category.</li>
+<li><strong>Out-of-state publics:</strong> keep only those whose own published data show meaningful
+  consideration of non-residents.</li>
+<li><strong>DO programs:</strong> he has never looked. He should learn about osteopathic principles
+  and attend an information session, then decide on the merits — not as a backup.</li>
+<li><strong>Six "higher-ranked" additions:</strong> nothing in the record suggests his prior list
+  was too modest; adding schools selected the same way repeats the same method.</li>
+</ul></div></div></section><section class="sec revealable" id="s21"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: His plan vs a revised reapplication strategy</button></div><div class="sec-body"><h2>His plan vs a revised reapplication strategy</h2><div style="overflow-x:auto"><table class="data"><tr><th>Concern</th><th>His plan</th><th>Revised plan</th><th>Why</th></tr><tr><td>Timing (documented: Aug primary; ~5-week secondaries)</td><td>Submit "as soon as the new MCAT score comes back"</td><td>Submit the primary early in the opening window with the existing 514; pre-write secondaries from the prior cycle's prompts (verify current ones); target a return within about two weeks of receipt</td><td>The one concern that is both documented and fully controllable; his plan would likely make timing later, not earlier</td></tr><tr><td>Motivation / "why medicine" (named in feedback)</td><td>Keep PS "mostly the same," update hours</td><td>Rewrite around the public-health-to-clinic argument; answer "why not public health"; replace case list with one observation</td><td>The PS doesn't answer the question; reapplying with the same essay asks readers to reach a different conclusion from the same evidence</td></tr><tr><td>Letters (contents unknown; relationships thin)</td><td>Not addressed</td><td>Ask the ED attending directly whether she can write a strong letter; ask the PI whether the postdoc can write or co-write; drop the 16-hour surgeon letter; check each school's requirements</td><td>Letters from people who watched him work can confirm curiosity, reliability and growth</td></tr><tr><td>Secondaries (template; one documented error)</td><td>Not addressed</td><td>School-specific drafts; verify every program named; a second reader checks each against the school's site</td><td>Template answers made the error possible and say little about fit</td></tr><tr><td>School list (rankings; 0 DO; unchecked residency)</td><td>Same 18 + 6 "higher-ranked"</td><td>Rebuild: in-state core, mission-aligned schools, out-of-state publics only by their own data, DO considered on the merits</td><td>Adding schools by the same method repeats the same list logic</td></tr><tr><td>Clinical experience</td><td>3,500 hrs + EMT certification and shifts + hospice</td><td>Keep the job (it's his income) and hospice; describe the lead-scribe role; take the EMT course only if he wants it for itself</td><td>Hours were not documented as a gap; the promotion is the more meaningful change</td></tr><tr><td>MCAT</td><td>Retake in March, aim 518+</td><td>Do not retake</td><td>Balanced 514; practice 512–516 suggests he tested near his range; a retake adds time pressure and risk of no change</td></tr><tr><td>Research</td><td>Find a position if possible</td><td>No new position; tell the existing research story</td><td>400 hours with a poster is already in the file, unused</td></tr><tr><td>Interview</td><td>Not addressed</td><td>Practice answering "why medicine, why not public health" out loud; reconstruct what he said at S1</td><td>He can't recall his answer to the core question; feedback named it</td></tr><tr><td>Showing change</td><td>"My hours will be way stronger"</td><td>A clear account of what changed: lead-scribe role, hospice, a sharper understanding of his motivation</td><td>A reapplication should read as a changed application, not a larger one</td></tr></table></div></div></section><section class="sec revealable" id="s22"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: What should change before reapplying?</button></div><div class="sec-body"><h2>What should change before reapplying?</h2><div class="dt-node"><div class="dt-q">Was the prior primary or secondary submission later than it could have been?</div><details class="dt-opt"><summary>Yes (APL-041: Aug primary; ~5-week secondaries)</summary><div class="dt-leaf md"><p><strong>Change timing first.</strong> Documented and controllable. Plan backward from an early primary submission; pre-write secondaries.</p></div><div class="dt-node"><div class="dt-q">Does the personal statement explain why medicine specifically — including why not the nearest alternative path?</div><details class="dt-opt"><summary>No (APL-041: &#x27;love of science&#x27;; public health unexplained)</summary><div class="dt-leaf md"><p><strong>Rewrite the core argument</strong>, not just the hours. Use evidence already in the record.</p></div><div class="dt-node"><div class="dt-q">Do the letters come from people who observed your work closely and recently?</div><details class="dt-opt"><summary>No (APL-041: 16-hr shadowing contact; large lecture; secondhand PI)</summary><div class="dt-leaf md"><p><strong>Replace or supplement letters.</strong> Ask writers directly whether they can write a strong letter.</p></div><div class="dt-node"><div class="dt-q">Was the school list built from mission, residency and each school's own data — and did it include every path you'd genuinely accept?</div><details class="dt-opt"><summary>No (APL-041: rankings; 0 DO)</summary><div class="dt-leaf md"><p><strong>Rebuild the list.</strong> Fewer prestige picks, more mission fit; investigate DO on the merits.</p></div><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-node"><div class="dt-q">Was the school list built from mission, residency and each school's own data — and did it include every path you'd genuinely accept?</div><details class="dt-opt"><summary>No (APL-041: rankings; 0 DO)</summary><div class="dt-leaf md"><p><strong>Rebuild the list.</strong> Fewer prestige picks, more mission fit; investigate DO on the merits.</p></div><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details></div></details></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-node"><div class="dt-q">Do the letters come from people who observed your work closely and recently?</div><details class="dt-opt"><summary>No (APL-041: 16-hr shadowing contact; large lecture; secondhand PI)</summary><div class="dt-leaf md"><p><strong>Replace or supplement letters.</strong> Ask writers directly whether they can write a strong letter.</p></div><div class="dt-node"><div class="dt-q">Was the school list built from mission, residency and each school's own data — and did it include every path you'd genuinely accept?</div><details class="dt-opt"><summary>No (APL-041: rankings; 0 DO)</summary><div class="dt-leaf md"><p><strong>Rebuild the list.</strong> Fewer prestige picks, more mission fit; investigate DO on the merits.</p></div><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-node"><div class="dt-q">Was the school list built from mission, residency and each school's own data — and did it include every path you'd genuinely accept?</div><details class="dt-opt"><summary>No (APL-041: rankings; 0 DO)</summary><div class="dt-leaf md"><p><strong>Rebuild the list.</strong> Fewer prestige picks, more mission fit; investigate DO on the merits.</p></div><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details></div></details></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Does the personal statement explain why medicine specifically — including why not the nearest alternative path?</div><details class="dt-opt"><summary>No (APL-041: &#x27;love of science&#x27;; public health unexplained)</summary><div class="dt-leaf md"><p><strong>Rewrite the core argument</strong>, not just the hours. Use evidence already in the record.</p></div><div class="dt-node"><div class="dt-q">Do the letters come from people who observed your work closely and recently?</div><details class="dt-opt"><summary>No (APL-041: 16-hr shadowing contact; large lecture; secondhand PI)</summary><div class="dt-leaf md"><p><strong>Replace or supplement letters.</strong> Ask writers directly whether they can write a strong letter.</p></div><div class="dt-node"><div class="dt-q">Was the school list built from mission, residency and each school's own data — and did it include every path you'd genuinely accept?</div><details class="dt-opt"><summary>No (APL-041: rankings; 0 DO)</summary><div class="dt-leaf md"><p><strong>Rebuild the list.</strong> Fewer prestige picks, more mission fit; investigate DO on the merits.</p></div><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-node"><div class="dt-q">Was the school list built from mission, residency and each school's own data — and did it include every path you'd genuinely accept?</div><details class="dt-opt"><summary>No (APL-041: rankings; 0 DO)</summary><div class="dt-leaf md"><p><strong>Rebuild the list.</strong> Fewer prestige picks, more mission fit; investigate DO on the merits.</p></div><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details></div></details></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-node"><div class="dt-q">Do the letters come from people who observed your work closely and recently?</div><details class="dt-opt"><summary>No (APL-041: 16-hr shadowing contact; large lecture; secondhand PI)</summary><div class="dt-leaf md"><p><strong>Replace or supplement letters.</strong> Ask writers directly whether they can write a strong letter.</p></div><div class="dt-node"><div class="dt-q">Was the school list built from mission, residency and each school's own data — and did it include every path you'd genuinely accept?</div><details class="dt-opt"><summary>No (APL-041: rankings; 0 DO)</summary><div class="dt-leaf md"><p><strong>Rebuild the list.</strong> Fewer prestige picks, more mission fit; investigate DO on the merits.</p></div><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-node"><div class="dt-q">Was the school list built from mission, residency and each school's own data — and did it include every path you'd genuinely accept?</div><details class="dt-opt"><summary>No (APL-041: rankings; 0 DO)</summary><div class="dt-leaf md"><p><strong>Rebuild the list.</strong> Fewer prestige picks, more mission fit; investigate DO on the merits.</p></div><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-node"><div class="dt-q">Did you interview but not receive an offer?</div><details class="dt-opt"><summary>Yes (APL-041: 1 interview, waitlist)</summary><div class="dt-leaf md"><p><strong>Prepare for interviews</strong> around your core motivation. Don't assume the interview was the problem — you can't know — but practice is low-cost.</p></div><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details><details class="dt-opt"><summary>No</summary><div class="dt-node"><div class="dt-q">Is there a specific, documented academic concern — and evidence a retake or coursework would change it?</div><details class="dt-opt"><summary>No (APL-041: balanced 514; rising GPA)</summary><div class="dt-leaf md"><p><strong>Leave academics alone.</strong> Put the time into the changes above.</p></div></details><details class="dt-opt"><summary>Yes</summary><div class="dt-leaf md"><p>Consider targeted coursework or a retake — only with practice evidence and without delaying submission.</p></div></details></div></details></div></details></div></details></div></details></div></details></div></div></section><section class="sec revealable" id="s23"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: 8. Highest-value next steps (for this applicant)</button></div><div class="sec-body"><h2>8. Highest-value next steps (for this applicant)</h2><div class="md"><ol>
+<li><strong>Set the calendar now.</strong> Pick a target primary-submission week early in the
+   opening window; work backward for transcripts, letters and PS drafts. Pre-write
+   secondaries for every school on the new list using last cycle's prompts as a guide
+   (verify current prompts when released).</li>
+<li><strong>Rewrite the PS</strong> around the argument his record already supports (see the
+   revision below). Then rewrite the scribe MME around the attending's
+   thinking-aloud and what he learned when her first impression was wrong.</li>
+<li><strong>Ask the ED attending</strong> in person, early, whether she could write a strong letter.
+   Ask the PI whether the postdoc can contribute directly. Drop the orthopedic letter.</li>
+<li><strong>Rebuild the list</strong> using in-state core, mission fit, each school's own residency
+   data and a genuine look at DO programs. Estimate the budget before finalizing.</li>
+<li><strong>Prepare to explain change.</strong> Write a short private account of what is different:
+   lead-scribe responsibility, hospice (following a patient's lead), and a sharper
+   answer to "why medicine." Use it wherever schools ask reapplicants about growth.</li>
+<li><strong>Practice the interview question he couldn't recall answering</strong> — why medicine,
+   why not public health — aloud, with someone who will push back.</li>
+</ol></div></div></section><section class="sec revealable" id="s24"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: 9. Low-value or unnecessary changes</button></div><div class="sec-body"><h2>9. Low-value or unnecessary changes</h2><div class="md"><ul>
+<li><strong>Retaking a balanced 514.</strong> It is unlikely that this score is what any school found
+  lacking, and a March retake would push his timeline later — the opposite of the
+  documented timing problem.</li>
+<li><strong>EMT shifts for hours.</strong> If he wants the training for its own sake, fine; as a
+  response to a cycle in which hours weren't documented as a gap, it consumes time the
+  essays and list need.</li>
+<li><strong>Pushing to 3,500 scribe hours.</strong> He'll accumulate hours anyway; the number adds
+  little. The promotion matters more.</li>
+<li><strong>A new short research position.</strong> He already has 400 hours of research he hasn't
+  written about.</li>
+<li><strong>Six "higher-ranked" schools.</strong> More of the same selection method.</li>
+<li><strong>Polishing the old PS.</strong> Better sentences around the same missing argument won't
+  answer "why medicine."</li>
+</ul></div></div></section><section class="sec revealable" id="s25"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 10. Limitations of this analysis</button></div><div class="sec-body"><h2>10. Limitations of this analysis</h2><div class="callout caution"><span class="lbl">Caution</span><div class="md"><p>No one can know why any committee decided what it did, and this analysis does not
+claim to. A revised plan can address plausible weaknesses and controllable factors; it
+cannot guarantee a different outcome. We do not know his letters' contents or how his
+interview was scored. The case is fictional; school categories are generic; the S1
+feedback call reflects one fictional school. Character limits referenced are pending
+verification for the 2027 cycle and must be confirmed for the cycle he applies in.</p></div></div></div></section><section class="sec revealable" id="s26"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Rebuilding the personal statement from his own record</button></div><div class="sec-body"><h2>Rebuilding the personal statement from his own record</h2><div class="rw-wrap"><div class="rw-tools"><span class="seg"><button class="btn on" data-view="both">Side by side</button><button class="btn" data-view="original">Original only</button><button class="btn" data-view="revised">Revised only</button></span> <button class="btn" data-act="notes">Revision notes</button></div><table class="rw hide-notes"><tr><th class="col-orig">Prior PS (Aug 2025) · <span class="count" title="AMCAS Personal Comments Essay limit (characters incl. spaces)">2,662 / 5,300 characters</span></th><th class="col-rev">Revised core draft · <span class="count" title="AMCAS Personal Comments Essay limit (characters incl. spaces)">2,480 / 5,300 characters</span></th></tr><tr><td class="col-orig"><p>The night my grandfather had his stroke, I was fifteen years old, sitting in the emergency department with my family. I remember the neurologist crouching beside his stretcher and explaining to my family, calmly and clearly, why every minute mattered and why the clot-dissolving medication had to be given quickly. Over the next two years, as my grandfather lived with us and relearned how to button his shirts with his left hand, I developed a deep fascination with the human brain and with the science that can restore what disease takes away. That night planted a seed that has grown into my commitment to becoming a physician.</p></td><td class="col-rev"><p>The night my grandfather had his stroke, I was fifteen years old, sitting in the emergency department with my family. I remember the neurologist crouching beside his stretcher and explaining, calmly and clearly, why every minute mattered and why the clot-dissolving medication had to be given quickly. He lived with us for the next two years and relearned how to button his shirts with his left hand.</p></td></tr><tr class="note"><td colspan="2"><div>Keeps the scene; drops the 'fascination' and 'seed' claims that the essay never followed up.</div></td></tr><tr><td class="col-orig"><p>That fascination guided me through college. In my biology and biochemistry courses, I was captivated by the elegant mechanisms that underlie both health and disease, from the signaling cascades of the cell to the physiology of the cardiovascular system. As a public health major, I also learned how social and environmental factors shape health outcomes, which gave me a broader perspective on the challenges patients face outside the hospital.</p></td><td class="col-rev"><p>For most of college I assumed I would work in public health. I spent a year and a half cleaning and analyzing a county health survey, and our poster showed that people who reported food insecurity were more likely to have uncontrolled blood pressure. On Saturday mornings at a free clinic, I took blood pressures for people much like the ones the survey described, many of them there for a check and a refill. The survey could show me an association; it could not tell any one of those patients what to do next. In the emergency department I now see the same names come back: patients who could not fill a prescription or get a follow-up appointment, and an attending who has to decide what is safe for this person with what they actually have. I still think like a public health student. I count, I look for the pattern, and I know that an association is not a cause. But I want to be the person in the room who has to act on it for one patient at a time.</p></td></tr><tr class="note"><td colspan="2"><div>The new center of the essay: answers 'why not public health' with his research, the free clinic and the ED returns.</div></td></tr><tr><td class="col-orig"><p>Since August 2024, I have worked as a scribe in a fast-paced emergency department, where I have had a front-row seat to medicine at its most urgent. In a single shift, I have documented a trauma activation, a patient with a STEMI rushed to the catheterization lab within minutes of arrival, and a young child whose asthma attack eased with nebulizer treatments. Working alongside emergency physicians, I have seen how they synthesize information under pressure, lead teams, and make decisions that change the course of a patient's life. Each shift has taught me something new about the teamwork, quick thinking, and compassion that medicine requires.</p></td><td class="col-rev"><p>Since August 2024 I have worked as an emergency department scribe, and since October 2026 as lead scribe for my site. One attending I work with talks through her differential out loud as she sees patients. I started guessing what she would order, and I learned the most on the nights her first impression turned out to be wrong and I asked her why. One patient I scribed for was a middle-aged man with chest pain whose workup was normal; the diagnosis was a panic attack. The attending spent extra minutes going through each result with him and asking what had been going on in his life. What he seemed to need most was to be believed, and the attending treated that as part of the work rather than the end of it.</p></td></tr><tr class="note"><td colspan="2"><div>Replaces the case list with one relationship and one patient; shows his curiosity and what he noticed.</div></td></tr><tr><td class="col-orig"><p>My volunteer work has also shaped my understanding of patient care. As a surgical waiting room liaison, I updated anxious families on their loved ones' progress, and at a free clinic I took vital signs and helped Spanish-speaking patients complete their intake forms. These experiences taught me the importance of communication and empathy, and showed me that being a good physician means caring for the whole person, not just the disease.</p></td><td class="col-rev empty">(removed in revision)</td></tr><tr class="note"><td colspan="2"><div>Removed; the free clinic now carries real weight in paragraph 2. Volunteering stays in the activity list.</div></td></tr><tr><td class="col-orig"><p>Medicine offers me the opportunity to combine my love of science with my desire to help people. I am drawn to the intellectual challenge of diagnosis, the privilege of being present for patients at their most vulnerable moments, and the lifelong learning that the profession demands. I am confident that my experiences have prepared me for the rigors of medical school, and I look forward to one day being the calm, clear voice at a patient's bedside, just as that neurologist was for my family.</p></td><td class="col-rev"><p>An older woman once came in with stroke symptoms, and her daughter stopped me in the hallway to ask whether her mother would get "the clot medicine." As a scribe, it was not my question to answer, so I found her nurse. Then I thought about the neurologist who answered that question for my family ten years ago. I want to be trained to answer it myself, and to be useful to the patients who keep coming back.</p></td></tr><tr class="note"><td colspan="2"><div>Closes the loop with the opening through a real ED moment instead of a generic motivation sentence.</div></td></tr></table></div><h3>Revision decisions</h3><table class="data"><tr><th>Change</th><th>Why</th><th>Fact-sheet basis</th></tr><tr><td>Answered 'why not public health'</td><td>The most likely question about his file and the one his feedback pointed toward.</td><td>Fact sheet: research (food insecurity and uncontrolled BP poster; 'association isn't causation'); free clinic (BP checks and refills); scribe interaction 4 (frequent returns). The final sentence of ¶2 paraphrases what he says in conversation ('treat the people the data describe', open_questions) — he must confirm it is true for him.</td></tr><tr><td>One relationship and one patient instead of a case list</td><td>Shows his curiosity and what he noticed; no other scribe could write it.</td><td>Fact sheet: scribe interactions 1 (attending thinking aloud) and 2 (panic attack, being believed).</td></tr><tr><td>Lead scribe mentioned</td><td>Signals change since the last application without listing hours.</td><td>Fact sheet: promoted October 2026.</td></tr><tr><td>New closing via the 'clot medicine' moment</td><td>Ties the grandfather scene to his current work and a concrete wish to be trained for the decision.</td><td>Fact sheet: scribe interaction 3; family background (neurologist, grandfather's stroke at 15).</td></tr><tr><td>Left ~2,800 characters unused on purpose</td><td>This is a core draft. He decides what to add — e.g., hospice (following a patient's lead) — after confirming the argument is his.</td><td>Fact sheet: hospice entry.</td></tr></table></div></section><section class="sec" id="s27"><span class="step-tag">generalize</span><h2>Generalizable principles for reapplicants</h2><div class="sec-body"><div class="callout principle"><span class="lbl">Principle</span><div class="md"><ol>
+<li><strong>Diagnose before you add.</strong> Sort your prior cycle into documented, plausible,
+   missing and alternative before planning anything.</li>
+<li><strong>Fix what is controllable and plausibly relevant first</strong> — timing, motivation,
+   letters, list — before what is easy to accumulate.</li>
+<li><strong>Read the whole feedback,</strong> especially the line that doesn't fit your plan.</li>
+<li><strong>Change the application, not just its size.</strong> Readers should meet a clearer
+   applicant, not the same essay with larger numbers.</li>
+<li><strong>Never claim to know why.</strong> Plan for several explanations at once, and choose
+   changes that help under all of them.</li>
+</ol></div></div></div></section><footer class="art"><h3>Sources</h3><ul><li><a href="https://students-residents.aamc.org/applying-medical-school-amcas/publication/2027-amcas-applicant-guide">2027 AMCAS Applicant Guide (web chapters)</a> — Association of American Medical Colleges (accessed 2026-12-03)</li></ul><p>The Free Medical School Admissions Masterclass. Educational material only; not an official admissions rubric and not a prediction of any individual outcome.</p></footer></div><script>// Masterclass artifact page behaviour: recording/study modes, reveals, font size,
+// essay annotations, rewrite views, directory filters, chart tooltips.
+(function () {
+  const body = document.body;
+  const LS = window.localStorage;
+  const fsKey = "mc_fontsize";
+  const modeKey = "mc_mode";
+  function setFs(px) { document.documentElement.style.setProperty("--fs", px + "px"); LS.setItem(fsKey, px); }
+  setFs(parseInt(LS.getItem(fsKey) || "18", 10));
+  document.querySelectorAll("[data-fs]").forEach(b => b.addEventListener("click", () => {
+    const cur = parseInt(LS.getItem(fsKey) || "18", 10);
+    setFs(Math.max(13, Math.min(28, cur + parseInt(b.dataset.fs, 10))));
+  }));
+
+  function setMode(m) {
+    body.classList.toggle("recording", m === "recording");
+    document.querySelectorAll("[data-mode]").forEach(b => b.classList.toggle("on", b.dataset.mode === m));
+    LS.setItem(modeKey, m);
+  }
+  const urlMode = new URLSearchParams(location.search).get("mode");
+  setMode(urlMode || LS.getItem(modeKey) || "recording");
+  document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
+
+  // section reveals
+  document.querySelectorAll(".reveal-gate button").forEach(b => b.addEventListener("click", () => {
+    b.closest(".sec").classList.add("shown");
+  }));
+  // per-item reveals (variants, critiques)
+  document.querySelectorAll(".v-btn, .c-btn").forEach(b => b.addEventListener("click", () => {
+    b.closest(".variant, .crit").classList.add("shown");
+  }));
+  const resetBtn = document.getElementById("reset-reveals");
+  if (resetBtn) resetBtn.addEventListener("click", () => {
+    document.querySelectorAll(".shown").forEach(e => e.classList.remove("shown"));
+    document.querySelectorAll(".essay").forEach(e => e.classList.remove("annotating"));
+    document.querySelectorAll(".para-row.open").forEach(e => e.classList.remove("open"));
+    window.scrollTo({ top: 0 });
+  });
+  const allBtn = document.getElementById("reveal-all");
+  if (allBtn) allBtn.addEventListener("click", () => {
+    document.querySelectorAll(".sec.revealable, .variant, .crit").forEach(e => e.classList.add("shown"));
+  });
+
+  // essay annotations
+  document.querySelectorAll(".essay").forEach(es => {
+    const t = es.querySelector("[data-act=annotate]");
+    const all = es.querySelector("[data-act=openall]");
+    if (t) t.addEventListener("click", () => { es.classList.toggle("annotating"); t.classList.toggle("on"); });
+    if (all) all.addEventListener("click", () => {
+      es.classList.add("annotating"); if (t) t.classList.add("on");
+      es.querySelectorAll(".para-row").forEach(r => r.classList.add("open"));
+    });
+    es.querySelectorAll(".para-row").forEach(r => {
+      const open = () => { es.classList.add("annotating"); if (t) t.classList.add("on"); r.classList.toggle("open"); };
+      const n = r.querySelector(".pnum.has"); if (n) n.addEventListener("click", open);
+      const c = r.querySelector(".anno-closed"); if (c) c.addEventListener("click", open);
+    });
+  });
+
+  // rewrite views
+  document.querySelectorAll(".rw-wrap").forEach(w => {
+    const tbl = w.querySelector("table.rw");
+    w.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => {
+      tbl.classList.remove("only-original", "only-revised");
+      if (b.dataset.view !== "both") tbl.classList.add("only-" + b.dataset.view);
+      w.querySelectorAll("[data-view]").forEach(x => x.classList.toggle("on", x === b));
+    }));
+    const nb = w.querySelector("[data-act=notes]");
+    if (nb) nb.addEventListener("click", () => { tbl.classList.toggle("hide-notes"); nb.classList.toggle("on"); });
+  });
+
+  // directories
+  document.querySelectorAll(".directory").forEach(d => {
+    const q = d.querySelector("input.dq");
+    const sels = d.querySelectorAll("select.df");
+    const entries = d.querySelectorAll(".dir-entry");
+    const cnt = d.querySelector(".dir-count");
+    function apply() {
+      const term = (q.value || "").toLowerCase();
+      let shown = 0;
+      entries.forEach(e => {
+        let ok = !term || e.textContent.toLowerCase().includes(term);
+        sels.forEach(s => { if (s.value && e.dataset[s.dataset.field] !== s.value) ok = false; });
+        e.style.display = ok ? "" : "none"; if (ok) shown++;
+      });
+      cnt.textContent = shown + " of " + entries.length + " shown";
+    }
+    q.addEventListener("input", apply); sels.forEach(s => s.addEventListener("change", apply)); apply();
+  });
+
+  // chart tooltips
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  tip.parentElement.classList.add("chart");
+  document.querySelectorAll("[data-tip]").forEach(el => {
+    el.addEventListener("mousemove", ev => { tip.textContent = el.dataset.tip; tip.style.opacity = 1;
+      tip.style.left = (ev.clientX + 12) + "px"; tip.style.top = (ev.clientY + 12) + "px"; });
+    el.addEventListener("mouseleave", () => { tip.style.opacity = 0; });
+  });
+})();
+</script></body></html>

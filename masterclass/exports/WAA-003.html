@@ -1,0 +1,513 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WAA-003 · Research activity reconstruction</title><style>/* Masterclass presentation styles — one visual identity for every artifact. */
+:root {
+  --fs: 18px;
+  --bg: #f7f6f3;
+  --paper: #ffffff;
+  --ink: #1d1d1f;
+  --ink-2: #55555a;
+  --ink-3: #85858b;
+  --rule: #e3e1dc;
+  --accent: #1f4e79;
+  --accent-soft: #e8eef5;
+  --good: #1f6f43;
+  --good-soft: #e6f2ea;
+  --bad: #9a3412;
+  --bad-soft: #fbece4;
+  --note: #6b5b00;
+  --note-soft: #fbf6dc;
+  --q: #5b3f8c;
+  --q-soft: #efe9f7;
+  --serif: "Iowan Old Style", "Charter", "Georgia", "Cambria", serif;
+  --sans: -apple-system, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono: "SF Mono", "Menlo", "Consolas", monospace;
+}
+* { box-sizing: border-box; }
+html { font-size: var(--fs); }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans);
+  line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 2rem 6rem; }
+.narrow { max-width: 820px; }
+
+/* top bar */
+.bar { position: sticky; top: 0; z-index: 20; background: rgba(247,246,243,.96);
+  border-bottom: 1px solid var(--rule); backdrop-filter: blur(6px); }
+.bar .wrap { display: flex; align-items: center; gap: .6rem; padding-top: .5rem;
+  padding-bottom: .5rem; flex-wrap: wrap; font-size: .72rem; }
+.bar .crumb { color: var(--ink-3); margin-right: auto; text-decoration: none; }
+.bar button, .btn { font: inherit; font-size: .72rem; border: 1px solid var(--rule);
+  background: var(--paper); color: var(--ink); padding: .3rem .7rem; border-radius: 6px;
+  cursor: pointer; }
+.bar button:hover, .btn:hover { border-color: var(--accent); }
+.bar button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.seg { display: inline-flex; }
+.seg button { border-radius: 0; margin-left: -1px; }
+.seg button:first-child { border-radius: 6px 0 0 6px; }
+.seg button:last-child { border-radius: 0 6px 6px 0; }
+
+/* header */
+header.art { padding: 2.6rem 0 1.2rem; }
+.kicker { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--accent); font-weight: 600; }
+h1 { font-family: var(--serif); font-weight: 600; font-size: 2.1rem; line-height: 1.2;
+  margin: .4rem 0 .6rem; letter-spacing: -.01em; }
+.summary { font-size: 1.02rem; color: var(--ink-2); max-width: 760px; margin: 0; }
+h2 { font-family: var(--serif); font-weight: 600; font-size: 1.45rem; margin: 0 0 .9rem;
+  line-height: 1.25; }
+h3 { font-size: 1rem; margin: 1.2rem 0 .4rem; }
+section.sec { background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+  padding: 1.8rem 2rem; margin: 1.4rem 0; }
+.step-tag { float: right; font-size: .62rem; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; padding: .1rem .55rem; }
+.md p { margin: 0 0 .9rem; }
+.md p:last-child { margin-bottom: 0; }
+.md ul, .md ol { margin: 0 0 .9rem; padding-left: 1.3rem; }
+.md li { margin: .25rem 0; }
+mark { background: #fff1a8; padding: 0 .1em; }
+.md table, table.data { border-collapse: collapse; width: 100%; font-size: .82rem; margin: .4rem 0 1rem; }
+.md th, .md td, table.data th, table.data td { border-bottom: 1px solid var(--rule);
+  padding: .5rem .6rem; text-align: left; vertical-align: top; }
+.md th, table.data th { font-weight: 600; color: var(--ink-2); background: #faf9f6; }
+.caption { font-size: .74rem; color: var(--ink-3); margin-top: .4rem; }
+
+/* reveal mechanics */
+.reveal-gate { display: none; }
+body.recording .sec.revealable:not(.shown) > .sec-body { display: none; }
+body.recording .sec.revealable:not(.shown) > .reveal-gate { display: block; }
+.reveal-gate button { font: inherit; font-size: .8rem; padding: .55rem 1rem;
+  border: 1px dashed var(--accent); color: var(--accent); background: var(--accent-soft);
+  border-radius: 8px; cursor: pointer; }
+
+/* callouts */
+.callout { border-left: 4px solid var(--accent); background: var(--accent-soft);
+  padding: .9rem 1.2rem; border-radius: 0 8px 8px 0; margin: 1.2rem 0; font-size: .9rem; }
+.callout.fiction { border-color: #8a6d1c; background: #fbf6e6; }
+.callout.caution { border-color: var(--bad); background: var(--bad-soft); }
+.callout.principle { border-color: var(--good); background: var(--good-soft); }
+.callout.data { border-color: var(--accent); }
+.callout .lbl { font-weight: 700; font-size: .68rem; text-transform: uppercase;
+  letter-spacing: .07em; display: block; margin-bottom: .2rem; color: var(--ink-2); }
+
+/* questions */
+ol.questions { counter-reset: q; list-style: none; padding: 0; margin: 0; }
+ol.questions li { counter-increment: q; position: relative; padding: .6rem 0 .6rem 2.6rem;
+  border-bottom: 1px solid var(--rule); font-size: 1.02rem; }
+ol.questions li:last-child { border-bottom: 0; }
+ol.questions li::before { content: counter(q); position: absolute; left: 0; top: .55rem;
+  width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--q-soft); color: var(--q);
+  font-weight: 700; font-size: .8rem; display: flex; align-items: center; justify-content: center; }
+
+/* essay */
+.essay-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em;
+  color: var(--ink-3); margin-bottom: .8rem; display: flex; justify-content: space-between; gap: 1rem; }
+.essay-tools { margin: 0 0 1rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+.para-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; position: relative; }
+.essay.annotating .para-row { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.para-text { font-family: var(--serif); font-size: 1.08rem; line-height: 1.75; }
+.para-text p { margin: 0 0 1.1rem; }
+.pnum { position: absolute; left: -1.9rem; top: .25rem; font: 600 .62rem var(--sans);
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; width: 1.35rem;
+  height: 1.35rem; display: flex; align-items: center; justify-content: center; cursor: pointer;
+  background: var(--paper); }
+.pnum.has { color: var(--accent); border-color: var(--accent); }
+.para-notes { display: none; }
+.essay.annotating .para-notes { display: block; }
+.essay.annotating .para-row:not(.open) .para-notes .anno { display: none; }
+.essay.annotating .para-row:not(.open) .para-notes .anno-closed { display: block; }
+.anno-closed { display: none; font-size: .72rem; color: var(--ink-3); padding-top: .3rem; cursor: pointer; }
+.anno { font-size: .8rem; border-left: 3px solid var(--ink-3); padding: .45rem .8rem;
+  margin: 0 0 .8rem; background: #faf9f6; border-radius: 0 6px 6px 0; }
+.anno.strength { border-color: var(--good); background: var(--good-soft); }
+.anno.weakness { border-color: var(--bad); background: var(--bad-soft); }
+.anno.note { border-color: var(--note); background: var(--note-soft); }
+.anno.question { border-color: var(--q); background: var(--q-soft); }
+.anno .t { font-weight: 700; display: block; margin-bottom: .15rem; }
+.anno p { margin: 0 0 .4rem; } .anno p:last-child { margin: 0; }
+mark.hl { background: transparent; }
+.essay.annotating .para-row.open mark.hl.strength { background: #cfe9d8; }
+.essay.annotating .para-row.open mark.hl.weakness { background: #f6d5c3; }
+.essay.annotating .para-row.open mark.hl.note { background: #f4e9a8; }
+.essay.annotating .para-row.open mark.hl.question { background: #e2d7f2; }
+.count { font: .72rem var(--sans); color: var(--ink-3); }
+.count.over { color: var(--bad); font-weight: 700; }
+
+/* rewrite */
+.rw-tools { margin-bottom: 1rem; }
+table.rw { width: 100%; border-collapse: collapse; table-layout: fixed; }
+table.rw th { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3);
+  text-align: left; padding: 0 1rem .6rem 0; }
+table.rw td { vertical-align: top; padding: .9rem 1.2rem .9rem 0; border-top: 1px solid var(--rule);
+  font-family: var(--serif); font-size: 1rem; line-height: 1.7; }
+table.rw td.empty { color: var(--ink-3); font-style: italic; font-family: var(--sans); font-size: .8rem; }
+table.rw tr.note td { border-top: 0; padding-top: 0; font-family: var(--sans); font-size: .78rem;
+  color: var(--ink-2); }
+table.rw tr.note td div { background: var(--note-soft); border-left: 3px solid var(--note);
+  padding: .4rem .7rem; border-radius: 0 6px 6px 0; }
+.rw.hide-notes tr.note { display: none; }
+.rw.only-original .col-rev, .rw.only-revised .col-orig { display: none; }
+.rw.only-original td, .rw.only-revised td { font-size: 1.08rem; }
+
+/* variants */
+.variant { border: 1px solid var(--rule); border-radius: 8px; padding: 1.1rem 1.3rem; margin: 0 0 1rem; }
+.variant .vh { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  margin-bottom: .5rem; }
+.variant .vl { font-weight: 700; font-size: .85rem; }
+.variant .vt { font-family: var(--serif); font-size: 1.03rem; line-height: 1.7; }
+.variant .vt p { margin: 0 0 .8rem; }
+.verdict { display: inline-block; font-size: .68rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .06em; padding: .15rem .55rem; border-radius: 99px; background: var(--accent-soft);
+  color: var(--accent); }
+.v-eval { margin-top: .8rem; padding-top: .8rem; border-top: 1px dashed var(--rule); font-size: .88rem; }
+body.recording .variant:not(.shown) .v-eval, body.recording .variant:not(.shown) .verdict { display: none; }
+.v-btn { display: none; }
+body.recording .variant:not(.shown) .v-btn { display: inline-block; }
+
+/* critique */
+.crit { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.crit:first-child { border-top: 0; padding-top: 0; }
+.crit .passage { font-family: var(--serif); font-style: italic; background: #faf9f6;
+  border-left: 3px solid var(--ink-3); padding: .5rem .9rem; margin-bottom: .6rem; }
+.crit dl { display: grid; grid-template-columns: 9rem 1fr; gap: .35rem 1rem; margin: 0; font-size: .88rem; }
+.crit dt { font-weight: 700; color: var(--ink-2); font-size: .72rem; text-transform: uppercase;
+  letter-spacing: .05em; padding-top: .2rem; }
+.crit dd { margin: 0; }
+body.recording .crit:not(.shown) dl { display: none; }
+.c-btn { display: none; }
+body.recording .crit:not(.shown) .c-btn { display: inline-block; }
+
+/* dossier */
+.metrics { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: .8rem;
+  margin-bottom: 1.2rem; }
+.metric { border: 1px solid var(--rule); border-radius: 8px; padding: .7rem .9rem; }
+.metric .ml { font-size: .66rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); }
+.metric .mv { font-size: 1.05rem; font-weight: 600; margin-top: .1rem; }
+
+/* timeline */
+.tl { border-left: 2px solid var(--rule); margin-left: .5rem; padding-left: 1.4rem; }
+.tl-item { position: relative; margin-bottom: 1.2rem; }
+.tl-item::before { content: ""; position: absolute; left: -1.85rem; top: .45rem; width: .7rem;
+  height: .7rem; border-radius: 50%; background: var(--accent); }
+.tl-when { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--accent);
+  font-weight: 700; }
+.tl-title { font-weight: 600; }
+
+/* decision tree */
+.dt-node { border: 1px solid var(--rule); border-radius: 8px; padding: .8rem 1rem; margin: .5rem 0; }
+.dt-q { font-weight: 600; }
+.dt-opt { margin: .5rem 0 0 1.2rem; }
+.dt-opt > summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.dt-leaf { background: var(--good-soft); border-radius: 6px; padding: .5rem .8rem; margin-top: .4rem; font-size: .9rem; }
+
+/* directory */
+.dir-tools { display: flex; gap: .6rem; flex-wrap: wrap; margin-bottom: .8rem; }
+.dir-tools input, .dir-tools select { font: inherit; font-size: .78rem; padding: .35rem .6rem;
+  border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); }
+.dir-tools input { min-width: 260px; }
+.dir-entry { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.dir-entry h3 { margin: 0 0 .1rem; font-size: 1rem; }
+.dir-entry .org { color: var(--ink-2); font-size: .82rem; }
+.dir-entry dl { display: grid; grid-template-columns: 10rem 1fr; gap: .25rem 1rem; font-size: .82rem;
+  margin: .6rem 0 0; }
+.dir-entry dt { color: var(--ink-3); }
+.dir-entry dd { margin: 0; }
+.dir-count { font-size: .74rem; color: var(--ink-3); align-self: center; }
+
+/* chart */
+.chart-q { font-weight: 600; margin-bottom: .6rem; }
+.chart svg { max-width: 100%; height: auto; font-family: var(--sans); }
+.chart .tip { position: fixed; pointer-events: none; background: #1d1d1f; color: #fff; font-size: .72rem;
+  padding: .35rem .55rem; border-radius: 5px; opacity: 0; transition: opacity .1s; z-index: 50; }
+.chart-anno { font-size: .85rem; margin: .8rem 0 0; padding-left: 1.2rem; }
+details.tableview { margin-top: .8rem; font-size: .78rem; }
+details.tableview summary { cursor: pointer; color: var(--accent); }
+
+/* notes page */
+.notes h2 { margin-top: 2rem; }
+.notes ul { padding-left: 1.2rem; }
+.meta-grid { display: grid; grid-template-columns: 12rem 1fr; gap: .4rem 1rem; font-size: .86rem; }
+.meta-grid dt { color: var(--ink-3); }
+.meta-grid dd { margin: 0; }
+.score { display: inline-block; min-width: 1.6rem; text-align: center; font-weight: 700;
+  border-radius: 5px; padding: 0 .3rem; background: var(--good-soft); color: var(--good); }
+.score.low { background: var(--bad-soft); color: var(--bad); }
+
+footer.art { font-size: .72rem; color: var(--ink-3); margin-top: 3rem; border-top: 1px solid var(--rule);
+  padding-top: 1rem; }
+@media print { .bar, .reveal-gate, .v-btn, .c-btn, .essay-tools, .rw-tools { display: none !important; }
+  body.recording .sec.revealable > .sec-body { display: block !important; } }
+</style></head><body class=""><div class="bar"><div class="wrap"><a class="crumb" href="../dashboard/index.html">← Library</a><a class="btn" href="notes/WAA-003.html">Presenter notes</a><span class="seg"><button data-mode="recording">Recording mode</button><button data-mode="study">Study mode</button></span><button id="reveal-all">Reveal all</button><button id="reset-reveals">Reset</button><button data-fs="-1">A−</button><button data-fs="1">A+</button></div></div><div class="wrap"><header class="art"><div class="kicker">Work and Activities Masterclass · WAA-003</div><h1>Research activity reconstruction</h1><p class="summary">A fictional undergraduate's cancer biology research entry starts as a list of
+laboratory techniques. Using only facts from her notes, we rebuild it around the
+question, why it matters, what she decided, the result that surprised her, and an
+accurate status line, through an intermediate version to a strong one. Then we explain
+the project to a smart nonspecialist and draft a most-meaningful-experience remark.</p></header><div class="callout fiction"><span class="lbl">Fictional educational example</span><div class="md"><p>Nadia (applicant APL-052), Prairie State University, her lab, mentors and every result
+on this page are fictional. The experiments are realistic in design, but the findings
+are invented for teaching and must not be cited as real science.</p></div></div><section class="sec" id="s1"><span class="step-tag">present</span><h2>The applicant (fictional)</h2><div class="sec-body"><div class="metrics"><div class="metric"><div class="ml">Year</div><div class="mv">Senior, biochemistry</div></div><div class="metric"><div class="ml">Applying</div><div class="mv">MD only (not MD-PhD)</div></div><div class="metric"><div class="ml">Research</div><div class="mv">Jan 2024 – present, ~1,150 hours</div></div><div class="metric"><div class="ml">Output</div><div class="mv">Two campus symposium posters; no publication</div></div></div><div class="md"><p>Nadia is careful, self-critical and more comfortable explaining methods than talking
+about herself. Her draft leans on technique names because they feel safe and
+verifiable. When asked to explain her project out loud, she does it clearly and in
+plain language. She plans to mark this entry as a most meaningful experience.</p></div></div></section><section class="sec" id="s2"><span class="step-tag">present</span><h2>Experience notes (from the locked fact sheet)</h2><div class="sec-body"><div class="md"><p><strong>The lab's question.</strong> Why do colorectal cancer cells stop responding to the
+chemotherapy drug 5-fluorouracil (5-FU)? Before Nadia joined, the lab made a
+5-FU-resistant version of the HCT116 colorectal cancer cell line and used RNA sequencing
+to find genes more active in resistant cells.</p>
+<p><strong>Her project.</strong> Does one of those candidate genes help <em>cause</em> resistance? If it's
+knocked down with siRNA in resistant cells, do they become more sensitive to 5-FU? The
+gene is unpublished; the PI asked lab members not to name it outside the lab.</p>
+<p><strong>What happened.</strong></p>
+<ul>
+<li>Jan–Aug 2024: learned cell culture; ran viability (MTT) assays for her postdoc mentor's experiments.</li>
+<li>Fall 2024: first knockdowns cut the gene's mRNA about 80% at 48 hours (qPCR), but Western blots showed the protein only slightly reduced. She assumed the antibody or transfection had failed, repeated it, and got the same result. For about six weeks she nearly concluded she was bad at bench work.</li>
+<li>She read about protein half-life, reasoned the existing protein might be slow to break down, and <strong>proposed</strong> a 48/72/96-hour time course. By 96 hours protein was clearly reduced (~60% by densitometry).</li>
+<li>New problem: by 96 hours plus 48 hours of drug, control wells were overcrowded. She tested three seeding densities and chose one that kept cells below confluence.</li>
+<li>Summer 2025 (10-week campus fellowship, 40 hrs/week): in <strong>two of three</strong> biological replicates, knockdown made resistant cells <strong>modestly</strong> more sensitive to 5-FU. The third showed no difference.</li>
+<li>Spring 2026: repeating with more replicates; results not yet in.</li>
+<li>Wrote the lab's protocol for the 96-hour time course; training a new undergraduate with it since January 2026.</li>
+</ul>
+<p><strong>Status.</strong> Posters at the PSU Undergraduate Research Symposium, April 2025 (time-course
+optimization) and April 2026 (preliminary viability results). No publication. The PI has
+said the data <em>may</em> be included in a manuscript the lab is preparing if results hold;
+authorship has not been discussed.</p>
+<p><strong>Her own words on why it matters:</strong> "If you know which genes help tumor cells survive
+the drug, you might eventually be able to block them and make the drug work again.
+We're a long way from that. My part is just asking whether this one gene matters at all."</p></div></div></section><section class="sec" id="s3"><span class="step-tag">present</span><h2>The original description</h2><div class="sec-body"><div class="essay"><div class="essay-label"><span>Research activity description — Nadia&#x27;s draft (fictional)</span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">666 / 700 characters</span></div><div class="essay-tools"><button class="btn" data-act="annotate">Annotations</button><button class="btn" data-act="openall">Open all annotations</button><span class="count">Click a paragraph number to reveal its notes</span></div><div style="padding-left:1.9rem"><div class="para-row"><span class="pnum has">1</span><div class="para-text"><p>Research Assistant, Cancer Biology Laboratory. <mark class="hl weakness">Techniques: mammalian cell culture</mark> (HCT116 and 5-FU-resistant HCT116 subline), siRNA transfection (Lipofectamine), RNA extraction, cDNA synthesis, RT-qPCR (ΔΔCt analysis), SDS-PAGE and Western blotting, densitometry (ImageJ), MTT cell viability assays, dose-response curve fitting (GraphPad Prism), <mark class="hl weakness">aseptic technique, laboratory notebook documentation</mark>. <mark class="hl weakness">Assisted postdoctoral fellow with experiments investigating mechanisms of chemoresistance in colorectal cancer</mark>. <mark class="hl note">Presented posters at PSU Undergraduate Research Symposium (2025, 2026)</mark>. <mark class="hl weakness">Trained new undergraduate researcher.</mark> <mark class="hl question">Summer Undergraduate Research Fellow (2025)</mark>.</p></div><div class="para-notes"><div class="anno-closed">¶1 — 6 annotations (click to open)</div><div class="anno weakness"><span class="t">Methods, not meaning</span><div class="md"><p>About 60% of the characters go to a list of techniques and software. The list is
+accurate and looks rigorous, which is why applicants like it. But it tells the
+reader what tools she used, not what she was trying to find out or what she
+figured out. Most readers outside the field can't tell a routine technique from a
+demanding one, and readers inside it know these are standard
+undergraduate-lab methods. Either way, the list doesn't distinguish her.</p></div></div><div class="anno weakness"><span class="t">Padding</span><div class="md"><p>Aseptic technique and keeping a notebook are baseline expectations in any cell
+culture lab. Listing them signals that the list is being filled out, and costs
+about 50 characters.</p></div></div><div class="anno weakness"><span class="t">Her own project disappears</span><div class="md"><p>This is the only sentence about the science, and it describes her as an
+assistant on someone else's work. That was true in her first eight months. Since
+fall 2024 she has had her own question, made her own decisions, and written a
+protocol the lab now uses. "Assisted" erases all of it. It also leaves the
+question unstated: "mechanisms of chemoresistance" is the lab's field, not her
+project.</p></div></div><div class="anno note"><span class="t">Status: accurate, but underused</span><div class="md"><p>Good: no inflation. But posters on <em>what</em>? The 2025 poster was about solving the
+protein-timing problem, the most interesting part of her work, and the reader
+can't know that.</p></div></div><div class="anno weakness"><span class="t">A contribution stated as a title</span><div class="md"><p>The more telling fact is that she wrote the protocol she trains with, a sign the
+lab trusts her method. As written it reads like a routine duty.</p></div></div><div class="anno question"><span class="t">Where should the fellowship go?</span><div class="md"><p>A funded fellowship is worth recording, but it may belong in the entry's title
+or the honors section rather than in a 700-character description. Ask the
+applicant where else it appears before spending characters on it.</p></div></div></div></div></div></div></div></section><section class="sec" id="s4"><span class="step-tag">reason</span><h2>Before we reconstruct it</h2><div class="sec-body"><ol class="questions"><li>After reading the draft, can you state the project's question in one sentence? Its main finding?</li><li>Which single fact in the experience notes best shows Nadia thinking like a scientist?</li><li>The positive result appeared in two of three replicates. How should that be described in 700 characters without overclaiming or burying it?</li><li>The PI says the data 'may' go into a manuscript. What, if anything, should the description say about that?</li><li>Is there any reason to keep some technique names?</li></ol></div></section><section class="sec revealable" id="s5"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: Reconstruction worksheet: five things a research entry should answer</button></div><div class="sec-body"><h2>Reconstruction worksheet: five things a research entry should answer</h2><div style="overflow-x:auto"><table class="data"><tr><th>Element</th><th>What the draft says</th><th>What the notes contain</th><th>What to keep in mind</th></tr><tr><td><ol>
+<li>The question</li>
+</ol></td><td>"mechanisms of chemoresistance" (the lab's field)</td><td>Does this candidate gene help cause 5-FU resistance? If switched off, do resistant cells become sensitive?</td><td>State it as a question a nonspecialist can follow</td></tr><tr><td><ol start="2">
+<li>Why it matters</li>
+</ol></td><td>Nothing</td><td>Her words: knowing which genes help cells survive the drug might eventually let someone block them</td><td>Keep it modest; she says 'we're a long way from that'</td></tr><tr><td><ol start="3">
+<li>What she did and decided</li>
+</ol></td><td>"Assisted postdoctoral fellow"</td><td>Own project since fall 2024; proposed the time course; re-optimized seeding density; wrote the protocol</td><td>Distinguish what she did alone, what she proposed, and what she did with approval</td></tr><tr><td><ol start="4">
+<li>Unexpected result and response</li>
+</ol></td><td>Nothing</td><td>mRNA down ~80%, protein barely changed; repeated; reasoned about protein half-life; proposed 96-hour time course</td><td>This is the entry's best evidence; give it room</td></tr><tr><td><ol start="5">
+<li>Current status</li>
+</ol></td><td>Two posters</td><td>Two posters; 2 of 3 replicates modestly positive; repeating; no publication; manuscript possible but unconfirmed, authorship not discussed</td><td>Say 'preliminary.' Don't mention the manuscript in the description (see below).</td></tr></table></div><div class="caption">Every answer comes from the fact sheet. Where the draft is silent, the editor asks the applicant rather than filling the gap.</div></div></section><section class="sec revealable" id="s6"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Step 1: original to intermediate</button></div><div class="sec-body"><h2>Step 1: original to intermediate</h2><div class="rw-wrap"><div class="rw-tools"><span class="seg"><button class="btn on" data-view="both">Side by side</button><button class="btn" data-view="original">Original only</button><button class="btn" data-view="revised">Revised only</button></span> <button class="btn" data-act="notes">Revision notes</button></div><table class="rw hide-notes"><tr><th class="col-orig">Original draft · <span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">666 / 700 characters</span></th><th class="col-rev">Intermediate version · <span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">629 / 700 characters</span></th></tr><tr><td class="col-orig"><p>Research Assistant, Cancer Biology Laboratory. Techniques: mammalian cell culture (HCT116 and 5-FU-resistant HCT116 subline), siRNA transfection (Lipofectamine), RNA extraction, cDNA synthesis, RT-qPCR (ΔΔCt analysis), SDS-PAGE and Western blotting, densitometry (ImageJ), MTT cell viability assays, dose-response curve fitting (GraphPad Prism), aseptic technique, laboratory notebook documentation.</p></td><td class="col-rev"><p>Our lab studies resistance to the chemotherapy drug 5-fluorouracil (5-FU) in colorectal cancer. My project investigates whether a candidate gene contributes to this resistance. I knock down the gene with siRNA in resistant cancer cells, confirm the knockdown with qPCR and Western blotting, and measure cell viability after drug treatment using MTT assays.</p></td></tr><tr class="note"><td colspan="2"><div>The technique list becomes a sentence describing the experiment's logic. A clear improvement, but the methods still take most of the space.</div></td></tr><tr><td class="col-orig"><p>Assisted postdoctoral fellow with experiments investigating mechanisms of chemoresistance in colorectal cancer. Presented posters at PSU Undergraduate Research Symposium (2025, 2026). Trained new undergraduate researcher. Summer Undergraduate Research Fellow (2025).</p></td><td class="col-rev"><p>I optimized the knockdown protocol and presented my work at two university research symposia (2025, 2026). I also trained a new undergraduate researcher. This experience strengthened my problem-solving skills and taught me that research requires patience and perseverance.</p></td></tr><tr class="note"><td colspan="2"><div>"Assisted" is gone and she now owns a project. But "optimized the knockdown protocol" compresses her best story into three words, and the closing sentence adds generic claims.</div></td></tr></table></div></div></section><section class="sec revealable" id="s7"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: What the intermediate version still misses</button></div><div class="sec-body"><h2>What the intermediate version still misses</h2><div class="md"><p>This is the version most applicants reach after the first round of feedback ("explain
+your project, use 'I'"). It is genuinely better: a reader now knows the project's
+question and that it's hers. Character count: 629 (original: 666).</p>
+<p>What it still hides:</p>
+<ul>
+<li><strong>"I optimized the knockdown protocol"</strong> is the entire unexpected-result story in four
+  words. To a reader, "optimized" sounds routine: adjusting a concentration. What
+  actually happened is that she noticed a contradiction (RNA down, protein not), resisted
+  the easy explanation (I made an error), formed a hypothesis (the protein outlasts its
+  message), proposed a test, and then solved the problem the test created. That sequence
+  is the best evidence of scientific thinking in her whole application.</li>
+<li><strong>No result.</strong> The reader doesn't know whether anything was found, and so may assume
+  nothing was. The truthful answer (modest effect in two of three replicates, being
+  repeated) is more impressive than silence because it shows she reports uncertainty
+  accurately.</li>
+<li><strong>"Patience and perseverance"</strong> is a claim. The six weeks of puzzling Western blots
+  are the evidence, and they aren't mentioned.</li>
+<li>The methods sentence is still the longest in the entry.</li>
+</ul></div></div></section><section class="sec revealable" id="s8"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Step 2: intermediate to strong</button></div><div class="sec-body"><h2>Step 2: intermediate to strong</h2><div class="rw-wrap"><div class="rw-tools"><span class="seg"><button class="btn on" data-view="both">Side by side</button><button class="btn" data-view="original">Original only</button><button class="btn" data-view="revised">Revised only</button></span> <button class="btn" data-act="notes">Revision notes</button></div><table class="rw hide-notes"><tr><th class="col-orig">Intermediate version · <span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">629 / 700 characters</span></th><th class="col-rev">Strong version · <span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">699 / 700 characters</span></th></tr><tr><td class="col-orig"><p>Our lab studies resistance to the chemotherapy drug 5-fluorouracil (5-FU) in colorectal cancer. My project investigates whether a candidate gene contributes to this resistance.</p></td><td class="col-rev"><p>Our lab studies why colorectal cancer cells stop responding to the chemotherapy drug 5-FU. My project asks whether one gene that is more active in resistant cells helps cause that resistance: if I switch it off, do the cells become sensitive again?</p></td></tr><tr class="note"><td colspan="2"><div>The question is now stated so a nonspecialist can follow it, including why this gene (more active in resistant cells) and the logic of the test.</div></td></tr><tr><td class="col-orig"><p>I knock down the gene with siRNA in resistant cancer cells, confirm the knockdown with qPCR and Western blotting, and measure cell viability after drug treatment using MTT assays. I optimized the knockdown protocol</p></td><td class="col-rev"><p>My first knockdowns cut the gene's RNA by about 80%, yet the protein barely changed. Rather than assume the experiment had failed, I proposed a longer time course and found the protein dropped by 96 hours, which meant re-optimizing how densely I plated cells.</p></td></tr><tr class="note"><td colspan="2"><div>The methods sentence and "optimized" become the unexpected result and her response. Technique names disappear; the reasoning remains.</div></td></tr><tr><td class="col-orig"><p>and presented my work at two university research symposia (2025, 2026). I also trained a new undergraduate researcher. This experience strengthened my problem-solving skills and taught me that research requires patience and perseverance.</p></td><td class="col-rev"><p>In two of three replicates, knockdown made resistant cells modestly more sensitive; I am repeating it now. Two symposium posters (2025, 2026); I wrote the protocol I now teach a new student.</p></td></tr><tr class="note"><td colspan="2"><div>Adds the result with its real limits, replaces the generic closing with status, and upgrades 'trained' to the more telling fact that she wrote the protocol.</div></td></tr></table></div><h3>Revision decisions</h3><table class="data"><tr><th>Change</th><th>Why</th><th>Fact-sheet basis</th></tr><tr><td>Stated the question as a yes/no test a nonspecialist can follow</td><td>Readers can't evaluate a contribution without knowing what was being asked.</td><td>Fact sheet: her_project; lab_question (gene more active in resistant cells per RNA-seq)</td></tr><tr><td>Removed all technique names except 'knockdowns' (and 'time course')</td><td>Techniques are standard; the reasoning is what distinguishes her. 'Knockdown' is explained by context ('switch it off').</td><td>Fact sheet: techniques (unchanged; simply not listed)</td></tr><tr><td>Replaced 'optimized the protocol' with the RNA/protein mismatch and her proposal</td><td>Shows a decision under uncertainty, which is the strongest evidence of scientific thinking in the file.</td><td>Fact sheet: timeline, fall 2024 (80% mRNA, protein slightly reduced; proposed 48/72/96 h; reduced by 96 h)</td></tr><tr><td>Included the seeding-density problem in a clause</td><td>Shows that solving one problem created another, and she handled it. A clause is enough.</td><td>Fact sheet: timeline (tested three seeding densities)</td></tr><tr><td>Stated the result as 'two of three replicates... modestly... repeating it now'</td><td>Accurate, specific, and shows she reports uncertainty honestly. Neither overclaims nor hides the finding.</td><td>Fact sheet: summer 2025 (2 of 3 replicates, modest); spring 2026 repeating</td></tr><tr><td>Omitted the possible manuscript</td><td>The PI said it <em>may</em> happen; authorship hasn't been discussed. Mentioning it in 700 characters invites a reader to infer more than is true. If asked in an interview, she can describe it exactly.</td><td>Fact sheet: publication_status</td></tr><tr><td>Replaced 'trained a new undergraduate' with 'I wrote the protocol I now teach a new student'</td><td>Writing the lab's protocol shows the lab trusts her method; it's more distinctive than training.</td><td>Fact sheet: timeline (wrote the 96-hour protocol; training since Jan 2026)</td></tr><tr><td>Cut 'problem-solving skills... patience and perseverance'</td><td>The time-course story demonstrates both; stating them adds nothing.</td><td>None needed (deletion)</td></tr><tr><td>Dropped the fellowship from the description</td><td>Characters are better spent on reasoning; the fellowship can appear in the entry title or honors section. Ask the applicant where it's listed.</td><td>Fact sheet: hours (summer 2025 fellowship)</td></tr></table></div></section><section class="sec revealable" id="s9"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: The three versions side by side</button></div><div class="sec-body"><h2>The three versions side by side</h2><div class="variant"><div class="vh"><span class="vl">Original</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">666 / 700 characters</span> <span class="verdict">Tools, not thinking</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="vt"><p>Research Assistant, Cancer Biology Laboratory. Techniques: mammalian cell culture (HCT116 and 5-FU-resistant HCT116 subline), siRNA transfection (Lipofectamine), RNA extraction, cDNA synthesis, RT-qPCR (ΔΔCt analysis), SDS-PAGE and Western blotting, densitometry (ImageJ), MTT cell viability assays, dose-response curve fitting (GraphPad Prism), aseptic technique, laboratory notebook documentation. Assisted postdoctoral fellow with experiments investigating mechanisms of chemoresistance in colorectal cancer. Presented posters at PSU Undergraduate Research Symposium (2025, 2026). Trained new undergraduate researcher. Summer Undergraduate Research Fellow (2025).</p></div><div class="v-eval md"><p>Tells the reader what equipment she used. No question, no decision, no result. Her
+own project is described as assisting someone else.</p></div></div><div class="variant"><div class="vh"><span class="vl">Intermediate</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">629 / 700 characters</span> <span class="verdict">Clear project, hidden reasoning</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="vt"><p>Our lab studies resistance to the chemotherapy drug 5-fluorouracil (5-FU) in colorectal cancer. My project investigates whether a candidate gene contributes to this resistance. I knock down the gene with siRNA in resistant cancer cells, confirm the knockdown with qPCR and Western blotting, and measure cell viability after drug treatment using MTT assays. I optimized the knockdown protocol and presented my work at two university research symposia (2025, 2026). I also trained a new undergraduate researcher. This experience strengthened my problem-solving skills and taught me that research requires patience and perseverance.</p></div><div class="v-eval md"><p>The project and ownership are visible. Her reasoning, the result and its limits are
+not, and the closing is generic.</p></div></div><div class="variant"><div class="vh"><span class="vl">Strong</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">699 / 700 characters</span> <span class="verdict">Strong</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="vt"><p>Our lab studies why colorectal cancer cells stop responding to the chemotherapy drug 5-FU. My project asks whether one gene that is more active in resistant cells helps cause that resistance: if I switch it off, do the cells become sensitive again? My first knockdowns cut the gene's RNA by about 80%, yet the protein barely changed. Rather than assume the experiment had failed, I proposed a longer time course and found the protein dropped by 96 hours, which meant re-optimizing how densely I plated cells. In two of three replicates, knockdown made resistant cells modestly more sensitive; I am repeating it now. Two symposium posters (2025, 2026); I wrote the protocol I now teach a new student.</p></div><div class="v-eval md"><p>Question, rationale, her decision under uncertainty, an honest result, and status,
+in 699 characters. A nonspecialist can follow it; a scientist will recognize the
+RNA/protein mismatch as a real problem handled well.</p>
+<p>A trade-off worth naming: at 699 characters there's no room left. If Nadia wanted
+to include the fellowship or her uncertainty in more detail, the MME remarks are the
+place (below). Some editors would cut "which meant re-optimizing how densely I
+plated cells" to make room; it's a judgment call.</p></div></div></div></section><section class="sec revealable" id="s10"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Explaining the project to an educated nonspecialist</button></div><div class="sec-body"><h2>Explaining the project to an educated nonspecialist</h2><div class="md"><p>A useful test before writing any research entry: explain the project to a smart friend
+in another major in three sentences, without jargon. If you can't, the description
+won't work either. Here is Nadia's version, built from her own words in the notes:</p>
+<blockquote>
+<p>Some colon cancer cells stop responding to a common chemo drug. Our lab found a gene
+that's more active in the resistant cells, and I'm testing whether switching it off
+makes the drug work again. So far it helps a little in two out of three experiments,
+which isn't enough to be sure, so I'm repeating it.</p>
+</blockquote>
+<p>Then translate each term you're tempted to use. If the plain version works, use it in the
+description; keep the technical term only where it carries information the plain version
+doesn't.</p>
+<table>
+<thead>
+<tr>
+<th>Technical term</th>
+<th>Plain version</th>
+<th>Keep the term in the description?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>siRNA knockdown</td>
+<td>Temporarily switching a gene off</td>
+<td>"Knockdown" once, with context, is fine</td>
+</tr>
+<tr>
+<td>RT-qPCR</td>
+<td>Measures how much of the gene's message (RNA) the cell is making</td>
+<td>No; "the gene's RNA" says it</td>
+</tr>
+<tr>
+<td>Western blot</td>
+<td>Measures how much of the protein is present</td>
+<td>No; "the protein" says it</td>
+</tr>
+<tr>
+<td>Protein half-life</td>
+<td>How long a protein lasts before the cell breaks it down</td>
+<td>No; the story implies it</td>
+</tr>
+<tr>
+<td>MTT assay</td>
+<td>Measures how many cells are still alive</td>
+<td>No; "more sensitive" says it</td>
+</tr>
+<tr>
+<td>Biological replicate</td>
+<td>Repeating the whole experiment on a separate batch of cells</td>
+<td>Use "replicates"; most readers understand it</td>
+</tr>
+<tr>
+<td>Seeding density</td>
+<td>How crowded the cells start out in the dish</td>
+<td>Plain version is clearer</td>
+</tr>
+</tbody>
+</table>
+<p><strong>When technique names do belong.</strong> In an MD-PhD application, where readers will judge
+research training directly. When a technique itself signals independence (for example,
+a method the applicant set up or adapted for the lab). In an interview, when asked "what
+did you actually do day to day?" Nadia is applying MD only, so none of these applies to
+the description.</p>
+<p><strong>The unpublished gene.</strong> The PI asked lab members not to name the gene outside the lab.
+"One gene that is more active in resistant cells" is accurate and costs nothing. This
+restriction is common in active labs; respect it and say "our candidate gene" if asked.</p></div></div></section><section class="sec revealable" id="s11"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Bonus: most-meaningful-experience remarks</button></div><div class="sec-body"><h2>Bonus: most-meaningful-experience remarks</h2><div class="essay"><div class="essay-label"><span>MME additional remarks — draft built from the fact sheet (fictional)</span><span class="count" title="AMCAS most-meaningful-experience additional remarks limit (characters incl. spaces)">1,320 / 1,325 characters</span></div><div class="essay-tools"><button class="btn" data-act="annotate">Annotations</button><button class="btn" data-act="openall">Open all annotations</button><span class="count">Click a paragraph number to reveal its notes</span></div><div style="padding-left:1.9rem"><div class="para-row"><span class="pnum has">1</span><div class="para-text"><p>The most useful thing this project taught me was the difference between an experiment that failed and one that told me something I didn't expect. For six weeks in fall 2024, every Western blot showed the protein barely changed even though its RNA had dropped. I assumed I had made a mistake and <mark class="hl strength">nearly concluded I was bad at bench work</mark>. Repeating the experiment gave the same answer, so I started treating the result as information: if the RNA was gone and the protein wasn't, maybe the protein was simply outlasting its message. <mark class="hl note">A longer time course supported that idea</mark>, and I have read unwelcome results differently since.</p></div><div class="para-notes"><div class="anno-closed">¶1 — 2 annotations (click to open)</div><div class="anno strength"><span class="t">Honest doubt, briefly</span><div class="md"><p>The MME space can hold what the description can't: what the experience was like.
+One clause of self-doubt makes the turn ("treating the result as information")
+believable without dramatizing it.</p></div></div><div class="anno note"><span class="t">&quot;Supported,&quot; not &quot;proved&quot;</span><div class="md"><p>Reduced protein at 96 hours is consistent with the half-life explanation; it
+doesn't prove it. The verb matches the evidence.</p></div></div></div></div><div class="para-row"><span class="pnum has">2</span><div class="para-text"><p>The harder lesson came at the end. I drafted my 2026 poster title as "knockdown restores sensitivity." My postdoc mentor asked, "Restores, or increases, in two of three?" The third replicate had shown no difference, and <mark class="hl strength">"restores" described what I hoped, not what I had</mark>. The poster now says "modestly increases" and "preliminary." I am repeating the experiment and do not know how it will come out.</p></div><div class="para-notes"><div class="anno-closed">¶2 — 1 annotation (click to open)</div><div class="anno strength"><span class="t">The most mature sentence in the file</span><div class="md"><p>Admitting she overstated her own result, and that a mentor caught it, is a risk
+that pays off. It shows exactly the integrity about evidence a reader wants
+in a future physician, and it's specific enough to be credible. Many applicants
+would leave this moment out because it doesn't flatter them.</p></div></div></div></div><div class="para-row"><span class="pnum has">3</span><div class="para-text"><p>Medicine also asks people to act on incomplete evidence and to explain it honestly to someone else. <mark class="hl note">I don't want to overstate the parallel</mark>; a poster title is not a conversation with a patient. But I have practiced saying exactly what my data show, and no more, and it is a habit I intend to keep.</p></div><div class="para-notes"><div class="anno-closed">¶3 — 1 annotation (click to open)</div><div class="anno note"><span class="t">A connection to medicine, held at the right size</span><div class="md"><p>The link is reasonable but easy to inflate. Naming the limit of the comparison
+is consistent with the whole entry's theme. An alternative is to cut this
+paragraph and end on "do not know how it will come out"; some readers will
+prefer that restraint. Both are defensible.</p></div></div></div></div></div></div></div></section><section class="sec revealable" id="s12"><span class="step-tag">generalize</span><div class="reveal-gate"><button>Reveal: How the MME remarks differ from the description</button></div><div class="sec-body"><h2>How the MME remarks differ from the description</h2><div class="md"><p>The description (699 characters) and the remarks (1,320 of 1,325) do different jobs and
+should not repeat each other.</p>
+<ul>
+<li><strong>The description</strong> answers <em>what was the project and what did you do?</em> It is factual,
+  compressed and outward-facing.</li>
+<li><strong>The MME remarks</strong> answer <em>why was this meaningful to you?</em> They can include what you
+  thought and felt, what you got wrong, and what changed in how you work, still
+  anchored to specific events.</li>
+</ul>
+<p>Nadia's remarks reuse only two facts from the description (the RNA/protein mismatch and
+two of three replicates) and add the experience of them: six weeks of doubt, a poster
+title she had to retract. Nothing in either text goes beyond the fact sheet.</p></div></div></section><section class="sec" id="s13"><span class="step-tag">generalize</span><h2>Questions to ask before rewriting a research entry</h2><div class="sec-body"><ol class="questions"><li>In one sentence a nonscientist could follow, what question does your project ask?</li><li>Why does anyone care about the answer? (Keep the claim modest.)</li><li>What did you do that was yours: a question, a decision, a protocol, an analysis, a fix?</li><li>What result surprised you, and what did you do next? Who proposed the next step?</li><li>What have you actually found, and how sure are you? How many replicates?</li><li>What exactly is the status: poster, talk, thesis, manuscript in preparation, submitted, published? Are you an author? Has that been confirmed?</li><li>Has your PI restricted what you can say about unpublished work?</li><li>Which technique names would a reader miss if you removed them?</li></ol></div></section><div class="callout principle"><span class="lbl">Principle</span><div class="md"><p><strong>Transferable lessons.</strong> (1) Lead with the question, not the toolkit. (2) The most
+persuasive research sentence describes a decision you made when something didn't go as
+expected. (3) Replace "optimized," "assisted" and "investigated" with what actually
+happened. (4) State results and status with their real limits: "two of three
+replicates," "preliminary," "poster." Precision about uncertainty is itself evidence of
+scientific maturity. (5) If a smart friend outside your field couldn't follow it,
+rewrite it.</p></div></div><footer class="art"><h3>Sources</h3><ul><li><a href="https://students-residents.aamc.org/applying-medical-school-amcas/publication/2027-amcas-applicant-guide">2027 AMCAS Applicant Guide (web chapters)</a> — Association of American Medical Colleges (accessed 2026-12-03)</li></ul><p>The Free Medical School Admissions Masterclass. Educational material only; not an official admissions rubric and not a prediction of any individual outcome.</p></footer></div><script>// Masterclass artifact page behaviour: recording/study modes, reveals, font size,
+// essay annotations, rewrite views, directory filters, chart tooltips.
+(function () {
+  const body = document.body;
+  const LS = window.localStorage;
+  const fsKey = "mc_fontsize";
+  const modeKey = "mc_mode";
+  function setFs(px) { document.documentElement.style.setProperty("--fs", px + "px"); LS.setItem(fsKey, px); }
+  setFs(parseInt(LS.getItem(fsKey) || "18", 10));
+  document.querySelectorAll("[data-fs]").forEach(b => b.addEventListener("click", () => {
+    const cur = parseInt(LS.getItem(fsKey) || "18", 10);
+    setFs(Math.max(13, Math.min(28, cur + parseInt(b.dataset.fs, 10))));
+  }));
+
+  function setMode(m) {
+    body.classList.toggle("recording", m === "recording");
+    document.querySelectorAll("[data-mode]").forEach(b => b.classList.toggle("on", b.dataset.mode === m));
+    LS.setItem(modeKey, m);
+  }
+  const urlMode = new URLSearchParams(location.search).get("mode");
+  setMode(urlMode || LS.getItem(modeKey) || "recording");
+  document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
+
+  // section reveals
+  document.querySelectorAll(".reveal-gate button").forEach(b => b.addEventListener("click", () => {
+    b.closest(".sec").classList.add("shown");
+  }));
+  // per-item reveals (variants, critiques)
+  document.querySelectorAll(".v-btn, .c-btn").forEach(b => b.addEventListener("click", () => {
+    b.closest(".variant, .crit").classList.add("shown");
+  }));
+  const resetBtn = document.getElementById("reset-reveals");
+  if (resetBtn) resetBtn.addEventListener("click", () => {
+    document.querySelectorAll(".shown").forEach(e => e.classList.remove("shown"));
+    document.querySelectorAll(".essay").forEach(e => e.classList.remove("annotating"));
+    document.querySelectorAll(".para-row.open").forEach(e => e.classList.remove("open"));
+    window.scrollTo({ top: 0 });
+  });
+  const allBtn = document.getElementById("reveal-all");
+  if (allBtn) allBtn.addEventListener("click", () => {
+    document.querySelectorAll(".sec.revealable, .variant, .crit").forEach(e => e.classList.add("shown"));
+  });
+
+  // essay annotations
+  document.querySelectorAll(".essay").forEach(es => {
+    const t = es.querySelector("[data-act=annotate]");
+    const all = es.querySelector("[data-act=openall]");
+    if (t) t.addEventListener("click", () => { es.classList.toggle("annotating"); t.classList.toggle("on"); });
+    if (all) all.addEventListener("click", () => {
+      es.classList.add("annotating"); if (t) t.classList.add("on");
+      es.querySelectorAll(".para-row").forEach(r => r.classList.add("open"));
+    });
+    es.querySelectorAll(".para-row").forEach(r => {
+      const open = () => { es.classList.add("annotating"); if (t) t.classList.add("on"); r.classList.toggle("open"); };
+      const n = r.querySelector(".pnum.has"); if (n) n.addEventListener("click", open);
+      const c = r.querySelector(".anno-closed"); if (c) c.addEventListener("click", open);
+    });
+  });
+
+  // rewrite views
+  document.querySelectorAll(".rw-wrap").forEach(w => {
+    const tbl = w.querySelector("table.rw");
+    w.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => {
+      tbl.classList.remove("only-original", "only-revised");
+      if (b.dataset.view !== "both") tbl.classList.add("only-" + b.dataset.view);
+      w.querySelectorAll("[data-view]").forEach(x => x.classList.toggle("on", x === b));
+    }));
+    const nb = w.querySelector("[data-act=notes]");
+    if (nb) nb.addEventListener("click", () => { tbl.classList.toggle("hide-notes"); nb.classList.toggle("on"); });
+  });
+
+  // directories
+  document.querySelectorAll(".directory").forEach(d => {
+    const q = d.querySelector("input.dq");
+    const sels = d.querySelectorAll("select.df");
+    const entries = d.querySelectorAll(".dir-entry");
+    const cnt = d.querySelector(".dir-count");
+    function apply() {
+      const term = (q.value || "").toLowerCase();
+      let shown = 0;
+      entries.forEach(e => {
+        let ok = !term || e.textContent.toLowerCase().includes(term);
+        sels.forEach(s => { if (s.value && e.dataset[s.dataset.field] !== s.value) ok = false; });
+        e.style.display = ok ? "" : "none"; if (ok) shown++;
+      });
+      cnt.textContent = shown + " of " + entries.length + " shown";
+    }
+    q.addEventListener("input", apply); sels.forEach(s => s.addEventListener("change", apply)); apply();
+  });
+
+  // chart tooltips
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  tip.parentElement.classList.add("chart");
+  document.querySelectorAll("[data-tip]").forEach(el => {
+    el.addEventListener("mousemove", ev => { tip.textContent = el.dataset.tip; tip.style.opacity = 1;
+      tip.style.left = (ev.clientX + 12) + "px"; tip.style.top = (ev.clientY + 12) + "px"; });
+    el.addEventListener("mouseleave", () => { tip.style.opacity = 0; });
+  });
+})();
+</script></body></html>

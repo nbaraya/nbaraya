@@ -1,0 +1,465 @@
+id: WAA-003
+series: Work and Activities Masterclass
+subseries: Research activities
+title: Research activity reconstruction
+format: rewrite
+stage: [primary]
+status: in_review
+fictional: true
+applicants: [APL-052]
+sources: [SRC-AMCAS-GUIDE]
+summary: |
+  A fictional undergraduate's cancer biology research entry starts as a list of
+  laboratory techniques. Using only facts from her notes, we rebuild it around the
+  question, why it matters, what she decided, the result that surprised her, and an
+  accurate status line, through an intermediate version to a strong one. Then we explain
+  the project to a smart nonspecialist and draft a most-meaningful-experience remark.
+metadata:
+  alt_titles:
+    - "Your research description is a list of techniques. Here's how to fix it."
+    - "Western blot, PCR, cell culture... so what? Rebuilding a research activity"
+  thumbnail: "A description made of technique names (PCR, Western blot, MTT) with most crossed out, and one handwritten question mark circled above it"
+  youtube_description: |
+    Many research descriptions read like a methods section: cell culture, PCR, Western
+    blot, MTT assay. Readers learn what equipment you touched, not what you figured out.
+    We take one fictional applicant's technique-heavy entry and rebuild it step by step
+    using only facts from her notes: the question, why it matters, what she specifically
+    decided, the unexpected result and how she responded, and an honest status line (posters,
+    preliminary data, no publication). We also show how to explain the project to a smart
+    nonspecialist and how to use the longer most-meaningful-experience space without
+    overstating results.
+
+    The applicant, lab, university and results are fictional. Character limits are from the
+    course fact file (AMCAS activity description and most-meaningful-experience remarks);
+    confirm them in your cycle's applicant guide.
+  duration_min: 28
+  audience: "Applicants with bench or clinical research experience; especially those whose drafts list methods"
+  objective: "Viewers can convert a technique-list research description into one that communicates the question, their reasoning and contribution, and an accurate status, without inventing results."
+  related: [WAA-001, WAA-002]
+presenter_notes:
+  hook: "This description lists nine techniques. After reading it, can you tell me what the project found, or what this student decided on her own?"
+  objective: "Communicate scientific reasoning and contribution, not equipment; state status precisely."
+  discussion_points:
+    - "Technique lists feel safe to applicants because they're verifiable. Explain why they still don't answer the reader's question."
+    - "The intermediate version is the most common 'fixed' version and still hides her reasoning."
+    - "The unexpected result (mRNA down, protein not) is the heart of the entry; spend time on why it shows thinking."
+    - "Status language: poster vs manuscript in preparation vs submitted vs published. Be exact."
+    - "Unpublished gene: the PI asked her not to name it. This is realistic and common; 'our candidate gene' is fine."
+    - "When techniques DO belong: MD-PhD applications, a short mention when the technique signals independence, or an interview answer."
+    - "MME bonus: the poster-title moment is the most mature thing in the file."
+  highlight:
+    - "Original: 'Assisted postdoctoral fellow with experiments investigating mechanisms of chemoresistance'"
+    - "Intermediate: 'I optimized the knockdown protocol'"
+    - "Strong: 'Rather than assume the experiment had failed, I proposed a longer time course'"
+    - "Strong: 'In two of three replicates... modestly more sensitive; I am repeating it now'"
+    - "MME: 'Restores, or increases, in two of three?'"
+  reveal_sequence:
+    - "Fiction note, applicant snapshot, experience notes (present)"
+    - "Original description with annotations closed; viewer questions (reason)"
+    - "Open annotations one by one (analysis)"
+    - "Reconstruction worksheet: five elements mapped to facts"
+    - "Original → intermediate rewrite; discuss what it still misses"
+    - "Intermediate → strong rewrite with revision decisions"
+    - "Explaining it to a nonspecialist (jargon table)"
+    - "Bonus: MME remarks"
+    - "Questions to ask before rewriting; transferable lessons"
+  caveats:
+    - "All results are fictional. Do not present the 5-FU findings as real science."
+    - "The general statement that 5-FU is a chemotherapy drug used in colorectal cancer is background, not an admissions fact; keep it general."
+    - "Do not suggest that publications are needed or that posters are worth less; status should simply be accurate."
+    - "Character limits from the course fact file, pending verification."
+  key_lessons:
+    - "Lead with the question, not the toolkit."
+    - "A decision you made in response to an unexpected result is the best evidence of scientific thinking."
+    - "State status exactly: poster, preliminary, in progress, manuscript in preparation (if true), never more."
+    - "If a smart roommate couldn't follow it, rewrite it."
+sections:
+  - type: callout
+    kind: fiction
+    body: |
+      Nadia (applicant APL-052), Prairie State University, her lab, mentors and every result
+      on this page are fictional. The experiments are realistic in design, but the findings
+      are invented for teaching and must not be cited as real science.
+
+  - type: dossier
+    heading: The applicant (fictional)
+    step: present
+    metrics:
+      - {label: Year, value: "Senior, biochemistry"}
+      - {label: Applying, value: "MD only (not MD-PhD)"}
+      - {label: Research, value: "Jan 2024 – present, ~1,150 hours"}
+      - {label: Output, value: "Two campus symposium posters; no publication"}
+    body: |
+      Nadia is careful, self-critical and more comfortable explaining methods than talking
+      about herself. Her draft leans on technique names because they feel safe and
+      verifiable. When asked to explain her project out loud, she does it clearly and in
+      plain language. She plans to mark this entry as a most meaningful experience.
+
+  - type: text
+    heading: Experience notes (from the locked fact sheet)
+    step: present
+    body: |
+      **The lab's question.** Why do colorectal cancer cells stop responding to the
+      chemotherapy drug 5-fluorouracil (5-FU)? Before Nadia joined, the lab made a
+      5-FU-resistant version of the HCT116 colorectal cancer cell line and used RNA sequencing
+      to find genes more active in resistant cells.
+
+      **Her project.** Does one of those candidate genes help *cause* resistance? If it's
+      knocked down with siRNA in resistant cells, do they become more sensitive to 5-FU? The
+      gene is unpublished; the PI asked lab members not to name it outside the lab.
+
+      **What happened.**
+
+      - Jan–Aug 2024: learned cell culture; ran viability (MTT) assays for her postdoc mentor's experiments.
+      - Fall 2024: first knockdowns cut the gene's mRNA about 80% at 48 hours (qPCR), but Western blots showed the protein only slightly reduced. She assumed the antibody or transfection had failed, repeated it, and got the same result. For about six weeks she nearly concluded she was bad at bench work.
+      - She read about protein half-life, reasoned the existing protein might be slow to break down, and **proposed** a 48/72/96-hour time course. By 96 hours protein was clearly reduced (~60% by densitometry).
+      - New problem: by 96 hours plus 48 hours of drug, control wells were overcrowded. She tested three seeding densities and chose one that kept cells below confluence.
+      - Summer 2025 (10-week campus fellowship, 40 hrs/week): in **two of three** biological replicates, knockdown made resistant cells **modestly** more sensitive to 5-FU. The third showed no difference.
+      - Spring 2026: repeating with more replicates; results not yet in.
+      - Wrote the lab's protocol for the 96-hour time course; training a new undergraduate with it since January 2026.
+
+      **Status.** Posters at the PSU Undergraduate Research Symposium, April 2025 (time-course
+      optimization) and April 2026 (preliminary viability results). No publication. The PI has
+      said the data *may* be included in a manuscript the lab is preparing if results hold;
+      authorship has not been discussed.
+
+      **Her own words on why it matters:** "If you know which genes help tumor cells survive
+      the drug, you might eventually be able to block them and make the drug work again.
+      We're a long way from that. My part is just asking whether this one gene matters at all."
+
+  - type: essay
+    heading: The original description
+    step: present
+    label: "Research activity description — Nadia's draft (fictional)"
+    char_limit_fact: amcas_activity_description_chars
+    paragraphs:
+      - text: |
+          Research Assistant, Cancer Biology Laboratory. Techniques: mammalian cell culture (HCT116 and 5-FU-resistant HCT116 subline), siRNA transfection (Lipofectamine), RNA extraction, cDNA synthesis, RT-qPCR (ΔΔCt analysis), SDS-PAGE and Western blotting, densitometry (ImageJ), MTT cell viability assays, dose-response curve fitting (GraphPad Prism), aseptic technique, laboratory notebook documentation. Assisted postdoctoral fellow with experiments investigating mechanisms of chemoresistance in colorectal cancer. Presented posters at PSU Undergraduate Research Symposium (2025, 2026). Trained new undergraduate researcher. Summer Undergraduate Research Fellow (2025).
+        annotations:
+          - kind: weakness
+            highlight: "Techniques: mammalian cell culture"
+            title: "Methods, not meaning"
+            body: |
+              About 60% of the characters go to a list of techniques and software. The list is
+              accurate and looks rigorous, which is why applicants like it. But it tells the
+              reader what tools she used, not what she was trying to find out or what she
+              figured out. Most readers outside the field can't tell a routine technique from a
+              demanding one, and readers inside it know these are standard
+              undergraduate-lab methods. Either way, the list doesn't distinguish her.
+          - kind: weakness
+            highlight: "aseptic technique, laboratory notebook documentation"
+            title: "Padding"
+            body: |
+              Aseptic technique and keeping a notebook are baseline expectations in any cell
+              culture lab. Listing them signals that the list is being filled out, and costs
+              about 50 characters.
+          - kind: weakness
+            highlight: "Assisted postdoctoral fellow with experiments investigating mechanisms of chemoresistance in colorectal cancer"
+            title: "Her own project disappears"
+            body: |
+              This is the only sentence about the science, and it describes her as an
+              assistant on someone else's work. That was true in her first eight months. Since
+              fall 2024 she has had her own question, made her own decisions, and written a
+              protocol the lab now uses. "Assisted" erases all of it. It also leaves the
+              question unstated: "mechanisms of chemoresistance" is the lab's field, not her
+              project.
+          - kind: note
+            highlight: "Presented posters at PSU Undergraduate Research Symposium (2025, 2026)"
+            title: "Status: accurate, but underused"
+            body: |
+              Good: no inflation. But posters on *what*? The 2025 poster was about solving the
+              protein-timing problem, the most interesting part of her work, and the reader
+              can't know that.
+          - kind: weakness
+            highlight: "Trained new undergraduate researcher."
+            title: "A contribution stated as a title"
+            body: |
+              The more telling fact is that she wrote the protocol she trains with, a sign the
+              lab trusts her method. As written it reads like a routine duty.
+          - kind: question
+            highlight: "Summer Undergraduate Research Fellow (2025)"
+            title: "Where should the fellowship go?"
+            body: |
+              A funded fellowship is worth recording, but it may belong in the entry's title
+              or the honors section rather than in a 700-character description. Ask the
+              applicant where else it appears before spending characters on it.
+
+  - type: questions
+    heading: Before we reconstruct it
+    step: reason
+    items:
+      - "After reading the draft, can you state the project's question in one sentence? Its main finding?"
+      - "Which single fact in the experience notes best shows Nadia thinking like a scientist?"
+      - "The positive result appeared in two of three replicates. How should that be described in 700 characters without overclaiming or burying it?"
+      - "The PI says the data 'may' go into a manuscript. What, if anything, should the description say about that?"
+      - "Is there any reason to keep some technique names?"
+
+  - type: table
+    heading: "Reconstruction worksheet: five things a research entry should answer"
+    step: analysis
+    reveal: true
+    caption: "Every answer comes from the fact sheet. Where the draft is silent, the editor asks the applicant rather than filling the gap."
+    columns: [Element, "What the draft says", "What the notes contain", "What to keep in mind"]
+    rows:
+      - ["1. The question", "\"mechanisms of chemoresistance\" (the lab's field)", "Does this candidate gene help cause 5-FU resistance? If switched off, do resistant cells become sensitive?", "State it as a question a nonspecialist can follow"]
+      - ["2. Why it matters", "Nothing", "Her words: knowing which genes help cells survive the drug might eventually let someone block them", "Keep it modest; she says 'we're a long way from that'"]
+      - ["3. What she did and decided", "\"Assisted postdoctoral fellow\"", "Own project since fall 2024; proposed the time course; re-optimized seeding density; wrote the protocol", "Distinguish what she did alone, what she proposed, and what she did with approval"]
+      - ["4. Unexpected result and response", "Nothing", "mRNA down ~80%, protein barely changed; repeated; reasoned about protein half-life; proposed 96-hour time course", "This is the entry's best evidence; give it room"]
+      - ["5. Current status", "Two posters", "Two posters; 2 of 3 replicates modestly positive; repeating; no publication; manuscript possible but unconfirmed, authorship not discussed", "Say 'preliminary.' Don't mention the manuscript in the description (see below)."]
+
+  - type: rewrite
+    heading: "Step 1: original to intermediate"
+    step: improve
+    reveal: true
+    char_limit_fact: amcas_activity_description_chars
+    original_label: "Original draft"
+    revised_label: "Intermediate version"
+    pairs:
+      - original: |
+          Research Assistant, Cancer Biology Laboratory. Techniques: mammalian cell culture (HCT116 and 5-FU-resistant HCT116 subline), siRNA transfection (Lipofectamine), RNA extraction, cDNA synthesis, RT-qPCR (ΔΔCt analysis), SDS-PAGE and Western blotting, densitometry (ImageJ), MTT cell viability assays, dose-response curve fitting (GraphPad Prism), aseptic technique, laboratory notebook documentation.
+        revised: |
+          Our lab studies resistance to the chemotherapy drug 5-fluorouracil (5-FU) in colorectal cancer. My project investigates whether a candidate gene contributes to this resistance. I knock down the gene with siRNA in resistant cancer cells, confirm the knockdown with qPCR and Western blotting, and measure cell viability after drug treatment using MTT assays.
+        note: "The technique list becomes a sentence describing the experiment's logic. A clear improvement, but the methods still take most of the space."
+      - original: |
+          Assisted postdoctoral fellow with experiments investigating mechanisms of chemoresistance in colorectal cancer. Presented posters at PSU Undergraduate Research Symposium (2025, 2026). Trained new undergraduate researcher. Summer Undergraduate Research Fellow (2025).
+        revised: |
+          I optimized the knockdown protocol and presented my work at two university research symposia (2025, 2026). I also trained a new undergraduate researcher. This experience strengthened my problem-solving skills and taught me that research requires patience and perseverance.
+        note: "\"Assisted\" is gone and she now owns a project. But \"optimized the knockdown protocol\" compresses her best story into three words, and the closing sentence adds generic claims."
+
+  - type: text
+    heading: What the intermediate version still misses
+    step: analysis
+    reveal: true
+    body: |
+      This is the version most applicants reach after the first round of feedback ("explain
+      your project, use 'I'"). It is genuinely better: a reader now knows the project's
+      question and that it's hers. Character count: 629 (original: 666).
+
+      What it still hides:
+
+      - **"I optimized the knockdown protocol"** is the entire unexpected-result story in four
+        words. To a reader, "optimized" sounds routine: adjusting a concentration. What
+        actually happened is that she noticed a contradiction (RNA down, protein not), resisted
+        the easy explanation (I made an error), formed a hypothesis (the protein outlasts its
+        message), proposed a test, and then solved the problem the test created. That sequence
+        is the best evidence of scientific thinking in her whole application.
+      - **No result.** The reader doesn't know whether anything was found, and so may assume
+        nothing was. The truthful answer (modest effect in two of three replicates, being
+        repeated) is more impressive than silence because it shows she reports uncertainty
+        accurately.
+      - **"Patience and perseverance"** is a claim. The six weeks of puzzling Western blots
+        are the evidence, and they aren't mentioned.
+      - The methods sentence is still the longest in the entry.
+
+  - type: rewrite
+    heading: "Step 2: intermediate to strong"
+    step: improve
+    reveal: true
+    char_limit_fact: amcas_activity_description_chars
+    original_label: "Intermediate version"
+    revised_label: "Strong version"
+    pairs:
+      - original: |
+          Our lab studies resistance to the chemotherapy drug 5-fluorouracil (5-FU) in colorectal cancer. My project investigates whether a candidate gene contributes to this resistance.
+        revised: |
+          Our lab studies why colorectal cancer cells stop responding to the chemotherapy drug 5-FU. My project asks whether one gene that is more active in resistant cells helps cause that resistance: if I switch it off, do the cells become sensitive again?
+        note: "The question is now stated so a nonspecialist can follow it, including why this gene (more active in resistant cells) and the logic of the test."
+      - original: |
+          I knock down the gene with siRNA in resistant cancer cells, confirm the knockdown with qPCR and Western blotting, and measure cell viability after drug treatment using MTT assays. I optimized the knockdown protocol
+        revised: |
+          My first knockdowns cut the gene's RNA by about 80%, yet the protein barely changed. Rather than assume the experiment had failed, I proposed a longer time course and found the protein dropped by 96 hours, which meant re-optimizing how densely I plated cells.
+        note: "The methods sentence and \"optimized\" become the unexpected result and her response. Technique names disappear; the reasoning remains."
+      - original: |
+          and presented my work at two university research symposia (2025, 2026). I also trained a new undergraduate researcher. This experience strengthened my problem-solving skills and taught me that research requires patience and perseverance.
+        revised: |
+          In two of three replicates, knockdown made resistant cells modestly more sensitive; I am repeating it now. Two symposium posters (2025, 2026); I wrote the protocol I now teach a new student.
+        note: "Adds the result with its real limits, replaces the generic closing with status, and upgrades 'trained' to the more telling fact that she wrote the protocol."
+    changes:
+      - change: "Stated the question as a yes/no test a nonspecialist can follow"
+        why: "Readers can't evaluate a contribution without knowing what was being asked."
+        fact_basis: "Fact sheet: her_project; lab_question (gene more active in resistant cells per RNA-seq)"
+      - change: "Removed all technique names except 'knockdowns' (and 'time course')"
+        why: "Techniques are standard; the reasoning is what distinguishes her. 'Knockdown' is explained by context ('switch it off')."
+        fact_basis: "Fact sheet: techniques (unchanged; simply not listed)"
+      - change: "Replaced 'optimized the protocol' with the RNA/protein mismatch and her proposal"
+        why: "Shows a decision under uncertainty, which is the strongest evidence of scientific thinking in the file."
+        fact_basis: "Fact sheet: timeline, fall 2024 (80% mRNA, protein slightly reduced; proposed 48/72/96 h; reduced by 96 h)"
+      - change: "Included the seeding-density problem in a clause"
+        why: "Shows that solving one problem created another, and she handled it. A clause is enough."
+        fact_basis: "Fact sheet: timeline (tested three seeding densities)"
+      - change: "Stated the result as 'two of three replicates... modestly... repeating it now'"
+        why: "Accurate, specific, and shows she reports uncertainty honestly. Neither overclaims nor hides the finding."
+        fact_basis: "Fact sheet: summer 2025 (2 of 3 replicates, modest); spring 2026 repeating"
+      - change: "Omitted the possible manuscript"
+        why: "The PI said it *may* happen; authorship hasn't been discussed. Mentioning it in 700 characters invites a reader to infer more than is true. If asked in an interview, she can describe it exactly."
+        fact_basis: "Fact sheet: publication_status"
+      - change: "Replaced 'trained a new undergraduate' with 'I wrote the protocol I now teach a new student'"
+        why: "Writing the lab's protocol shows the lab trusts her method; it's more distinctive than training."
+        fact_basis: "Fact sheet: timeline (wrote the 96-hour protocol; training since Jan 2026)"
+      - change: "Cut 'problem-solving skills... patience and perseverance'"
+        why: "The time-course story demonstrates both; stating them adds nothing."
+        fact_basis: "None needed (deletion)"
+      - change: "Dropped the fellowship from the description"
+        why: "Characters are better spent on reasoning; the fellowship can appear in the entry title or honors section. Ask the applicant where it's listed."
+        fact_basis: "Fact sheet: hours (summer 2025 fellowship)"
+
+  - type: variants
+    heading: The three versions side by side
+    step: improve
+    reveal: true
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "Original"
+        text: |
+          Research Assistant, Cancer Biology Laboratory. Techniques: mammalian cell culture (HCT116 and 5-FU-resistant HCT116 subline), siRNA transfection (Lipofectamine), RNA extraction, cDNA synthesis, RT-qPCR (ΔΔCt analysis), SDS-PAGE and Western blotting, densitometry (ImageJ), MTT cell viability assays, dose-response curve fitting (GraphPad Prism), aseptic technique, laboratory notebook documentation. Assisted postdoctoral fellow with experiments investigating mechanisms of chemoresistance in colorectal cancer. Presented posters at PSU Undergraduate Research Symposium (2025, 2026). Trained new undergraduate researcher. Summer Undergraduate Research Fellow (2025).
+        verdict: "Tools, not thinking"
+        evaluation: |
+          Tells the reader what equipment she used. No question, no decision, no result. Her
+          own project is described as assisting someone else.
+      - label: "Intermediate"
+        text: |
+          Our lab studies resistance to the chemotherapy drug 5-fluorouracil (5-FU) in colorectal cancer. My project investigates whether a candidate gene contributes to this resistance. I knock down the gene with siRNA in resistant cancer cells, confirm the knockdown with qPCR and Western blotting, and measure cell viability after drug treatment using MTT assays. I optimized the knockdown protocol and presented my work at two university research symposia (2025, 2026). I also trained a new undergraduate researcher. This experience strengthened my problem-solving skills and taught me that research requires patience and perseverance.
+        verdict: "Clear project, hidden reasoning"
+        evaluation: |
+          The project and ownership are visible. Her reasoning, the result and its limits are
+          not, and the closing is generic.
+      - label: "Strong"
+        text: |
+          Our lab studies why colorectal cancer cells stop responding to the chemotherapy drug 5-FU. My project asks whether one gene that is more active in resistant cells helps cause that resistance: if I switch it off, do the cells become sensitive again? My first knockdowns cut the gene's RNA by about 80%, yet the protein barely changed. Rather than assume the experiment had failed, I proposed a longer time course and found the protein dropped by 96 hours, which meant re-optimizing how densely I plated cells. In two of three replicates, knockdown made resistant cells modestly more sensitive; I am repeating it now. Two symposium posters (2025, 2026); I wrote the protocol I now teach a new student.
+        verdict: "Strong"
+        evaluation: |
+          Question, rationale, her decision under uncertainty, an honest result, and status,
+          in 699 characters. A nonspecialist can follow it; a scientist will recognize the
+          RNA/protein mismatch as a real problem handled well.
+
+          A trade-off worth naming: at 699 characters there's no room left. If Nadia wanted
+          to include the fellowship or her uncertainty in more detail, the MME remarks are the
+          place (below). Some editors would cut "which meant re-optimizing how densely I
+          plated cells" to make room; it's a judgment call.
+
+  - type: text
+    heading: Explaining the project to an educated nonspecialist
+    step: improve
+    reveal: true
+    body: |
+      A useful test before writing any research entry: explain the project to a smart friend
+      in another major in three sentences, without jargon. If you can't, the description
+      won't work either. Here is Nadia's version, built from her own words in the notes:
+
+      > Some colon cancer cells stop responding to a common chemo drug. Our lab found a gene
+      > that's more active in the resistant cells, and I'm testing whether switching it off
+      > makes the drug work again. So far it helps a little in two out of three experiments,
+      > which isn't enough to be sure, so I'm repeating it.
+
+      Then translate each term you're tempted to use. If the plain version works, use it in the
+      description; keep the technical term only where it carries information the plain version
+      doesn't.
+
+      | Technical term | Plain version | Keep the term in the description? |
+      |---|---|---|
+      | siRNA knockdown | Temporarily switching a gene off | "Knockdown" once, with context, is fine |
+      | RT-qPCR | Measures how much of the gene's message (RNA) the cell is making | No; "the gene's RNA" says it |
+      | Western blot | Measures how much of the protein is present | No; "the protein" says it |
+      | Protein half-life | How long a protein lasts before the cell breaks it down | No; the story implies it |
+      | MTT assay | Measures how many cells are still alive | No; "more sensitive" says it |
+      | Biological replicate | Repeating the whole experiment on a separate batch of cells | Use "replicates"; most readers understand it |
+      | Seeding density | How crowded the cells start out in the dish | Plain version is clearer |
+
+      **When technique names do belong.** In an MD-PhD application, where readers will judge
+      research training directly. When a technique itself signals independence (for example,
+      a method the applicant set up or adapted for the lab). In an interview, when asked "what
+      did you actually do day to day?" Nadia is applying MD only, so none of these applies to
+      the description.
+
+      **The unpublished gene.** The PI asked lab members not to name the gene outside the lab.
+      "One gene that is more active in resistant cells" is accurate and costs nothing. This
+      restriction is common in active labs; respect it and say "our candidate gene" if asked.
+
+  - type: essay
+    heading: "Bonus: most-meaningful-experience remarks"
+    step: improve
+    reveal: true
+    label: "MME additional remarks — draft built from the fact sheet (fictional)"
+    char_limit_fact: amcas_mme_additional_chars
+    paragraphs:
+      - text: |
+          The most useful thing this project taught me was the difference between an experiment that failed and one that told me something I didn't expect. For six weeks in fall 2024, every Western blot showed the protein barely changed even though its RNA had dropped. I assumed I had made a mistake and nearly concluded I was bad at bench work. Repeating the experiment gave the same answer, so I started treating the result as information: if the RNA was gone and the protein wasn't, maybe the protein was simply outlasting its message. A longer time course supported that idea, and I have read unwelcome results differently since.
+        annotations:
+          - kind: strength
+            highlight: "nearly concluded I was bad at bench work"
+            title: "Honest doubt, briefly"
+            body: |
+              The MME space can hold what the description can't: what the experience was like.
+              One clause of self-doubt makes the turn ("treating the result as information")
+              believable without dramatizing it.
+          - kind: note
+            highlight: "A longer time course supported that idea"
+            title: "\"Supported,\" not \"proved\""
+            body: |
+              Reduced protein at 96 hours is consistent with the half-life explanation; it
+              doesn't prove it. The verb matches the evidence.
+      - text: |
+          The harder lesson came at the end. I drafted my 2026 poster title as "knockdown restores sensitivity." My postdoc mentor asked, "Restores, or increases, in two of three?" The third replicate had shown no difference, and "restores" described what I hoped, not what I had. The poster now says "modestly increases" and "preliminary." I am repeating the experiment and do not know how it will come out.
+        annotations:
+          - kind: strength
+            highlight: "\"restores\" described what I hoped, not what I had"
+            title: "The most mature sentence in the file"
+            body: |
+              Admitting she overstated her own result, and that a mentor caught it, is a risk
+              that pays off. It shows exactly the integrity about evidence a reader wants
+              in a future physician, and it's specific enough to be credible. Many applicants
+              would leave this moment out because it doesn't flatter them.
+      - text: |
+          Medicine also asks people to act on incomplete evidence and to explain it honestly to someone else. I don't want to overstate the parallel; a poster title is not a conversation with a patient. But I have practiced saying exactly what my data show, and no more, and it is a habit I intend to keep.
+        annotations:
+          - kind: note
+            highlight: "I don't want to overstate the parallel"
+            title: "A connection to medicine, held at the right size"
+            body: |
+              The link is reasonable but easy to inflate. Naming the limit of the comparison
+              is consistent with the whole entry's theme. An alternative is to cut this
+              paragraph and end on "do not know how it will come out"; some readers will
+              prefer that restraint. Both are defensible.
+
+  - type: text
+    heading: How the MME remarks differ from the description
+    step: generalize
+    reveal: true
+    body: |
+      The description (699 characters) and the remarks (1,320 of 1,325) do different jobs and
+      should not repeat each other.
+
+      - **The description** answers *what was the project and what did you do?* It is factual,
+        compressed and outward-facing.
+      - **The MME remarks** answer *why was this meaningful to you?* They can include what you
+        thought and felt, what you got wrong, and what changed in how you work, still
+        anchored to specific events.
+
+      Nadia's remarks reuse only two facts from the description (the RNA/protein mismatch and
+      two of three replicates) and add the experience of them: six weeks of doubt, a poster
+      title she had to retract. Nothing in either text goes beyond the fact sheet.
+
+  - type: questions
+    heading: Questions to ask before rewriting a research entry
+    step: generalize
+    items:
+      - "In one sentence a nonscientist could follow, what question does your project ask?"
+      - "Why does anyone care about the answer? (Keep the claim modest.)"
+      - "What did you do that was yours: a question, a decision, a protocol, an analysis, a fix?"
+      - "What result surprised you, and what did you do next? Who proposed the next step?"
+      - "What have you actually found, and how sure are you? How many replicates?"
+      - "What exactly is the status: poster, talk, thesis, manuscript in preparation, submitted, published? Are you an author? Has that been confirmed?"
+      - "Has your PI restricted what you can say about unpublished work?"
+      - "Which technique names would a reader miss if you removed them?"
+
+  - type: callout
+    kind: principle
+    step: generalize
+    body: |
+      **Transferable lessons.** (1) Lead with the question, not the toolkit. (2) The most
+      persuasive research sentence describes a decision you made when something didn't go as
+      expected. (3) Replace "optimized," "assisted" and "investigated" with what actually
+      happened. (4) State results and status with their real limits: "two of three
+      replicates," "preliminary," "poster." Precision about uncertainty is itself evidence of
+      scientific maturity. (5) If a smart friend outside your field couldn't follow it,
+      rewrite it.
