@@ -1,0 +1,79 @@
+id: APL-052
+label: "Nadia (fictional applicant APL-052) — undergraduate cancer biology researcher"
+fictional: true
+background: |
+  Nadia is 22, a senior biochemistry major at Prairie State University, a fictional
+  public research university. She grew up in a small town about three hours from campus;
+  her mother is a dental hygienist and her father manages a farm-supply store. She joined
+  a cancer biology lab in her sophomore spring and has stayed for two and a half years.
+  She is drafting her Work/Activities section in spring 2026 and plans to designate this
+  research entry as one of her most meaningful experiences. All institutions, programs and
+  people below are fictional.
+academics:
+  institution: Prairie State University (fictional)
+  major: Biochemistry
+  gpa_cumulative: 3.82
+mcat: "515, taken March 2026"
+experiences:
+  - name: Undergraduate researcher, cancer biology lab
+    org_type: "Research; Prairie State University, a cancer biology lab led by a faculty principal investigator (PI); day-to-day mentor is a postdoctoral fellow"
+    dates: "January 2024 – present (May 2026)"
+    hours: "About 1,150 total: about 12 hours per week during academic years; 40 hours per week for 10 weeks in summer 2025, funded by the PSU Summer Undergraduate Research Fellowship (fictional campus program)"
+    lab_question: |
+      The lab studies why colorectal cancer cells stop responding to the chemotherapy drug
+      5-fluorouracil (5-FU). Before Nadia joined, the lab derived a 5-FU-resistant subline of
+      the HCT116 colorectal cancer cell line by long-term drug exposure and used RNA
+      sequencing to find genes more active in resistant cells than in the original
+      (sensitive) cells.
+    her_project: |
+      Tests whether one of those candidate genes helps cause resistance: if the gene is
+      knocked down (temporarily switched off) with siRNA in the resistant cells, do they
+      become more sensitive to 5-FU? The gene is unpublished; the PI asked lab members not to
+      name it in applications or presentations outside the lab, so Nadia calls it "our
+      candidate gene."
+    why_it_matters_her_words: |
+      "If you know which genes help tumor cells survive the drug, you might eventually be
+      able to block them and make the drug work again. We're a long way from that. My part
+      is just asking whether this one gene matters at all."
+    timeline:
+      - "Jan–Aug 2024: learned cell culture and maintained both cell lines; ran MTT viability assays for the postdoc's dose-response experiments"
+      - "Fall 2024: began own project. First siRNA knockdowns reduced the candidate gene's mRNA by about 80% at 48 hours (qPCR), but Western blots at 48 hours showed the protein only slightly reduced."
+      - "Her first assumption was that the antibody or the transfection had failed. She repeated the experiment with the same result."
+      - "She read about protein half-life and reasoned that the existing protein might simply be slow to break down. She proposed a time course (48, 72 and 96 hours) to the postdoc, who agreed. By 96 hours the protein was clearly reduced (about 60% by densitometry)."
+      - "Problem: at 96 hours plus a 48-hour drug exposure, control wells became overcrowded and viability readings were unreliable. She tested three seeding densities and chose one that kept cells below confluence through the full experiment."
+      - "Summer 2025: ran the viability experiments. In two of three biological replicates, knockdown of the candidate gene made the resistant cells modestly more sensitive to 5-FU. The third replicate showed no difference."
+      - "Spring 2026: repeating the viability experiment with additional replicates; results not yet in."
+      - "Wrote the lab's written protocol for the 96-hour knockdown time course; since January 2026 she has been training a new undergraduate using it."
+    techniques: "Mammalian cell culture (HCT116 and the lab's 5-FU-resistant subline); siRNA transfection (Lipofectamine); RNA extraction; cDNA synthesis; RT-qPCR with ΔΔCt analysis; SDS-PAGE and Western blotting; densitometry in ImageJ; MTT viability assays; dose-response curve fitting in GraphPad Prism"
+    presentations:
+      - "Poster, PSU Undergraduate Research Symposium, April 2025: optimizing the knockdown time course"
+      - "Poster, PSU Undergraduate Research Symposium, April 2026: preliminary viability results"
+    publication_status: |
+      None. The PI has said that if the results hold up, the data may be included in a
+      manuscript the lab is preparing; authorship has not been discussed. Nadia must not
+      describe any manuscript as submitted or describe herself as an author.
+    interactions:
+      - "While drafting the 2026 poster she titled it 'Knockdown of candidate gene restores 5-FU sensitivity in resistant colorectal cancer cells.' The postdoc asked: 'Restores, or increases, in two of three?' She retitled it 'Candidate gene knockdown modestly increases 5-FU sensitivity in resistant colorectal cancer cells: preliminary results.'"
+      - "Training the new undergraduate, she found that explaining why the time course is 96 hours, not 48, was the hardest part to teach; she now starts with the 'protein lasts longer than its message' idea before showing the steps."
+    challenges:
+      - "Six weeks in fall 2024 when every Western blot looked 'wrong'; she says she nearly concluded she was bad at bench work"
+      - "Balancing 12 hours a week of lab work with organic chemistry and biochemistry"
+reflections:
+  - "She learned to distinguish 'the experiment didn't work' from 'the experiment told me something I didn't expect.'"
+  - "She is genuinely uncertain whether the effect is real; two of three is not enough, and she says so."
+  - "The poster title episode made her more careful about the difference between what the data show and what she hoped they showed."
+  - "She thinks about this in relation to medicine: patients and physicians also act on incomplete evidence, and she wants to be someone who states uncertainty accurately. She is cautious not to overstate this link."
+motivations: |
+  Nadia is applying MD only, not MD-PhD. She is interested in a career that includes some
+  clinical research but has not decided on a specialty. Her clinical experience (listed
+  elsewhere) is as a hospital patient-transport volunteer.
+personality: "Careful, a little self-critical, dry; more comfortable explaining methods than talking about herself."
+writing_characteristics: |
+  Defaults to lists of techniques and nouns because they feel safe and verifiable. When
+  pushed, explains the science clearly and in plain language. Avoids the word "I."
+open_questions:
+  - "Results of the spring 2026 replicates (unknown at drafting time)."
+  - "Whether the protein reduction figure (about 60%) is consistent across repeats."
+  - "Whether she will be named on the lab's eventual manuscript (not discussed)."
+  - "Whether the PI will write her a letter (likely, but not confirmed)."
+  - "Exact effect size in the two positive replicates (she describes it as 'modest')."

@@ -1,0 +1,473 @@
+# Sources for service (OPP-002) and clinical-job (OPP-003) opportunity artifacts.
+# Owned by the opp_service_clinical research agent. All pages loaded 2026-12-03 with
+# Playwright (Chromium), curl or WebFetch; text snapshots in
+# research/datasets/opp_service_clinical/raw/ (see README there).
+# "cycle" records the period the page describes ("Current page" = undated evergreen page).
+
+# ---------------- OPP-002: service organizations ----------------
+- id: SRC-OPP-FEEDINGAMERICA-LOCATOR
+  organization: Feeding America
+  title: Find Your Local Food Bank
+  url: https://www.feedingamerica.org/find-your-local-foodbank
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_feedingamerica_locator]
+  notes: ZIP-code locator for food banks in the Feeding America network.
+- id: SRC-OPP-FEEDINGAMERICA-VOL
+  organization: Feeding America
+  title: Volunteer Opportunities at Your Local Food Bank
+  url: https://www.feedingamerica.org/take-action/volunteer
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_feedingamerica_roles]
+  notes: Lists roles - food sorting and packing, shopping assistance, home delivery driver, cooking and meal prep; shifts are listed on local food bank websites.
+- id: SRC-OPP-MOW-VOL
+  organization: Meals on Wheels America
+  title: Volunteer with Meals on Wheels (incl. FAQ)
+  url: https://www.mealsonwheelsamerica.org/volunteer/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_mow_faq]
+  notes: FAQ - most common role is delivering meals along a route; schedule set with local provider (weekly, monthly or as needed); typically fits within up to 1.5 hours; vetting varies by location and may include a background check; most delivery volunteers drive their own cars, some urban routes on foot/transit; recurring volunteers can keep the same route and clients.
+- id: SRC-OPP-IRC-VOL
+  organization: International Rescue Committee
+  title: Volunteer with refugees
+  url: https://www.rescue.org/volunteer
+  accessed: 2026-12-03
+  cycle: Current page (listings show "Available until December 31, 2026")
+  supports: [opp_sc_irc_process]
+  notes: Process - search opportunities, apply and attend IRC orientation, interview with staff, donate to the background check fund and complete background check. Page listed 46 opportunities across U.S. cities (e.g. housing support, youth education tutoring, front desk, cultural orientation); remote and in-person.
+- id: SRC-OPP-HIAS-VOL
+  organization: HIAS
+  title: Volunteer With HIAS
+  url: https://hias.org/how/volunteer/
+  accessed: 2026-12-03
+  cycle: Current page (references policy changes from January 2025)
+  supports: [opp_sc_hias_context]
+  notes: States that with refugee resettlement shut down for the foreseeable future, fewer refugees and asylum seekers will likely arrive; volunteer roles (DC area, NY area, resettlement network) include mentorship, cultural orientation, ESL tutoring/English conversation, interpretation/translation, accompaniment, after-school programs.
+- id: SRC-OPP-CWS-VOL
+  organization: Church World Service
+  title: "Volunteer and Intern Opportunities: Help Refugee Newcomers Thrive"
+  url: https://cwsglobal.org/blog/volunteer-opportunities-help-refugee-newcomers-thrive/
+  accessed: 2026-12-03
+  cycle: Post dated March 7, 2025 (may be out of date)
+  supports: [opp_sc_cws_virtual]
+  notes: Virtual English practice tutor (once per week 30-45 min, 3-month commitment) and virtual job application/resume volunteer (once per week 1 hour, 3-month commitment). Redirected from /get-involved/volunteer/.
+- id: SRC-OPP-GLOBALREFUGE-VOL
+  organization: Global Refuge
+  title: Volunteer
+  url: https://www.globalrefuge.org/get-involved/volunteer/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_globalrefuge]
+  notes: Some positions require applications, additional training and/or background checks; "with lower refugee arrivals, our volunteer needs have changed"; no international volunteer opportunities; affiliates via Lutheran Services in America network.
+- id: SRC-OPP-SPECIALOLYMPICS-VOL
+  organization: Special Olympics
+  title: Volunteer
+  url: https://www.specialolympics.org/get-involved/volunteer
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_specialolympics_roles]
+  notes: Roles - event staff, coach, official, Unified partner; short-term and long-term opportunities.
+- id: SRC-OPP-SPECIALOLYMPICS-COACH
+  organization: Special Olympics
+  title: Become a Coach
+  url: https://www.specialolympics.org/get-involved/volunteer/coach
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_specialolympics_roles]
+  notes: Coaches come from all walks of life; learning opportunities/courses offered. No age or hour requirements published on the page.
+- id: SRC-OPP-BESTBUDDIES-VOL
+  organization: Best Buddies International
+  title: Sign up to volunteer; Start a Chapter; U.S. Programs
+  url: https://www.bestbuddies.org/volunteer/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_bestbuddies]
+  notes: Volunteer sign-up form; separate membership application for established chapters. Start-a-chapter page - "Join 4,000+ schools". U.S. programs page - active in all 50 states, programs vary by region (https://www.bestbuddies.org/us-programs/, https://www.bestbuddies.org/start-a-chapter/).
+- id: SRC-OPP-ACHILLES-VOL
+  organization: Achilles International
+  title: Volunteer with Achilles as a Guide Runner
+  url: https://www.achillesinternational.org/volunteer
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: []
+  notes: Volunteer guides for athletes with disabilities; sign-up form, chapter leaders follow up. No training hours published on the page.
+- id: SRC-OPP-THEARC-CHAPTERS
+  organization: The Arc
+  title: Find a Chapter of The Arc
+  url: https://thearc.org/find-a-chapter/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: []
+  notes: Chapters are separate 501(c)(3)s; The Arc serves people with intellectual and developmental disabilities. Volunteer roles not described on this page.
+- id: SRC-OPP-CTL-VOL
+  organization: Crisis Text Line
+  title: Volunteer at Crisis Text Line
+  url: https://www.crisistextline.org/volunteer/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_ctl_training_hours, opp_sc_ctl_commitment_hours, opp_sc_ctl_min_age]
+  notes: Free 15-hour self-paced online training in two-week cohorts; must be at least 18; background check; 200-hour volunteering commitment; 100% remote; requires personal computer and secure internet; rolling applications, weekly cohorts; supervised shifts.
+- id: SRC-OPP-TREVOR-VOL
+  organization: The Trevor Project
+  title: Volunteer (Crisis Counselor)
+  url: https://www.thetrevorproject.org/volunteer/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_trevor_status, opp_sc_trevor_training]
+  notes: Requirements 18+, one-year commitment with one 3-hour shift per week after a 40-hour, 8-week training; technology requirements; general crisis counselor application "currently unavailable and will remain closed for the foreseeable future".
+- id: SRC-OPP-988-INVOLVED
+  organization: 988 Suicide & Crisis Lifeline
+  title: Get Involved
+  url: https://988lifeline.org/get-involved/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_988_local]
+  notes: The network of local contact centers relies on trained staff and volunteers; contact your local center for opportunities. No national training-hour figure published here.
+- id: SRC-OPP-READINGPARTNERS-VOL
+  organization: Reading Partners
+  title: Volunteer
+  url: https://readingpartners.org/get-involved/volunteer/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_readingpartners]
+  notes: Minimum age 14 (some opportunities 18+); background check (fee reimbursed if any); one session same time each week, a little over an hour including the 45-minute session; 1-2 hour orientation; in person or online; regions listed (Baltimore, Detroit, Los Angeles, Minnesota, Newark, New York, North Texas, Seattle, SF Bay Area, South Carolina, Tulsa, Washington DC).
+- id: SRC-OPP-PROLITERACY
+  organization: ProLiteracy
+  title: ProLiteracy home page
+  url: https://www.proliteracy.org/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: []
+  notes: Adult literacy organization supporting literacy programs. Program-finder page (/find-a-program/) returned a bot challenge / 404 and was NOT verified.
+- id: SRC-OPP-826-VOL
+  organization: 826 National
+  title: Volunteer
+  url: https://826national.org/join-the-movement/volunteer/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: []
+  notes: After-school tutoring, field trips (two-hour writing experiences), in-school support, workshops; volunteering through local chapters; "the only requirement is a passion for creativity and an open mind"; programs free to students.
+- id: SRC-OPP-ROR-VOL
+  organization: Reach Out and Read
+  title: Volunteer
+  url: https://reachoutandread.org/get-involved/volunteer/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: []
+  notes: Volunteer readers in some clinic waiting rooms; not all clinics accommodate volunteer readers; many sites require background checks and orientation and many have age limits; interactive map to locate sites; book drives.
+- id: SRC-OPP-BBBS-BIG
+  organization: Big Brothers Big Sisters of America
+  title: Become A Big
+  url: https://www.bbbs.org/get-involved/become-a-big/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_bbbs]
+  notes: "About an hour a week"; no special training or degree required; low-cost outings encouraged; local agencies provide further guidance. Age requirement not published on this page.
+- id: SRC-OPP-MENTOR
+  organization: MENTOR (National Mentoring Partnership)
+  title: Become a Mentor
+  url: https://mentoring.org/take-action/become-a-mentor/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: []
+  notes: Advises comparing at least three programs; application may include written application, references, background check, interview; training before matching and ongoing support.
+- id: SRC-OPP-GOTR-COACH
+  organization: Girls on the Run
+  title: Become a Coach
+  url: https://www.girlsontherun.org/get-involved/coach/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: []
+  notes: Volunteer coaches guide a team through a curriculum each season; no need to be a runner.
+- id: SRC-OPP-LBFE
+  organization: Little Brothers - Friends of the Elderly
+  title: LBFE National
+  url: https://lbfenetwork.org/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: []
+  notes: Redirected from littlebrothers.org. Volunteer-based network relieving isolation and loneliness among older people; regional HQs in Boston, Cincinnati, Chicago, New York, San Francisco and Upper Michigan.
+- id: SRC-OPP-ACL-LTCO
+  organization: Administration for Community Living (HHS)
+  title: Long-Term Care Ombudsman Program
+  url: https://acl.gov/programs/Protecting-Rights-and-Preventing-Abuse/Long-term-Care-Ombudsman-Program
+  accessed: 2026-12-03
+  cycle: Current page (cites FFY 2023 data)
+  supports: [opp_sc_ltco_volunteers]
+  notes: Program operates in all states, DC, Puerto Rico and Guam; ombudsmen designate staff and volunteers as representatives; FFY 2023 - 3,443 volunteers trained and designated to investigate and resolve complaints. ltcombudsman.org volunteer page blocked by bot challenge (not verified).
+- id: SRC-OPP-SHIP-VOL
+  organization: SHIP Technical Assistance Center (ACL-funded)
+  title: Volunteer with SHIP
+  url: https://www.shiphelp.org/volunteer/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_ship]
+  notes: Volunteers help people with Medicare - enrollment, plan comparison, presentations, office support; no prior health-insurance experience needed; training provided.
+- id: SRC-OPP-ALZ-VOL
+  organization: Alzheimer's Association
+  title: Volunteer
+  url: https://www.alz.org/get-involved-now/volunteer
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: []
+  notes: In-person and virtual roles incl. delivering prepared community presentations on brain health, dementia and caregiving; advocacy; event roles; training offered.
+- id: SRC-OPP-ACS-R2R
+  organization: American Cancer Society
+  title: Be a Road To Recovery Volunteer
+  url: https://www.cancer.org/involved/volunteer/road-to-recovery.html
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_acs_r2r]
+  notes: Volunteer drivers take cancer patients to treatment; ~50-minute online self-paced training; background and motor vehicle record checks; valid U.S. driver's license; flexible schedule; mileage not reimbursed (page cites IRS 14 cents/mile charitable deduction).
+- id: SRC-OPP-REDCROSS-VOL
+  organization: American Red Cross
+  title: Volunteer Opportunities Near Me
+  url: https://www.redcross.org/volunteer/volunteer-opportunities.html
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_redcross_roles]
+  notes: Loaded with curl (Playwright got Access Denied). Roles - blood donor ambassador (greet, check in donors), blood transportation, disaster action/shelter, preparedness and hands-only CPR education, VA facility volunteering, remote roles, high school Red Cross Clubs, internships for undergraduates/graduates.
+- id: SRC-OPP-MRC
+  organization: Administration for Strategic Preparedness and Response (HHS)
+  title: Medical Reserve Corps
+  url: https://www.aspr.gov/readiness-response/response-operations/join-train-respond/mrc
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_mrc]
+  notes: National network of more than 250,000 volunteers in about 700 units; recruits skills in medicine, public health, safety, logistics, communications and other areas.
+- id: SRC-OPP-FEMA-CERT
+  organization: FEMA
+  title: Community Emergency Response Team (CERT)
+  url: https://www.fema.gov/emergency-managers/individuals-communities/preparedness-activities-webinars/community-emergency-response-team
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: []
+  notes: Redirected from ready.gov/cert. CERT Basic Training in disaster response skills; Campus CERT programs; programs in all 50 states.
+- id: SRC-OPP-IRS-VITA
+  organization: Internal Revenue Service
+  title: IRS tax volunteers (VITA/TCE)
+  url: https://www.irs.gov/individuals/irs-tax-volunteers
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_vita]
+  notes: Free tax preparation for low-to-moderate income taxpayers; training online and in classroom via sponsoring organization; sites generally open nights and weekends.
+- id: SRC-OPP-CASA
+  organization: National CASA/GAL Association for Children
+  title: Be a CASA or GAL Volunteer
+  url: https://nationalcasagal.org/advocate-for-children/be-a-casa-gal-volunteer/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: []
+  notes: Court-appointed volunteers advocate for best interests of children who experienced abuse or neglect; trained and supported by staff; local programs via map. Training hours and minimum age NOT published on this page.
+- id: SRC-OPP-HABITAT-VOL
+  organization: Habitat for Humanity International
+  title: Volunteer; Volunteer near you
+  url: https://www.habitat.org/volunteer/near-you
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: []
+  notes: Local build/repair and ReStore volunteering via local Habitat; youth programs "for those ages 5 to 40" incl. campus chapters; long-term and travel options (https://www.habitat.org/volunteer). Specific age rules for construction sites not published on these pages.
+- id: SRC-OPP-FAMILYPROMISE-VOL
+  organization: Family Promise
+  title: Volunteer
+  url: https://familypromise.org/get-involved/volunteer/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: []
+  notes: Evening hosting, meals, homework help, virtual resume/interview help; orientation required for volunteers working directly with families; one-time and ongoing options via local affiliates.
+- id: SRC-OPP-COVENANTHOUSE-VOL
+  organization: Covenant House International
+  title: Become a Volunteer
+  url: https://www.covenanthouse.org/get-involved/take-action/volunteer
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: []
+  notes: Volunteer opportunities at local sites supporting youth and young families experiencing homelessness.
+- id: SRC-OPP-HUD-PIT
+  organization: U.S. Department of Housing and Urban Development (HUD Exchange)
+  title: Point-in-Time Count and Housing Inventory Count
+  url: https://www.hudexchange.info/programs/hdx/pit-hic/
+  accessed: 2026-12-03
+  cycle: 2026 PIT/HIC guidance
+  supports: [opp_sc_hud_pit]
+  notes: HUD requires Continuums of Care (CoCs) to count sheltered people annually on a single night in January and unsheltered people at least every other year. The page does not describe volunteer roles.
+- id: SRC-OPP-AMERICORPS-SN
+  organization: AmeriCorps
+  title: AmeriCorps State and National
+  url: https://www.americorps.gov/serve/americorps/americorps-state-national
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_americorps_sn_eligibility]
+  notes: Must be 17+ and a U.S. citizen, U.S. national or lawful permanent resident; modest living allowance (most members), childcare/health benefits (some), training, loan forbearance; roles in education, health, environment, disaster response. Overview page https://www.americorps.gov/serve also loaded.
+- id: SRC-OPP-AMERICORPS-VISTA
+  organization: AmeriCorps
+  title: AmeriCorps VISTA
+  url: https://www.americorps.gov/serve/americorps/americorps-vista
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_americorps_vista]
+  notes: Full-time for one year with nonprofits/public agencies (capacity building); 18+; citizenship/residency criteria listed.
+- id: SRC-OPP-IDEALIST-VM
+  organization: Idealist (incl. VolunteerMatch)
+  title: VolunteerMatch is now part of Idealist
+  url: https://www.idealist.org/volunteermatch
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_volunteermatch_merger]
+  notes: volunteermatch.org redirects here; merged early 2025; "100,000+" virtual and onsite opportunities across 56 cause areas.
+- id: SRC-OPP-NAMI-LOCAL
+  organization: NAMI (National Alliance on Mental Illness)
+  title: Find Your Local NAMI
+  url: https://www.nami.org/find-your-local-nami/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: []
+  notes: State/local affiliate locator. A national volunteer page was not found (404); volunteer roles not verified.
+
+# ---------------- OPP-003: clinical jobs ----------------
+- id: SRC-OPP-BLS-OOH-EMT
+  organization: U.S. Bureau of Labor Statistics
+  title: Occupational Outlook Handbook - EMTs and Paramedics
+  url: https://www.bls.gov/ooh/healthcare/emts-and-paramedics.htm
+  accessed: 2026-12-03
+  cycle: OOH with May 2025 OEWS wage data
+  supports: [opp_sc_bls_emt_median, opp_sc_bls_emt_licensure]
+  notes: Read via WebFetch (Playwright received 403). EMT median $44,470 (May 2025); EMTs and paramedics combined $48,150; postsecondary nondegree award; EMT-Basic programs typically < 1 year; "All states require EMTs and paramedics to be licensed; requirements vary by state." Cross-checked with BLS API series OEUN000000000000029204213 = 44470 (2025).
+- id: SRC-OPP-BLS-OOH-CNA
+  organization: U.S. Bureau of Labor Statistics
+  title: Occupational Outlook Handbook - Nursing Assistants and Orderlies
+  url: https://www.bls.gov/ooh/healthcare/nursing-assistants.htm
+  accessed: 2026-12-03
+  cycle: OOH with May 2025 OEWS wage data
+  supports: [opp_sc_bls_cna_median, opp_sc_bls_orderly_median, opp_sc_bls_cna_state]
+  notes: Nursing assistants $42,260; orderlies $38,290 (May 2025). CNAs often complete a state-approved program and pass a state competency exam; must be on state registry to work in a nursing home; requirements vary by state; orderlies do not need a license. API cross-check 311131=42260, 311132=38290.
+- id: SRC-OPP-BLS-OOH-MA
+  organization: U.S. Bureau of Labor Statistics
+  title: Occupational Outlook Handbook - Medical Assistants
+  url: https://www.bls.gov/ooh/healthcare/medical-assistants.htm
+  accessed: 2026-12-03
+  cycle: OOH with May 2025 OEWS wage data
+  supports: [opp_sc_bls_ma_median]
+  notes: $45,690 (May 2025); postsecondary nondegree award; may learn on the job; most states do not require certification but employers may prefer/require it; some states require graduation from an accredited program. API 319092=45690.
+- id: SRC-OPP-BLS-OOH-PHLEB
+  organization: U.S. Bureau of Labor Statistics
+  title: Occupational Outlook Handbook - Phlebotomists
+  url: https://www.bls.gov/ooh/healthcare/phlebotomists.htm
+  accessed: 2026-12-03
+  cycle: OOH with May 2025 OEWS wage data
+  supports: [opp_sc_bls_phleb_median]
+  notes: $45,230 (May 2025); typically a postsecondary certificate, some with HS diploma + OJT; states may require accredited training. API 319097=45230.
+- id: SRC-OPP-BLS-OOH-PHARMTECH
+  organization: U.S. Bureau of Labor Statistics
+  title: Occupational Outlook Handbook - Pharmacy Technicians
+  url: https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm
+  accessed: 2026-12-03
+  cycle: OOH with May 2025 OEWS wage data
+  supports: [opp_sc_bls_pharmtech_median]
+  notes: $45,750 (May 2025); HS diploma; moderate-term OJT; "Most states regulate pharmacy technicians in some way"; some states/employers require certification. API 292052=45750.
+- id: SRC-OPP-BLS-OOH-HHA
+  organization: U.S. Bureau of Labor Statistics
+  title: Occupational Outlook Handbook - Home Health and Personal Care Aides
+  url: https://www.bls.gov/ooh/healthcare/home-health-aides-and-personal-care-aides.htm
+  accessed: 2026-12-03
+  cycle: OOH with May 2025 OEWS wage data
+  supports: [opp_sc_bls_hha_median]
+  notes: $35,800 combined (May 2025); HS diploma; short-term OJT; state-specific requirements; those in certified home health or hospice agencies must complete formal training and pass a standardized test.
+- id: SRC-OPP-BLS-OOH-PTAIDE
+  organization: U.S. Bureau of Labor Statistics
+  title: Occupational Outlook Handbook - Physical Therapist Assistants and Aides
+  url: https://www.bls.gov/ooh/healthcare/physical-therapist-assistants-and-aides.htm
+  accessed: 2026-12-03
+  cycle: OOH with May 2025 OEWS wage data
+  supports: [opp_sc_bls_ptaide_median]
+  notes: PT aides $35,240 (May 2025); HS diploma; OJT about one week to one month; "States do not require physical therapist aides to be licensed"; duties include cleaning, setting up equipment, helping patients move, clerical tasks. API 312022=35240.
+- id: SRC-OPP-BLS-OOH-PSYCH
+  organization: U.S. Bureau of Labor Statistics
+  title: Occupational Outlook Handbook - Psychiatric Technicians and Aides
+  url: https://www.bls.gov/ooh/healthcare/psychiatric-technicians-and-aides.htm
+  accessed: 2026-12-03
+  cycle: OOH with May 2025 OEWS wage data
+  supports: [opp_sc_bls_psychtech_median, opp_sc_bls_psychaide_median]
+  notes: Psychiatric technicians $45,130; aides $44,910 (May 2025). Techs typically postsecondary certificate; aides HS diploma; short-term OJT; some states license psychiatric technicians. API 292053=45130.
+- id: SRC-OPP-BLS-OOH-DENTAL
+  organization: U.S. Bureau of Labor Statistics
+  title: Occupational Outlook Handbook - Dental Assistants
+  url: https://www.bls.gov/ooh/healthcare/dental-assistants.htm
+  accessed: 2026-12-03
+  cycle: OOH with May 2025 OEWS wage data
+  supports: [opp_sc_bls_dental_median]
+  notes: $48,070 (May 2025); postsecondary nondegree award; many programs about 1 year; each state regulates scope; entry-level usually no license but some states require licensure/registration/certification. API 319091=48070.
+- id: SRC-OPP-BLS-OOH-SURGTECH
+  organization: U.S. Bureau of Labor Statistics
+  title: Occupational Outlook Handbook - Surgical Assistants and Technologists
+  url: https://www.bls.gov/ooh/healthcare/surgical-technologists.htm
+  accessed: 2026-12-03
+  cycle: OOH with May 2025 OEWS wage data
+  supports: [opp_sc_bls_surgtech_median]
+  notes: Surgical technologists $64,650 (May 2025); certificate or associate's degree; some states regulate. API 292055=64650.
+- id: SRC-OPP-BLS-OOH-SECRETARY
+  organization: U.S. Bureau of Labor Statistics
+  title: Occupational Outlook Handbook - Secretaries and Administrative Assistants
+  url: https://www.bls.gov/ooh/office-and-administrative-support/secretaries-and-administrative-assistants.htm
+  accessed: 2026-12-03
+  cycle: OOH with May 2025 OEWS wage data
+  supports: [opp_sc_bls_medsec_median]
+  notes: Medical secretaries and administrative assistants $45,930 (May 2025); HS diploma; may train several months on terminology. API 436013=45930. Unit secretary/clerk is not a separate SOC title; this is the closest BLS occupation.
+- id: SRC-OPP-BLS-OOH-INTERP
+  organization: U.S. Bureau of Labor Statistics
+  title: Occupational Outlook Handbook - Interpreters and Translators
+  url: https://www.bls.gov/ooh/media-and-communication/interpreters-and-translators.htm
+  accessed: 2026-12-03
+  cycle: OOH with May 2025 OEWS wage data
+  supports: [opp_sc_bls_interp_median]
+  notes: $60,170 (May 2025) for all interpreters and translators; typically bachelor's degree; healthcare interpreters work in healthcare settings; no healthcare-specific certification text.
+- id: SRC-OPP-BLS-OEWS-API
+  organization: U.S. Bureau of Labor Statistics
+  title: BLS Public Data API v2 - OEWS national annual median wage series (datatype 13), May 2025
+  url: https://api.bls.gov/publicAPI/v2/timeseries/data/
+  accessed: 2026-12-03
+  cycle: OEWS May 2025 (series year 2025, period A01)
+  supports: [opp_sc_bls_sterile_median, opp_sc_bls_ophth_median]
+  notes: Series OEUN0000000000000<SOC>13. Medical Equipment Preparers 31-9093 = 47,700; Ophthalmic Medical Technicians 29-2057 = 45,570. Responses saved in raw/bls_api/. Occupation titles/definitions confirmed on OEWS May 2023 profile pages (https://www.bls.gov/oes/2023/may/oes319093.htm, https://www.bls.gov/oes/2023/may/oes292057.htm) via WebFetch.
+- id: SRC-OPP-NREMT-EMT
+  organization: National Registry of Emergency Medical Technicians
+  title: EMT Full Education Program Pathway
+  url: https://nremt.org/Document/EMT-Full-Education-Program
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_nremt_emt_requirements]
+  notes: Requires completion of a state-approved EMT course (meets/exceeds national EMS education standards, within past two years), passing the National Registry EMT cognitive exam (computer adaptive, 70-120 items, 2-hour limit), and a State EMS Office approved BLS skills competency requirement; passed portions valid 24 months. No minimum age stated.
+- id: SRC-OPP-CFR-483-152
+  organization: U.S. Government Publishing Office (Code of Federal Regulations)
+  title: 42 CFR 483.152 - Requirements for approval of a nurse aide training and competency evaluation program
+  url: https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol5/xml/CFR-2024-title42-vol5-sec483-152.xml
+  accessed: 2026-12-03
+  cycle: CFR annual edition revised as of 2024-10-01
+  supports: [opp_sc_cfr_nurse_aide_hours]
+  notes: State-approved programs must consist of no less than 75 clock hours incl. at least 16 hours supervised practical training. (eCFR blocked by bot challenge; GPO annual edition used.)
+- id: SRC-OPP-CFR-484-80
+  organization: U.S. Government Publishing Office (Code of Federal Regulations)
+  title: 42 CFR 484.80 - Home health aide services (training)
+  url: https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol5/xml/CFR-2024-title42-vol5-sec484-80.xml
+  accessed: 2026-12-03
+  cycle: CFR annual edition revised as of 2024-10-01
+  supports: [opp_sc_cfr_hha_hours]
+  notes: For Medicare-certified home health agencies - classroom and supervised practical training total at least 75 hours (min 16 classroom preceding min 16 supervised practical); 12 hours in-service per 12 months.
+- id: SRC-OPP-CFR-418-76
+  organization: U.S. Government Publishing Office (Code of Federal Regulations)
+  title: 42 CFR 418.76 - Hospice aide and homemaker services
+  url: https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol3/xml/CFR-2024-title42-vol3-sec418-76.xml
+  accessed: 2026-12-03
+  cycle: CFR annual edition revised as of 2024-10-01
+  supports: [opp_sc_cfr_hospice_aide_hours]
+  notes: Hospice aide training - classroom plus supervised practical at least 75 hours; 12 hours in-service per 12 months.
+- id: SRC-OPP-PTCB-CPHT
+  organization: Pharmacy Technician Certification Board
+  title: Become a Certified Pharmacy Technician (CPhT)
+  url: https://ptcb.org/credentials/certification/certified-pharmacy-technician/
+  accessed: 2026-12-03
+  cycle: Current page
+  supports: [opp_sc_ptcb_cpht]
+  notes: Eligibility - PTCB-recognized education/training program or equivalent work experience (min 500 hours); pass the PTCE; application and exam cost $129.

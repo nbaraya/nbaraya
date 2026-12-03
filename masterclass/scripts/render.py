@@ -33,11 +33,19 @@ def load_yaml(p):
 
 
 FACTS = {}
+def _safe(p):
+    try:
+        return load_yaml(p)
+    except yaml.YAMLError as e:
+        print(f"SKIP {p}: YAML error: {str(e).splitlines()[0]}", file=sys.stderr)
+        return None
+
+
 for _p in sorted((ROOT / "research" / "facts").glob("*.yaml")):
-    FACTS.update(load_yaml(_p) or {})
+    FACTS.update(_safe(_p) or {})
 SOURCES = {}
 for _p in sorted((ROOT / "research" / "sources").glob("*.yaml")):
-    for s in load_yaml(_p) or []:
+    for s in _safe(_p) or []:
         SOURCES[s["id"]] = s
 
 esc = html.escape
@@ -58,7 +66,7 @@ def md_inline(text):
 
 
 def char_count(text):
-    return len(text.strip())
+    return essay_chars(re.split(r"\n\s*\n", str(text).strip()))
 
 
 def essay_chars(paragraphs):

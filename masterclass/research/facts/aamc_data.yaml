@@ -1,0 +1,138 @@
+# AAMC FACTS national data facts. Owned by R1. All verified 2026-12-03 from the original
+# AAMC Excel files (research/datasets/aamc/raw/) via scripts/analysis/aamc_extract_facts_tables.py.
+# "Academic year 2025-2026" = people who applied to enter medical school in fall 2025.
+
+# --- Definitions (FACTS Glossary) ---
+aamc_def_applicant:
+  value: "A person who has applied to at least one U.S. MD-granting medical school through AMCAS and TMDSAS."
+  label: AAMC FACTS definition of applicant
+  source: SRC-AAMC-FACTS-GLOSSARY
+  cycle: "FACTS Glossary (current)"
+  status: verified
+  verified: 2026-12-03
+aamc_def_acceptee:
+  value: "A person who has applied to one of the U.S. MD-granting medical schools and who has been offered admission to (i.e., been accepted by) one or more of those schools."
+  label: AAMC FACTS definition of accepted applicant / acceptee
+  source: SRC-AAMC-FACTS-GLOSSARY
+  cycle: "FACTS Glossary (current)"
+  status: verified
+  verified: 2026-12-03
+aamc_def_matriculant:
+  value: "A person who has applied to begin at an U.S.-MD granting medical school in a specific academic year and enroll in that academic year."
+  label: AAMC FACTS definition of matriculant (quoted as published)
+  source: SRC-AAMC-FACTS-GLOSSARY
+  cycle: "FACTS Glossary (current)"
+  status: verified
+  verified: 2026-12-03
+aamc_def_academic_year:
+  value: "July 1 through June 30; e.g., academic year 2025-2026 represents applicants and matriculants who applied to enter medical school in fall 2025."
+  label: AAMC academic year convention
+  source: SRC-AAMC-FACTS-GLOSSARY
+  cycle: "FACTS Glossary (current); table notes"
+  status: verified
+  verified: 2026-12-03
+
+# --- 2025-2026 national counts (U.S. MD-granting schools) ---
+aamc_2025_applicants:
+  value: 54699
+  label: Applicants to U.S. MD-granting medical schools, academic year 2025-2026
+  source: SRC-AAMC-FACTS-A7-2
+  cycle: "2025-2026"
+  status: verified
+  verified: 2026-12-03
+  note: Same total in FACTS Table 1 and Table A-16.
+aamc_2025_first_time_applicants:
+  value: 41830
+  label: First-time applicants, academic year 2025-2026
+  source: SRC-AAMC-FACTS-A7-2
+  cycle: "2025-2026"
+  status: verified
+  verified: 2026-12-03
+aamc_2025_acceptees:
+  value: 24300
+  label: Acceptees (offered admission to at least one U.S. MD school), academic year 2025-2026
+  source: SRC-AAMC-FACTS-A7-2
+  cycle: "2025-2026"
+  status: verified
+  verified: 2026-12-03
+aamc_2025_matriculants:
+  value: 23440
+  label: Matriculants to U.S. MD-granting medical schools, academic year 2025-2026
+  source: SRC-AAMC-FACTS-A7-2
+  cycle: "2025-2026"
+  status: verified
+  verified: 2026-12-03
+aamc_2025_applications:
+  value: 1066896
+  label: Applications submitted to U.S. MD-granting medical schools, academic year 2025-2026
+  source: SRC-AAMC-FACTS-A1
+  cycle: "2025-2026"
+  status: verified
+  verified: 2026-12-03
+aamc_2025_applications_per_applicant:
+  value: 19.5
+  label: Average applications per applicant, academic year 2025-2026 (AAMC-stated)
+  source: SRC-AAMC-FACTS-A1
+  cycle: "2025-2026"
+  status: verified
+  verified: 2026-12-03
+
+# --- 2025-2026 means (Table A-16; means, not medians) ---
+aamc_2025_applicant_mean_mcat:
+  value: 506.3
+  label: Mean total MCAT of applicants, 2025-2026 (SD 10.0)
+  source: SRC-AAMC-FACTS-A16
+  cycle: "2025-2026"
+  status: verified
+  verified: 2026-12-03
+aamc_2025_matriculant_mean_mcat:
+  value: 512.1
+  label: Mean total MCAT of matriculants, 2025-2026 (SD 6.5)
+  source: SRC-AAMC-FACTS-A16
+  cycle: "2025-2026"
+  status: verified
+  verified: 2026-12-03
+aamc_2025_applicant_mean_gpa_total:
+  value: 3.67
+  label: Mean total GPA of applicants, 2025-2026 (SD 0.33)
+  source: SRC-AAMC-FACTS-A16
+  cycle: "2025-2026"
+  status: verified
+  verified: 2026-12-03
+aamc_2025_matriculant_mean_gpa_total:
+  value: 3.81
+  label: Mean total GPA of matriculants, 2025-2026 (SD 0.21)
+  source: SRC-AAMC-FACTS-A16
+  cycle: "2025-2026"
+  status: verified
+  verified: 2026-12-03
+
+# --- Table A-23 grid totals (three academic years combined) ---
+aamc_a23_grid_applicants_total:
+  value: 155940
+  label: Applicants counted in the A-23 MCAT x GPA grid, 2023-2024 through 2025-2026 combined
+  source: SRC-AAMC-FACTS-A23
+  cycle: "2023-2024 through 2025-2026 (aggregated)"
+  status: verified
+  verified: 2026-12-03
+  note: >-
+    Lower than the sum of yearly applicant totals in A-7.2 (52,577 + 51,946 + 54,699 =
+    159,222). The table does not state why; plausibly applicants without an MCAT score or
+    GPA are not placed in the grid (A-16 notes about 2% apply without MCAT scores). A person
+    who applied in more than one of the three years appears to be counted once per year
+    ("combined totals of three years"), so these are applicant-years, not unique people.
+aamc_a23_grid_acceptees_total:
+  value: 70289
+  label: Acceptees counted in the A-23 grid, 2023-2024 through 2025-2026 combined
+  source: SRC-AAMC-FACTS-A23
+  cycle: "2023-2024 through 2025-2026 (aggregated)"
+  status: verified
+  verified: 2026-12-03
+  note: A-7.2 yearly acceptee totals sum to 72,486 (24,014 + 24,172 + 24,300).
+aamc_a23_grid_acceptance_rate_pct:
+  value: 45.1
+  label: Overall acceptance rate within the A-23 grid (acceptees / applicants), three years combined
+  source: SRC-AAMC-FACTS-A23
+  cycle: "2023-2024 through 2025-2026 (aggregated)"
+  status: verified
+  verified: 2026-12-03

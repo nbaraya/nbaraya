@@ -1,0 +1,309 @@
+# Atomic facts for OPP-002 (service) and OPP-003 (clinical jobs).
+# Owned by the opp_service_clinical research agent. Accessed 2026-12-03.
+# status: verified | pending_verification | unverifiable
+
+# ---- Service organizations ----
+opp_sc_feedingamerica_locator:
+  value: "ZIP-code locator for food banks in the Feeding America network"
+  label: Feeding America food bank locator
+  source: SRC-OPP-FEEDINGAMERICA-LOCATOR
+  cycle: Current page
+  status: verified
+opp_sc_feedingamerica_roles:
+  value: "Food sorting and packing; shopping assistance; home delivery driver; cooking and meal prep"
+  label: Example food bank volunteer roles listed by Feeding America
+  source: SRC-OPP-FEEDINGAMERICA-VOL
+  cycle: Current page
+  status: verified
+opp_sc_mow_faq:
+  value: "Meal delivery on a route; schedule set with local provider; typically up to 1.5 hours; possible background check; most drivers use own car"
+  label: Meals on Wheels America volunteer FAQ summary
+  source: SRC-OPP-MOW-VOL
+  cycle: Current page
+  status: verified
+opp_sc_irc_process:
+  value: "Search opportunities; apply and attend IRC orientation; interview with staff; donate to background check fund and complete background check"
+  label: IRC U.S. volunteer process
+  source: SRC-OPP-IRC-VOL
+  cycle: Current page
+  status: verified
+opp_sc_hias_context:
+  value: "HIAS states that refugee resettlement was shut down for the foreseeable future after January 20, 2025 executive orders, so fewer arrivals are likely"
+  label: HIAS statement on reduced refugee arrivals
+  source: SRC-OPP-HIAS-VOL
+  cycle: Current page
+  status: verified
+opp_sc_cws_virtual:
+  value: "Virtual English practice tutor (weekly 30-45 min, 3-month commitment); virtual job/resume volunteer (weekly 1 hour, 3-month commitment)"
+  label: CWS virtual volunteer roles (post dated March 7, 2025)
+  source: SRC-OPP-CWS-VOL
+  cycle: March 2025 post
+  status: verified
+  note: Post may be outdated; confirm current availability.
+opp_sc_globalrefuge:
+  value: "Some positions require applications, training and/or background checks; volunteer needs have changed with lower refugee arrivals"
+  label: Global Refuge volunteer conditions
+  source: SRC-OPP-GLOBALREFUGE-VOL
+  cycle: Current page
+  status: verified
+opp_sc_specialolympics_roles:
+  value: "Event staff, coach, official, Unified partner"
+  label: Special Olympics volunteer roles
+  source: SRC-OPP-SPECIALOLYMPICS-VOL
+  cycle: Current page
+  status: verified
+opp_sc_bestbuddies:
+  value: "Chapters in 4,000+ schools; active in all 50 states with regionally varying programs"
+  label: Best Buddies chapter footprint
+  source: SRC-OPP-BESTBUDDIES-VOL
+  cycle: Current page
+  status: verified
+opp_sc_ctl_training_hours:
+  value: 15
+  label: Crisis Text Line volunteer crisis counselor training (hours; free, self-paced, two-week cohort)
+  source: SRC-OPP-CTL-VOL
+  cycle: Current page
+  status: verified
+opp_sc_ctl_commitment_hours:
+  value: 200
+  label: Crisis Text Line volunteer commitment (hours of conversations)
+  source: SRC-OPP-CTL-VOL
+  cycle: Current page
+  status: verified
+opp_sc_ctl_min_age:
+  value: 18
+  label: Crisis Text Line minimum volunteer age
+  source: SRC-OPP-CTL-VOL
+  cycle: Current page
+  status: verified
+opp_sc_trevor_training:
+  value: "40-hour training over 8 weeks; then one 3-hour shift weekly for at least one year; 18+"
+  label: Trevor Project crisis counselor requirements
+  source: SRC-OPP-TREVOR-VOL
+  cycle: Current page
+  status: verified
+opp_sc_trevor_status:
+  value: "General Volunteer Crisis Counselor application currently unavailable and closed for the foreseeable future"
+  label: Trevor Project application status
+  source: SRC-OPP-TREVOR-VOL
+  cycle: As of 2026-12-03
+  status: verified
+opp_sc_988_local:
+  value: "988 Lifeline local contact centers rely on trained staff and volunteers; contact your local center"
+  label: 988 Lifeline volunteering route
+  source: SRC-OPP-988-INVOLVED
+  cycle: Current page
+  status: verified
+opp_sc_readingpartners:
+  value: "Age 14+ (some roles 18+); background check; one weekly session (a little over an hour incl. 45-min session); 1-2 hour orientation"
+  label: Reading Partners tutor requirements
+  source: SRC-OPP-READINGPARTNERS-VOL
+  cycle: Current page
+  status: verified
+opp_sc_bbbs:
+  value: "About an hour a week; no special training or degree required"
+  label: Big Brothers Big Sisters time expectation
+  source: SRC-OPP-BBBS-BIG
+  cycle: Current page
+  status: verified
+opp_sc_ltco_volunteers:
+  value: 3443
+  label: Volunteers trained and designated as LTC ombudsman representatives (FFY 2023)
+  source: SRC-OPP-ACL-LTCO
+  cycle: FFY 2023
+  status: verified
+opp_sc_ship:
+  value: "Volunteers help with Medicare enrollment, plan comparison, presentations and office support; no prior insurance experience needed; training provided"
+  label: SHIP volunteer roles
+  source: SRC-OPP-SHIP-VOL
+  cycle: Current page
+  status: verified
+opp_sc_acs_r2r:
+  value: "~50-minute online training; background and motor vehicle record checks; valid U.S. driver's license; flexible schedule; mileage not reimbursed"
+  label: ACS Road To Recovery driver requirements
+  source: SRC-OPP-ACS-R2R
+  cycle: Current page
+  status: verified
+opp_sc_redcross_roles:
+  value: "Blood donor ambassador, blood transportation, disaster response/shelter, preparedness and hands-only CPR education, VA facility volunteering, remote roles, college internships"
+  label: American Red Cross volunteer role families
+  source: SRC-OPP-REDCROSS-VOL
+  cycle: Current page
+  status: verified
+opp_sc_mrc:
+  value: "More than 250,000 volunteers in about 700 units"
+  label: Medical Reserve Corps size
+  source: SRC-OPP-MRC
+  cycle: Current page
+  status: verified
+opp_sc_vita:
+  value: "Free tax preparation for low-to-moderate income taxpayers; IRS-sponsored training online or in classroom; sites generally open nights and weekends"
+  label: IRS VITA/TCE volunteering
+  source: SRC-OPP-IRS-VITA
+  cycle: Current page
+  status: verified
+opp_sc_hud_pit:
+  value: "CoCs must count sheltered people annually on a single night in January and unsheltered people at least every other year"
+  label: HUD Point-in-Time count requirement
+  source: SRC-OPP-HUD-PIT
+  cycle: 2026 guidance
+  status: verified
+opp_sc_americorps_sn_eligibility:
+  value: "17 or older; U.S. citizen, U.S. national or lawful permanent resident"
+  label: AmeriCorps State and National eligibility
+  source: SRC-OPP-AMERICORPS-SN
+  cycle: Current page
+  status: verified
+opp_sc_americorps_vista:
+  value: "Full-time for one year; 18 or older"
+  label: AmeriCorps VISTA term and minimum age
+  source: SRC-OPP-AMERICORPS-VISTA
+  cycle: Current page
+  status: verified
+opp_sc_volunteermatch_merger:
+  value: "VolunteerMatch merged into Idealist in early 2025; volunteermatch.org redirects to idealist.org"
+  label: VolunteerMatch status
+  source: SRC-OPP-IDEALIST-VM
+  cycle: Current page
+  status: verified
+
+# ---- Clinical jobs (BLS OEWS May 2025 national annual medians) ----
+opp_sc_bls_emt_median:
+  value: 44470
+  label: EMT median annual wage, May 2025 (SOC 29-2042)
+  source: SRC-OPP-BLS-OOH-EMT
+  cycle: OEWS May 2025
+  status: verified
+opp_sc_bls_emt_licensure:
+  value: "All states require EMTs and paramedics to be licensed; requirements vary by state"
+  label: EMT state licensure (BLS)
+  source: SRC-OPP-BLS-OOH-EMT
+  cycle: Current OOH
+  status: verified
+opp_sc_nremt_emt_requirements:
+  value: "State-approved EMT course (within 2 years); NREMT cognitive exam (70-120 items, 2 hours); state-approved BLS skills competency; results valid 24 months"
+  label: NREMT EMT national certification pathway
+  source: SRC-OPP-NREMT-EMT
+  cycle: Current page
+  status: verified
+opp_sc_bls_cna_median:
+  value: 42260
+  label: Nursing assistant median annual wage, May 2025 (SOC 31-1131)
+  source: SRC-OPP-BLS-OOH-CNA
+  cycle: OEWS May 2025
+  status: verified
+opp_sc_bls_orderly_median:
+  value: 38290
+  label: Orderly median annual wage, May 2025 (SOC 31-1132)
+  source: SRC-OPP-BLS-OOH-CNA
+  cycle: OEWS May 2025
+  status: verified
+opp_sc_bls_cna_state:
+  value: "Often a state-approved program plus state competency exam; state registry for nursing homes; requirements vary by state"
+  label: Nursing assistant credentialing (BLS)
+  source: SRC-OPP-BLS-OOH-CNA
+  cycle: Current OOH
+  status: verified
+opp_sc_cfr_nurse_aide_hours:
+  value: 75
+  label: Federal minimum clock hours for a state-approved nurse aide training program (incl. >=16 supervised practical)
+  source: SRC-OPP-CFR-483-152
+  cycle: CFR as of 2024-10-01
+  status: verified
+  note: Federal floor for programs approved under Medicare/Medicaid nursing-facility rules; states may require more.
+opp_sc_cfr_hha_hours:
+  value: 75
+  label: Federal minimum training hours for home health aides in Medicare home health agencies
+  source: SRC-OPP-CFR-484-80
+  cycle: CFR as of 2024-10-01
+  status: verified
+opp_sc_cfr_hospice_aide_hours:
+  value: 75
+  label: Federal minimum training hours for hospice aides
+  source: SRC-OPP-CFR-418-76
+  cycle: CFR as of 2024-10-01
+  status: verified
+opp_sc_bls_ma_median:
+  value: 45690
+  label: Medical assistant median annual wage, May 2025 (SOC 31-9092)
+  source: SRC-OPP-BLS-OOH-MA
+  cycle: OEWS May 2025
+  status: verified
+opp_sc_bls_phleb_median:
+  value: 45230
+  label: Phlebotomist median annual wage, May 2025 (SOC 31-9097)
+  source: SRC-OPP-BLS-OOH-PHLEB
+  cycle: OEWS May 2025
+  status: verified
+opp_sc_bls_pharmtech_median:
+  value: 45750
+  label: Pharmacy technician median annual wage, May 2025 (SOC 29-2052)
+  source: SRC-OPP-BLS-OOH-PHARMTECH
+  cycle: OEWS May 2025
+  status: verified
+opp_sc_ptcb_cpht:
+  value: "PTCB-recognized program or 500+ hours work experience; pass PTCE; $129"
+  label: PTCB CPhT eligibility and fee
+  source: SRC-OPP-PTCB-CPHT
+  cycle: Current page
+  status: verified
+opp_sc_bls_hha_median:
+  value: 35800
+  label: Home health and personal care aides median annual wage, May 2025 (combined)
+  source: SRC-OPP-BLS-OOH-HHA
+  cycle: OEWS May 2025
+  status: verified
+opp_sc_bls_ptaide_median:
+  value: 35240
+  label: Physical therapist aide median annual wage, May 2025 (SOC 31-2022)
+  source: SRC-OPP-BLS-OOH-PTAIDE
+  cycle: OEWS May 2025
+  status: verified
+opp_sc_bls_psychtech_median:
+  value: 45130
+  label: Psychiatric technician median annual wage, May 2025 (SOC 29-2053)
+  source: SRC-OPP-BLS-OOH-PSYCH
+  cycle: OEWS May 2025
+  status: verified
+opp_sc_bls_psychaide_median:
+  value: 44910
+  label: Psychiatric aide median annual wage, May 2025
+  source: SRC-OPP-BLS-OOH-PSYCH
+  cycle: OEWS May 2025
+  status: verified
+opp_sc_bls_dental_median:
+  value: 48070
+  label: Dental assistant median annual wage, May 2025 (SOC 31-9091)
+  source: SRC-OPP-BLS-OOH-DENTAL
+  cycle: OEWS May 2025
+  status: verified
+opp_sc_bls_surgtech_median:
+  value: 64650
+  label: Surgical technologist median annual wage, May 2025 (SOC 29-2055)
+  source: SRC-OPP-BLS-OOH-SURGTECH
+  cycle: OEWS May 2025
+  status: verified
+opp_sc_bls_medsec_median:
+  value: 45930
+  label: Medical secretaries and administrative assistants median annual wage, May 2025 (SOC 43-6013)
+  source: SRC-OPP-BLS-OOH-SECRETARY
+  cycle: OEWS May 2025
+  status: verified
+opp_sc_bls_interp_median:
+  value: 60170
+  label: Interpreters and translators median annual wage, May 2025 (all settings)
+  source: SRC-OPP-BLS-OOH-INTERP
+  cycle: OEWS May 2025
+  status: verified
+opp_sc_bls_sterile_median:
+  value: 47700
+  label: Medical equipment preparers median annual wage, May 2025 (SOC 31-9093; BLS API)
+  source: SRC-OPP-BLS-OEWS-API
+  cycle: OEWS May 2025
+  status: verified
+opp_sc_bls_ophth_median:
+  value: 45570
+  label: Ophthalmic medical technicians median annual wage, May 2025 (SOC 29-2057; BLS API)
+  source: SRC-OPP-BLS-OEWS-API
+  cycle: OEWS May 2025
+  status: verified

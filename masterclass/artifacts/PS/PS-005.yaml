@@ -1,0 +1,434 @@
+id: PS-005
+series: Personal Statement Masterclass
+subseries: Reflection and storytelling workshops
+title: |
+  Three essays about the same experience: description, generic reflection, specific insight
+format: variants
+stage:
+- primary
+status: in_review
+fictional: true
+applicants:
+- APL-011
+sources:
+- SRC-AMCAS-GUIDE
+summary: |
+  One fictional applicant, one ordinary hospital volunteer experience, three full personal statements from the same fact sheet. Judge them yourself, then see how each handles the same moments, and why the essay that sounds deepest is not the one with the most insight.
+metadata:
+  alt_titles:
+  - 'Same experience, three essays: which one actually shows insight?'
+  - The personal statement that sounds deep but says nothing
+  thumbnail: |
+    Three essay cards labeled A, B, C over a hospital window with a construction crane outside. Text: "Same facts. Which one thinks?"
+  youtube_description: |
+    Three personal statements written from exactly the same experience: a college student volunteering in a hospital program that helps older patients avoid delirium. One mostly describes events. One sounds deeply reflective. One shows specific, credible insight. They don't all look the way you'd expect.
+
+    In this video we:
+    - read all three essays before judging any of them
+    - compare how each handles the same four moments (a gruff first visit, hearing aids in a drawer, a construction crane, a bad afternoon)
+    - audit the facts to show that the strongest essay uses no extra material
+    - turn the difference into four tests you can run on your own draft
+
+    The applicant, patient, hospital and essays are fictional and for teaching only. Do not copy them. Educational material, not a prediction of any admissions outcome.
+  duration_min: 30
+  audience: |
+    Applicants drafting or revising a personal statement built around a clinical or volunteer experience, especially those told to "add more reflection."
+  objective: |
+    Students will be able to distinguish description, generic reflection and specific insight in a personal statement, and apply four tests (swap, fit, knowledge, behavior) to their own draft.
+  related:
+  - PS-001
+  - PS-003
+  - PS-004
+presenter_notes:
+  hook: |
+    Three essays, same student, same patient, same facts. One of them sounds the deepest, and I think it's the weakest of the reflective ones. Let's see if you agree.
+  objective: |
+    Show that reflection quality comes from selection and specific reasoning, not from vocabulary or added facts.
+  discussion_points:
+  - |
+    Show the shared fact sheet first so viewers know all three essays have the same material.
+  - |
+    Read all three without revealing evaluations; ask viewers to rank them and note the one sentence they remember from each.
+  - Expect many viewers to rank B first; ask why it feels deep.
+  - |
+    Essay A: find the ticked box in ¶2 and the drawer in ¶3; ask whether anyone connected them on first read.
+  - 'Essay B: run the swap test live on 3–4 sentences.'
+  - |
+    "We can always be present" vs. what he actually did on the bad afternoon: the fit test.
+  - 'Fact audit table: C doesn''t have more material.'
+  - |
+    Essay C's weaknesses: one patient, thin shadowing, the constructed opening. Don't present it as perfect.
+  highlight:
+  - 'Essay A ¶2: "including the box for sensory aids"'
+  - 'Essay B ¶5: "I helped restore a sense of dignity and purpose"'
+  - 'Essay B ¶6: "we can always be present"'
+  - |
+    Essay C ¶5: "The crane was something he could be right about, and the date came along with it."
+  - |
+    Essay C ¶6: "she told him where he was first, then gave him something he knew"
+  reveal_sequence:
+  - Shared fact sheet table
+  - Before-reading questions
+  - Read Essays A, B, C (evaluations hidden)
+  - After-reading questions; viewers commit to a ranking
+  - Reveal the evaluations in order A, B, C
+  - Reveal side-by-side comparison
+  - Reveal fact audit
+  - Reveal three sentences worth studying
+  - Principles
+  caveats:
+  - All content is fictional; the patient is a composite.
+  - |
+    Don't suggest there is one correct structure; C's pattern is a tool, not a template.
+  - Avoid implying any essay leads to a particular outcome.
+  - |
+    Clinical points (hearing loss can resemble confusion) come from a fictional nurse's remark in the fact sheet. Present them as the character's observation, not as medical guidance.
+  key_lessons:
+  - Description is necessary but leaves the meaning to the reader.
+  - |
+    Generic reflection can sound deeper than specific insight, and can even misdescribe what happened.
+  - |
+    Specific insight = a before, evidence, a mechanism, a changed behavior, and a limit.
+  - The strongest essay has the same facts; it selects differently.
+  - Run the swap, fit, knowledge and behavior tests on your own draft.
+sections:
+- type: callout
+  kind: fiction
+  body: |
+    Theo Marchetti, Ashby College, Mercy Ridge Hospital, the Daybreak Companion Program, Renata, Dr. Mehra and the patient are fictional. The patient is a composite. None of these essays was submitted anywhere.
+- type: text
+  step: present
+  heading: How to use this page
+  body: |
+    Theo wrote three versions of his personal statement from the same experience and the same fact sheet. Read the fact summary, then all three essays, and rank them before you reveal any evaluation. The labels A, B and C don't tell you anything about quality.
+- type: table
+  step: present
+  heading: 'The shared fact sheet: the experience all three essays draw on'
+  caption: |
+    Condensed from applicants/APL-011.yaml. All three essays use only these facts. The patient is a composite and is never named.
+  columns:
+  - Moment
+  - What happened (fact sheet)
+  rows:
+  - - Setting
+    - |
+      Daybreak Companion Program, a volunteer delirium-prevention program on a 28-bed medical unit at Mercy Ridge Hospital (fictional). Since October 2025; two 4-hour shifts a week; 10 hours of training. One-page checklist per visit: orientation board, "sensory aids in place?", water, conversation or activity, walk if cleared.
+  - - 1. First visit
+    - |
+      Retired machinist, early eighties, pneumonia, March 2026. Asked the training's orientation questions; he said "I know what day it is" and turned to the window. Theo left after 15 minutes, assuming the man didn't want company. He had ticked the sensory-aids box without looking, as he had been doing for every patient.
+  - - 2. Hearing aids
+    - |
+      Second visit: hearing aids in a cup in the drawer. Nurse Renata found dead batteries; daughter brought new ones. Renata: "Half of what we call confused is can't hear, can't see, or didn't sleep." He answered more, but was still confused some afternoons. Theo now physically checks glasses and hearing aids before ticking the box.
+  - - 3. The crane
+    - |
+      Third visit: Theo asked where he wanted to walk; the window with a crane building a parking garage. The patient explained the counterweight, the operator, the concrete trucks, and said "They poured that floor Tuesday, so today's Thursday." Theo started asking what had changed at the garage. Walks grew to two laps and the window.
+  - - 4. Bad afternoon
+    - |
+      Fourth visit, late on day 9: agitated, trying to get out of bed, called Theo "Mike" (son-in-law), had to "get to the shop." The crane didn't work. Theo didn't argue and got Renata, who sat at eye level, told him slowly where he was and that it was evening, then asked about the job at the shop. He settled. Theo felt useless.
+  - - Afterward
+    - |
+      Discharged to rehab before the fifth visit; Theo's handwriting still on the board; outcome unknown. Summer 2026: 32 hours shadowing hospitalist Dr. Mehra, who stopped a sedative order and asked about sleep, pain, constipation, glasses and hearing aids: "The best delirium treatment is the boring stuff, and it's usually not a drug." He also reviewed medication lists for drugs that worsen confusion.
+- type: questions
+  step: reason
+  heading: Before you read
+  items:
+  - |
+    Looking only at the fact summary, which moment do you think has the most potential for insight? Why?
+  - |
+    What would a generic version of this story say? Write its last sentence in your head before you read.
+- type: variants
+  step: present
+  heading: Three essays (read all three before revealing any evaluation)
+  char_limit_fact: amcas_personal_statement_chars
+  items:
+  - label: Essay A
+    text: |
+      On Tuesday and Friday afternoons, I volunteer with the Daybreak Companion Program at Mercy Ridge Hospital. The program serves older patients on a 28-bed medical unit who are at risk for delirium. I signed up in October 2025 after a lecture on hospital delirium in my Neurobiology of Aging course, and I completed ten hours of training before my first shift. Each visit follows a one-page checklist: update the whiteboard orientation board with the date, the day, and the nurse's name; check that glasses and hearing aids are in place; offer water; talk or play cards; and take a walk in the hallway if nursing has cleared the patient. Afterward, I fill out the program's paper log.
+
+      In March 2026, I was assigned to a retired machinist in his early eighties who had been admitted with pneumonia. On my first visit, I introduced myself and asked the orientation questions from training: Did he know what day it was? Did he know where he was? He said, "I know what day it is," and turned toward the window. I tried a few more questions, and he answered with one word or not at all. I updated his board, checked off the items on my log, including the box for sensory aids, and left after about fifteen minutes.
+
+      On my second visit, I noticed a small plastic cup in his bedside drawer with two hearing aids in it. I told his nurse, Renata, who checked them and found that the batteries were dead. She called his daughter, who brought new batteries the next day. Renata told me, "Half of what we call confused is can't hear, can't see, or didn't sleep." With his hearing aids in, he answered more of my questions and asked me to repeat myself less often, although he was still confused on some afternoons.
+
+      He was cleared to walk, and on my third visit I asked him where he wanted to go. He chose the window at the end of the hall, which looked out on a crane building a new parking garage. Standing at the window, he explained how the counterweight balanced the load, what the operator was doing, and when the concrete trucks would come. I knew nothing about cranes, so I asked a lot of questions. At one point he said, "They poured that floor Tuesday, so today's Thursday, they'll strip the forms." After that, I started asking him what had changed at the garage since my last visit. Our walks went from the minimum to two laps and the window.
+
+      My fourth visit was late in the afternoon of his ninth day. When I came in, he was agitated and trying to get out of bed. He called me Mike, which I later learned was his son-in-law's name, and said he needed to get to the shop. I tried asking about the crane, but it didn't help. Following my training, I did not argue with him, and I called the nurse. Renata sat down next to the bed so she was at his eye level, told him slowly where he was and that it was evening, and then asked him what job was waiting for him at the shop. He talked about it for a few minutes and calmed down. I stood by the door. Afterward, Renata told me I had done the right thing by getting her and not arguing.
+
+      When I came back for my next shift, he had been discharged to a rehabilitation facility that morning. His orientation board still had my handwriting on it from the visit before.
+
+      The following summer, I shadowed Dr. Anand Mehra, a hospitalist on the same unit, for 32 hours. I joined morning rounds and watched him see patients and review medication lists. On one round, a resident was about to order a sedating medication for a confused older patient. Dr. Mehra stopped him and asked first about the patient's sleep, pain, constipation, glasses, and hearing aids. He said, "The best delirium treatment is the boring stuff, and it's usually not a drug." He also went through another patient's medication list looking for drugs that could make confusion worse.
+
+      I have now visited about sixty patients through Daybreak, and most visits are quiet: cards, water, a walk, a conversation about the weather. My time with Daybreak and with Dr. Mehra has shown me how much I enjoy working with older patients and being part of a hospital team. I am interested in internal medicine, and these experiences confirmed my decision to pursue medicine, and I look forward to caring for patients like him as a physician.
+    verdict: Accurate and vivid, but a report
+    evaluation: |
+      **What works.** Everything here is accurate and concrete. The details are good ones: the cup in the drawer, "I know what day it is," the crane, "They poured that floor Tuesday, so today's Thursday," Renata sitting at eye level. A reader trusts this writer and could picture the unit. As a first draft, this is valuable raw material.
+
+      **What's missing.** The essay reports *what happened* and almost never *what Theo made of it*.
+
+      - **The most revealing fact is reported as an aside.** "I updated his board, checked off the items on my log, including the box for sensory aids." One visit later he finds the hearing aids in a drawer. The essay contains both facts but doesn't connect them: he checked a box without looking. A reader has to do that work, and most won't.
+      - **The quotes do the reflecting.** Renata's line and Dr. Mehra's line carry all the insight in the essay, but they are other people's insights. We never learn what Theo did differently after hearing them.
+      - **He records the key moment without noticing it.** The patient saying "so today's Thursday" is the patient orienting himself, which is the whole goal of the program. Essay A quotes it and moves on to lap counts.
+      - **The bad afternoon is a sequence of steps.** He reports that Renata told the patient where he was *and then* asked about the shop, but not that the order mattered, or how he felt standing by the door.
+      - **The conclusion makes claims the essay didn't earn.** "Shown me how much I enjoy working with older patients and being part of a hospital team" and "confirmed my decision" are not supported by anything above them. Nothing explains why he wants to be a *physician* rather than a nurse, or simply a good volunteer.
+
+      **The fix is not to add facts.** It is to stop after each event and ask: what did I assume, what did I notice, what do I do now that I didn't before?
+  - label: Essay B
+    text: |
+      We often think of medicine as a series of dramatic interventions: the surgery, the diagnosis, the breakthrough. My time as a volunteer with the Daybreak Companion Program at Mercy Ridge Hospital taught me something quieter and, I believe, more important. Healing begins with truly seeing the person in front of you.
+
+      I first became interested in delirium in my Neurobiology of Aging course, where I learned that hospitalized older adults are especially vulnerable to sudden confusion. I wanted to understand this problem not only from a textbook but at the bedside. Daybreak pairs trained volunteers with older patients to provide companionship, orientation, and support during their hospital stays. Through ten hours of training, I learned techniques for orientation and communication, but I soon discovered that the most important lessons cannot be taught in a classroom.
+
+      In March 2026, I met a retired machinist recovering from pneumonia. At first, he was withdrawn and reluctant to engage, and our conversations were brief. Each visit, I updated his orientation board and offered him water, but I sensed that what he needed most was to be treated with respect. It would have been easy to see him as simply another confused elderly patient. Over time, however, I came to understand that behind every diagnosis is a human being with a lifetime of experiences, relationships, and pride. My role was not to fix his illness, but to meet him where he was.
+
+      One small discovery changed my perspective. His hearing aids had been sitting unused in a drawer, their batteries dead. Once they were replaced, he began to open up. What had looked like confusion was, in part, a barrier to connection. As his nurse reminded me, much of what we call confusion is really a matter of not being able to hear or see. This moment taught me that the smallest details can make the biggest difference, and that true patient care requires attention to the whole person, not just the illness.
+
+      As we walked the halls together, he began to talk with real enthusiasm, especially about a construction crane visible from the window at the end of the hall. In those moments, I was no longer a volunteer and he was no longer a patient; we were simply two people sharing a conversation. I learned that listening is one of the most powerful tools a healthcare provider has. By allowing him to teach me, I helped restore a sense of dignity and purpose that his illness had taken from him.
+
+      Not every day was easy. One afternoon, he became agitated and disoriented, and I watched a skilled nurse calm him with patience and compassion. Her example showed me that empathy is not simply a feeling but a skill that can be practiced and refined. I realized that in medicine we will not always be able to fix every problem, but we can always be present.
+
+      This lesson was reinforced when I shadowed a hospitalist the following summer. Watching him prioritize sleep, comfort, and sensory needs before reaching for medications, I was reminded that the most effective treatment is often the simplest. I saw that the art of medicine lies in the fundamentals. A physician must be a scientist, but also a humanist who treats each patient holistically and never loses sight of the person behind the chart.
+
+      He was discharged before I could say goodbye, and I will never know exactly how he fared. Yet our time together changed how I understand care. I want to become a physician who sees patients as whole people, who listens before acting, and who remembers that the smallest acts of attention can have the greatest impact. Medicine, I have learned, is not only about curing disease; it is about honoring the humanity of every patient.
+    verdict: Polished; sounds deep; mostly generic
+    evaluation: |
+      **Why it persuades.** It is fluent, well organized, and humble in tone. It has an arc (from dramatic to quiet medicine) and sounds like reflection. Many readers, and many applicants, would rank it first.
+
+      **Why it is weaker than it sounds.** Try the **swap test**: could each reflective sentence close an essay about a different patient, written by a different applicant? "Behind every diagnosis is a human being." "The smallest details can make the biggest difference." "Listening is one of the most powerful tools a healthcare provider has." "The art of medicine lies in the fundamentals." "We can always be present." Every one passes. These are conclusions Theo could have written before he met the patient.
+
+      More serious problems are easy to miss:
+
+      - **It overclaims an effect on the patient.** "I helped restore a sense of dignity and purpose that his illness had taken from him." Theo cannot know this. The fact sheet says he doesn't know whether anything he did changed the patient's course.
+      - **It recasts a clinical point as a relationship point, and hides Theo's own mistake.** The hearing aids become "a barrier to connection." Renata's point was clinical: hearing loss can look like confusion. And the essay leaves out that Theo had been ticking "sensory aids in place?" without looking. In Essay B he discovers the problem; in the facts, he had first overlooked it.
+      - **Its lesson contradicts what happened.** "We can always be present." On the bad afternoon, the right move was to recognize his approach wasn't working, leave the bedside, and get the nurse. "Being present" is the opposite of what he correctly did.
+      - **It drops the details that would let a reader check the reflection.** No "I know what day it is," no "so today's Thursday," no "Mike." The hospitalist isn't named, and "art of medicine" misses the point that Dr. Mehra made decisions only a physician can make.
+      - **"Over time" stretches four visits into a relationship.** Small inflations like this add up.
+
+      Essay B is more dangerous than Essay A. A reader can see that A is missing reflection, but B is missing *specific* reflection, which looks the same as reflection until you read closely.
+  - label: Essay C
+    text: |
+      The second line on the Daybreak Companion Program checklist says "Sensory aids in place?" For my first five months as a volunteer, I checked that box without looking.
+
+      Daybreak volunteers visit older patients on a medical unit at Mercy Ridge Hospital who are at risk for delirium. I signed up after a lecture on hospital delirium in my Neurobiology of Aging course. Twice a week I update orientation boards, offer water, play cards, and walk with patients that nursing has cleared. I thought of the conversation as the real job and the checklist as paperwork.
+
+      In March 2026 I started visiting a retired machinist in his eighties who had been admitted with pneumonia. On my first visit I asked the orientation questions from training, starting with whether he knew what day it was. He said, "I know what day it is," and turned toward the window. I left after fifteen minutes feeling like I had failed some kind of test, and I assumed he just didn't want company.
+
+      On my second visit I found his hearing aids in a cup in his bedside drawer. I told his nurse, Renata. The batteries were dead, and his daughter brought new ones the next day. Renata said, "Half of what we call confused is can't hear, can't see, or didn't sleep." With the hearing aids in, he answered more and asked me to repeat myself less. He was still confused on some afternoons, so I don't want to claim the batteries fixed anything. But I had been reading his short answers as a choice about me, when at least some of it was that he couldn't hear me, and the line that could have told me so was the one I had been treating as paperwork. I now check glasses and hearing aids with my own eyes, for every patient, before I tick the box.
+
+      He was cleared to walk, and on my third visit I asked where he wanted to go instead of announcing a walk. He picked the window at the end of the hall, which looks out on a crane building a parking garage. He explained the counterweight, the operator, and when the concrete trucks would come, and since I knew nothing about cranes, I asked a lot of questions. Then, without my asking, he said, "They poured that floor Tuesday, so today's Thursday." He had oriented himself. The training questions had asked him to prove he wasn't confused, and he could fail them. The crane was something he could be right about, and the date came along with it. I started asking him what had changed at the garage since my last visit, and our walks went from the minimum to two laps and the window. I don't know if any of that changed the course of his delirium. The program has no way to tell me.
+
+      I was proud of my crane idea for about three days. On my fourth visit, late on his ninth afternoon, he was trying to get out of bed, called me Mike, his son-in-law's name, and said he had to get to the shop. I asked about the crane. It didn't work. I didn't argue, and I went to get Renata. She sat down so her eyes were level with his, told him slowly where he was and that it was evening, and only then asked what job was waiting at the shop. He talked about it for a few minutes and settled. I watched from the door, feeling useless. Later I noticed the order: she told him where he was first, then gave him something he knew. My trick had skipped the first step and assumed a good day. What I could actually do on a bad one was see quickly that it wasn't working and get the person whose job it was. Renata told me that getting her and not arguing was the right call. I believe her, but it took me a while to stop wishing I had done more.
+
+      Last summer I shadowed Dr. Anand Mehra, a hospitalist on the same unit. On rounds, a resident was about to order a sedating medication for a confused older patient, and Dr. Mehra stopped to ask about sleep, pain, constipation, glasses, and hearing aids first. "The best delirium treatment is the boring stuff," he said, "and it's usually not a drug." I recognized my checklist. Then he did what I can't: he went through another patient's medication list for drugs that could make confusion worse, and he decided what to stop and what to look for. That is the part of medicine I want, figuring out what is going on with someone who can't tell you clearly, and being the one who can change the plan.
+
+      He was discharged to rehab the morning of what would have been my fifth visit. My handwriting was still on his board. I don't know how he did. I'm leaning toward internal medicine, maybe geriatrics, though I'm not sure yet. What I took from those two weeks is smaller and more practical than a calling: look before you tick the box, ask people something they can be right about, and get help sooner than your pride wants to.
+    verdict: Specific, credible insight (with limits)
+    evaluation: |
+      **What it does.** Each key moment follows the same pattern, without announcing it: **what he assumed → what happened → what he now understands → what he does differently → what he still doesn't know.**
+
+      - **It opens on his own mistake.** He checked a box without looking. That's not the most flattering opening, and that is why a reader believes the rest.
+      - **The hearing-aid insight is specific and limited.** He had read short answers as a choice about him, and the line that could have explained them was the one he treated as paperwork. The changed behavior is concrete (he checks with his own eyes before ticking the box). The limit is stated: "I don't want to claim the batteries fixed anything."
+      - **The crane insight explains a mechanism.** The quiz questions were something the patient could fail; the crane was something he could be right about, and the date "came along with it." This is an insight about *this* patient and about orientation in general, and the evidence ("so today's Thursday") is right there.
+      - **It learns from the afternoon his approach failed.** He notices the *order* of what Renata did and why his approach skipped a step. His conclusion (on a bad day, his job is to recognize that quickly and get the right person) is modest, accurate and transferable.
+      - **The motivation for medicine comes from evidence.** Dr. Mehra did the checklist *plus* things only a physician can do. That difference is the reason Theo gives for medicine, rather than "helping people."
+      - **It is honest about what he doesn't know:** "The program has no way to tell me"; "I don't know how he did"; "I'm not sure yet."
+
+      **Limits and reasonable objections.**
+      - One patient carries the whole essay. Some readers will want a sense of the other ~60 patients or of his life outside the hospital; the Work/Activities section must do that work.
+      - The motivation paragraph rests on 32 hours of shadowing. It is credible because it is specific, but it is thin.
+      - The opening line is a deliberate hook. Most readers will find it effective; a few may find it slightly constructed.
+      - The self-deprecating humor ("proud of my crane idea for about three days") is his real voice, but a reader who prefers a formal tone may find it casual.
+      - Nothing here guarantees a better outcome. It makes the essay a better piece of evidence about how he thinks.
+- type: questions
+  step: reason
+  heading: Before you reveal the evaluations
+  items:
+  - |
+    Rank the three essays. Which one sounded deepest on first read? Is that the same one you trust most?
+  - |
+    For each essay, which single sentence do you remember? Is it a detail or a conclusion?
+  - |
+    Find one sentence in any essay that could appear unchanged in a different applicant's essay.
+  - Does any essay claim to know something Theo could not have known?
+  - |
+    Essay A contains a fact that changes the meaning of paragraph 3. Can you find it?
+- type: table
+  step: analysis
+  reveal: true
+  heading: 'Side by side: how each essay handles the same moments'
+  columns:
+  - Moment
+  - Essay A
+  - Essay B
+  - Essay C
+  rows:
+  - - First visit
+    - |
+      Reports it accurately: "He said, 'I know what day it is,' and turned toward the window." No interpretation.
+    - |
+      Abstracts it: "withdrawn and reluctant to engage... It would have been easy to see him as simply another confused elderly patient." The actual exchange is gone.
+    - |
+      States his wrong assumption: "I left... feeling like I had failed some kind of test, and I assumed he just didn't want company." Sets up the revision of that assumption.
+  - - Hearing aids
+    - |
+      Both facts are present (box ticked; aids in the drawer) but never connected. Renata's line is quoted and left to speak for itself.
+    - |
+      "A barrier to connection" → "the smallest details can make the biggest difference." Turns a clinical point into a relationship point; leaves out his own oversight.
+    - |
+      Connects the facts: he read the silence as being about him, and the line that could have explained it was the one he treated as paperwork. A changed behavior plus a stated limit.
+  - - The crane
+    - |
+      Best description of the three, including "so today's Thursday," but treated as a nice walk, measured in laps.
+    - |
+      "We were simply two people... By allowing him to teach me, I helped restore a sense of dignity." Claims an inner effect he can't know.
+    - |
+      Explains the mechanism: the quiz was something he could fail, the crane something he could be right about, and the date came with it. Adds: "I don't know if any of that changed the course of his delirium."
+  - - Bad afternoon
+    - |
+      Accurate steps, including Renata's order, but no meaning drawn. "I stood by the door."
+    - |
+      "Empathy is... a skill"; "we can always be present." The lesson contradicts what he correctly did (leave and get help).
+    - |
+      Notices the order of Renata's actions, why his approach failed, and what his job actually was. Admits it took a while to stop wishing he'd done more.
+  - - Hospitalist
+    - Accurate report with quote; no link to the volunteer work.
+    - Unnamed; "the art of medicine lies in the fundamentals."
+    - |
+      Recognizes the checklist in Dr. Mehra's work, *then* names what only the physician could do. That difference becomes the reason for medicine.
+  - - Ending
+    - |
+      "Enjoy working with older patients... confirmed my decision." Unsupported.
+    - '"Honoring the humanity of every patient." Could end any essay.'
+    - Three practical lessons, an undecided specialty, an unknown outcome.
+- type: table
+  step: analysis
+  reveal: true
+  heading: 'Fact audit: Essay C does not have more facts'
+  caption: |
+    ✓ = used; ~ = used vaguely or paraphrased; — = not used. Essay C uses no fact that Essay A lacks. The difference is selection and reflection, not material.
+  columns:
+  - Fact from the sheet
+  - A
+  - B
+  - C
+  rows:
+  - - Neurobiology of Aging lecture led him to Daybreak
+    - ✓
+    - ✓
+    - ✓
+  - - Checklist items (board, sensory aids, water, walk)
+    - ✓
+    - '~'
+    - ✓
+  - - '"I know what day it is"'
+    - ✓
+    - —
+    - ✓
+  - - Ticked the sensory-aids box without looking
+    - ✓ (in passing)
+    - —
+    - ✓ (central)
+  - - Hearing aids in drawer; dead batteries; daughter
+    - ✓
+    - '~'
+    - ✓
+  - - Renata's "Half of what we call confused..."
+    - ✓
+    - '~'
+    - ✓
+  - - Still confused some afternoons
+    - ✓
+    - —
+    - ✓
+  - - Crane; "so today's Thursday"
+    - ✓
+    - ~ (crane only)
+    - ✓
+  - - Walks grew to two laps and the window
+    - ✓
+    - —
+    - ✓
+  - - Called him "Mike"; the shop
+    - ✓
+    - —
+    - ✓
+  - - Renata's sequence (eye level, where/when, then the shop)
+    - ✓
+    - '~'
+    - ✓
+  - - Dr. Mehra's quote and stopped sedative
+    - ✓
+    - '~'
+    - ✓
+  - - Medication-list review for drugs worsening confusion
+    - ✓
+    - —
+    - ✓
+  - - Discharged; handwriting on board; outcome unknown
+    - ✓
+    - '~'
+    - ✓
+  - - About 60 patients total
+    - ✓
+    - —
+    - —
+  - - Leaning toward internal medicine
+    - ✓
+    - —
+    - ✓
+- type: critique
+  step: analysis
+  reveal: true
+  heading: Three sentences worth studying closely
+  items:
+  - passage: |
+      Essay B: "By allowing him to teach me, I helped restore a sense of dignity and purpose that his illness had taken from him."
+    problem: |
+      The sentence claims to know the patient's inner state and credits the writer with changing it.
+    why: |
+      Readers who evaluate future physicians look for an accurate sense of what one person can know and do. Claiming an unobservable effect on a patient reads as self-flattering, and it makes careful readers doubt the rest of the reflection.
+    alternative: |
+      Describe what you observed and what it suggested to you, with its limit: "The crane was something he could be right about... I don't know if any of that changed the course of his delirium."
+    principle: |
+      Reflect on your own understanding and behavior, which you can observe. Don't report on the patient's inner life, which you can't.
+  - passage: |
+      Essay B: "I realized that in medicine we will not always be able to fix every problem, but we can always be present."
+    problem: |
+      A familiar lesson that doesn't fit what happened. On the bad afternoon, his correct action was to recognize his approach had failed and go get the nurse.
+    why: |
+      Generic insight is not just bland; it can actively misdescribe the experience. A reader who notices the mismatch learns that the writer reached for a ready-made lesson instead of thinking about the event.
+    alternative: |
+      Essay C: "What I could actually do on a bad one was see quickly that it wasn't working and get the person whose job it was."
+    principle: |
+      Test each lesson against the facts of the moment. If the lesson would fit any story, check that it fits this one.
+  - passage: |
+      Essay A: "I updated his board, checked off the items on my log, including the box for sensory aids, and left after about fifteen minutes."
+    problem: |
+      The essay's most important fact is buried in a list of routine actions.
+    why: |
+      Description can contain insight without showing it. Readers rarely connect a clause in paragraph 2 with a discovery in paragraph 3. The writer has to make that connection.
+    alternative: |
+      Essay C makes it the first line, then explains what it meant and what he does now.
+    principle: |
+      When you find a detail that embarrasses you slightly, check whether it is the center of the essay.
+- type: text
+  step: generalize
+  heading: 'Principles: description, reflection, and specific insight'
+  body: |
+    **Description vs. reflection.** Description tells the reader what happened. Reflection tells the reader what changed in how you understand or act, and why. Essay A shows that good description is necessary but not enough: it gives the reader trustworthy material and leaves the meaning to them.
+
+    **Generic vs. specific insight.** Generic insight is a conclusion you could have written before the experience ("every patient is a person"). Specific insight could only come from *this* experience, and it usually has four parts:
+    1. **A before:** what you assumed ("I assumed he just didn't want company").
+    2. **The evidence that challenged it:** a concrete moment the reader can check ("so today's Thursday").
+    3. **A revised understanding with a mechanism:** not "listening matters" but *why* this worked ("something he could be right about").
+    4. **A change in behavior, and a limit:** what you do now, and what you still don't know.
+
+    **Four tests for your own draft**
+    - **Swap test:** could this reflective sentence appear unchanged in someone else's essay? If yes, rewrite or cut it.
+    - **Fit test:** does the lesson actually match what happened in the moment, or just sound right?
+    - **Knowledge test:** are you claiming to know what the patient felt, or how they did afterward? Limit it to what you saw.
+    - **Behavior test:** is there something you now *do* differently? If you can't name one, the insight may not be finished yet.
+
+    **Selection matters more than material.** All three essays came from the same fact sheet. The strongest one doesn't have better experiences. It picks the moment that was slightly embarrassing, the moment that didn't work, and the detail that explains how the writer thinks.
+- type: callout
+  kind: principle
+  body: |
+    Reflection is not a tone of voice. It is evidence of how you think: what you assumed, what changed it, what you do now, and what you still don't know.

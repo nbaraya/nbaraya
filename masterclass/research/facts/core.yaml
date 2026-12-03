@@ -1,33 +1,123 @@
 # Core application-mechanics facts. Owned by the data/research agent (R1).
-# Each fact: value, label, source (id in research/sources/*.yaml), cycle, status, note.
+# Each fact: value, label, source (id in research/sources/*.yaml), cycle, status, verified, note.
 # status: verified | pending_verification | unverifiable
+# All pages below were loaded on 2026-12-03; text snapshots are in research/datasets/aamc/raw/pages/.
+
+# --- AMCAS (2027 AMCAS Applicant Guide, i.e., the cycle for entry in 2027) ---
 amcas_personal_statement_chars:
   value: 5300
-  label: AMCAS personal comments essay limit (characters incl. spaces)
+  label: AMCAS Personal Comments Essay limit (characters incl. spaces)
   source: SRC-AMCAS-GUIDE
   cycle: "2027 AMCAS"
-  status: pending_verification
+  status: verified
+  verified: 2026-12-03
+  note: >-
+    Guide chapter "Personal Comments Essay": "The space allotted for the essay is 5,300
+    characters (including spaces), or about one page."
 amcas_activity_description_chars:
   value: 700
   label: AMCAS Work/Activities experience description limit (characters incl. spaces)
   source: SRC-AMCAS-GUIDE
   cycle: "2027 AMCAS"
-  status: pending_verification
+  status: verified
+  verified: 2026-12-03
+  note: >-
+    Guide chapter "Adding Work Experience and Activities": "You have the opportunity to
+    describe or summarize each experience in 700 characters or fewer." The chapter does not
+    itself say "including spaces"; AMCAS counts characters including spaces for essays, and
+    the project assumes the same convention here.
 amcas_mme_additional_chars:
   value: 1325
   label: AMCAS most-meaningful-experience additional remarks limit (characters incl. spaces)
   source: SRC-AMCAS-GUIDE
   cycle: "2027 AMCAS"
-  status: pending_verification
+  status: verified
+  verified: 2026-12-03
+  note: >-
+    Guide chapter "Most Meaningful Experiences Summary": designation "will allow you an
+    additional 1,325 characters". If an applicant has two or more entries, at least one must
+    be designated most meaningful.
 amcas_max_experiences:
   value: 15
   label: Maximum number of AMCAS Work/Activities entries
   source: SRC-AMCAS-GUIDE
   cycle: "2027 AMCAS"
-  status: pending_verification
+  status: verified
+  verified: 2026-12-03
+  note: >-
+    Guide chapter "Work/Activities": "You may enter a maximum of 15 experiences, and four
+    separate date ranges for recurring experiences." The section cannot be edited after the
+    original submission.
 amcas_max_mme:
   value: 3
   label: Maximum number of entries designated most meaningful
   source: SRC-AMCAS-GUIDE
   cycle: "2027 AMCAS"
+  status: verified
+  verified: 2026-12-03
+  note: 'Guide chapter "Most Meaningful Experiences Summary": "You may identify up to three experiences".'
+
+# --- AACOMAS (DO) ---
+aacomas_personal_statement_chars:
+  value: 5300
+  label: AACOMAS personal statement limit (characters incl. spaces, carriage returns, punctuation)
+  source: SRC-AACOMAS-HELP-PS
+  cycle: "Not stated on page (AACOMAS Applicant Help Center as of 2026-12-03)"
+  status: verified
+  verified: 2026-12-03
+  note: >-
+    "Characters include spaces, carriage returns, and punctuation. You cannot save your essay
+    if it exceeds the 5,300 character limit." The help-center page does not name a cycle.
+aacomas_experience_description_chars:
+  value: 700
+  label: AACOMAS Experiences description/key responsibilities limit (characters)
+  source: SRC-LIAISON-RELEASE-12
+  cycle: "Unknown (Liaison release note; AACOMAS page does not state a limit)"
   status: pending_verification
+  verified: 2026-12-03
+  note: >-
+    The AACOMAS "Experiences" help page loaded 2026-12-03 does not state a character limit.
+    A Liaison WebAdMIT release note (Release 12) says the Description/Key Responsibilities
+    field in the Experiences section of the CAS Applicant Portal increased from 600 to 700
+    characters for CASs on the CAS 3+ platform using the standard Experiences section. It
+    does not name AACOMAS specifically. Treat as unverified for AACOMAS; check the
+    application itself.
+
+# --- TMDSAS (Texas) ---
+tmdsas_personal_statement_chars:
+  value: 5000
+  label: TMDSAS medical applicant personal statement limit (characters incl. spaces)
+  source: SRC-TMDSAS-GUIDE-ESSAYS
+  cycle: "TMDSAS Entry Year 2027 (EY2027) Application Guide"
+  status: verified
+  verified: 2026-12-03
+  note: '"The essay is limited to 5000 characters, including spaces."'
+tmdsas_personal_characteristics_chars:
+  value: 2500
+  label: TMDSAS Personal Characteristics essay limit (required of all applicants; characters incl. spaces)
+  source: SRC-TMDSAS-GUIDE-ESSAYS
+  cycle: "TMDSAS Entry Year 2027 (EY2027) Application Guide"
+  status: verified
+  verified: 2026-12-03
+  note: The page labels this a new prompt for EY 2027.
+tmdsas_optional_essay_chars:
+  value: 2500
+  label: TMDSAS optional essay limit (characters incl. spaces)
+  source: SRC-TMDSAS-GUIDE-ESSAYS
+  cycle: "TMDSAS Entry Year 2027 (EY2027) Application Guide"
+  status: verified
+  verified: 2026-12-03
+tmdsas_meaningful_activity_chars:
+  value: 500
+  label: TMDSAS most meaningful activities limit (characters per entry; required to identify one, up to three)
+  source: SRC-TMDSAS-GUIDE-ACTIVITIES
+  cycle: "TMDSAS Entry Year 2027 (EY2027) Application Guide"
+  status: verified
+  verified: 2026-12-03
+  note: >-
+    Activity description limits vary by activity type on the same page: 300 characters
+    (academic/non-academic recognitions, employment, dental experience) and 500 characters
+    (leadership, research, healthcare, community service, extracurricular, planned
+    activities). The activities page contains some internally inconsistent example dates
+    (e.g., "August 2026" matriculation alongside EY2027 dates), so confirm dates on the live
+    page before teaching them.

@@ -1,0 +1,65 @@
+# Sources for research/facts/core.yaml (application mechanics). Owned by R1.
+- id: SRC-AMCAS-GUIDE
+  organization: Association of American Medical Colleges
+  title: 2027 AMCAS Applicant Guide (web chapters)
+  url: https://students-residents.aamc.org/applying-medical-school-amcas/publication/2027-amcas-applicant-guide
+  pages:
+    - https://students-residents.aamc.org/applying-medical-school-amcas/publication-chapters/personal-comments-essay
+    - https://students-residents.aamc.org/applying-medical-school-amcas/publication-chapters/adding-work-experience-and-activities
+    - https://students-residents.aamc.org/applying-medical-school-amcas/publication-chapters/most-meaningful-experiences-summary
+    - https://students-residents.aamc.org/applying-medical-school-amcas/publication-chapters/work/activities
+  accessed: 2026-12-03
+  cycle: "2027 AMCAS"
+  supports: [amcas_personal_statement_chars, amcas_activity_description_chars, amcas_mme_additional_chars,
+             amcas_max_experiences, amcas_max_mme]
+  notes: >-
+    Loaded with headless Chromium (Playwright) because of the site's JavaScript challenge.
+    Text snapshots: research/datasets/aamc/raw/pages/amcas2027_*.txt. A print PDF of the
+    guide is linked from the landing page but was not downloaded.
+- id: SRC-AACOMAS-HELP-PS
+  organization: Liaison International (AACOMAS Applicant Help Center)
+  title: AACOMAS Applicant Help Center — Personal Statement
+  url: https://help.liaisonedu.com/AACOMAS_Applicant_Help_Center/Filling_Out_Your_AACOMAS_Application/Supporting_Information/5_Personal_Statement
+  accessed: 2026-12-03
+  cycle: "Not stated on page"
+  supports: [aacomas_personal_statement_chars]
+  notes: Snapshot research/datasets/aamc/raw/pages/aacomas_personal_statement.html.
+- id: SRC-AACOMAS-HELP-EXPERIENCES
+  organization: Liaison International (AACOMAS Applicant Help Center)
+  title: AACOMAS Applicant Help Center — Experiences
+  url: https://help.liaisonedu.com/AACOMAS_Applicant_Help_Center/Filling_Out_Your_AACOMAS_Application/Supporting_Information/2_Experiences
+  accessed: 2026-12-03
+  cycle: "Not stated on page"
+  supports: []
+  notes: >-
+    Describes experience types and fields but states no description character limit
+    (checked 2026-12-03). Snapshot research/datasets/aamc/raw/pages/aacomas_experiences.html.
+- id: SRC-LIAISON-RELEASE-12
+  organization: Liaison International
+  title: WebAdMIT 2025 Release Notes — Release 12
+  url: https://help.liaisonedu.com/WebAdMIT/Release_Notes/2025_Release_Notes/Release_12
+  accessed: 2026-12-03
+  cycle: "Release note; applies to CASs on the CAS 3+ platform using the standard Experiences section"
+  supports: [aacomas_experience_description_chars]
+  notes: >-
+    States the CAS Applicant Portal Experiences Description/Key Responsibilities field
+    increased from 600 to 700 characters. Does not name AACOMAS; used only to support a
+    pending_verification fact. Snapshot research/datasets/aamc/raw/pages/liaison_webadmit_release_12.html.
+- id: SRC-TMDSAS-GUIDE-ESSAYS
+  organization: Texas Medical and Dental Schools Application Service (TMDSAS)
+  title: TMDSAS Application Guide — Essays
+  url: https://www.tmdsas.com/application-guide/essays.html
+  accessed: 2026-12-03
+  cycle: "Entry Year 2027 (EY2027)"
+  supports: [tmdsas_personal_statement_chars, tmdsas_personal_characteristics_chars, tmdsas_optional_essay_chars]
+  notes: >-
+    Guide index (https://www.tmdsas.com/application-guide/index.html) describes the Entry
+    Year 2027 application. Snapshot research/datasets/aamc/raw/pages/tmdsas_essays.html.
+- id: SRC-TMDSAS-GUIDE-ACTIVITIES
+  organization: Texas Medical and Dental Schools Application Service (TMDSAS)
+  title: TMDSAS Application Guide — Personal Biography & Activities
+  url: https://www.tmdsas.com/application-guide/bio-activities.html
+  accessed: 2026-12-03
+  cycle: "Entry Year 2027 (EY2027)"
+  supports: [tmdsas_meaningful_activity_chars]
+  notes: Snapshot research/datasets/aamc/raw/pages/tmdsas_bio_activities.html.

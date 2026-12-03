@@ -1,0 +1,590 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>INT-001 · Five &#x27;tell me about yourself&#x27; responses</title><style>/* Masterclass presentation styles — one visual identity for every artifact. */
+:root {
+  --fs: 18px;
+  --bg: #f7f6f3;
+  --paper: #ffffff;
+  --ink: #1d1d1f;
+  --ink-2: #55555a;
+  --ink-3: #85858b;
+  --rule: #e3e1dc;
+  --accent: #1f4e79;
+  --accent-soft: #e8eef5;
+  --good: #1f6f43;
+  --good-soft: #e6f2ea;
+  --bad: #9a3412;
+  --bad-soft: #fbece4;
+  --note: #6b5b00;
+  --note-soft: #fbf6dc;
+  --q: #5b3f8c;
+  --q-soft: #efe9f7;
+  --serif: "Iowan Old Style", "Charter", "Georgia", "Cambria", serif;
+  --sans: -apple-system, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono: "SF Mono", "Menlo", "Consolas", monospace;
+}
+* { box-sizing: border-box; }
+html { font-size: var(--fs); }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans);
+  line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 2rem 6rem; }
+.narrow { max-width: 820px; }
+
+/* top bar */
+.bar { position: sticky; top: 0; z-index: 20; background: rgba(247,246,243,.96);
+  border-bottom: 1px solid var(--rule); backdrop-filter: blur(6px); }
+.bar .wrap { display: flex; align-items: center; gap: .6rem; padding-top: .5rem;
+  padding-bottom: .5rem; flex-wrap: wrap; font-size: .72rem; }
+.bar .crumb { color: var(--ink-3); margin-right: auto; text-decoration: none; }
+.bar button, .btn { font: inherit; font-size: .72rem; border: 1px solid var(--rule);
+  background: var(--paper); color: var(--ink); padding: .3rem .7rem; border-radius: 6px;
+  cursor: pointer; }
+.bar button:hover, .btn:hover { border-color: var(--accent); }
+.bar button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.seg { display: inline-flex; }
+.seg button { border-radius: 0; margin-left: -1px; }
+.seg button:first-child { border-radius: 6px 0 0 6px; }
+.seg button:last-child { border-radius: 0 6px 6px 0; }
+
+/* header */
+header.art { padding: 2.6rem 0 1.2rem; }
+.kicker { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--accent); font-weight: 600; }
+h1 { font-family: var(--serif); font-weight: 600; font-size: 2.1rem; line-height: 1.2;
+  margin: .4rem 0 .6rem; letter-spacing: -.01em; }
+.summary { font-size: 1.02rem; color: var(--ink-2); max-width: 760px; margin: 0; }
+h2 { font-family: var(--serif); font-weight: 600; font-size: 1.45rem; margin: 0 0 .9rem;
+  line-height: 1.25; }
+h3 { font-size: 1rem; margin: 1.2rem 0 .4rem; }
+section.sec { background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+  padding: 1.8rem 2rem; margin: 1.4rem 0; }
+.step-tag { float: right; font-size: .62rem; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; padding: .1rem .55rem; }
+.md p { margin: 0 0 .9rem; }
+.md p:last-child { margin-bottom: 0; }
+.md ul, .md ol { margin: 0 0 .9rem; padding-left: 1.3rem; }
+.md li { margin: .25rem 0; }
+mark { background: #fff1a8; padding: 0 .1em; }
+.md table, table.data { border-collapse: collapse; width: 100%; font-size: .82rem; margin: .4rem 0 1rem; }
+.md th, .md td, table.data th, table.data td { border-bottom: 1px solid var(--rule);
+  padding: .5rem .6rem; text-align: left; vertical-align: top; }
+.md th, table.data th { font-weight: 600; color: var(--ink-2); background: #faf9f6; }
+.caption { font-size: .74rem; color: var(--ink-3); margin-top: .4rem; }
+
+/* reveal mechanics */
+.reveal-gate { display: none; }
+body.recording .sec.revealable:not(.shown) > .sec-body { display: none; }
+body.recording .sec.revealable:not(.shown) > .reveal-gate { display: block; }
+.reveal-gate button { font: inherit; font-size: .8rem; padding: .55rem 1rem;
+  border: 1px dashed var(--accent); color: var(--accent); background: var(--accent-soft);
+  border-radius: 8px; cursor: pointer; }
+
+/* callouts */
+.callout { border-left: 4px solid var(--accent); background: var(--accent-soft);
+  padding: .9rem 1.2rem; border-radius: 0 8px 8px 0; margin: 1.2rem 0; font-size: .9rem; }
+.callout.fiction { border-color: #8a6d1c; background: #fbf6e6; }
+.callout.caution { border-color: var(--bad); background: var(--bad-soft); }
+.callout.principle { border-color: var(--good); background: var(--good-soft); }
+.callout.data { border-color: var(--accent); }
+.callout .lbl { font-weight: 700; font-size: .68rem; text-transform: uppercase;
+  letter-spacing: .07em; display: block; margin-bottom: .2rem; color: var(--ink-2); }
+
+/* questions */
+ol.questions { counter-reset: q; list-style: none; padding: 0; margin: 0; }
+ol.questions li { counter-increment: q; position: relative; padding: .6rem 0 .6rem 2.6rem;
+  border-bottom: 1px solid var(--rule); font-size: 1.02rem; }
+ol.questions li:last-child { border-bottom: 0; }
+ol.questions li::before { content: counter(q); position: absolute; left: 0; top: .55rem;
+  width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--q-soft); color: var(--q);
+  font-weight: 700; font-size: .8rem; display: flex; align-items: center; justify-content: center; }
+
+/* essay */
+.essay-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em;
+  color: var(--ink-3); margin-bottom: .8rem; display: flex; justify-content: space-between; gap: 1rem; }
+.essay-tools { margin: 0 0 1rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+.para-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; position: relative; }
+.essay.annotating .para-row { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.para-text { font-family: var(--serif); font-size: 1.08rem; line-height: 1.75; }
+.para-text p { margin: 0 0 1.1rem; }
+.pnum { position: absolute; left: -1.9rem; top: .25rem; font: 600 .62rem var(--sans);
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; width: 1.35rem;
+  height: 1.35rem; display: flex; align-items: center; justify-content: center; cursor: pointer;
+  background: var(--paper); }
+.pnum.has { color: var(--accent); border-color: var(--accent); }
+.para-notes { display: none; }
+.essay.annotating .para-notes { display: block; }
+.essay.annotating .para-row:not(.open) .para-notes .anno { display: none; }
+.essay.annotating .para-row:not(.open) .para-notes .anno-closed { display: block; }
+.anno-closed { display: none; font-size: .72rem; color: var(--ink-3); padding-top: .3rem; cursor: pointer; }
+.anno { font-size: .8rem; border-left: 3px solid var(--ink-3); padding: .45rem .8rem;
+  margin: 0 0 .8rem; background: #faf9f6; border-radius: 0 6px 6px 0; }
+.anno.strength { border-color: var(--good); background: var(--good-soft); }
+.anno.weakness { border-color: var(--bad); background: var(--bad-soft); }
+.anno.note { border-color: var(--note); background: var(--note-soft); }
+.anno.question { border-color: var(--q); background: var(--q-soft); }
+.anno .t { font-weight: 700; display: block; margin-bottom: .15rem; }
+.anno p { margin: 0 0 .4rem; } .anno p:last-child { margin: 0; }
+mark.hl { background: transparent; }
+.essay.annotating .para-row.open mark.hl.strength { background: #cfe9d8; }
+.essay.annotating .para-row.open mark.hl.weakness { background: #f6d5c3; }
+.essay.annotating .para-row.open mark.hl.note { background: #f4e9a8; }
+.essay.annotating .para-row.open mark.hl.question { background: #e2d7f2; }
+.count { font: .72rem var(--sans); color: var(--ink-3); }
+.count.over { color: var(--bad); font-weight: 700; }
+
+/* rewrite */
+.rw-tools { margin-bottom: 1rem; }
+table.rw { width: 100%; border-collapse: collapse; table-layout: fixed; }
+table.rw th { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3);
+  text-align: left; padding: 0 1rem .6rem 0; }
+table.rw td { vertical-align: top; padding: .9rem 1.2rem .9rem 0; border-top: 1px solid var(--rule);
+  font-family: var(--serif); font-size: 1rem; line-height: 1.7; }
+table.rw td.empty { color: var(--ink-3); font-style: italic; font-family: var(--sans); font-size: .8rem; }
+table.rw tr.note td { border-top: 0; padding-top: 0; font-family: var(--sans); font-size: .78rem;
+  color: var(--ink-2); }
+table.rw tr.note td div { background: var(--note-soft); border-left: 3px solid var(--note);
+  padding: .4rem .7rem; border-radius: 0 6px 6px 0; }
+.rw.hide-notes tr.note { display: none; }
+.rw.only-original .col-rev, .rw.only-revised .col-orig { display: none; }
+.rw.only-original td, .rw.only-revised td { font-size: 1.08rem; }
+
+/* variants */
+.variant { border: 1px solid var(--rule); border-radius: 8px; padding: 1.1rem 1.3rem; margin: 0 0 1rem; }
+.variant .vh { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  margin-bottom: .5rem; }
+.variant .vl { font-weight: 700; font-size: .85rem; }
+.variant .vt { font-family: var(--serif); font-size: 1.03rem; line-height: 1.7; }
+.variant .vt p { margin: 0 0 .8rem; }
+.verdict { display: inline-block; font-size: .68rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .06em; padding: .15rem .55rem; border-radius: 99px; background: var(--accent-soft);
+  color: var(--accent); }
+.v-eval { margin-top: .8rem; padding-top: .8rem; border-top: 1px dashed var(--rule); font-size: .88rem; }
+body.recording .variant:not(.shown) .v-eval, body.recording .variant:not(.shown) .verdict { display: none; }
+.v-btn { display: none; }
+body.recording .variant:not(.shown) .v-btn { display: inline-block; }
+
+/* critique */
+.crit { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.crit:first-child { border-top: 0; padding-top: 0; }
+.crit .passage { font-family: var(--serif); font-style: italic; background: #faf9f6;
+  border-left: 3px solid var(--ink-3); padding: .5rem .9rem; margin-bottom: .6rem; }
+.crit dl { display: grid; grid-template-columns: 9rem 1fr; gap: .35rem 1rem; margin: 0; font-size: .88rem; }
+.crit dt { font-weight: 700; color: var(--ink-2); font-size: .72rem; text-transform: uppercase;
+  letter-spacing: .05em; padding-top: .2rem; }
+.crit dd { margin: 0; }
+body.recording .crit:not(.shown) dl { display: none; }
+.c-btn { display: none; }
+body.recording .crit:not(.shown) .c-btn { display: inline-block; }
+
+/* dossier */
+.metrics { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: .8rem;
+  margin-bottom: 1.2rem; }
+.metric { border: 1px solid var(--rule); border-radius: 8px; padding: .7rem .9rem; }
+.metric .ml { font-size: .66rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); }
+.metric .mv { font-size: 1.05rem; font-weight: 600; margin-top: .1rem; }
+
+/* timeline */
+.tl { border-left: 2px solid var(--rule); margin-left: .5rem; padding-left: 1.4rem; }
+.tl-item { position: relative; margin-bottom: 1.2rem; }
+.tl-item::before { content: ""; position: absolute; left: -1.85rem; top: .45rem; width: .7rem;
+  height: .7rem; border-radius: 50%; background: var(--accent); }
+.tl-when { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--accent);
+  font-weight: 700; }
+.tl-title { font-weight: 600; }
+
+/* decision tree */
+.dt-node { border: 1px solid var(--rule); border-radius: 8px; padding: .8rem 1rem; margin: .5rem 0; }
+.dt-q { font-weight: 600; }
+.dt-opt { margin: .5rem 0 0 1.2rem; }
+.dt-opt > summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.dt-leaf { background: var(--good-soft); border-radius: 6px; padding: .5rem .8rem; margin-top: .4rem; font-size: .9rem; }
+
+/* directory */
+.dir-tools { display: flex; gap: .6rem; flex-wrap: wrap; margin-bottom: .8rem; }
+.dir-tools input, .dir-tools select { font: inherit; font-size: .78rem; padding: .35rem .6rem;
+  border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); }
+.dir-tools input { min-width: 260px; }
+.dir-entry { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.dir-entry h3 { margin: 0 0 .1rem; font-size: 1rem; }
+.dir-entry .org { color: var(--ink-2); font-size: .82rem; }
+.dir-entry dl { display: grid; grid-template-columns: 10rem 1fr; gap: .25rem 1rem; font-size: .82rem;
+  margin: .6rem 0 0; }
+.dir-entry dt { color: var(--ink-3); }
+.dir-entry dd { margin: 0; }
+.dir-count { font-size: .74rem; color: var(--ink-3); align-self: center; }
+
+/* chart */
+.chart-q { font-weight: 600; margin-bottom: .6rem; }
+.chart svg { max-width: 100%; height: auto; font-family: var(--sans); }
+.chart .tip { position: fixed; pointer-events: none; background: #1d1d1f; color: #fff; font-size: .72rem;
+  padding: .35rem .55rem; border-radius: 5px; opacity: 0; transition: opacity .1s; z-index: 50; }
+.chart-anno { font-size: .85rem; margin: .8rem 0 0; padding-left: 1.2rem; }
+details.tableview { margin-top: .8rem; font-size: .78rem; }
+details.tableview summary { cursor: pointer; color: var(--accent); }
+
+/* notes page */
+.notes h2 { margin-top: 2rem; }
+.notes ul { padding-left: 1.2rem; }
+.meta-grid { display: grid; grid-template-columns: 12rem 1fr; gap: .4rem 1rem; font-size: .86rem; }
+.meta-grid dt { color: var(--ink-3); }
+.meta-grid dd { margin: 0; }
+.score { display: inline-block; min-width: 1.6rem; text-align: center; font-weight: 700;
+  border-radius: 5px; padding: 0 .3rem; background: var(--good-soft); color: var(--good); }
+.score.low { background: var(--bad-soft); color: var(--bad); }
+
+footer.art { font-size: .72rem; color: var(--ink-3); margin-top: 3rem; border-top: 1px solid var(--rule);
+  padding-top: 1rem; }
+@media print { .bar, .reveal-gate, .v-btn, .c-btn, .essay-tools, .rw-tools { display: none !important; }
+  body.recording .sec.revealable > .sec-body { display: block !important; } }
+</style></head><body class=""><div class="bar"><div class="wrap"><a class="crumb" href="../dashboard/index.html">← Library</a><a class="btn" href="notes/INT-001.html">Presenter notes</a><span class="seg"><button data-mode="recording">Recording mode</button><button data-mode="study">Study mode</button></span><button id="reveal-all">Reveal all</button><button id="reset-reveals">Reset</button><button data-fs="-1">A−</button><button data-fs="1">A+</button></div></div><div class="wrap"><header class="art"><div class="kicker">Interview Simulator · INT-001</div><h1>Five &#x27;tell me about yourself&#x27; responses</h1><p class="summary">One fictional applicant answers "Tell me about yourself" five different ways: a
+memorized résumé, an overlong childhood story, an articulate but generic answer, a too
+casual answer that undersells, and an effective one. Because the facts never change,
+every difference you hear is a communication choice. We evaluate each, predict the
+interviewer's follow-ups, and build a flexible structure you can adapt without
+memorizing.</p></header><div class="callout fiction"><span class="lbl">Fictional educational example</span><div class="md"><p><strong>Fictional simulation.</strong> Aaron Feld (fact sheet APL-026), his family, workplaces
+and patients are invented; the patient described is a composite. The interview is a
+teaching simulation, not any real school's process. The transcripts are written to
+sound spoken, including hesitations.</p></div></div><section class="sec" id="s1"><span class="step-tag">present</span><h2>Applicant APL-026 — Aaron Feld (fictional)</h2><div class="sec-body"><div class="metrics"><div class="metric"><div class="ml">Age</div><div class="mv">24</div></div><div class="metric"><div class="ml">Degree</div><div class="mv">B.S. biochemistry, minor in Spanish (2024)</div></div><div class="metric"><div class="ml">GPA</div><div class="mv">3.61 (self-reported)</div></div><div class="metric"><div class="ml">MCAT</div><div class="mv">511 (self-reported)</div></div><div class="metric"><div class="ml">Current role</div><div class="mv">Full-time medical assistant, family medicine (since July 2024)</div></div></div><div class="md"><p>Grew up in a small town in central Ohio; father owns a small HVAC repair business,
+mother is a dental hygienist; first in his family to apply to medical school.
+Worked summers for his father from age 15 (installs, service calls). About 800
+hours in a plant biochemistry lab (one poster); about 260 hours of Saturday intake at
+a free clinic, helping Spanish-speaking patients at check-in; about 3,400 hours as a
+medical assistant at a three-physician family practice. Interested in family
+medicine, possibly small-town practice, but undecided. Cooks for roommates; restores
+old bicycles. Practical, dry humor, tends to undersell himself; gets nervous with
+open-ended questions.</p></div></div></section><section class="sec" id="s2"><span class="step-tag">present</span><h2>The setting, and why one applicant</h2><div class="sec-body"><div class="md"><p><strong>Setting (fictional).</strong> A one-on-one interview at a fictional medical school. The
+interviewer has read Aaron's application. After introductions, the first question
+is: <em>"So, tell me about yourself."</em></p>
+<p><strong>Why one applicant instead of five.</strong> We considered five different applicants,
+which would show a wider range of backgrounds. We chose one because it makes the
+lesson cleaner: every response below draws on the same locked fact sheet. If one
+answer is better, it isn't because Aaron had better experiences in that version —
+it's because of what he selected, how he connected it, and how he described himself.
+Five applicants would invite viewers to compare résumés instead of communication.
+The tradeoff: some failure modes are partly personality, and real applicants
+usually have one dominant habit, not five. Read these as five versions of how the
+same person <em>might</em> answer depending on how he prepared.</p></div></div></section><section class="sec" id="s3"><span class="step-tag">present</span><h2>Five responses (transcribed)</h2><div class="sec-body"><div class="variant"><div class="vh"><span class="vl">Response 1 — The résumé</span><span> <span class="verdict">Accurate, fluent, and empty</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">About 160 words, roughly 65-75 seconds spoken. Delivered smoothly, slightly fast, eyes up and to the left as if reading.</div><div class="vt"><p>Sure. So, my name is Aaron Feld, I'm twenty-four, and I'm originally from a small town in central Ohio. I graduated in May 2024 from my state university with a B.S. in biochemistry and a minor in Spanish. During undergrad I worked in a plant biochemistry lab for about two and a half years, where I ran enzyme kinetics assays, and I presented a poster at our undergraduate research day. I've also volunteered at a free clinic on Saturdays since 2022, doing intake and helping with Spanish-speaking patients at check-in. Since graduating, I've been working full-time as a medical assistant at a family medicine practice, where I room patients, take vitals, reconcile medications, give vaccines, and help with prior authorizations. Before that, I worked summers for my dad's HVAC business. In my free time I like to cook and I restore old bicycles. And, um, yeah, I'm really excited to be here today and to learn more about your program.</p></div><div class="v-eval md"><p><strong>Strengths.</strong> Organized, accurate, on time, and confident in delivery. Nothing
+false or awkward. Some nervous interviewees would be relieved to produce this.</p>
+<p><strong>Weaknesses.</strong>
+- <em>It repeats what the interviewer already read.</em> Every fact is in the
+  application. The interviewer learns nothing new except that Aaron can recite.
+- <em>Nothing is selected.</em> The lab, the clinic, the MA job and the HVAC summers
+  get equal weight, so none of them matters. The most distinctive fact — the
+  trades background — is a throwaway: "Before that, I worked summers for my
+  dad's HVAC business."
+- <em>Duties instead of meaning:</em> "room patients, take vitals, reconcile
+  medications, give vaccines, and help with prior authorizations." Five tasks,
+  no observation, no person.
+- <em>Memorized delivery is audible.</em> Even pacing, no hesitation until the very
+  end, and a generic closing ("really excited to be here") signal a script.
+  Scripts make interviewers wonder what the applicant is like when the script
+  runs out.</p>
+<p><strong>Likely follow-ups.</strong> "Okay — why medicine?" (because the answer didn't say).
+"What did you learn working as an MA?" Generic follow-ups like these mean the
+interviewer is starting over; Aaron has missed a chance to steer the
+conversation toward his best material.</p>
+<p><strong>Fix.</strong> Keep the facts, cut by half, and spend the saved time on one connection
+between them (see Response 5).</p></div></div><div class="variant"><div class="vh"><span class="vl">Response 2 — The childhood epic</span><span> <span class="verdict">Best material, no destination</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">About 260 words, roughly 1:45-2:00, and not finished. Warm, animated, increasingly anxious toward the end.</div><div class="vt"><p>Okay, so, um, I guess I'd start with where I grew up, which is this really small town in central Ohio, like, one stoplight, and my dad has an HVAC business, heating and air conditioning, and so from when I was maybe six or seven I'd ride along with him on service calls in the van. And I remember he'd always bring me into people's basements and he'd stand by the furnace and just listen, and he'd ask the homeowner, like, what does it sound like when it kicks on, is it a rattle or more of a whine, and I thought that was kind of magic, honestly. And my mom's a dental hygienist so, you know, there was a little bit of health stuff around the house too. Um, and then as a kid I was always taking things apart, and I took apart our old VCR once and couldn't put it back, which my dad was not thrilled about. And then high school, I wasn't, I'll be honest, I wasn't the most serious student at first, I played baseball for a couple years, and I started working for my dad in the summers when I was fifteen, doing installs, carrying ductwork, which is, it's hot, it's really hot in an attic in July. And so I think that's where I learned kind of a work ethic? And then, um, I started thinking about college, and my guidance counselor said I was good at chemistry, so — sorry, I know I'm kind of going on. I'll get there.</p></div><div class="v-eval md"><p><strong>Strengths.</strong> This is the most <em>human</em> of the five. The furnace detail — "what
+does it sound like when it kicks on, is it a rattle or more of a whine" — is
+vivid and is, in fact, the seed of his best answer. His warmth and humor (the VCR)
+come through. An interviewer would probably like him.</p>
+<p><strong>Weaknesses.</strong>
+- <em>No frame.</em> "I guess I'd start with where I grew up" commits to chronology with
+  no sense of where it's going. After two minutes he has reached high school.
+  Everything since — college, research, the MA job — is missing.
+- <em>Equal weight to unequal details.</em> The VCR, baseball and the guidance
+  counselor each take time; none connects to anything later.
+- <em>He notices the problem but can't fix it.</em> "Sorry, I know I'm kind of going on.
+  I'll get there." Self-aware, which is good, but it hands control to the
+  interviewer, who will likely redirect.
+- <em>The one insight is buried and unexplained.</em> "I thought that was kind of magic"
+  — the listening/diagnosis idea — is mentioned and dropped.</p>
+<p><strong>Likely follow-ups.</strong> An interviewer will often interrupt kindly: "That's great
+— can you bring us up to where you are now?" or "What are you doing currently?"
+A more curious one might ask, "You said your dad's questions felt like magic —
+why?" That question is a gift: it's the door to the throughline he never reached.</p>
+<p><strong>Fix.</strong> Keep the furnace image, drop the rest of childhood, and jump forward
+within the first thirty seconds.</p></div></div><div class="variant"><div class="vh"><span class="vl">Response 3 — The brochure</span><span> <span class="verdict">Polished, generic, interchangeable</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">About 170 words, roughly 70-80 seconds. Polished, steady eye contact, measured pace.</div><div class="vt"><p>Absolutely. I'd describe myself as someone who's always been driven by curiosity and by a genuine desire to help people. Growing up in a small town, I saw how much a community depends on the people who care for it, and that shaped my values early on. In college, I studied biochemistry, and my research experience taught me to think critically, to persevere through challenges, and to approach problems with scientific rigor. At the same time, my clinical experiences, both volunteering at a free clinic and working as a medical assistant, showed me the importance of patient-centered care and of really listening to patients as whole people. I've also learned a great deal about teamwork and communication from working alongside physicians, nurses and staff. Outside of medicine, I value balance, so I enjoy cooking and working with my hands. Ultimately, I see medicine as the place where all of these parts of me come together: my love of science, my commitment to service, and my desire to build meaningful relationships with patients.</p></div><div class="v-eval md"><p><strong>Why it's tempting.</strong> It sounds like what a strong applicant should say. Smooth
+delivery, positive values, a tidy conclusion. Nervous applicants often aim for
+exactly this, and some interviewers would rate the delivery well.</p>
+<p><strong>The problem: you could put any applicant's name on it.</strong>
+- <em>Virtues instead of evidence:</em> "driven by curiosity," "genuine desire to help
+  people," "think critically," "persevere through challenges." Each is a claim;
+  none comes with an example. The interviewer can't evaluate any of them.
+- <em>Generalities where his specifics should be:</em> "I saw how much a community
+  depends on the people who care for it" — which people? His dad fixing furnaces
+  would have been perfect, and it's gone. "Working with my hands" hides the
+  bicycles and the HVAC summers.
+- <em>Borrowed vocabulary:</em> "patient-centered care," "whole people," "teamwork and
+  communication." These are the words of the field, used to sound like the
+  field. They signal preparation, not insight.
+- <em>The conclusion is a formula:</em> science + service + relationships. It answers
+  "why medicine" in the abstract, which means it doesn't answer it for Aaron.</p>
+<p><strong>Likely follow-ups.</strong> "Can you give me an example of a time you really listened
+to a patient?" "What's a challenge you persevered through in research?" These
+are probing questions: the interviewer is testing whether the claims have
+anything behind them. Aaron does have answers (the farmer; his first-year
+chemistry), but now he must produce them under pressure rather than having led
+with them.</p>
+<p><strong>Fix.</strong> Delete every virtue word and replace it with the fact that made you
+believe it about yourself.</p></div></div><div class="variant"><div class="vh"><span class="vl">Response 4 — The shrug</span><span> <span class="verdict">Likable, honest, and underselling</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">About 160 words, roughly 65-75 seconds. Relaxed, quick laugh at the start, looks down several times.</div><div class="vt"><p>Ha, okay, the open-ended one. Um, so, I'm Aaron, I'm from a really small town in Ohio, nothing too exciting. I did biochem in college, kind of fell into it, honestly. I worked in a lab for a while, plant enzymes, which, you know, not exactly saving lives. Right now I'm an MA at a family practice, so it's pretty basic stuff, like vitals, rooming, a lot of paperwork, prior auths, all the fun stuff. Um, my dad does HVAC, so I spent a lot of summers in people's attics, which is maybe why I'm fine with a little sweat. I also volunteer at a free clinic on Saturdays, just helping with check-in. And I'm, I'm the first in my family doing the med school thing, so that's kind of new for everybody. Uh, I cook, I fix up old bikes. I don't know, I'm pretty normal. I like the people part of the job, I guess. That's probably the short version.</p></div><div class="v-eval md"><p><strong>Strengths.</strong> Genuine and relaxed; the humor ("fine with a little sweat") fits
+his personality. It's the only response besides 5 that sounds like an actual
+person talking. Mentioning being first in his family adds context the other
+versions omit.</p>
+<p><strong>Weaknesses.</strong>
+- <em>He grades his own experiences down before the interviewer can.</em> "Nothing too
+  exciting," "kind of fell into it," "not exactly saving lives," "pretty basic
+  stuff," "just helping with check-in," "I'm pretty normal." Six dismissals in
+  about a minute. An interviewer may hear modesty, or may hear low engagement or
+  low confidence — and can't tell which.
+- <em>Humor as deflection.</em> "Ha, okay, the open-ended one" and "all the fun stuff"
+  signal discomfort with the question. A little is charming; here it substitutes
+  for content.
+- <em>The one real statement is hedged:</em> "I like the people part of the job, I
+  guess." It's the closest he comes to motivation, and "I guess" undercuts it.
+- <em>The MA job is reduced to tasks.</em> 3,400 hours of patient contact described as
+  "vitals, rooming, a lot of paperwork."</p>
+<p><strong>Competing interpretation.</strong> Applicants from working-class or trades backgrounds
+— and many others — may have learned that talking yourself up is distasteful.
+That's a reasonable value, not a flaw. The fix isn't bragging; it's <em>describing</em>
+what he did without attaching a verdict. "I room patients" is neutral; "pretty
+basic stuff" is a verdict.</p>
+<p><strong>Likely follow-ups.</strong> "What do you mean by the people part?" (a chance to
+recover), or "Why medicine, then?" If the interviewer is less patient, the
+conversation may move on without ever reaching his strengths.</p></div></div><div class="variant"><div class="vh"><span class="vl">Response 5 — The throughline</span><span> <span class="verdict">Effective — identity, context and a thread</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">About 250 words, roughly 1:40-1:55. Conversational, a few verbal fillers, slows down for the farmer example.</div><div class="vt"><p>Sure. So, I grew up in a small town in central Ohio, and my dad runs a heating and air-conditioning repair business. I worked for him every summer from fifteen on, and the thing I picked up from him, besides how to carry ductwork, is that the homeowner almost never knows what's wrong, but they can usually tell you what it sounds like. A lot of his job is asking good questions. I did biochemistry in college, did enzyme kinetics in a plant lab for a couple of years, and for the last couple of years I've been working full-time as a medical assistant at a three-physician family practice. And it turns out a lot of rooming patients is the same skill. People say "it feels funny," and you learn which follow-up question gets you somewhere. The other thing I've learned there is that a plan only works if it fits the person's year. We had a farmer who kept missing his diabetes follow-ups every fall, and when I asked him, it was just harvest. I mentioned it to the doctor, and now we schedule him around it, and I ask people what their year looks like. So that's kind of where I am. I'm drawn to primary care, maybe in a town like mine, though I'm honestly still open. And outside of work, I cook for my roommates most Sundays and I fix up old bikes, which is, I guess, the HVAC thing again.</p></div><div class="v-eval md"><p><strong>What it does.</strong>
+- <em>Establishes identity through one idea, not a list:</em> asking good questions of
+  people who can't name the problem. That idea appears in the HVAC work, the MA
+  job and, lightly, the bikes. The interviewer leaves with a sentence about Aaron,
+  not a résumé.
+- <em>Context without recitation:</em> where he's from, what his family does, his degree,
+  his job — all present, each in a clause, because the interviewer already has
+  the details.
+- <em>One concrete example, briefly told:</em> the farmer and harvest. It shows
+  observation, initiative (he asked), appropriate role (he told the physician)
+  and a change in his own practice. It doesn't claim the patient's health
+  improved, because Aaron doesn't know that.
+- <em>Honest about uncertainty:</em> "I'm drawn to primary care ... though I'm honestly
+  still open." Accurate to his fact sheet, and more credible than false certainty.
+- <em>Still sounds like him:</em> the ductwork joke and "the HVAC thing again" keep the
+  dry humor from Response 4 without the self-dismissal.</p>
+<p><strong>Weaknesses.</strong> It runs close to two minutes; under pressure it could stretch. The
+lab gets one clause — fine here, but if research matters to this school, he
+should be ready to expand when asked. "So that's kind of where I am" is a soft
+transition. None of this is serious.</p>
+<p><strong>Likely follow-ups.</strong> "Tell me more about the farmer." "What draws you to a town
+like yours — and what would you miss about a bigger place?" "How did your
+dad's work shape how you think about patients?" "Why primary care over, say,
+emergency medicine, where you'd see lots of undifferentiated complaints?" Every
+one of these leads into Aaron's strongest material. <strong>That is the real test of an
+opening answer: it makes the interviewer's next question one you want.</strong></p></div></div></div></section><section class="sec" id="s4"><span class="step-tag">reason</span><h2>Before the evaluations</h2><div class="sec-body"><ol class="questions"><li>Rank the five. Which would you be most likely to give yourself, honestly?</li><li>What did the interviewer learn from Response 1 that wasn't in the application?</li><li>Response 2 contains the best single detail of all five. What is it, and what happened to it?</li><li>Response 3 sounds impressive. Pick any sentence and ask: what fact proves this?</li><li>Count the self-dismissals in Response 4. What might an interviewer conclude, and is that conclusion fair?</li><li>For each response, what question would you ask next if you were the interviewer?</li></ol></div></section><section class="sec revealable" id="s5"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: Comparison</button></div><div class="sec-body"><h2>Comparison</h2><div style="overflow-x:auto"><table class="data"><tr><th>Response</th><th>Main habit</th><th>Identity conveyed</th><th>Specific evidence</th><th>Sounds memorized?</th><th>Steers follow-ups?</th></tr><tr><td>1 Résumé</td><td>Lists everything, selects nothing</td><td>A list of facts</td><td>Duties only</td><td>Yes</td><td>No — interviewer restarts</td></tr><tr><td>2 Childhood epic</td><td>Chronology without destination</td><td>Warm, curious kid; adult missing</td><td>One great detail, unused</td><td>No</td><td>Only if interviewer is curious</td></tr><tr><td>3 Brochure</td><td>Virtues and field vocabulary</td><td>Interchangeable applicant</td><td>None</td><td>Somewhat</td><td>Invites probing of claims</td></tr><tr><td>4 Shrug</td><td>Self-dismissal and deflection</td><td>Likable, possibly disengaged</td><td>Minimal</td><td>No</td><td>Rarely</td></tr><tr><td>5 Throughline</td><td>One idea across past and present</td><td>Asks good questions of people</td><td>Farmer and harvest</td><td>No</td><td>Yes — toward strengths</td></tr></table></div><div class="caption">Speaking times are estimates at about 130-150 words per minute. 'Steers follow-ups' asks whether the answer makes the interviewer's next question one that leads to the applicant's strengths.</div></div></section><section class="sec revealable" id="s6"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Anatomy of Response 5: identity without a résumé</button></div><div class="sec-body"><h2>Anatomy of Response 5: identity without a résumé</h2><div class="md"><p>Look at what each part of Response 5 <em>does</em>, rather than what it says:</p>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Words used</th>
+<th>Time spent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Where I come from</td>
+<td>small town, dad's HVAC business</td>
+<td>one sentence</td>
+</tr>
+<tr>
+<td>The idea that connects everything</td>
+<td>"they can usually tell you what it sounds like"; asking good questions</td>
+<td>two sentences</td>
+</tr>
+<tr>
+<td>Academic context</td>
+<td>biochemistry, enzyme kinetics</td>
+<td>one clause</td>
+</tr>
+<tr>
+<td>Where I am now</td>
+<td>full-time MA, three-physician family practice</td>
+<td>one clause</td>
+</tr>
+<tr>
+<td>The idea, tested in medicine</td>
+<td>"it feels funny"; which follow-up question gets you somewhere</td>
+<td>two sentences</td>
+</tr>
+<tr>
+<td>One example with a result</td>
+<td>farmer, harvest, scheduling, what he now does</td>
+<td>three sentences</td>
+</tr>
+<tr>
+<td>Direction, honestly stated</td>
+<td>drawn to primary care, still open</td>
+<td>one sentence</td>
+</tr>
+<tr>
+<td>A human detail that echoes the idea</td>
+<td>cooking, old bikes, "the HVAC thing again"</td>
+<td>one sentence</td>
+</tr>
+</tbody>
+</table>
+<p>Notice what is <strong>absent</strong>: the poster, the Spanish minor, the free clinic, vaccines,
+prior authorizations, the GPA story. None are hidden — they're in the application,
+and the interviewer can ask. Leaving them out is not concealment; it's selection.
+The answer establishes <strong>identity</strong> (a particular way of paying attention),
+<strong>context</strong> (family, place, path) and <strong>direction</strong> (primary care, uncertain) in
+under two minutes.</p>
+<p>Compare with Response 1, which included almost every fact and conveyed less.</p></div></div></section><section class="sec revealable" id="s7"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: A flexible structure (not a script)</button></div><div class="sec-body"><h2>A flexible structure (not a script)</h2><div class="md"><p>Don't memorize sentences. Prepare <strong>material</strong> and a rough <strong>shape</strong>, then talk.
+One shape that suits many applicants:</p>
+<ol>
+<li><strong>Anchor (10-20 seconds).</strong> Where you come from or what you were doing before
+   medicine, in a sentence or two. Choose the detail that matters to what follows.</li>
+<li><strong>Thread (20-30 seconds).</strong> One idea, habit or question that connects your past
+   and your present. It should be something you can show, not a virtue you claim.</li>
+<li><strong>Now (30-40 seconds).</strong> What you're doing currently, and one specific moment
+   from it where the thread shows up.</li>
+<li><strong>Direction (10-15 seconds).</strong> Where you think you're heading, including honest
+   uncertainty.</li>
+<li><strong>Optional human detail (5-10 seconds).</strong> Something outside work that sounds
+   like you.</li>
+</ol>
+<p><strong>Why this shape works (the reasoning, so you can depart from it):</strong>
+- The interviewer already has your application. The question is really "who is
+  this person, and what should we talk about?" A thread answers the first; a
+  specific example answers the second.
+- Follow-up questions usually come from the most specific thing you said. So put
+  your best specific in the answer on purpose.
+- Chronology is fine as long as you <em>skip</em>. The failure in Response 2 wasn't
+  starting with childhood; it was not leaving.
+- A thread is better than a summary because it's falsifiable: the interviewer can
+  ask about it, and you can show more. A virtue ("I'm curious") can only be
+  repeated.</p>
+<p><strong>Other shapes that can work:</strong> starting with the present and looping back
+("Right now I'm an MA, and..."); starting with a question you've been thinking
+about; for nontraditional applicants, starting with the career change. Choose the
+shape that fits your material.</p>
+<p><strong>How to prepare without memorizing.</strong> Write down your anchor, thread, two or
+three possible "now" examples, and your direction as bullet points. Practice aloud
+with a different example each time and a different first sentence each time. If
+you can give a good answer three different ways, you've learned the material rather
+than the script.</p></div></div></section><section class="sec revealable" id="s8"><span class="step-tag">generalize</span><div class="reveal-gate"><button>Reveal: Transferable communication lessons</button></div><div class="sec-body"><h2>Transferable communication lessons</h2><div class="md"><ol>
+<li><strong>Select, don't list.</strong> An answer that includes everything emphasizes nothing.
+   Choose what the interviewer can't get from your application: how the facts
+   connect.</li>
+<li><strong>Replace every virtue with the fact behind it.</strong> "I'm a good listener" becomes
+   "I ask patients who miss visits what their year looks like."</li>
+<li><strong>Leave childhood quickly, if you start there.</strong> One image from the past is
+   plenty; earn it by connecting it to the present within half a minute.</li>
+<li><strong>Describe, don't grade.</strong> Modesty is fine. Dismissing your own work ("pretty
+   basic stuff") makes the interviewer's job harder. Say what you did and let them
+   judge.</li>
+<li><strong>Be honest about uncertainty.</strong> "I'm drawn to primary care but still open" is
+   more believable than a declared specialty you can't defend.</li>
+<li><strong>Design your follow-ups.</strong> The most specific thing you say is where the
+   conversation will go. Make sure it's somewhere you want to be.</li>
+<li><strong>Sound like yourself.</strong> Aaron's dry humor helps in Response 5 and hurts in
+   Response 4. The difference is whether the humor sits alongside content or
+   replaces it.</li>
+<li><strong>Normal disfluency is fine.</strong> "Um" and restarts are how people talk.
+   Interviewers listen for direction and substance, not perfect fluency.</li>
+</ol></div></div></section><div class="callout principle"><span class="lbl">Principle</span><div class="md"><p>"Tell me about yourself" isn't a request for your résumé. It's an invitation to
+show how your experiences connect, in a way that makes the next question easy.
+Prepare the connection, not the sentences.</p></div></div><footer class="art"><p>The Free Medical School Admissions Masterclass. Educational material only; not an official admissions rubric and not a prediction of any individual outcome.</p></footer></div><script>// Masterclass artifact page behaviour: recording/study modes, reveals, font size,
+// essay annotations, rewrite views, directory filters, chart tooltips.
+(function () {
+  const body = document.body;
+  const LS = window.localStorage;
+  const fsKey = "mc_fontsize";
+  const modeKey = "mc_mode";
+  function setFs(px) { document.documentElement.style.setProperty("--fs", px + "px"); LS.setItem(fsKey, px); }
+  setFs(parseInt(LS.getItem(fsKey) || "18", 10));
+  document.querySelectorAll("[data-fs]").forEach(b => b.addEventListener("click", () => {
+    const cur = parseInt(LS.getItem(fsKey) || "18", 10);
+    setFs(Math.max(13, Math.min(28, cur + parseInt(b.dataset.fs, 10))));
+  }));
+
+  function setMode(m) {
+    body.classList.toggle("recording", m === "recording");
+    document.querySelectorAll("[data-mode]").forEach(b => b.classList.toggle("on", b.dataset.mode === m));
+    LS.setItem(modeKey, m);
+  }
+  const urlMode = new URLSearchParams(location.search).get("mode");
+  setMode(urlMode || LS.getItem(modeKey) || "recording");
+  document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
+
+  // section reveals
+  document.querySelectorAll(".reveal-gate button").forEach(b => b.addEventListener("click", () => {
+    b.closest(".sec").classList.add("shown");
+  }));
+  // per-item reveals (variants, critiques)
+  document.querySelectorAll(".v-btn, .c-btn").forEach(b => b.addEventListener("click", () => {
+    b.closest(".variant, .crit").classList.add("shown");
+  }));
+  const resetBtn = document.getElementById("reset-reveals");
+  if (resetBtn) resetBtn.addEventListener("click", () => {
+    document.querySelectorAll(".shown").forEach(e => e.classList.remove("shown"));
+    document.querySelectorAll(".essay").forEach(e => e.classList.remove("annotating"));
+    document.querySelectorAll(".para-row.open").forEach(e => e.classList.remove("open"));
+    window.scrollTo({ top: 0 });
+  });
+  const allBtn = document.getElementById("reveal-all");
+  if (allBtn) allBtn.addEventListener("click", () => {
+    document.querySelectorAll(".sec.revealable, .variant, .crit").forEach(e => e.classList.add("shown"));
+  });
+
+  // essay annotations
+  document.querySelectorAll(".essay").forEach(es => {
+    const t = es.querySelector("[data-act=annotate]");
+    const all = es.querySelector("[data-act=openall]");
+    if (t) t.addEventListener("click", () => { es.classList.toggle("annotating"); t.classList.toggle("on"); });
+    if (all) all.addEventListener("click", () => {
+      es.classList.add("annotating"); if (t) t.classList.add("on");
+      es.querySelectorAll(".para-row").forEach(r => r.classList.add("open"));
+    });
+    es.querySelectorAll(".para-row").forEach(r => {
+      const open = () => { es.classList.add("annotating"); if (t) t.classList.add("on"); r.classList.toggle("open"); };
+      const n = r.querySelector(".pnum.has"); if (n) n.addEventListener("click", open);
+      const c = r.querySelector(".anno-closed"); if (c) c.addEventListener("click", open);
+    });
+  });
+
+  // rewrite views
+  document.querySelectorAll(".rw-wrap").forEach(w => {
+    const tbl = w.querySelector("table.rw");
+    w.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => {
+      tbl.classList.remove("only-original", "only-revised");
+      if (b.dataset.view !== "both") tbl.classList.add("only-" + b.dataset.view);
+      w.querySelectorAll("[data-view]").forEach(x => x.classList.toggle("on", x === b));
+    }));
+    const nb = w.querySelector("[data-act=notes]");
+    if (nb) nb.addEventListener("click", () => { tbl.classList.toggle("hide-notes"); nb.classList.toggle("on"); });
+  });
+
+  // directories
+  document.querySelectorAll(".directory").forEach(d => {
+    const q = d.querySelector("input.dq");
+    const sels = d.querySelectorAll("select.df");
+    const entries = d.querySelectorAll(".dir-entry");
+    const cnt = d.querySelector(".dir-count");
+    function apply() {
+      const term = (q.value || "").toLowerCase();
+      let shown = 0;
+      entries.forEach(e => {
+        let ok = !term || e.textContent.toLowerCase().includes(term);
+        sels.forEach(s => { if (s.value && e.dataset[s.dataset.field] !== s.value) ok = false; });
+        e.style.display = ok ? "" : "none"; if (ok) shown++;
+      });
+      cnt.textContent = shown + " of " + entries.length + " shown";
+    }
+    q.addEventListener("input", apply); sels.forEach(s => s.addEventListener("change", apply)); apply();
+  });
+
+  // chart tooltips
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  tip.parentElement.classList.add("chart");
+  document.querySelectorAll("[data-tip]").forEach(el => {
+    el.addEventListener("mousemove", ev => { tip.textContent = el.dataset.tip; tip.style.opacity = 1;
+      tip.style.left = (ev.clientX + 12) + "px"; tip.style.top = (ev.clientY + 12) + "px"; });
+    el.addEventListener("mouseleave", () => { tip.style.opacity = 0; });
+  });
+})();
+</script></body></html>

@@ -1,0 +1,413 @@
+id: INT-001
+series: Interview Simulator
+subseries: Personal motivation and background questions
+title: Five 'tell me about yourself' responses
+format: variants
+stage: [interview]
+status: in_review
+fictional: true
+applicants: [APL-026]
+sources: []
+summary: |
+  One fictional applicant answers "Tell me about yourself" five different ways: a
+  memorized résumé, an overlong childhood story, an articulate but generic answer, a too
+  casual answer that undersells, and an effective one. Because the facts never change,
+  every difference you hear is a communication choice. We evaluate each, predict the
+  interviewer's follow-ups, and build a flexible structure you can adapt without
+  memorizing.
+metadata:
+  alt_titles:
+    - "Same applicant, five answers: 'Tell me about yourself' decoded"
+    - "How to answer 'Tell me about yourself' without reciting your résumé"
+  thumbnail: "Five speech bubbles from one silhouette, labeled RÉSUMÉ, STORY TIME, BROCHURE, 'EH, NOTHING SPECIAL', and one highlighted. Text: 'Same person. Five answers.'"
+  youtube_description: |
+    "Tell me about yourself" is often the first question in a medical school interview,
+    and it's the one applicants most often over-rehearse or under-prepare. In this
+    simulation, one fictional applicant answers it five ways. His experiences never
+    change, only how he talks about them, so you can hear exactly what each choice costs
+    or gains. We break down strengths and weaknesses, predict what the interviewer will
+    ask next, and build a flexible approach you can adapt to your own story without
+    sounding memorized.
+
+    The applicant, his experiences and his patients are fictional. Interview formats
+    vary by school; this is a teaching simulation, not a description of any specific
+    school's process, and nothing here guarantees an outcome.
+  duration_min: 28
+  audience: "Applicants preparing for traditional or conversational medical school interviews"
+  objective: "Answer 'tell me about yourself' in a way that establishes identity, context and a throughline, invites good follow-up questions, and does not sound memorized."
+  related: [INT-002, INT-003, PS-004, WAA-005]
+presenter_notes:
+  hook: "This applicant's experiences are identical in all five answers. Same person, same facts. So why do two of these answers make him sound like a stranger?"
+  objective: "Viewers can diagnose their own answer's failure mode and rebuild it around a throughline rather than a list."
+  discussion_points:
+    - "Why one applicant, not five: holding facts constant isolates communication. If five different people answered, viewers would judge their experiences instead of their delivery."
+    - "The question is an opening move. The interviewer's next question depends on what you give them; an answer is good partly because of the follow-ups it invites."
+    - "Response 3 is the dangerous one: it sounds polished and impresses nervous applicants. Point out that you could swap in any applicant's name."
+    - "Response 4 isn't dishonest or rude; it's modest to the point of erasing his strengths. Common among applicants from backgrounds where self-promotion feels wrong."
+    - "Response 5 isn't perfect. It's long-ish and has a few verbal tics. Effective doesn't mean flawless."
+    - "Disfluency is normal. Interviewers expect 'um.' What matters is direction."
+  highlight:
+    - "Response 1: '...where I room patients, take vitals, reconcile medications, give vaccines, and help with prior authorizations.' Five duties, zero meaning."
+    - "Response 2: 'sorry, I know I'm kind of going on. I'll get there.' He never does."
+    - "Response 3: 'driven by curiosity and by a genuine desire to help people.'"
+    - "Response 4: 'plant enzymes, which, you know, not exactly saving lives.'"
+    - "Response 5: 'the homeowner almost never knows what's wrong, but they can usually tell you what it sounds like.'"
+  reveal_sequence:
+    - "Fiction callout, applicant dossier, the setting."
+    - "Why one applicant (design note)."
+    - "Play or read all five responses; viewers rate them."
+    - "Viewer questions."
+    - "Reveal evaluations one at a time, including likely follow-ups."
+    - "Comparison table."
+    - "Anatomy of Response 5: identity without a résumé."
+    - "A flexible structure (not a script) and the reasoning behind it."
+    - "Transferable lessons."
+  caveats:
+    - "Interview formats differ (traditional, panel, MMI); this question may not appear, or may be phrased differently. We have not verified any specific school's format."
+    - "Speaking-time estimates assume about 130-150 words per minute; actual pace varies."
+    - "Some interviewers like a chronological answer. Response 1's problem is not chronology; it's that nothing is chosen."
+    - "Don't memorize Response 5. It works because the facts and the throughline are Aaron's."
+  key_lessons:
+    - "'Tell me about yourself' asks who you are, not what you did. Choose; don't list."
+    - "A throughline (one idea that connects past and present) makes the answer memorable and invites follow-up."
+    - "Specific beats impressive; one concrete moment beats a list of virtues."
+    - "Modesty is fine; erasing your own contributions isn't. Describe, don't evaluate."
+    - "Prepare material, not sentences: know your threads and examples, then talk."
+sections:
+  - type: callout
+    kind: fiction
+    body: |
+      **Fictional simulation.** Aaron Feld (fact sheet APL-026), his family, workplaces
+      and patients are invented; the patient described is a composite. The interview is a
+      teaching simulation, not any real school's process. The transcripts are written to
+      sound spoken, including hesitations.
+
+  - type: dossier
+    heading: "Applicant APL-026 — Aaron Feld (fictional)"
+    step: present
+    metrics:
+      - {label: Age, value: "24"}
+      - {label: Degree, value: "B.S. biochemistry, minor in Spanish (2024)"}
+      - {label: GPA, value: "3.61 (self-reported)"}
+      - {label: MCAT, value: "511 (self-reported)"}
+      - {label: Current role, value: "Full-time medical assistant, family medicine (since July 2024)"}
+    body: |
+      Grew up in a small town in central Ohio; father owns a small HVAC repair business,
+      mother is a dental hygienist; first in his family to apply to medical school.
+      Worked summers for his father from age 15 (installs, service calls). About 800
+      hours in a plant biochemistry lab (one poster); about 260 hours of Saturday intake at
+      a free clinic, helping Spanish-speaking patients at check-in; about 3,400 hours as a
+      medical assistant at a three-physician family practice. Interested in family
+      medicine, possibly small-town practice, but undecided. Cooks for roommates; restores
+      old bicycles. Practical, dry humor, tends to undersell himself; gets nervous with
+      open-ended questions.
+
+  - type: text
+    heading: The setting, and why one applicant
+    step: present
+    body: |
+      **Setting (fictional).** A one-on-one interview at a fictional medical school. The
+      interviewer has read Aaron's application. After introductions, the first question
+      is: *"So, tell me about yourself."*
+
+      **Why one applicant instead of five.** We considered five different applicants,
+      which would show a wider range of backgrounds. We chose one because it makes the
+      lesson cleaner: every response below draws on the same locked fact sheet. If one
+      answer is better, it isn't because Aaron had better experiences in that version —
+      it's because of what he selected, how he connected it, and how he described himself.
+      Five applicants would invite viewers to compare résumés instead of communication.
+      The tradeoff: some failure modes are partly personality, and real applicants
+      usually have one dominant habit, not five. Read these as five versions of how the
+      same person *might* answer depending on how he prepared.
+
+  - type: variants
+    heading: Five responses (transcribed)
+    step: present
+    items:
+      - label: "Response 1 — The résumé"
+        context: "About 160 words, roughly 65-75 seconds spoken. Delivered smoothly, slightly fast, eyes up and to the left as if reading."
+        text: |
+          Sure. So, my name is Aaron Feld, I'm twenty-four, and I'm originally from a small town in central Ohio. I graduated in May 2024 from my state university with a B.S. in biochemistry and a minor in Spanish. During undergrad I worked in a plant biochemistry lab for about two and a half years, where I ran enzyme kinetics assays, and I presented a poster at our undergraduate research day. I've also volunteered at a free clinic on Saturdays since 2022, doing intake and helping with Spanish-speaking patients at check-in. Since graduating, I've been working full-time as a medical assistant at a family medicine practice, where I room patients, take vitals, reconcile medications, give vaccines, and help with prior authorizations. Before that, I worked summers for my dad's HVAC business. In my free time I like to cook and I restore old bicycles. And, um, yeah, I'm really excited to be here today and to learn more about your program.
+        verdict: "Accurate, fluent, and empty"
+        evaluation: |
+          **Strengths.** Organized, accurate, on time, and confident in delivery. Nothing
+          false or awkward. Some nervous interviewees would be relieved to produce this.
+
+          **Weaknesses.**
+          - *It repeats what the interviewer already read.* Every fact is in the
+            application. The interviewer learns nothing new except that Aaron can recite.
+          - *Nothing is selected.* The lab, the clinic, the MA job and the HVAC summers
+            get equal weight, so none of them matters. The most distinctive fact — the
+            trades background — is a throwaway: "Before that, I worked summers for my
+            dad's HVAC business."
+          - *Duties instead of meaning:* "room patients, take vitals, reconcile
+            medications, give vaccines, and help with prior authorizations." Five tasks,
+            no observation, no person.
+          - *Memorized delivery is audible.* Even pacing, no hesitation until the very
+            end, and a generic closing ("really excited to be here") signal a script.
+            Scripts make interviewers wonder what the applicant is like when the script
+            runs out.
+
+          **Likely follow-ups.** "Okay — why medicine?" (because the answer didn't say).
+          "What did you learn working as an MA?" Generic follow-ups like these mean the
+          interviewer is starting over; Aaron has missed a chance to steer the
+          conversation toward his best material.
+
+          **Fix.** Keep the facts, cut by half, and spend the saved time on one connection
+          between them (see Response 5).
+      - label: "Response 2 — The childhood epic"
+        context: "About 260 words, roughly 1:45-2:00, and not finished. Warm, animated, increasingly anxious toward the end."
+        text: |
+          Okay, so, um, I guess I'd start with where I grew up, which is this really small town in central Ohio, like, one stoplight, and my dad has an HVAC business, heating and air conditioning, and so from when I was maybe six or seven I'd ride along with him on service calls in the van. And I remember he'd always bring me into people's basements and he'd stand by the furnace and just listen, and he'd ask the homeowner, like, what does it sound like when it kicks on, is it a rattle or more of a whine, and I thought that was kind of magic, honestly. And my mom's a dental hygienist so, you know, there was a little bit of health stuff around the house too. Um, and then as a kid I was always taking things apart, and I took apart our old VCR once and couldn't put it back, which my dad was not thrilled about. And then high school, I wasn't, I'll be honest, I wasn't the most serious student at first, I played baseball for a couple years, and I started working for my dad in the summers when I was fifteen, doing installs, carrying ductwork, which is, it's hot, it's really hot in an attic in July. And so I think that's where I learned kind of a work ethic? And then, um, I started thinking about college, and my guidance counselor said I was good at chemistry, so — sorry, I know I'm kind of going on. I'll get there.
+        verdict: "Best material, no destination"
+        evaluation: |
+          **Strengths.** This is the most *human* of the five. The furnace detail — "what
+          does it sound like when it kicks on, is it a rattle or more of a whine" — is
+          vivid and is, in fact, the seed of his best answer. His warmth and humor (the VCR)
+          come through. An interviewer would probably like him.
+
+          **Weaknesses.**
+          - *No frame.* "I guess I'd start with where I grew up" commits to chronology with
+            no sense of where it's going. After two minutes he has reached high school.
+            Everything since — college, research, the MA job — is missing.
+          - *Equal weight to unequal details.* The VCR, baseball and the guidance
+            counselor each take time; none connects to anything later.
+          - *He notices the problem but can't fix it.* "Sorry, I know I'm kind of going on.
+            I'll get there." Self-aware, which is good, but it hands control to the
+            interviewer, who will likely redirect.
+          - *The one insight is buried and unexplained.* "I thought that was kind of magic"
+            — the listening/diagnosis idea — is mentioned and dropped.
+
+          **Likely follow-ups.** An interviewer will often interrupt kindly: "That's great
+          — can you bring us up to where you are now?" or "What are you doing currently?"
+          A more curious one might ask, "You said your dad's questions felt like magic —
+          why?" That question is a gift: it's the door to the throughline he never reached.
+
+          **Fix.** Keep the furnace image, drop the rest of childhood, and jump forward
+          within the first thirty seconds.
+      - label: "Response 3 — The brochure"
+        context: "About 170 words, roughly 70-80 seconds. Polished, steady eye contact, measured pace."
+        text: |
+          Absolutely. I'd describe myself as someone who's always been driven by curiosity and by a genuine desire to help people. Growing up in a small town, I saw how much a community depends on the people who care for it, and that shaped my values early on. In college, I studied biochemistry, and my research experience taught me to think critically, to persevere through challenges, and to approach problems with scientific rigor. At the same time, my clinical experiences, both volunteering at a free clinic and working as a medical assistant, showed me the importance of patient-centered care and of really listening to patients as whole people. I've also learned a great deal about teamwork and communication from working alongside physicians, nurses and staff. Outside of medicine, I value balance, so I enjoy cooking and working with my hands. Ultimately, I see medicine as the place where all of these parts of me come together: my love of science, my commitment to service, and my desire to build meaningful relationships with patients.
+        verdict: "Polished, generic, interchangeable"
+        evaluation: |
+          **Why it's tempting.** It sounds like what a strong applicant should say. Smooth
+          delivery, positive values, a tidy conclusion. Nervous applicants often aim for
+          exactly this, and some interviewers would rate the delivery well.
+
+          **The problem: you could put any applicant's name on it.**
+          - *Virtues instead of evidence:* "driven by curiosity," "genuine desire to help
+            people," "think critically," "persevere through challenges." Each is a claim;
+            none comes with an example. The interviewer can't evaluate any of them.
+          - *Generalities where his specifics should be:* "I saw how much a community
+            depends on the people who care for it" — which people? His dad fixing furnaces
+            would have been perfect, and it's gone. "Working with my hands" hides the
+            bicycles and the HVAC summers.
+          - *Borrowed vocabulary:* "patient-centered care," "whole people," "teamwork and
+            communication." These are the words of the field, used to sound like the
+            field. They signal preparation, not insight.
+          - *The conclusion is a formula:* science + service + relationships. It answers
+            "why medicine" in the abstract, which means it doesn't answer it for Aaron.
+
+          **Likely follow-ups.** "Can you give me an example of a time you really listened
+          to a patient?" "What's a challenge you persevered through in research?" These
+          are probing questions: the interviewer is testing whether the claims have
+          anything behind them. Aaron does have answers (the farmer; his first-year
+          chemistry), but now he must produce them under pressure rather than having led
+          with them.
+
+          **Fix.** Delete every virtue word and replace it with the fact that made you
+          believe it about yourself.
+      - label: "Response 4 — The shrug"
+        context: "About 160 words, roughly 65-75 seconds. Relaxed, quick laugh at the start, looks down several times."
+        text: |
+          Ha, okay, the open-ended one. Um, so, I'm Aaron, I'm from a really small town in Ohio, nothing too exciting. I did biochem in college, kind of fell into it, honestly. I worked in a lab for a while, plant enzymes, which, you know, not exactly saving lives. Right now I'm an MA at a family practice, so it's pretty basic stuff, like vitals, rooming, a lot of paperwork, prior auths, all the fun stuff. Um, my dad does HVAC, so I spent a lot of summers in people's attics, which is maybe why I'm fine with a little sweat. I also volunteer at a free clinic on Saturdays, just helping with check-in. And I'm, I'm the first in my family doing the med school thing, so that's kind of new for everybody. Uh, I cook, I fix up old bikes. I don't know, I'm pretty normal. I like the people part of the job, I guess. That's probably the short version.
+        verdict: "Likable, honest, and underselling"
+        evaluation: |
+          **Strengths.** Genuine and relaxed; the humor ("fine with a little sweat") fits
+          his personality. It's the only response besides 5 that sounds like an actual
+          person talking. Mentioning being first in his family adds context the other
+          versions omit.
+
+          **Weaknesses.**
+          - *He grades his own experiences down before the interviewer can.* "Nothing too
+            exciting," "kind of fell into it," "not exactly saving lives," "pretty basic
+            stuff," "just helping with check-in," "I'm pretty normal." Six dismissals in
+            about a minute. An interviewer may hear modesty, or may hear low engagement or
+            low confidence — and can't tell which.
+          - *Humor as deflection.* "Ha, okay, the open-ended one" and "all the fun stuff"
+            signal discomfort with the question. A little is charming; here it substitutes
+            for content.
+          - *The one real statement is hedged:* "I like the people part of the job, I
+            guess." It's the closest he comes to motivation, and "I guess" undercuts it.
+          - *The MA job is reduced to tasks.* 3,400 hours of patient contact described as
+            "vitals, rooming, a lot of paperwork."
+
+          **Competing interpretation.** Applicants from working-class or trades backgrounds
+          — and many others — may have learned that talking yourself up is distasteful.
+          That's a reasonable value, not a flaw. The fix isn't bragging; it's *describing*
+          what he did without attaching a verdict. "I room patients" is neutral; "pretty
+          basic stuff" is a verdict.
+
+          **Likely follow-ups.** "What do you mean by the people part?" (a chance to
+          recover), or "Why medicine, then?" If the interviewer is less patient, the
+          conversation may move on without ever reaching his strengths.
+      - label: "Response 5 — The throughline"
+        context: "About 250 words, roughly 1:40-1:55. Conversational, a few verbal fillers, slows down for the farmer example."
+        text: |
+          Sure. So, I grew up in a small town in central Ohio, and my dad runs a heating and air-conditioning repair business. I worked for him every summer from fifteen on, and the thing I picked up from him, besides how to carry ductwork, is that the homeowner almost never knows what's wrong, but they can usually tell you what it sounds like. A lot of his job is asking good questions. I did biochemistry in college, did enzyme kinetics in a plant lab for a couple of years, and for the last couple of years I've been working full-time as a medical assistant at a three-physician family practice. And it turns out a lot of rooming patients is the same skill. People say "it feels funny," and you learn which follow-up question gets you somewhere. The other thing I've learned there is that a plan only works if it fits the person's year. We had a farmer who kept missing his diabetes follow-ups every fall, and when I asked him, it was just harvest. I mentioned it to the doctor, and now we schedule him around it, and I ask people what their year looks like. So that's kind of where I am. I'm drawn to primary care, maybe in a town like mine, though I'm honestly still open. And outside of work, I cook for my roommates most Sundays and I fix up old bikes, which is, I guess, the HVAC thing again.
+        verdict: "Effective — identity, context and a thread"
+        evaluation: |
+          **What it does.**
+          - *Establishes identity through one idea, not a list:* asking good questions of
+            people who can't name the problem. That idea appears in the HVAC work, the MA
+            job and, lightly, the bikes. The interviewer leaves with a sentence about Aaron,
+            not a résumé.
+          - *Context without recitation:* where he's from, what his family does, his degree,
+            his job — all present, each in a clause, because the interviewer already has
+            the details.
+          - *One concrete example, briefly told:* the farmer and harvest. It shows
+            observation, initiative (he asked), appropriate role (he told the physician)
+            and a change in his own practice. It doesn't claim the patient's health
+            improved, because Aaron doesn't know that.
+          - *Honest about uncertainty:* "I'm drawn to primary care ... though I'm honestly
+            still open." Accurate to his fact sheet, and more credible than false certainty.
+          - *Still sounds like him:* the ductwork joke and "the HVAC thing again" keep the
+            dry humor from Response 4 without the self-dismissal.
+
+          **Weaknesses.** It runs close to two minutes; under pressure it could stretch. The
+          lab gets one clause — fine here, but if research matters to this school, he
+          should be ready to expand when asked. "So that's kind of where I am" is a soft
+          transition. None of this is serious.
+
+          **Likely follow-ups.** "Tell me more about the farmer." "What draws you to a town
+          like yours — and what would you miss about a bigger place?" "How did your
+          dad's work shape how you think about patients?" "Why primary care over, say,
+          emergency medicine, where you'd see lots of undifferentiated complaints?" Every
+          one of these leads into Aaron's strongest material. **That is the real test of an
+          opening answer: it makes the interviewer's next question one you want.**
+
+  - type: questions
+    heading: Before the evaluations
+    step: reason
+    items:
+      - "Rank the five. Which would you be most likely to give yourself, honestly?"
+      - "What did the interviewer learn from Response 1 that wasn't in the application?"
+      - "Response 2 contains the best single detail of all five. What is it, and what happened to it?"
+      - "Response 3 sounds impressive. Pick any sentence and ask: what fact proves this?"
+      - "Count the self-dismissals in Response 4. What might an interviewer conclude, and is that conclusion fair?"
+      - "For each response, what question would you ask next if you were the interviewer?"
+
+  - type: table
+    heading: Comparison
+    step: analysis
+    reveal: true
+    caption: "Speaking times are estimates at about 130-150 words per minute. 'Steers follow-ups' asks whether the answer makes the interviewer's next question one that leads to the applicant's strengths."
+    columns: ["Response", "Main habit", "Identity conveyed", "Specific evidence", "Sounds memorized?", "Steers follow-ups?"]
+    rows:
+      - ["1 Résumé", "Lists everything, selects nothing", "A list of facts", "Duties only", "Yes", "No — interviewer restarts"]
+      - ["2 Childhood epic", "Chronology without destination", "Warm, curious kid; adult missing", "One great detail, unused", "No", "Only if interviewer is curious"]
+      - ["3 Brochure", "Virtues and field vocabulary", "Interchangeable applicant", "None", "Somewhat", "Invites probing of claims"]
+      - ["4 Shrug", "Self-dismissal and deflection", "Likable, possibly disengaged", "Minimal", "No", "Rarely"]
+      - ["5 Throughline", "One idea across past and present", "Asks good questions of people", "Farmer and harvest", "No", "Yes — toward strengths"]
+
+  - type: text
+    heading: "Anatomy of Response 5: identity without a résumé"
+    step: improve
+    reveal: true
+    body: |
+      Look at what each part of Response 5 *does*, rather than what it says:
+
+      | Function | Words used | Time spent |
+      |---|---|---|
+      | Where I come from | small town, dad's HVAC business | one sentence |
+      | The idea that connects everything | "they can usually tell you what it sounds like"; asking good questions | two sentences |
+      | Academic context | biochemistry, enzyme kinetics | one clause |
+      | Where I am now | full-time MA, three-physician family practice | one clause |
+      | The idea, tested in medicine | "it feels funny"; which follow-up question gets you somewhere | two sentences |
+      | One example with a result | farmer, harvest, scheduling, what he now does | three sentences |
+      | Direction, honestly stated | drawn to primary care, still open | one sentence |
+      | A human detail that echoes the idea | cooking, old bikes, "the HVAC thing again" | one sentence |
+
+      Notice what is **absent**: the poster, the Spanish minor, the free clinic, vaccines,
+      prior authorizations, the GPA story. None are hidden — they're in the application,
+      and the interviewer can ask. Leaving them out is not concealment; it's selection.
+      The answer establishes **identity** (a particular way of paying attention),
+      **context** (family, place, path) and **direction** (primary care, uncertain) in
+      under two minutes.
+
+      Compare with Response 1, which included almost every fact and conveyed less.
+
+  - type: text
+    heading: A flexible structure (not a script)
+    step: improve
+    reveal: true
+    body: |
+      Don't memorize sentences. Prepare **material** and a rough **shape**, then talk.
+      One shape that suits many applicants:
+
+      1. **Anchor (10-20 seconds).** Where you come from or what you were doing before
+         medicine, in a sentence or two. Choose the detail that matters to what follows.
+      2. **Thread (20-30 seconds).** One idea, habit or question that connects your past
+         and your present. It should be something you can show, not a virtue you claim.
+      3. **Now (30-40 seconds).** What you're doing currently, and one specific moment
+         from it where the thread shows up.
+      4. **Direction (10-15 seconds).** Where you think you're heading, including honest
+         uncertainty.
+      5. **Optional human detail (5-10 seconds).** Something outside work that sounds
+         like you.
+
+      **Why this shape works (the reasoning, so you can depart from it):**
+      - The interviewer already has your application. The question is really "who is
+        this person, and what should we talk about?" A thread answers the first; a
+        specific example answers the second.
+      - Follow-up questions usually come from the most specific thing you said. So put
+        your best specific in the answer on purpose.
+      - Chronology is fine as long as you *skip*. The failure in Response 2 wasn't
+        starting with childhood; it was not leaving.
+      - A thread is better than a summary because it's falsifiable: the interviewer can
+        ask about it, and you can show more. A virtue ("I'm curious") can only be
+        repeated.
+
+      **Other shapes that can work:** starting with the present and looping back
+      ("Right now I'm an MA, and..."); starting with a question you've been thinking
+      about; for nontraditional applicants, starting with the career change. Choose the
+      shape that fits your material.
+
+      **How to prepare without memorizing.** Write down your anchor, thread, two or
+      three possible "now" examples, and your direction as bullet points. Practice aloud
+      with a different example each time and a different first sentence each time. If
+      you can give a good answer three different ways, you've learned the material rather
+      than the script.
+
+  - type: text
+    heading: Transferable communication lessons
+    step: generalize
+    reveal: true
+    body: |
+      1. **Select, don't list.** An answer that includes everything emphasizes nothing.
+         Choose what the interviewer can't get from your application: how the facts
+         connect.
+      2. **Replace every virtue with the fact behind it.** "I'm a good listener" becomes
+         "I ask patients who miss visits what their year looks like."
+      3. **Leave childhood quickly, if you start there.** One image from the past is
+         plenty; earn it by connecting it to the present within half a minute.
+      4. **Describe, don't grade.** Modesty is fine. Dismissing your own work ("pretty
+         basic stuff") makes the interviewer's job harder. Say what you did and let them
+         judge.
+      5. **Be honest about uncertainty.** "I'm drawn to primary care but still open" is
+         more believable than a declared specialty you can't defend.
+      6. **Design your follow-ups.** The most specific thing you say is where the
+         conversation will go. Make sure it's somewhere you want to be.
+      7. **Sound like yourself.** Aaron's dry humor helps in Response 5 and hurts in
+         Response 4. The difference is whether the humor sits alongside content or
+         replaces it.
+      8. **Normal disfluency is fine.** "Um" and restarts are how people talk.
+         Interviewers listen for direction and substance, not perfect fluency.
+
+  - type: callout
+    kind: principle
+    body: |
+      "Tell me about yourself" isn't a request for your résumé. It's an invitation to
+      show how your experiences connect, in a way that makes the next question easy.
+      Prepare the connection, not the sentences.

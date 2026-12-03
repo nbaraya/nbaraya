@@ -18,7 +18,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from render import essay_chars, FACTS, SOURCES  # noqa: E402
+from render import essay_chars, char_count, FACTS, SOURCES  # noqa: E402
 
 REQUIRED = ["id", "series", "title", "format", "stage", "status", "fictional", "summary", "metadata",
             "presenter_notes", "sections"]
@@ -114,7 +114,7 @@ def main(ids):
                         E(f"{where}: revised {n} chars exceeds {limit}")
             if t == "variants" and limit:
                 for it in s.get("items", []):
-                    n = len((it.get("text") or "").strip())
+                    n = char_count(it.get("text") or "")
                     if n > limit and not it.get("over_limit_ok"):
                         E(f"{where}: variant {it.get('label')} {n} chars exceeds {limit}")
             if t == "directory":

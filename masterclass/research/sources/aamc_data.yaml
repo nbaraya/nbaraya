@@ -1,0 +1,66 @@
+# Sources for research/facts/aamc_data.yaml (AAMC FACTS national data). Owned by R1.
+# Landing page: https://www.aamc.org/data-reports/students-residents/data/facts-applicants-and-matriculants
+# ("2025 FACTS: Applicants and Matriculants Data"), loaded 2026-12-03 with headless Chromium.
+# Raw files, SHA-256 hashes and extraction steps: research/datasets/aamc/README.md
+- id: SRC-AAMC-FACTS-A23
+  organization: Association of American Medical Colleges
+  title: "2025 FACTS Table A-23: MCAT and GPA Grid for Applicants and Acceptees to U.S. MD-Granting Medical Schools, Academic Years 2023-2024 through 2025-2026 (Aggregated)"
+  url: https://www.aamc.org/media/86721/download?attachment
+  landing_page: https://www.aamc.org/data-reports/students-residents/data/facts-applicants-and-matriculants
+  accessed: 2026-12-03
+  cycle: "Academic years 2023-2024, 2024-2025, 2025-2026 (entering classes fall 2023, 2024, 2025), combined"
+  file: research/datasets/aamc/raw/2025_FACTS_Table_A-23.xlsx
+  supports: [aamc_a23_grid_applicants_total, aamc_a23_grid_acceptees_total, aamc_a23_grid_acceptance_rate_pct]
+  notes: >-
+    Cells give acceptees, applicants and acceptance rate % by Total GPA band (11) x total
+    MCAT band (10). "The frequencies are combined totals of three years." Dashed cells =
+    fewer than 10 applicants; blank = zero applicants. MCAT data through 2024-2025 include
+    scores through April of the entering year; from 2025-2026 through August.
+- id: SRC-AAMC-FACTS-A16
+  organization: Association of American Medical Colleges
+  title: "2025 FACTS Table A-16: MCAT Scores and GPAs for Applicants and Matriculants to U.S. MD-Granting Medical Schools, Academic Years 2020-2021 through 2025-2026"
+  url: https://www.aamc.org/media/86686/download?attachment
+  landing_page: https://www.aamc.org/data-reports/students-residents/data/facts-applicants-and-matriculants
+  accessed: 2026-12-03
+  cycle: "Academic years 2020-2021 through 2025-2026"
+  file: research/datasets/aamc/raw/2025_FACTS_Table_A-16.xlsx
+  supports: [aamc_2025_applicant_mean_mcat, aamc_2025_matriculant_mean_mcat, aamc_2025_applicant_mean_gpa_total,
+             aamc_2025_matriculant_mean_gpa_total]
+  notes: Means and SDs (not medians). About 2% of individuals apply without MCAT scores each year (table note).
+- id: SRC-AAMC-FACTS-A7-2
+  organization: Association of American Medical Colleges
+  title: "2025 FACTS Table A-7.2: Applicants, First-Time Applicants, Acceptees, and Matriculants to U.S. MD-Granting Medical Schools by Gender, Academic Years 2016-2017 through 2025-2026"
+  url: https://www.aamc.org/media/86661/download?attachment
+  landing_page: https://www.aamc.org/data-reports/students-residents/data/facts-applicants-and-matriculants
+  accessed: 2026-12-03
+  cycle: "Academic years 2016-2017 through 2025-2026"
+  file: research/datasets/aamc/raw/2025_FACTS_Table_A-7.2.xlsx
+  supports: [aamc_2025_applicants, aamc_2025_first_time_applicants, aamc_2025_acceptees, aamc_2025_matriculants]
+- id: SRC-AAMC-FACTS-A1
+  organization: Association of American Medical Colleges
+  title: "2025 FACTS Table A-1: U.S. MD-Granting Medical School Applications and Matriculants by School, State of Legal Residence, and Gender, Academic Year 2025-2026"
+  url: https://www.aamc.org/media/86591/download?attachment
+  landing_page: https://www.aamc.org/data-reports/students-residents/data/facts-applicants-and-matriculants
+  accessed: 2026-12-03
+  cycle: "Academic year 2025-2026"
+  file: research/datasets/aamc/raw/2025_FACTS_Table_A-1.xlsx
+  supports: [aamc_2025_applications, aamc_2025_applications_per_applicant]
+  notes: 'Footnote: "1,066,896 is the number of applications from 54,699 applicants, an average of 19.5 applications per applicant."'
+- id: SRC-AAMC-FACTS-T1
+  organization: Association of American Medical Colleges
+  title: "2025 FACTS Table 1: Applicants, Matriculants, Enrollment, and Graduates of U.S. MD-Granting Medical Schools, 2016-2017 through 2025-2026"
+  url: https://www.aamc.org/media/87056/download?attachment
+  landing_page: https://www.aamc.org/data-reports/students-residents/data/facts-applicants-and-matriculants
+  accessed: 2026-12-03
+  cycle: "Academic years 2016-2017 through 2025-2026"
+  file: research/datasets/aamc/raw/2025_FACTS_Table_1.xlsx
+  supports: [aamc_2025_applicants, aamc_2025_matriculants]
+  notes: Applicant and matriculant totals match Table A-7.2.
+- id: SRC-AAMC-FACTS-GLOSSARY
+  organization: Association of American Medical Colleges
+  title: FACTS Glossary
+  url: https://www.aamc.org/data-reports/students-residents/data/facts-glossary
+  accessed: 2026-12-03
+  cycle: "Current glossary (no cycle stated)"
+  supports: [aamc_def_applicant, aamc_def_acceptee, aamc_def_matriculant, aamc_def_academic_year]
+  notes: Snapshot research/datasets/aamc/raw/pages/aamc_facts_glossary.txt.
