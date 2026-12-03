@@ -1,0 +1,34 @@
+id: APL-079
+label: "Rosa Villanueva-Park (fictional interviewee; used in INT-002)"
+fictional: true
+background: |
+  Age 24. B.A. in Psychology (2024). Works as a certified nursing assistant on a
+  long-term care unit; previously a hospice volunteer. Very close to her own grandmother,
+  who died in 2023 in hospice care.
+academics: "Cumulative GPA 3.55; science GPA 3.41."
+mcat: "509"
+experiences:
+  - name: Certified nursing assistant
+    org_type: Skilled nursing facility, long-term care unit
+    dates: "Aug 2024 - present"
+    hours: "about 2,400"
+    responsibilities: Bathing, feeding, mobility, vitals, reporting changes to nurses.
+    accomplishments: ""
+    interactions: ""
+    challenges: ""
+  - name: Hospice volunteer
+    org_type: Community hospice
+    dates: "2022 - 2024"
+    hours: "about 180"
+    responsibilities: Companion visits.
+    accomplishments: ""
+    interactions: ""
+    challenges: ""
+observations: "Families often feel shut out of information."
+motivations: Interested in palliative care or internal medicine.
+reflections: |
+  Strongly identifies with families of dying patients because of her grandmother;
+  occasionally over-identifies.
+personality: Warm, emotionally expressive, action-oriented.
+writing_characteristics: "(speaking) Narrative, empathetic, sometimes jumps to solutions."
+open_questions: []

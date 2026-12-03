@@ -1,0 +1,628 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SEC-001 · Five &quot;why our school&quot; essays</title><style>/* Masterclass presentation styles — one visual identity for every artifact. */
+:root {
+  --fs: 18px;
+  --bg: #f7f6f3;
+  --paper: #ffffff;
+  --ink: #1d1d1f;
+  --ink-2: #55555a;
+  --ink-3: #85858b;
+  --rule: #e3e1dc;
+  --accent: #1f4e79;
+  --accent-soft: #e8eef5;
+  --good: #1f6f43;
+  --good-soft: #e6f2ea;
+  --bad: #9a3412;
+  --bad-soft: #fbece4;
+  --note: #6b5b00;
+  --note-soft: #fbf6dc;
+  --q: #5b3f8c;
+  --q-soft: #efe9f7;
+  --serif: "Iowan Old Style", "Charter", "Georgia", "Cambria", serif;
+  --sans: -apple-system, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono: "SF Mono", "Menlo", "Consolas", monospace;
+}
+* { box-sizing: border-box; }
+html { font-size: var(--fs); }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans);
+  line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 2rem 6rem; }
+.narrow { max-width: 820px; }
+
+/* top bar */
+.bar { position: sticky; top: 0; z-index: 20; background: rgba(247,246,243,.96);
+  border-bottom: 1px solid var(--rule); backdrop-filter: blur(6px); }
+.bar .wrap { display: flex; align-items: center; gap: .6rem; padding-top: .5rem;
+  padding-bottom: .5rem; flex-wrap: wrap; font-size: .72rem; }
+.bar .crumb { color: var(--ink-3); margin-right: auto; text-decoration: none; }
+.bar button, .btn { font: inherit; font-size: .72rem; border: 1px solid var(--rule);
+  background: var(--paper); color: var(--ink); padding: .3rem .7rem; border-radius: 6px;
+  cursor: pointer; }
+.bar button:hover, .btn:hover { border-color: var(--accent); }
+.bar button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.seg { display: inline-flex; }
+.seg button { border-radius: 0; margin-left: -1px; }
+.seg button:first-child { border-radius: 6px 0 0 6px; }
+.seg button:last-child { border-radius: 0 6px 6px 0; }
+
+/* header */
+header.art { padding: 2.6rem 0 1.2rem; }
+.kicker { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--accent); font-weight: 600; }
+h1 { font-family: var(--serif); font-weight: 600; font-size: 2.1rem; line-height: 1.2;
+  margin: .4rem 0 .6rem; letter-spacing: -.01em; }
+.summary { font-size: 1.02rem; color: var(--ink-2); max-width: 760px; margin: 0; }
+h2 { font-family: var(--serif); font-weight: 600; font-size: 1.45rem; margin: 0 0 .9rem;
+  line-height: 1.25; }
+h3 { font-size: 1rem; margin: 1.2rem 0 .4rem; }
+section.sec { background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+  padding: 1.8rem 2rem; margin: 1.4rem 0; }
+.step-tag { float: right; font-size: .62rem; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; padding: .1rem .55rem; }
+.md p { margin: 0 0 .9rem; }
+.md p:last-child { margin-bottom: 0; }
+.md ul, .md ol { margin: 0 0 .9rem; padding-left: 1.3rem; }
+.md li { margin: .25rem 0; }
+mark { background: #fff1a8; padding: 0 .1em; }
+.md table, table.data { border-collapse: collapse; width: 100%; font-size: .82rem; margin: .4rem 0 1rem; }
+.md th, .md td, table.data th, table.data td { border-bottom: 1px solid var(--rule);
+  padding: .5rem .6rem; text-align: left; vertical-align: top; }
+.md th, table.data th { font-weight: 600; color: var(--ink-2); background: #faf9f6; }
+.caption { font-size: .74rem; color: var(--ink-3); margin-top: .4rem; }
+
+/* reveal mechanics */
+.reveal-gate { display: none; }
+body.recording .sec.revealable:not(.shown) > .sec-body { display: none; }
+body.recording .sec.revealable:not(.shown) > .reveal-gate { display: block; }
+.reveal-gate button { font: inherit; font-size: .8rem; padding: .55rem 1rem;
+  border: 1px dashed var(--accent); color: var(--accent); background: var(--accent-soft);
+  border-radius: 8px; cursor: pointer; }
+
+/* callouts */
+.callout { border-left: 4px solid var(--accent); background: var(--accent-soft);
+  padding: .9rem 1.2rem; border-radius: 0 8px 8px 0; margin: 1.2rem 0; font-size: .9rem; }
+.callout.fiction { border-color: #8a6d1c; background: #fbf6e6; }
+.callout.caution { border-color: var(--bad); background: var(--bad-soft); }
+.callout.principle { border-color: var(--good); background: var(--good-soft); }
+.callout.data { border-color: var(--accent); }
+.callout .lbl { font-weight: 700; font-size: .68rem; text-transform: uppercase;
+  letter-spacing: .07em; display: block; margin-bottom: .2rem; color: var(--ink-2); }
+
+/* questions */
+ol.questions { counter-reset: q; list-style: none; padding: 0; margin: 0; }
+ol.questions li { counter-increment: q; position: relative; padding: .6rem 0 .6rem 2.6rem;
+  border-bottom: 1px solid var(--rule); font-size: 1.02rem; }
+ol.questions li:last-child { border-bottom: 0; }
+ol.questions li::before { content: counter(q); position: absolute; left: 0; top: .55rem;
+  width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--q-soft); color: var(--q);
+  font-weight: 700; font-size: .8rem; display: flex; align-items: center; justify-content: center; }
+
+/* essay */
+.essay-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em;
+  color: var(--ink-3); margin-bottom: .8rem; display: flex; justify-content: space-between; gap: 1rem; }
+.essay-tools { margin: 0 0 1rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+.para-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; position: relative; }
+.essay.annotating .para-row { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.para-text { font-family: var(--serif); font-size: 1.08rem; line-height: 1.75; }
+.para-text p { margin: 0 0 1.1rem; }
+.pnum { position: absolute; left: -1.9rem; top: .25rem; font: 600 .62rem var(--sans);
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; width: 1.35rem;
+  height: 1.35rem; display: flex; align-items: center; justify-content: center; cursor: pointer;
+  background: var(--paper); }
+.pnum.has { color: var(--accent); border-color: var(--accent); }
+.para-notes { display: none; }
+.essay.annotating .para-notes { display: block; }
+.essay.annotating .para-row:not(.open) .para-notes .anno { display: none; }
+.essay.annotating .para-row:not(.open) .para-notes .anno-closed { display: block; }
+.anno-closed { display: none; font-size: .72rem; color: var(--ink-3); padding-top: .3rem; cursor: pointer; }
+.anno { font-size: .8rem; border-left: 3px solid var(--ink-3); padding: .45rem .8rem;
+  margin: 0 0 .8rem; background: #faf9f6; border-radius: 0 6px 6px 0; }
+.anno.strength { border-color: var(--good); background: var(--good-soft); }
+.anno.weakness { border-color: var(--bad); background: var(--bad-soft); }
+.anno.note { border-color: var(--note); background: var(--note-soft); }
+.anno.question { border-color: var(--q); background: var(--q-soft); }
+.anno .t { font-weight: 700; display: block; margin-bottom: .15rem; }
+.anno p { margin: 0 0 .4rem; } .anno p:last-child { margin: 0; }
+mark.hl { background: transparent; }
+.essay.annotating .para-row.open mark.hl.strength { background: #cfe9d8; }
+.essay.annotating .para-row.open mark.hl.weakness { background: #f6d5c3; }
+.essay.annotating .para-row.open mark.hl.note { background: #f4e9a8; }
+.essay.annotating .para-row.open mark.hl.question { background: #e2d7f2; }
+.count { font: .72rem var(--sans); color: var(--ink-3); }
+.count.over { color: var(--bad); font-weight: 700; }
+
+/* rewrite */
+.rw-tools { margin-bottom: 1rem; }
+table.rw { width: 100%; border-collapse: collapse; table-layout: fixed; }
+table.rw th { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3);
+  text-align: left; padding: 0 1rem .6rem 0; }
+table.rw td { vertical-align: top; padding: .9rem 1.2rem .9rem 0; border-top: 1px solid var(--rule);
+  font-family: var(--serif); font-size: 1rem; line-height: 1.7; }
+table.rw td.empty { color: var(--ink-3); font-style: italic; font-family: var(--sans); font-size: .8rem; }
+table.rw tr.note td { border-top: 0; padding-top: 0; font-family: var(--sans); font-size: .78rem;
+  color: var(--ink-2); }
+table.rw tr.note td div { background: var(--note-soft); border-left: 3px solid var(--note);
+  padding: .4rem .7rem; border-radius: 0 6px 6px 0; }
+.rw.hide-notes tr.note { display: none; }
+.rw.only-original .col-rev, .rw.only-revised .col-orig { display: none; }
+.rw.only-original td, .rw.only-revised td { font-size: 1.08rem; }
+
+/* variants */
+.variant { border: 1px solid var(--rule); border-radius: 8px; padding: 1.1rem 1.3rem; margin: 0 0 1rem; }
+.variant .vh { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  margin-bottom: .5rem; }
+.variant .vl { font-weight: 700; font-size: .85rem; }
+.variant .vt { font-family: var(--serif); font-size: 1.03rem; line-height: 1.7; }
+.variant .vt p { margin: 0 0 .8rem; }
+.verdict { display: inline-block; font-size: .68rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .06em; padding: .15rem .55rem; border-radius: 99px; background: var(--accent-soft);
+  color: var(--accent); }
+.v-eval { margin-top: .8rem; padding-top: .8rem; border-top: 1px dashed var(--rule); font-size: .88rem; }
+body.recording .variant:not(.shown) .v-eval, body.recording .variant:not(.shown) .verdict { display: none; }
+.v-btn { display: none; }
+body.recording .variant:not(.shown) .v-btn { display: inline-block; }
+
+/* critique */
+.crit { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.crit:first-child { border-top: 0; padding-top: 0; }
+.crit .passage { font-family: var(--serif); font-style: italic; background: #faf9f6;
+  border-left: 3px solid var(--ink-3); padding: .5rem .9rem; margin-bottom: .6rem; }
+.crit dl { display: grid; grid-template-columns: 9rem 1fr; gap: .35rem 1rem; margin: 0; font-size: .88rem; }
+.crit dt { font-weight: 700; color: var(--ink-2); font-size: .72rem; text-transform: uppercase;
+  letter-spacing: .05em; padding-top: .2rem; }
+.crit dd { margin: 0; }
+body.recording .crit:not(.shown) dl { display: none; }
+.c-btn { display: none; }
+body.recording .crit:not(.shown) .c-btn { display: inline-block; }
+
+/* dossier */
+.metrics { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: .8rem;
+  margin-bottom: 1.2rem; }
+.metric { border: 1px solid var(--rule); border-radius: 8px; padding: .7rem .9rem; }
+.metric .ml { font-size: .66rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); }
+.metric .mv { font-size: 1.05rem; font-weight: 600; margin-top: .1rem; }
+
+/* timeline */
+.tl { border-left: 2px solid var(--rule); margin-left: .5rem; padding-left: 1.4rem; }
+.tl-item { position: relative; margin-bottom: 1.2rem; }
+.tl-item::before { content: ""; position: absolute; left: -1.85rem; top: .45rem; width: .7rem;
+  height: .7rem; border-radius: 50%; background: var(--accent); }
+.tl-when { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--accent);
+  font-weight: 700; }
+.tl-title { font-weight: 600; }
+
+/* decision tree */
+.dt-node { border: 1px solid var(--rule); border-radius: 8px; padding: .8rem 1rem; margin: .5rem 0; }
+.dt-q { font-weight: 600; }
+.dt-opt { margin: .5rem 0 0 1.2rem; }
+.dt-opt > summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.dt-leaf { background: var(--good-soft); border-radius: 6px; padding: .5rem .8rem; margin-top: .4rem; font-size: .9rem; }
+
+/* directory */
+.dir-tools { display: flex; gap: .6rem; flex-wrap: wrap; margin-bottom: .8rem; }
+.dir-tools input, .dir-tools select { font: inherit; font-size: .78rem; padding: .35rem .6rem;
+  border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); }
+.dir-tools input { min-width: 260px; }
+.dir-entry { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.dir-entry h3 { margin: 0 0 .1rem; font-size: 1rem; }
+.dir-entry .org { color: var(--ink-2); font-size: .82rem; }
+.dir-entry dl { display: grid; grid-template-columns: 10rem 1fr; gap: .25rem 1rem; font-size: .82rem;
+  margin: .6rem 0 0; }
+.dir-entry dt { color: var(--ink-3); }
+.dir-entry dd { margin: 0; }
+.dir-count { font-size: .74rem; color: var(--ink-3); align-self: center; }
+
+/* chart */
+.chart-q { font-weight: 600; margin-bottom: .6rem; }
+.chart svg { max-width: 100%; height: auto; font-family: var(--sans); }
+.chart .tip { position: fixed; pointer-events: none; background: #1d1d1f; color: #fff; font-size: .72rem;
+  padding: .35rem .55rem; border-radius: 5px; opacity: 0; transition: opacity .1s; z-index: 50; }
+.chart-anno { font-size: .85rem; margin: .8rem 0 0; padding-left: 1.2rem; }
+details.tableview { margin-top: .8rem; font-size: .78rem; }
+details.tableview summary { cursor: pointer; color: var(--accent); }
+
+/* notes page */
+.notes h2 { margin-top: 2rem; }
+.notes ul { padding-left: 1.2rem; }
+.meta-grid { display: grid; grid-template-columns: 12rem 1fr; gap: .4rem 1rem; font-size: .86rem; }
+.meta-grid dt { color: var(--ink-3); }
+.meta-grid dd { margin: 0; }
+.score { display: inline-block; min-width: 1.6rem; text-align: center; font-weight: 700;
+  border-radius: 5px; padding: 0 .3rem; background: var(--good-soft); color: var(--good); }
+.score.low { background: var(--bad-soft); color: var(--bad); }
+
+footer.art { font-size: .72rem; color: var(--ink-3); margin-top: 3rem; border-top: 1px solid var(--rule);
+  padding-top: 1rem; }
+@media print { .bar, .reveal-gate, .v-btn, .c-btn, .essay-tools, .rw-tools { display: none !important; }
+  body.recording .sec.revealable > .sec-body { display: block !important; } }
+</style></head><body class=""><div class="bar"><div class="wrap"><a class="crumb" href="../dashboard/index.html">← Library</a><a class="btn" href="notes/SEC-001.html">Presenter notes</a><span class="seg"><button data-mode="recording">Recording mode</button><button data-mode="study">Study mode</button></span><button id="reveal-all">Reveal all</button><button id="reset-reveals">Reset</button><button data-fs="-1">A−</button><button data-fs="1">A+</button></div></div><div class="wrap"><header class="art"><div class="kicker">Secondary Essay Laboratory · SEC-001</div><h1>Five &quot;why our school&quot; essays</h1><p class="summary">One fictional applicant, one fictional medical school, five answers to the same "why us"
+prompt: generic, program-listing, polished flattery, earnest but mismatched, and
+thoughtful. We run two tests on each (the swap test and the evidence test), rebuild the
+program-listing draft, and set out how to research a real school's mission honestly,
+including what not to do.</p></header><div class="callout fiction"><span class="lbl">Fictional educational example</span>All applicants, essays, patients, letters and outcomes on this page are invented for teaching. They are not real people, were not submitted to any school, and must not be copied as anyone’s own experience.</div><div class="callout fiction"><span class="lbl">Fictional educational example</span><div class="md"><p><strong>Everything here is fictional.</strong> Kestrel Plains College of Medicine, the Tamarack
+Highlands, the city of Harlow, every program and faculty name in the profile, the
+prompt, the applicant (Dana Lindqvist) and all five essays were invented for teaching.
+Any resemblance to a real school's programs is coincidental. No essay was submitted
+or accepted anywhere. Do not copy these essays or borrow experiences from them.</p></div></div><section class="sec" id="s1"><span class="step-tag">present</span><h2>What a &quot;why us&quot; essay is for</h2><div class="sec-body"><div class="md"><p>A "why our school" secondary is a matching exercise between two documents: what the
+school actually offers and is trying to do, and what the applicant has actually done
+and noticed. The essay lives in the overlap. Too far toward the school and it becomes
+a brochure; too far toward the applicant and it becomes a second personal statement
+with the school's name on top.</p>
+<p>Below are both documents (a fictional school profile and a fact sheet summary for
+one fictional applicant), then five responses from that same applicant. Because the
+applicant is held constant, the differences between responses are differences in
+choices, not in experiences.</p></div></div></section><section class="sec" id="s2"><span class="step-tag">present</span><h2>School profile (fictional): Kestrel Plains College of Medicine</h2><div class="sec-body"><div class="md"><p><strong>Location and region.</strong> Kestrel Plains College of Medicine (KPCOM) is located in
+Harlow, a city of about 180,000 that serves as the medical hub for the Tamarack
+Highlands, a 14-county region of small towns, farms, and former timber and mining
+communities. Most Highlands towns are 20 to 120 miles from Harlow. Several small
+hospitals in the region have reduced services in the last decade, and patients needing
+cardiac, trauma or specialty care are usually transferred to Tamarack Regional Medical
+Center in Harlow. The region's population is older than the state average.</p>
+<p><strong>Mission statement.</strong> "Kestrel Plains educates physicians to practice where they are
+needed, in partnership with the communities that help train them, and studies the
+health of small-town and rural populations so that care in the Highlands gets better,
+not just closer."</p>
+<p><strong>Class size.</strong> 96 students per year.</p>
+<p><strong>Curriculum structure.</strong> Pass/fail grading in years one and two. An 18-month
+systems-based preclinical curriculum, followed by clinical training.</p>
+<p><strong>Distinctive programs.</strong></p>
+<ol>
+<li><strong>Thursday Practice.</strong> From the first month, every student spends Thursday
+   afternoons with the same community preceptor (family medicine, pediatrics or
+   internal medicine) for the full preclinical period.</li>
+<li><strong>Care Beyond the Clinic.</strong> A three-week first-year block in which students ride
+   with county EMS crews, accompany home health nurses, and work with the Tamarack
+   County community paramedic program, which visits patients at home after hospital
+   discharge and checks on frequent 911 callers.</li>
+<li><strong>Second Street Clinic.</strong> A student-run free clinic in Harlow, open Saturday
+   mornings. Students run intake, a medication assistance desk (helping patients enroll
+   in manufacturer assistance programs and track renewals), and follow-up phone calls,
+   supervised by volunteer faculty.</li>
+<li><strong>Highlands Longitudinal Track.</strong> Twelve students per class spend their entire
+   third year based in one of six small-town clinics, following a panel of patients
+   across specialties instead of rotating through block clerkships. Housing is provided.
+   Students apply during the first year.</li>
+<li><strong>Community Question project.</strong> Every student completes a required scholarly
+   project answering a question posed by a county health department or clinic partner,
+   supported by the Highlands Health Data Lab.</li>
+</ol>
+<p><strong>Faculty research highlighted on the school's site</strong> includes Dr. Halvard Moen's
+studies of interfacility transfer outcomes in the region.</p></div></div></section><section class="sec" id="s3"><span class="step-tag">present</span><h2>The prompt (fictional)</h2><div class="sec-body"><div class="md"><blockquote>
+<p><em>Kestrel Plains' mission asks our graduates to practice where they are needed. Why
+are you applying to Kestrel Plains, and what would you bring to, and take from, our
+curriculum and communities?</em> <strong>(300 words maximum)</strong></p>
+</blockquote>
+<p>This prompt was written for this workshop. Real secondary prompts, word or character
+limits, and whether a school asks a "why us" question at all vary by school and year.</p></div></div></section><section class="sec" id="s4"><span class="step-tag">present</span><h2>Applicant APL-070: Dana Lindqvist (fictional) — fact sheet summary</h2><div class="sec-body"><div class="metrics"><div class="metric"><div class="ml">Age</div><div class="mv">25</div></div><div class="metric"><div class="ml">Degree</div><div class="mv">B.S. Public Health, 2023; post-bacc courses 2023-24</div></div><div class="metric"><div class="ml">GPA</div><div class="mv">3.58 cumulative / 3.49 science</div></div><div class="metric"><div class="ml">MCAT</div><div class="mv">512</div></div><div class="metric"><div class="ml">Main experience</div><div class="mv">EMT, county ambulance, about 2,300 hours since Aug 2023</div></div></div><div class="md"><ul>
+<li><strong>EMT on a county ambulance service</strong> (suburban and outlying township coverage).
+  About one shift in four on the transfer unit, moving patients from two small
+  critical-access hospitals at the county's edge to the regional cardiac and trauma
+  center, a 55-75 minute drive. A transfer patient asked her three times how her
+  husband, who did not drive on highways, would get to the city; Dana asked the
+  charge nurse and passed along a social work number, and never learned what
+  happened. A frequent caller (older man, COPD, lives alone) called the ambulance
+  "the only doctor that comes to me"; her county has <strong>no community paramedic
+  program</strong>. She once realized she'd said "cath lab" to a patient for 40 minutes
+  without explaining it.</li>
+<li><strong>Free clinic medication assistance desk</strong>, about 260 hours (2021-2023). After a
+  patient rationed insulin for about two weeks because renewal paperwork went to an
+  old address, she replaced the paper renewal calendar with a shared spreadsheet with
+  reminder dates. She finds the work tedious and says so.</li>
+<li><strong>Capstone/research</strong>, about 400 hours: coded county EMS call data in R; compared
+  response times for township versus suburban addresses. Her mentor asked whether
+  longer township times reflected distance or staffing; <strong>she couldn't tell from the
+  data</strong> and wrote it up as a limitation.</li>
+<li>Grocery cashier and shift lead through college.</li>
+<li><strong>What she thinks:</strong> undecided between emergency medicine and family medicine.
+  <strong>Has never lived in a small town and doesn't know whether she'd be happy in one.</strong>
+  No clinic-based primary care experience. No documented contact with rural
+  physicians or with Kestrel Plains.</li>
+<li><strong>Voice:</strong> short declarative sentences, dry, understated; dislikes grand statements.</li>
+</ul></div></div></section><section class="sec" id="s5"><span class="step-tag">present</span><h2>Five responses from the same applicant</h2><div class="sec-body"><div class="variant"><div class="vh"><span class="vl">Response 1</span><span> <span class="verdict">Generic: fails the swap test</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">243 words</div><div class="vt"><p>I am applying to Kestrel Plains College of Medicine because I am looking for a medical school that will challenge me academically while supporting me as a person. Throughout my journey toward medicine, I have learned that the best physicians combine scientific excellence with compassion, and I believe Kestrel Plains offers the ideal environment for developing both.</p><p>As an EMT, I have cared for patients during some of the most stressful moments of their lives. These experiences taught me the importance of clear communication, teamwork, and remaining calm under pressure. I want to attend a school that values these qualities and offers early clinical exposure so students can begin building these skills from day one.</p><p>I am also drawn to Kestrel Plains' commitment to service and to underserved communities. My work at a free clinic showed me how barriers to access affect patient outcomes, and I hope to continue serving vulnerable populations as a medical student and physician.</p><p>Finally, I value collaborative learning. I thrive when working with peers who push me to grow, and I believe the supportive culture at Kestrel Plains would allow me to become the best physician I can be. In return, I would contribute my work ethic, my experience in emergency care, and my dedication to patients.</p><p>I am confident that Kestrel Plains is the right place for me to pursue my goal of becoming a compassionate, skilled physician, and I would be honored to join your community.</p></div><div class="v-eval md"><p><strong>What it does well.</strong> It is clean, courteous, and error-free, and it mentions
+two real experiences (EMT work, free clinic). Nothing in it is false.</p>
+<p><strong>The core problem.</strong> Replace "Kestrel Plains" with any other school name and not
+one sentence breaks. The only school-specific claims are ones every school would
+accept as true of itself: "commitment to service," "early clinical exposure,"
+"supportive culture." The phrase <mark>the supportive culture at Kestrel Plains</mark> is
+worse than generic: nothing in the profile says anything about culture, so the
+applicant is asserting something she cannot know. A reader at Kestrel Plains learns
+that Dana wants to go to medical school, not that she wants to go <em>here</em>.</p>
+<p><strong>The experiences are summarized, not used.</strong> "These experiences taught me the
+importance of clear communication" converts 2,300 hours into a claim any applicant
+could make. Dana has a genuinely relevant example (saying "cath lab" for 40
+minutes without explaining it) and the essay doesn't use it.</p>
+<p><strong>Why it matters.</strong> A "why us" essay is one of the few places a school can see
+whether you've thought about its mission. A generic answer doesn't hurt because it
+is wrong; it hurts because it wastes the one place you could show you've done that
+thinking. It also reads as a sign that the essay was pre-written and reused.</p>
+<p><strong>Principle.</strong> Every sentence about the school should be one that would be false,
+or at least odd, at another school.</p></div></div><div class="variant"><div class="vh"><span class="vl">Response 2</span><span> <span class="verdict">Program list: passes swap, fails evidence</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">250 words</div><div class="vt"><p>Kestrel Plains offers a curriculum that matches my goals at every stage. In the first two years, pass/fail grading would let me focus on mastery rather than competition, and the 18-month preclinical curriculum would get me into clinical work sooner. Thursday Practice would pair me with a community preceptor from my first month, building my clinical skills early.</p><p>The Care Beyond the Clinic block, with time alongside EMS crews, home health nurses, and community paramedics, would build on my two years as an EMT. Second Street Clinic would let me continue the free-clinic work I did at a medication assistance desk, and I would be excited to volunteer there throughout medical school.</p><p>In my third year, I would apply to the Highlands Longitudinal Track. Following a panel of patients across specialties for a full year in a small-town clinic would give me a continuity that traditional block rotations cannot. The Community Question project would let me apply the R and data-cleaning skills I developed in my capstone on EMS response times to a question that matters to a county health department.</p><p>Finally, Kestrel Plains' mission of training physicians to practice where they are needed resonates with me. I want to serve patients who face barriers to care, and Kestrel Plains' programs would prepare me to do that.</p><p>From Thursday Practice to the Highlands Track, Kestrel Plains offers the opportunities I am looking for, and I would bring my experience in emergency care, free-clinic work, and data analysis to its community.</p></div><div class="v-eval md"><p><strong>What it does well.</strong> This is what most careful applicants write, and it is
+better than Response 1. It names seven real features of the school accurately and
+pairs several with a real experience (EMT with Care Beyond the Clinic; medication
+desk with Second Street; capstone with Community Question). It passes the swap test:
+change the school name and the program names stop making sense.</p>
+<p><strong>The core problem: pairing is not connecting.</strong> Each paragraph follows the same
+formula: <em>feature, then résumé line, then "would build on."</em> We learn that Dana's
+résumé contains an EMT job and that Kestrel Plains contains an EMS block. We never
+learn what Dana noticed on the ambulance that makes her want to see what community
+paramedics do. The fact sheet has that answer (a frequent caller in a county
+without a community paramedic program) and the essay leaves it on the table.</p>
+<p><strong>Too many features, none explained.</strong> Pass/fail grading and an 18-month
+preclinical curriculum are offered by many schools, so mentioning them adds length
+without adding fit; <mark>would get me into clinical work sooner</mark> is a reason any
+applicant could give. Seven features in 250 words is about 35 words each, which
+is enough to name a program and not enough to say why it matters to this person.</p>
+<p><strong>A quiet overstatement.</strong> <mark>In my third year, I would apply to the Highlands Longitudinal Track</mark> states a plan Dana hasn't actually formed; the fact sheet says
+she doesn't know whether she would be happy in a small town. It isn't a lie (she
+might apply), but it is the kind of confident sentence that invites an interviewer
+to ask "why rural?" and get an answer she doesn't have.</p>
+<p><strong>Mission sentence.</strong> <mark>Kestrel Plains' mission ... resonates with me</mark> is the
+weakest line. "Resonates" is a claim; the essay doesn't show which part of the
+mission connects to what.</p>
+<p><strong>Principle.</strong> Choose the two or three features where you can explain <em>why</em>
+from your own experience, and spend your words on the why. Listing proves you read
+the website; connecting proves you thought about it. (We rebuild this response
+below.)</p></div></div><div class="variant"><div class="vh"><span class="vl">Response 3</span><span> <span class="verdict">Polished flattery: highest risk</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">261 words</div><div class="vt"><p>Some medical schools talk about serving communities. Kestrel Plains was built to do it. When I first read your mission, to educate physicians "to practice where they are needed," I felt something rare in this process: recognition. Here was a school that understood what medicine is for.</p><p>Kestrel Plains' commitment to the Tamarack Highlands is visionary. As small hospitals struggle and patients travel long distances for care, your college has chosen not to look away. The Highlands Longitudinal Track, Second Street Clinic, and the Community Question project are not just programs; they are a promise to the people of the region, and they reflect a culture of humility and partnership that I deeply admire. Reading about Dr. Halvard Moen's work on interfacility transfer outcomes, I was inspired by the way Kestrel Plains faculty turn research into real change.</p><p>My own path has prepared me to honor that promise. As an EMT, I have transported patients from small hospitals to a regional center, and I have seen how distance shapes care. Those drives taught me that geography should never determine destiny.</p><p>Kestrel Plains would not just train me to be a doctor; it would teach me to be the kind of doctor the Highlands deserves. I would bring the same dedication your faculty and students show every day, and I would be proud to carry your mission forward wherever I practice.</p><p>Few schools inspire me the way Kestrel Plains does. It would be a privilege to learn among people who believe, as I do, that every community deserves a physician who stays.</p></div><div class="v-eval md"><p><strong>Why it persuades on first read.</strong> It has rhythm, confidence and a strong opening
+contrast. It quotes the mission, names the region and three programs, and connects
+to Dana's real transfer runs. Many readers would call it the best-written of the
+five. It is also the one most likely to backfire.</p>
+<p><strong>Problem 1: praise in place of reasons.</strong> <mark>visionary</mark>, <mark>chosen not to look away</mark>, <mark>a culture of humility and partnership that I deeply admire</mark>. These
+sentences tell the school what it is. The school already has an opinion of itself;
+it asked what Dana would bring and take. Of 261 words, roughly half describe the
+school's virtues. Do a modified swap test: replace the three program names with
+another school's programs, and the essay still works, because the programs are
+only listed as evidence of virtue, never connected to Dana.</p>
+<p><strong>Problem 2: the faculty name-drop.</strong> <mark>Reading about Dr. Halvard Moen's work on interfacility transfer outcomes, I was inspired...</mark> Nothing in the fact sheet says
+Dana has read his work; she presumably saw his name on the website. This is the
+most common integrity trap in "why us" essays. If an interviewer at Kestrel Plains
+asks, "What did you find interesting in Dr. Moen's work?" there is no good answer.
+And here it is especially wasteful: Dana <em>does</em> have firsthand experience with
+interfacility transfers. If she had actually read a study of transfer outcomes, the
+honest version ("I've done about one transfer shift in four for two years; I
+wondered whether X, and Dr. Moen's paper on Y...") would be powerful. Without that,
+the name is decoration.</p>
+<p><strong>Problem 3: the slogan replaces the observation.</strong> <mark>Those drives taught me that geography should never determine destiny.</mark> Dana has a specific, unresolved story
+(the woman worried about her husband) that shows exactly what distance does to a
+family. The slogan is more quotable and says less.</p>
+<p><strong>Problem 4: promises she can't back.</strong> <mark>every community deserves a physician who stays</mark> implies Dana intends to be that physician. The fact sheet says she
+doesn't know whether she'd be happy in a small town. Mission-driven schools are
+likely to read mission language closely, so borrowing it as a promise is risky:
+it invites questions she can't answer.</p>
+<p><strong>Voice.</strong> This doesn't sound like Dana, who writes in short, dry, understated
+sentences. An essay that reads differently from the rest of the application
+is noticeable.</p>
+<p><strong>Principle.</strong> Admiration is not a reason. Replace each compliment with what you
+would <em>do</em> with the feature and why, based on something you've done.</p></div></div><div class="variant"><div class="vh"><span class="vl">Response 4</span><span> <span class="verdict">Earnest but mismatched</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">285 words</div><div class="vt"><p>The Highlands Longitudinal Track is the reason I am applying to Kestrel Plains. I have always been drawn to the idea of practicing in a small town, where a physician knows patients not as chart numbers but as neighbors: the teacher at the school, the man who runs the hardware store, the family down the road. I want to be that kind of doctor.</p><p>Growing up in the suburbs, I often felt that care was fragmented and impersonal. In a small community, I imagine continuity happens naturally. You see the same patients at the clinic and at the grocery store, and you care for whole families across generations. The Highlands Track, with its year-long placement in a small-town clinic and its panel of patients followed across specialties, would let me begin practicing that kind of medicine as a student.</p><p>I know rural medicine has challenges. Resources are limited, and physicians must be resourceful generalists. But I believe those challenges would make me a better physician, and I am ready to embrace them. I would welcome the chance to learn from preceptors who have built their lives in these communities.</p><p>My work as an EMT has prepared me to think on my feet with limited resources, and my capstone research on EMS response times showed me how much location affects care for people in outlying townships. I would bring that perspective, along with my enthusiasm, to the Highlands Track and the towns that host it.</p><p>Ultimately, I hope to return to a community like the ones in the Tamarack Highlands after residency and build a practice where I can care for people over a lifetime. Kestrel Plains is the school that can help me get there.</p></div><div class="v-eval md"><p><strong>What it does well.</strong> It is sincere and focused: one program, explored in some
+depth, with a clear reason (continuity). It acknowledges challenges. It passes the
+swap test. An inexperienced reader might rate it highly for "fit."</p>
+<p><strong>The core problem: the interest is real; the evidence is imagined.</strong> The essay is
+built on <mark>I imagine continuity happens naturally</mark> and <mark>the teacher at the school, the man who runs the hardware store</mark>. These are images of small-town life, not
+observations from it. Dana has never lived in a small town and has no documented
+contact with rural clinics or physicians. A reader at a school whose whole mission
+is rural care has probably read many essays with the hardware-store image and can
+tell projection from experience.</p>
+<p><strong>Romanticizing is a recognizable risk.</strong> "Neighbors," "whole families across
+generations," "challenges would make me a better physician": rural practice
+appears as a reward rather than a job with costs (isolation, call burden,
+limited backup). <mark>I am ready to embrace them</mark> is a claim of readiness with
+nothing behind it.</p>
+<p><strong>An unsupported feeling.</strong> <mark>Growing up in the suburbs, I often felt that care was fragmented and impersonal.</mark> The fact sheet contains no such experience. Whether or
+not Dana half-believes it, it is there to set up a contrast, not because it
+happened. Essays that manufacture a backstory to fit a program are the ones
+interviews unravel.</p>
+<p><strong>An overstated finding.</strong> <mark>my capstone research on EMS response times showed me how much location affects care</mark> goes further than her research did. Her own
+write-up said she couldn't separate distance from staffing. An interviewer who
+asks about the capstone will hear a more careful answer than the essay gave,
+which undercuts the essay.</p>
+<p><strong>The promise.</strong> <mark>I hope to return to a community like the ones in the Tamarack Highlands</mark> commits to something she has told no one, including herself.</p>
+<p><strong>What's salvageable.</strong> Her real interest in continuity is genuine and connects
+to something true: as an EMT she sees patients for under an hour and never learns
+what happened. That is a better foundation for interest in the Highlands Track
+than a hardware store.</p>
+<p><strong>Principle.</strong> It is fine to be interested in a program you have no experience
+with. Say so, and say what draws you, in terms of things you <em>have</em> seen. Don't
+build a past to fit it.</p></div></div><div class="variant"><div class="vh"><span class="vl">Response 5</span><span> <span class="verdict">Thoughtful and specific, with tradeoffs</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">297 words</div><div class="vt"><p>Most of what I know about distance in medicine, I learned in the back of an ambulance. About one shift in four, my crew runs transfers from two small hospitals at the edge of our county to the regional cardiac center. On one drive, a woman headed for a catheterization asked me three times how her husband would get to the city, because he didn't drive on highways. I didn't know. I asked the charge nurse, passed along a social work number, and never learned what happened.</p><p>That drive is why the Care Beyond the Clinic block caught my attention. I've only seen the stretch between hospitals. I want to see what home health nurses and community paramedics see before anyone calls 911. Our county has no community paramedic program; a man my crew saw almost monthly called the ambulance "the only doctor that comes to me." I want to understand what such a program changes, and what it can't.</p><p>I can also contribute. At a free clinic's medication desk, I replaced a paper renewal calendar with a shared spreadsheet after a patient rationed insulin for two weeks because his paperwork went to an old address. Second Street has the same desk. I know how tedious that work is, and how much rides on it.</p><p>What I don't know yet is whether I belong in the Highlands Longitudinal Track. I have never lived in a small town, and I don't want to promise the Highlands something I haven't tested. My capstone found longer EMS response times for township addresses, but I couldn't tell whether distance or staffing explained them. I'd bring that kind of question to a Community Question project, and I'd want my first two years here to help me answer a similar one about myself.</p></div><div class="v-eval md"><p><strong>Why it works.</strong> Three features (Care Beyond the Clinic, Second Street's
+medication desk, Community Question), each tied to something Dana did or saw, and
+each with a <em>reason</em>, not just a pairing:</p>
+<ul>
+<li>Care Beyond the Clinic connects to two observations: the transfer patient whose
+  family logistics no one had planned for, and the frequent caller in a county
+  with no community paramedic program. She explains what she wants to learn
+  (<mark>what such a program changes, and what it can't</mark>), which also shows she
+  isn't assuming the program is a solution.</li>
+<li>The medication desk paragraph shows contribution with a concrete action and its
+  cause. <mark>I know how tedious that work is, and how much rides on it</mark> is honest
+  in a way that signals she has actually done it.</li>
+<li>The capstone is described <em>accurately</em>, including its limitation. Compare
+  Response 4's overstatement.</li>
+</ul>
+<p><strong>The honest paragraph.</strong> <mark>I don't want to promise the Highlands something I haven't tested</mark> addresses the school's flagship program by declining to fake a
+commitment. It then turns that uncertainty into a reason to attend (the first two
+years as a test), which is itself an answer to "what would you take from our
+curriculum."</p>
+<p><strong>It sounds like her.</strong> Short sentences, no adjectives doing the work, a dry
+closing turn. The opening line makes a modest claim and immediately supports it.</p>
+<p><strong>Competing interpretation.</strong> Some readers at a mission-driven school may want a
+clearer statement of intent to practice in underserved or rural areas, and could
+read the last paragraph as lukewarm. That is a real tradeoff. The counterargument:
+a commitment without evidence is easy to write and easy to discount, while
+interest plus evidence plus candor is harder to fake. If Dana <em>does</em> come to want
+rural practice (for example after visiting or talking with rural physicians), she
+should say so, with that evidence. She shouldn't write it before it's true.</p>
+<p><strong>What it could still do better.</strong> It uses 297 of 300 words, leaving no room;
+"take from" is mostly implied. The mission statement's research clause ("studies
+the health of small-town and rural populations") is touched only through the
+Community Question line. And it never mentions Thursday Practice, which would
+give her the clinic-based continuity she has never had; a version that traded
+the capstone sentence for that could be equally strong.</p>
+<p><strong>Principle.</strong> Specific feature + specific experience + a reason that links them +
+honesty about what you don't know.</p></div></div></div></section><section class="sec" id="s6"><span class="step-tag">reason</span><h2>Before the analysis</h2><div class="sec-body"><ol class="questions"><li>Rank the five responses before reading the evaluations. Did you rank Response 3 above or below Response 2? Why?</li><li>Which three Kestrel Plains features does Dana have real evidence for? Which features does she have none for?</li><li>Find every sentence in Responses 1 and 3 that would still be true at a different medical school.</li><li>Response 4 sounds sincere. What, specifically, would an interviewer ask that it couldn't survive?</li><li>Response 5 openly says Dana doesn't know whether she belongs in the school's flagship program. Is that a risk or a strength? Make the case both ways.</li><li>Where in Response 3 does the applicant claim knowledge she probably doesn't have?</li></ol></div></section><section class="sec revealable" id="s7"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: The swap test and the evidence test</button></div><div class="sec-body"><h2>The swap test and the evidence test</h2><div style="overflow-x:auto"><table class="data"><tr><th>Response</th><th>Swap test (name only)</th><th>Swap test (name + programs)</th><th>Evidence test</th><th>What fails</th></tr><tr><td>1 Generic</td><td>Fails: works anywhere</td><td>Fails</td><td>Weak: experiences mentioned only as claims</td><td>No school-specific content; asserts a 'supportive culture' it can't know</td></tr><tr><td>2 Program list</td><td>Passes</td><td>Partly fails: features are interchangeable labels</td><td>Partial: experiences paired, never explained</td><td>Breadth over depth; plan for Highlands Track not supported</td></tr><tr><td>3 Flattery</td><td>Passes</td><td>Fails: praise works for any mission-driven school</td><td>Fails in places: faculty name-drop, implied commitment</td><td>Compliments instead of reasons; integrity risk</td></tr><tr><td>4 Mismatched</td><td>Passes</td><td>Passes</td><td>Fails: rural interest rests on imagined scenes and an unsupported backstory</td><td>Projection; overstated research finding; unearned promise</td></tr><tr><td>5 Thoughtful</td><td>Passes</td><td>Passes</td><td>Passes: every reason traces to a fact-sheet line</td><td>Tight on words; 'take from' implied; one feature (Thursday Practice) unused</td></tr></table></div><div class="caption"><strong>Swap test:</strong> replace the school's name (and, harder version, its program names)
+with another school's. Does the essay still work? If yes, it's about medical school,
+not this school. <strong>Evidence test:</strong> for each reason given, can you point to a line in
+the applicant's fact sheet that supports it? Judgments are ours, for teaching.</div></div></section><section class="sec revealable" id="s8"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: Four patterns worth catching in your own draft</button></div><div class="sec-body"><h2>Four patterns worth catching in your own draft</h2><div class="crit"><div class="passage">Response 1: "I believe the supportive culture at Kestrel Plains would allow me to become the best physician I can be."</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>A claim about the school that nothing in the applicant's research supports.
+"Culture," "community," "collaborative environment" are the most common
+unsupported assertions in "why us" essays.</p></dd><dt>Why it matters</dt><dd class='md'><p>Applicants rarely know a school's culture before interviewing. Asserting it
+signals either reuse of a template or a guess dressed as knowledge.</p></dd><dt>Alternative</dt><dd class='md'><p>If you have actually learned something about culture (from a current student, an
+admissions event, the school's own description), say where you learned it and
+what specifically struck you. Otherwise, leave culture out.</p></dd><dt>Principle</dt><dd class='md'><p>Only claim to know what you could explain the source of.</p></dd></dl></div><div class="crit"><div class="passage">Response 3: "Reading about Dr. Halvard Moen's work on interfacility transfer outcomes, I was inspired..."</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>A faculty name used as proof of interest, with no sign the applicant read or
+engaged with the work.</p></dd><dt>Why it matters</dt><dd class='md'><p>Faculty members may read or interview. A name-drop that can't survive one
+follow-up question damages credibility for the rest of the application. It also
+crowds out Dana's real, firsthand transfer experience.</p></dd><dt>Alternative</dt><dd class='md'><p>Mention faculty only if you have read the work (say what you read and what
+question it raised) or spoken with them. Otherwise write about the program, not
+the person.</p></dd><dt>Principle</dt><dd class='md'><p>Never name-drop people you haven't engaged with.</p></dd></dl></div><div class="crit"><div class="passage">Response 4: "Growing up in the suburbs, I often felt that care was fragmented and impersonal."</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>A backstory invented (or inflated) to set up a contrast with the program the
+applicant wants.</p></dd><dt>Why it matters</dt><dd class='md'><p>It's not on the fact sheet. Essays bent to fit a program produce answers that
+don't match the applicant in interview. Even small fabrications are an integrity
+problem.</p></dd><dt>Alternative</dt><dd class='md'><p>Use the true contrast: as an EMT Dana sees patients for under an hour and never
+learns what happened. That honestly motivates interest in continuity.</p></dd><dt>Principle</dt><dd class='md'><p>Fit the school to your evidence, never your evidence to the school.</p></dd></dl></div><div class="crit"><div class="passage">Response 2: "Seven features in 250 words"</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>Every feature is named; none is explained.</p></dd><dt>Why it matters</dt><dd class='md'><p>Listing proves website reading. Readers can't distinguish this applicant from
+others who read the same website.</p></dd><dt>Alternative</dt><dd class='md'><p>Cut to two or three features and spend the words on why.</p></dd><dt>Principle</dt><dd class='md'><p>Depth of connection beats breadth of coverage.</p></dd></dl></div></div></section><section class="sec revealable" id="s9"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Rebuilding Response 2</button></div><div class="sec-body"><h2>Rebuilding Response 2</h2><div class="rw-wrap"><div class="rw-tools"><span class="seg"><button class="btn on" data-view="both">Side by side</button><button class="btn" data-view="original">Original only</button><button class="btn" data-view="revised">Revised only</button></span> <button class="btn" data-act="notes">Revision notes</button></div><table class="rw hide-notes"><tr><th class="col-orig">Response 2 (program list) · <span class="count">1,528 characters</span></th><th class="col-rev">Revision (same applicant, same facts) · <span class="count">1,475 characters</span></th></tr><tr><td class="col-orig"><p>Kestrel Plains offers a curriculum that matches my goals at every stage. In the first two years, pass/fail grading would let me focus on mastery rather than competition, and the 18-month preclinical curriculum would get me into clinical work sooner. Thursday Practice would pair me with a community preceptor from my first month, building my clinical skills early.</p></td><td class="col-rev"><p>My clinical experience so far is episodic. As an EMT I meet patients for under an hour, hand them off, and almost never learn what happened next. Thursday Practice is the part of Kestrel Plains I'd feel first: the same preceptor, every week, for the whole preclinical period. I've never worked in a clinic, and I'd like to find out whether I'm drawn to emergency medicine because I like it or because it's the only medicine I've seen.</p></td></tr><tr class="note"><td colspan="2"><div>Pass/fail and the 18-month curriculum are cut (common to many schools; no personal reason). Thursday Practice is kept and given a reason from the fact sheet (episodic care; undecided EM vs FM; no clinic experience).</div></td></tr><tr><td class="col-orig"><p>The Care Beyond the Clinic block, with time alongside EMS crews, home health nurses, and community paramedics, would build on my two years as an EMT. Second Street Clinic would let me continue the free-clinic work I did at a medication assistance desk, and I would be excited to volunteer there throughout medical school.</p></td><td class="col-rev"><p>Second Street Clinic's medication desk is where I could help from the first Saturday. At a free clinic, I set up a shared renewal spreadsheet with reminder dates after a patient rationed insulin for two weeks because his paperwork went to an old address. I'd bring that habit of checking the boring steps.</p></td></tr><tr class="note"><td colspan="2"><div>"Would build on" becomes a specific contribution with its cause. Care Beyond the Clinic is dropped here to keep depth; Response 5 shows a version built around it instead.</div></td></tr><tr><td class="col-orig"><p>In my third year, I would apply to the Highlands Longitudinal Track. Following a panel of patients across specialties for a full year in a small-town clinic would give me a continuity that traditional block rotations cannot. The Community Question project would let me apply the R and data-cleaning skills I developed in my capstone on EMS response times to a question that matters to a county health department.</p></td><td class="col-rev"><p>The Highlands Longitudinal Track appeals to me, but I've never lived in a small town, and I'd want my first two years to tell me whether I'd be good at it. The Community Question project is easier to commit to. My capstone found that township addresses waited longer for ambulances, and my mentor asked whether distance or staffing explained it. I couldn't answer from the data. I'd like to work on a question where a county partner can tell me what the data leaves out.</p></td></tr><tr class="note"><td colspan="2"><div>The unsupported plan to apply to the Highlands Track becomes honest interest. The capstone is described with its real limitation, which also gives a reason to want a community partner.</div></td></tr><tr><td class="col-orig"><p>Finally, Kestrel Plains' mission of training physicians to practice where they are needed resonates with me. I want to serve patients who face barriers to care, and Kestrel Plains' programs would prepare me to do that.</p></td><td class="col-rev empty">(removed in revision)</td></tr><tr class="note"><td colspan="2"><div>Removed. The mission connection is now shown by the paragraphs above rather than asserted with "resonates."</div></td></tr><tr><td class="col-orig"><p>From Thursday Practice to the Highlands Track, Kestrel Plains offers the opportunities I am looking for, and I would bring my experience in emergency care, free-clinic work, and data analysis to its community.</p></td><td class="col-rev"><p>I can't tell you yet where I'll practice. I can tell you what I'd do here first: show up on Saturdays, ask my Thursday preceptor what happens to patients after they leave, and find out whether distance looks different from a clinic than it does from an ambulance.</p></td></tr><tr class="note"><td colspan="2"><div>A summary of the résumé becomes a concrete statement of what she'd do, ending on the theme (distance, continuity) the essay actually developed.</div></td></tr></table></div><h3>Revision decisions</h3><table class="data"><tr><th>Change</th><th>Why</th><th>Fact-sheet basis</th></tr><tr><td>Cut from seven features to three (Thursday Practice, Second Street, Community Question)</td><td>Room to explain why each matters to this applicant.</td><td>Fact sheet: EMT (episodic contact); medication desk spreadsheet; capstone and its limitation.</td></tr><tr><td>Added the reason for Thursday Practice</td><td>Turns a listed feature into a genuine question the applicant wants answered.</td><td>Fact sheet: undecided between EM and FM; no clinic-based primary care experience.</td></tr><tr><td>Replaced 'I would apply to the Highlands Track' with honest interest</td><td>Removes an unsupported plan an interviewer could probe.</td><td>Fact sheet: has never lived in a small town; doesn't know if she'd be happy in one.</td></tr><tr><td>Described the capstone with its limitation</td><td>Accuracy, and it shows the intellectual honesty the Community Question project needs.</td><td>Fact sheet: mentor's distance-versus-staffing question; written up as a limitation.</td></tr><tr><td>Deleted the 'resonates' mission sentence</td><td>Claim without content; the essay now shows the connection.</td><td>n/a (deletion)</td></tr></table></div></section><section class="sec" id="s10"><span class="step-tag">generalize</span><h2>Researching a real school&#x27;s mission ethically</h2><div class="sec-body"><div class="md"><p>For a real school, the profile above doesn't arrive pre-written. You assemble it.
+A workable approach:</p>
+<ol>
+<li><strong>Start from the school's own words.</strong> Read its mission statement, curriculum
+   pages, and the secondary prompt itself. Programs change; confirm a program is
+   current on the school's own site rather than relying on forums or old posts.</li>
+<li><strong>Build two columns.</strong> Left: the school's distinctive features (skip anything most
+   schools offer). Right: your fact-sheet lines (experiences, observations, open
+   questions you genuinely have). Draw lines only where you can explain the
+   connection in a sentence that starts with something you did or saw.</li>
+<li><strong>Choose two or three connections</strong> and write those. If you find none, that is
+   useful information about your school list, not a reason to invent one.</li>
+<li><strong>Use real contact if you have it.</strong> If you attended an information session or
+   spoke with a current student, you can mention what you learned and from whom,
+   in general terms. Don't overstate it ("my conversations with faculty" after one
+   webinar).</li>
+<li><strong>Ask what you'd do there.</strong> The best "why us" sentences are about action: what
+   you'd show up for, what question you'd bring.</li>
+</ol>
+<p><strong>What not to do:</strong></p>
+<ul>
+<li>Don't name-drop faculty, deans or researchers whose work you haven't read or who
+  you haven't spoken with. If you mention someone's work, be ready to discuss it.</li>
+<li>Don't claim contact you didn't have ("when I spoke with Dr. X" after reading a bio).</li>
+<li>Don't copy the mission statement back with adjectives attached. Quoting a phrase is
+  fine if you then say something specific about it.</li>
+<li>Don't promise a career path (rural practice, primary care, research) you have no
+  evidence for, just because the mission mentions it.</li>
+<li>Don't invent or inflate a backstory to fit a program.</li>
+<li>Don't cite rankings, statistics or outcomes you haven't verified on the school's or
+  another authoritative source; and remember they rarely say anything about <em>you</em>.</li>
+<li>Don't reuse one "why us" essay across schools with names swapped. The swap test
+  exists because readers can tell.</li>
+</ul></div></div></section><div class="callout principle"><span class="lbl">Principle</span><div class="md"><p>A "why us" essay is persuasive when a reader at that school could not have received
+it from anyone else, about any other school. That requires both halves: features only
+this school has, and reasons only this applicant has.</p></div></div><section class="sec" id="s12"><span class="step-tag">generalize</span><h2>Transferable lessons and limits of this analysis</h2><div class="sec-body"><div class="md"><ul>
+<li><strong>Run both tests on your draft.</strong> Swap the school name and the program names. Then
+  highlight every reason and write next to it the experience it comes from. Unmatched
+  reasons are either unsupported or need a sentence of evidence.</li>
+<li><strong>Replace praise with plans.</strong> For every compliment ("visionary," "innovative"),
+  write instead what you'd <em>do</em> with that feature.</li>
+<li><strong>Candor about uncertainty is allowed.</strong> You can be interested in a program you
+  haven't tested. Say what draws you and what you'd want to learn.</li>
+<li><strong>Accuracy carries over to interviews.</strong> Describe your own work, including its
+  limits, the way you would aloud. Overstatements in a secondary become awkward
+  follow-up questions.</li>
+<li><strong>Keep your voice.</strong> A "why us" essay that sounds unlike your personal statement
+  is noticeable.</li>
+</ul>
+<p><strong>Limits.</strong> These are educational judgments about a fictional school. Real schools
+weigh secondaries differently, and we can't know how any reader scores a particular
+essay. Some readers may prefer more explicit commitment than Response 5 gives; the
+response to that is evidence, not a stronger promise.</p></div></div></section><footer class="art"><p>The Free Medical School Admissions Masterclass. Educational material only; not an official admissions rubric and not a prediction of any individual outcome.</p></footer></div><script>// Masterclass artifact page behaviour: recording/study modes, reveals, font size,
+// essay annotations, rewrite views, directory filters, chart tooltips.
+(function () {
+  const body = document.body;
+  const LS = window.localStorage;
+  const fsKey = "mc_fontsize";
+  const modeKey = "mc_mode";
+  function setFs(px) { document.documentElement.style.setProperty("--fs", px + "px"); LS.setItem(fsKey, px); }
+  setFs(parseInt(LS.getItem(fsKey) || "18", 10));
+  document.querySelectorAll("[data-fs]").forEach(b => b.addEventListener("click", () => {
+    const cur = parseInt(LS.getItem(fsKey) || "18", 10);
+    setFs(Math.max(13, Math.min(28, cur + parseInt(b.dataset.fs, 10))));
+  }));
+
+  function setMode(m) {
+    body.classList.toggle("recording", m === "recording");
+    document.querySelectorAll("[data-mode]").forEach(b => b.classList.toggle("on", b.dataset.mode === m));
+    LS.setItem(modeKey, m);
+  }
+  const urlMode = new URLSearchParams(location.search).get("mode");
+  setMode(urlMode || LS.getItem(modeKey) || "recording");
+  document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
+
+  // section reveals
+  document.querySelectorAll(".reveal-gate button").forEach(b => b.addEventListener("click", () => {
+    b.closest(".sec").classList.add("shown");
+  }));
+  // per-item reveals (variants, critiques)
+  document.querySelectorAll(".v-btn, .c-btn").forEach(b => b.addEventListener("click", () => {
+    b.closest(".variant, .crit").classList.add("shown");
+  }));
+  const resetBtn = document.getElementById("reset-reveals");
+  if (resetBtn) resetBtn.addEventListener("click", () => {
+    document.querySelectorAll(".shown").forEach(e => e.classList.remove("shown"));
+    document.querySelectorAll(".essay").forEach(e => e.classList.remove("annotating"));
+    document.querySelectorAll(".para-row.open").forEach(e => e.classList.remove("open"));
+    window.scrollTo({ top: 0 });
+  });
+  const allBtn = document.getElementById("reveal-all");
+  if (allBtn) allBtn.addEventListener("click", () => {
+    document.querySelectorAll(".sec.revealable, .variant, .crit").forEach(e => e.classList.add("shown"));
+  });
+
+  // essay annotations
+  document.querySelectorAll(".essay").forEach(es => {
+    const t = es.querySelector("[data-act=annotate]");
+    const all = es.querySelector("[data-act=openall]");
+    if (t) t.addEventListener("click", () => { es.classList.toggle("annotating"); t.classList.toggle("on"); });
+    if (all) all.addEventListener("click", () => {
+      es.classList.add("annotating"); if (t) t.classList.add("on");
+      es.querySelectorAll(".para-row").forEach(r => r.classList.add("open"));
+    });
+    es.querySelectorAll(".para-row").forEach(r => {
+      const open = () => { es.classList.add("annotating"); if (t) t.classList.add("on"); r.classList.toggle("open"); };
+      const n = r.querySelector(".pnum.has"); if (n) n.addEventListener("click", open);
+      const c = r.querySelector(".anno-closed"); if (c) c.addEventListener("click", open);
+    });
+  });
+
+  // rewrite views
+  document.querySelectorAll(".rw-wrap").forEach(w => {
+    const tbl = w.querySelector("table.rw");
+    w.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => {
+      tbl.classList.remove("only-original", "only-revised");
+      if (b.dataset.view !== "both") tbl.classList.add("only-" + b.dataset.view);
+      w.querySelectorAll("[data-view]").forEach(x => x.classList.toggle("on", x === b));
+    }));
+    const nb = w.querySelector("[data-act=notes]");
+    if (nb) nb.addEventListener("click", () => { tbl.classList.toggle("hide-notes"); nb.classList.toggle("on"); });
+  });
+
+  // directories
+  document.querySelectorAll(".directory").forEach(d => {
+    const q = d.querySelector("input.dq");
+    const sels = d.querySelectorAll("select.df");
+    const entries = d.querySelectorAll(".dir-entry");
+    const cnt = d.querySelector(".dir-count");
+    function apply() {
+      const term = (q.value || "").toLowerCase();
+      let shown = 0;
+      entries.forEach(e => {
+        let ok = !term || e.textContent.toLowerCase().includes(term);
+        sels.forEach(s => { if (s.value && e.dataset[s.dataset.field] !== s.value) ok = false; });
+        e.style.display = ok ? "" : "none"; if (ok) shown++;
+      });
+      cnt.textContent = shown + " of " + entries.length + " shown";
+    }
+    q.addEventListener("input", apply); sels.forEach(s => s.addEventListener("change", apply)); apply();
+  });
+
+  // chart tooltips
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  tip.parentElement.classList.add("chart");
+  document.querySelectorAll("[data-tip]").forEach(el => {
+    el.addEventListener("mousemove", ev => { tip.textContent = el.dataset.tip; tip.style.opacity = 1;
+      tip.style.left = (ev.clientX + 12) + "px"; tip.style.top = (ev.clientY + 12) + "px"; });
+    el.addEventListener("mouseleave", () => { tip.style.opacity = 0; });
+  });
+})();
+</script></body></html>

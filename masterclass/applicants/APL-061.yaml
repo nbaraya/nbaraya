@@ -1,0 +1,96 @@
+id: APL-061
+label: "Caleb Ndiaye (fictional) — entering freshman, works part-time, large public university"
+fictional: true
+used_in: [PLAN-001]
+
+background: |
+  Caleb Ndiaye, 18. First semester of freshman year (fall 2026) at Great Plains State
+  University (fictional), a large public university of about 35,000 students, roughly three
+  hours from his hometown, a rural county seat of about 8,000 people.
+  Mother is a rural postal carrier; father runs a two-person heating and air-conditioning repair
+  business. Older sister, Aminata (24), is a dental hygienist. No physicians or other medical
+  professionals in the family besides his sister; nobody in the family has applied to
+  professional school. Caleb is the second in his family to attend a four-year university
+  (his sister completed an associate degree).
+  Pays living costs through need-based aid, a subsidized student loan, and part-time work.
+  Does not have a car on campus.
+
+academics:
+  high_school: "Public high school, graduating class of 92. GPA 3.94 unweighted. AP Biology (score 4), AP English Language (score 4); AP Calculus was offered only through an online provider and he did not take it."
+  college_placement: "Placed into Precalculus (not Calculus I) based on the university's math placement exam."
+  intended_major: "Undecided; leaning biology; also curious about kinesiology"
+  fall_2026_schedule: "General Chemistry I with lab (4 cr), Precalculus (4), Introductory Biology I with lab (4), First-Year Writing (3) — 15 credits"
+  study_habits: "Never needed to study much in high school; has not yet used office hours; studies in his dorm room with roommate present."
+  current_status: "Mid-semester (October 2026): B- on first chemistry exam, C+ on first biology exam, A- in writing, B+ in precalculus."
+
+mcat: "Not taken."
+
+experiences:
+  - name: Dining hall worker
+    org_type: "Paid campus employment"
+    dates: "August 2026 – present"
+    hours_per_week: 15
+    responsibilities: "Dish room and serving line, mostly evening shifts and Saturday brunch."
+    interactions: "Supervisor, Ms. Kowalczyk, has told him he is reliable and offered him a student shift-lead role next year."
+    challenges: "Evening shifts conflict with the chemistry review sessions held Tuesday and Thursday nights."
+  - name: Hardware store clerk (hometown)
+    org_type: "Paid employment, high school summers and weekends"
+    dates: "June 2023 – August 2026"
+    hours: "about 1,200 total"
+    responsibilities: "Register, stocking, cutting keys, helping customers find parts; trusted to close by senior year."
+    interactions: "Regular older customers asked for him by name; he liked figuring out what people actually needed versus what they asked for."
+    challenges: ""
+  - name: High school football; knee injury and rehabilitation
+    org_type: "Athletics / personal experience"
+    dates: "2021 – 2024; torn ACL October 2024 (junior year)"
+    hours: ""
+    responsibilities: ""
+    interactions: |
+      Had ACL reconstruction with an orthopedic surgeon in the regional city 70 minutes away;
+      about seven months of physical therapy at a small clinic in his hometown. Remembers the
+      physical therapist, Jen, far more than the surgeon (whom he saw for perhaps fifteen minutes
+      at each of four visits). Jen explained what each exercise was doing to the joint. He did
+      not return to football.
+    challenges: "Missed his senior season."
+  - name: Church youth group volunteer
+    org_type: "Community service"
+    dates: "2022 – 2026"
+    hours: "about 100"
+    responsibilities: "Helped run summer vacation Bible school for younger kids; delivered holiday food boxes."
+    interactions: ""
+    challenges: ""
+
+observations: |
+  - Noticed during rehab that his hometown has one physical therapy clinic, no orthopedic
+    surgeon, and a single family-medicine clinic where his family waits weeks for appointments.
+  - Has never shadowed or spent time in a hospital other than as a patient.
+
+motivations: |
+  Says he wants to be a doctor "probably in sports medicine or orthopedics." When asked what
+  physicians do day to day, he says honestly that he doesn't really know. He is equally drawn
+  to how the body works mechanically (AP Bio, his knee) and to the idea of returning to a rural
+  area. He has not ruled out physical therapy, physician assistant, or athletic training; he does
+  not know much about the differences.
+
+reflections: |
+  - "I liked Jen's job more than the surgeon's, from what I could see. But I only saw fifteen
+    minutes of the surgeon."
+  - "I can't do unpaid stuff all summer. I need to make money."
+  - On the first chemistry exam: "I thought I knew it because the homework made sense."
+
+personality: |
+  Practical, steady, a little reticent with professors, comfortable with adults from work.
+  Good at fixing things. Reluctant to ask for help; sees it as admitting he doesn't belong.
+  Joins things readily when friends do (has signed up for four student organizations in his
+  first month: pre-health club, intramural basketball, a hiking club and a volunteer EMS
+  information session).
+
+writing_characteristics: "Not relevant to this roadmap (no essays yet)."
+
+open_questions:
+  - "Will his fall grades end up as B-/C range in chemistry and biology? Unknown at mid-semester."
+  - "Does his university offer a pre-health advising office, and what does it recommend? Unknown (fictional school); he has not met an advisor yet."
+  - "Is he eligible or able to afford a nursing assistant or EMT certification course? Costs and requirements vary by state and program; not known."
+  - "Would a summer clinical job be available near his hometown? Not known."
+  - "Would he rather be a PT, PA or physician once he sees each up close? Not known — this is the main thing freshman and sophomore year should test."
+  - "How his family would feel about a gap year (delayed income) — not discussed yet."

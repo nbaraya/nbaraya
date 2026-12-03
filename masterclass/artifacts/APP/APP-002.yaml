@@ -1,0 +1,864 @@
+id: APP-002
+series: Application Clinic
+subseries: Lower-stat applicants with meaningful strengths
+title: "Strong applicant with a 510 MCAT"
+format: applicant_dossier
+stage: [primary, secondary, decision]
+status: in_review
+fictional: true
+applicants: [APL-040]
+sources: [SRC-AMCAS-GUIDE]
+summary: |
+  A fictional CNA with nearly four years of paid patient care, a rising 3.75 GPA and a
+  510 MCAT asks three questions before she applies: should she retake, should she join a
+  lab, and is her school list okay? We review her full packet and work through the
+  ten-step clinic method, including when a retake is and is not worth it.
+
+metadata:
+  alt_titles:
+    - "510 MCAT, 4,000 Clinical Hours: Retake or Apply?"
+    - "Reviewing a Real-Feeling Application With a 'Low' MCAT (Full Case)"
+  thumbnail: "Split card: left '510' in large type with a question mark; right a stack of CNA shift badges labeled '~4,000 hrs'. Caption: 'Retake?'"
+  youtube_description: |
+    A complete application-clinic review of a fictional applicant: a certified nursing
+    assistant with sustained clinical employment, a strong upward GPA trend and a 510
+    MCAT (126/129/128/127). We read her activities, most meaningful experiences, full
+    personal statement, two secondary drafts, letters and school list, then work through
+    a ten-step diagnostic method: strongest evidence, weaknesses, what matters most,
+    missing information, competing interpretations, institutional strategy and next steps.
+
+    You'll see why the MCAT retake question has no one-size answer, why her personal
+    statement undersells the one thing a CNA applicant most needs to explain, and why her
+    school list is a bigger lever than another 500 hours.
+
+    Everything in this case is fictional. No school statistics are cited; school examples
+    are generic or fictional. This is educational material, not a prediction of any
+    outcome.
+  duration_min: 28
+  audience: "Pre-meds and gap-year applicants with strong experiences and below-median-feeling MCAT scores; advisors"
+  objective: "Evaluate a lower-stat applicant's whole file in context and decide which changes (retake, list, essays, letters) are worth the effort."
+  related: [APP-001, APP-003, APP-004]
+
+presenter_notes:
+  hook: "She has about 4,000 hours of hands-on patient care and a 510. Forums told her to retake. Should she?"
+  objective: "Show how to weigh a single number against a whole file, and how to make the retake decision on evidence instead of anxiety."
+  discussion_points:
+    - "Section profile matters more than the total: 126 C/P lines up with her B-/B in gen chem, calc and physics. That is one coherent pattern, not 'a low score.'"
+    - "Work hours during school are context, not an excuse. She doesn't make excuses in the PS, which is good, but the grades paragraph is still weaker than her transcript."
+    - "CNA applicants must answer 'why not nursing?' She avoids it out of respect; the result reads as unexamined."
+    - "Her best motivation material (hospitalist discharge decision, family medicine negotiation) is in the fact sheet, not in the PS."
+    - "The 'Why School R' draft is the clearest example of an application not communicating real strengths."
+    - "School list: volume and prestige are not strategy. Residency, mission and DO as a real choice."
+    - "Retake: practice plateau 510-512 under the same conditions; only worth it if conditions change and practice shows it."
+  highlight:
+    - "MCAT table: practice sequence 503 -> 512 -> 510 and the 30-36 work hours during prep."
+    - "PS paragraph 3: 'I want to understand the why behind a patient's care and to be part of the decision.'"
+    - "PS character count: about 1,100 characters unused."
+    - "MME 1 ending: 'This experience has shown me the kind of physician I want to be.'"
+    - "Why School R: 'shares my values of compassion and service to underserved communities.'"
+    - "School list row: 11 out-of-state research-intensive privates; DO 'as backups.'"
+    - "Trainer entry: 180 hours also counted in the CNA total."
+  reveal_sequence:
+    - "Present the packet top to bottom; pause at the MCAT table and the PS."
+    - "Ask viewers the 'Before we analyze' questions; take a position on the retake."
+    - "Reveal 1 Strongest evidence, then 2 Weaknesses."
+    - "Reveal 3 Important vs minor — this is where the retake gets put in proportion."
+    - "Reveal 4 Missing information and 5 Competing interpretations."
+    - "Reveal 6 (communication) with the Why School R draft on screen."
+    - "Reveal 7 strategy table; then the retake decision tree."
+    - "Reveal 8 and 9 next steps and low-value changes; then the PS paragraph rewrite."
+    - "Close with 10 limitations and the generalizable principles."
+  caveats:
+    - "Do not cite any real school's MCAT or GPA numbers; none are verified for this project."
+    - "AMCAS character limits shown are pending verification and refer to the 2027 cycle; her application is in the following cycle — verify limits for it."
+    - "Do not say a 510 'will' or 'won't' get her in anywhere. No odds."
+    - "Letter contents are unknown; summaries are what writers said to her."
+    - "Policies on how schools view multiple MCAT attempts vary and are not verified here."
+  key_lessons:
+    - "Read an MCAT score by section profile and against the transcript, not by total alone."
+    - "A retake is worth considering only when conditions change and practice evidence moves; otherwise it costs time that the list and essays need more."
+    - "Applicants with long clinical jobs must explain the physician role specifically; respect for other professions is not a reason to skip the question."
+    - "School strategy (residency, mission, real DO consideration) is often a bigger lever than more hours or a few points."
+    - "Make the application say what the experiences already show — especially in 'why us' essays."
+
+sections:
+  - type: callout
+    kind: fiction
+    body: |
+      **Fictional case.** APL-040, her facility, School R and every other school, letter
+      and essay below are invented for teaching. School categories are generic; no real
+      school's statistics are cited. The decision problem is hypothetical.
+
+  - type: dossier
+    step: present
+    heading: "Applicant APL-040 (fictional) — pre-submission review, December 2026"
+    metrics:
+      - {label: "Cumulative GPA", value: "3.75"}
+      - {label: "Science GPA", value: "3.62"}
+      - {label: "MCAT (1 attempt, Aug 2026)", value: "510 (126 / 129 / 128 / 127)"}
+      - {label: "Clinical employment", value: "CNA, ~3,950 hrs (May 2023–present)"}
+      - {label: "Service", value: "Adult literacy tutor, ~310 hrs (Sept 2022–present)"}
+      - {label: "Research", value: "Course-based (CURE) only, ~90 hrs"}
+      - {label: "Shadowing", value: "64 hrs (family medicine, hospitalist)"}
+      - {label: "Planned submission", value: "Early June 2027 (next cycle)"}
+    body: |
+      **Background.** 23, she/her. Grew up in a mid-sized manufacturing town in a large
+      Midwestern state and is a lifelong legal resident there. Mother is a dental
+      hygienist, father a warehouse shift supervisor; younger brother in an electrician
+      apprenticeship. Not first-generation; the family could not fully cover college, so
+      she paid her own rent and part of her tuition.
+
+      **School.** A regional public university in her home state. B.S. Biology, minor in
+      Psychology, graduated May 2026. Commuted freshman year.
+
+      **Work during school.** About 10 hrs/week in a campus dining hall freshman and
+      sophomore year (not listed). From May 2023 to graduation, 16–20 hrs/week as a CNA
+      during terms and about 36 hrs/week in summers. Since graduating, full time (three
+      12-hour shifts a week) at the same skilled nursing facility.
+
+      **Why she hasn't applied yet.** She did not want to take the MCAT during senior year
+      while working and taking 16 credits, so she graduated, tested in August 2026, and
+      plans to apply in the cycle that opens in 2027. She describes this as "not wanting
+      to cram it in."
+
+  - type: callout
+    kind: caution
+    step: present
+    body: |
+      **The hypothetical decision problem.** She asks the clinic three questions:
+      (1) Should I retake the MCAT in spring 2027? (2) Should I join a research lab for a
+      few months so I have "real research"? (3) Is my school list okay? She has read online
+      that a 510 is "below average for MD" and is anxious about it.
+
+  - type: table
+    step: present
+    heading: Academic record by year
+    columns: [Year, Credits, GPA, Science GPA, Notable courses]
+    rows:
+      - ["Freshman 2022–23", 31, "3.58", "3.40", "Gen Chem I **B-**, Gen Chem II B+, Calculus I B"]
+      - ["Sophomore 2023–24 (CNA job begins May 2023)", 32, "3.71", "3.55", "Organic I B, Organic II B+, Physics I B"]
+      - ["Junior 2024–25", 32, "3.82", "3.72", "Biochemistry A-, Human Physiology A, Genetics A-, Physics II B+, Microbiology (CURE)"]
+      - ["Senior 2025–26", 31, "3.89", "3.80", "Cell Biology A, Immunology B+, Health Psychology A, Medical Sociology A"]
+      - ["**Cumulative**", 126, "**3.75**", "**3.62**", "No withdrawals, repeats or summer coursework; all prerequisites at her four-year university"]
+    caption: "Dean's list 5 of 8 semesters (every semester from spring 2024 on, missing her first three). Statistics A; Research Methods in Psychology A."
+
+  - type: table
+    step: present
+    heading: MCAT history
+    columns: [Item, Detail]
+    rows:
+      - ["Official score (Aug 2026)", "**510** — Chem/Phys **126**, CARS **129**, Bio/Biochem **128**, Psych/Soc **127**"]
+      - ["Preparation", "~11 weeks (mid-May to early Aug 2026) while working 30–36 hrs/week; prep books + online question bank"]
+      - ["Full-length practice exams (in order)", "503, 506, 508, 511, 512, 510"]
+      - ["Self-identified weakness", "Physics and general-chemistry calculations; ran out of time on Chem/Phys passages on two practice tests"]
+      - ["Her view", "\"I could probably get a couple more points in chem/phys\" with fewer work hours; worried about income and delay"]
+
+  - type: table
+    step: present
+    heading: Experiences (as listed in her draft)
+    caption: "MME = designated most meaningful in her draft. Hours as she listed them, including the two entries flagged in the analysis."
+    columns: [Experience, Type, Dates, Hours, MME]
+    rows:
+      - ["Certified Nursing Assistant, skilled nursing & rehab facility (~110 beds)", "Paid employment — clinical", "May 2023 – present", "~3,950 (expects ~4,800 by June 2027)", "Yes"]
+      - ["New-hire CNA trainer (same facility)", "Leadership", "Jan 2025 – present", "180", "Yes"]
+      - ["Adult literacy tutor, county library", "Community service — non-clinical", "Sept 2022 – present", "~310", "Yes"]
+      - ["Campus food pantry volunteer", "Community service — non-clinical", "Jan 2022 – Apr 2023 *(as listed)*", "~60", ""]
+      - ["Physician shadowing: family medicine; hospitalist", "Shadowing", "June 2024; March 2025", "40 + 24", ""]
+      - ["Hospital volunteer, front desk / wayfinding", "Community service — clinical", "Oct 2022 – Apr 2023", "~45", ""]
+      - ["Microbiology course-based research (CURE)", "Research/lab", "Jan – May 2025", "~90", ""]
+      - ["Furniture refinishing", "Hobby", "2020 – present", "~400", ""]
+      - ["Dean's list (5 semesters); Employee of the Quarter (Q3 2025)", "Honors", "2024–2026", "—", ""]
+
+  - type: variants
+    step: present
+    heading: Three full activity descriptions
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "Certified Nursing Assistant"
+        text: |
+          Provide direct care for 10-14 residents per day shift (up to 18 on nights) on long-term care and short-term rehab halls: bathing, toileting, transfers with gait belt and mechanical lift, feeding assistance including modified-texture diets, vitals, weights, intake/output charting, repositioning, and post-mortem care. I report changes in condition to the charge nurse and attend quarterly care-plan meetings when on day shift. In 2025 I helped revise our hall's shower-day checklist for residents with recent falls; the changes (shower chair by default, resident holds the sprayer) were adopted. Worked 16-20 hrs/week during school, full time in summers and since graduating.
+        verdict: "Strong, slightly list-heavy"
+        evaluation: |
+          The duty list is accurate and establishes scope (ratios, lifts, post-mortem care)
+          that a reader cannot assume from the title "CNA." The checklist sentence is the
+          best line because it shows **contribution**, not just participation. The first
+          two lines could be compressed (readers know what CNAs do in general) to make
+          room for one clause about *why* the checklist changed — the resident who was
+          afraid of the shower — but that story is also her MME, so leaving it out here is
+          defensible. Minor: no mention of the Employee of the Quarter award, which sits
+          in Honors instead.
+      - label: "New-Hire CNA Trainer"
+        text: |
+          Since January 2025 I have precepted 11 newly hired CNAs through their first three to four shifts. I show them the hall routine, safe lift use, charting in our electronic system, and how and when to report changes to the nurse, then give the staff development coordinator a readiness check-in after each trainee. I wrote a one-page "first week on rehab" sheet (two-person assists, supply locations, how each nurse prefers to get reports) that is now given to every new hire on my hall. Two of my trainees left within a month; I still wonder what would have helped them stay.
+        verdict: "Good content; hours double-counted"
+        evaluation: |
+          Specific, honest (the final sentence about the two trainees who left is unusual
+          and reads as genuine), and it shows a tangible product (the one-page sheet).
+          The problem is not the writing: the listed **180 hours are also inside the
+          ~3,950 CNA hours**. A reader adding up her time could see an inflated total.
+          Either note "hours included in my CNA entry" or fold this into the CNA entry and
+          use the freed slot elsewhere. Small fix, but accuracy in reported hours is the
+          kind of thing that should never be in question.
+      - label: "Adult Literacy Tutor"
+        text: |
+          After ten hours of tutor training through the county library, I meet one adult learner each week for 90 minutes. My first learner, a laundry worker in her 40s, wanted to read her kids' school notices and her prescription labels; over 20 months she moved up two program reading levels. One week she brought a pharmacy printout and asked what "take with food" meant; she had nodded at the counter instead of asking. My current learner, a laid-off factory worker in his 50s, is preparing for a written warehouse certification exam. He calls our sessions "the reading thing," not tutoring, so I do too.
+        verdict: "Strong"
+        evaluation: |
+          This is one of the best pieces of writing in the file. Two learners, concrete
+          goals, a measured outcome (two reading levels) and two details that show she
+          pays attention to dignity ("the reading thing") and to health literacy (the
+          pharmacy printout). It does not tell us what she learned, which is the right call
+          for a description of this length — the MME remarks carry the reflection.
+
+  - type: variants
+    step: present
+    heading: Most meaningful experiences — additional remarks
+    char_limit_fact: amcas_mme_additional_chars
+    items:
+      - label: "MME 1 — Certified Nursing Assistant"
+        text: |
+          The resident had been charted as refusing showers for almost two weeks. On my shift he stood up, grabbed the bar, and would not let go. I asked him what was going on, and he told me he had fallen in his shower at home before he came to us. After that I offered him a shower chair, told him each step before I did it, and let him hold the sprayer himself. He took a shower on every one of my shifts after that. I told the charge nurse, it went into his care plan, and the next summer I was asked to help rewrite the shower checklist for residents with falls.
+
+          I think about that resident when I train new CNAs, because "noncompliant" is an easy word to write when you have 16 residents and not enough time. Most of my job is noticing things, like who didn't finish breakfast or who is awake at 2 a.m., and passing them on to someone who can act on them. At a care-plan meeting, the physician asked me what one of my residents was like at night and used my answer when he changed his evening medication. That was the first time I saw how a physician pulls together what the nurses and aides see. This experience has shown me the kind of physician I want to be.
+        verdict: "Strong material, weak last line, overlaps the PS"
+        evaluation: |
+          The shower story is excellent evidence: assumption ("noncompliant") → question →
+          changed approach → system change. The care-plan sentence is the seed of her
+          motivation for medicine. Two problems. First, **"This experience has shown me the
+          kind of physician I want to be"** claims a conclusion the paragraph never
+          states — what kind? Second, both the shower story and the care-plan meeting
+          appear again, nearly identically, in her personal statement. Repetition across
+          the PS and MME is not fatal, but it spends two of her limited high-attention
+          spaces on the same evidence. One of them should carry something else (for
+          example, the breakfast/UTI observation with her honest uncertainty about
+          whether her report mattered).
+      - label: "MME 2 — Adult Literacy Tutor"
+        text: |
+          I almost lost my first learner in the first month. She read aloud and I corrected every mistake as she made it, because I thought that was what a tutor did. She got quieter and then skipped a week. The program coordinator suggested I let her finish the passage and then ask her to tell me what it said. It was slower, but she started talking more, and she came back.
+
+          Since then I have used the same "tell it back to me" check at work, when I explain to a resident why we're using the lift or what the nurse said about a new pill. People nod when they don't understand, and I used to take the nod as a yes. My learner had been nodding at the pharmacy counter rather than asking.
+
+          My current learner does not want to be called a student. He worked in the same factory most of his adult life and calls our sessions "the reading thing." Some weeks he doesn't come. I have learned not to read too much into that, and to start where he is when he does.
+        verdict: "Strong"
+        evaluation: |
+          The best MME. It opens on a mistake she made, credits the coordinator, and shows
+          a behavior transferred to a new setting (teach-back with residents). "I used to
+          take the nod as a yes" is a specific, earned insight. Nothing here needs
+          polishing; the risk is over-editing it into something smoother and less hers.
+      - label: "MME 3 — New-Hire CNA Trainer"
+        text: |
+          Training new CNAs has taught me a lot about leadership and communication. When someone is new, everything is overwhelming, and I try to make them feel comfortable and confident. I remember how nervous I was during my first week, so I try to be patient and explain things clearly. I also created a one-page guide for new hires. Being a trainer has helped me grow as a leader and has prepared me to work on healthcare teams in the future.
+        verdict: "Generic; real story missing"
+        evaluation: |
+          Every sentence could be written by any trainer. Compare it with her secondary
+          essay about the trainee who froze at the lift and practiced on the applicant in
+          the sling: that story *shows* leadership (diagnosing fear rather than repeating
+          instructions). Here she has 1,325 characters available and uses about 450 on
+          claims. Either rebuild this MME around that story or choose a different third
+          MME. Because both MME 1 and MME 3 come from the same job, the stronger option is
+          probably to rebuild this one with the trainee story so it shows a genuinely
+          different competency.
+
+  - type: essay
+    step: present
+    heading: Full personal statement (draft, December 2026)
+    label: "Personal statement — APL-040 draft (fictional)"
+    char_limit_fact: amcas_personal_statement_chars
+    paragraphs:
+      - text: |
+          In my first week as a CNA, the aide training me had me run the mechanical lift for a resident who was much bigger than either of us. I knew the steps from my certification course. What I didn't know was how it would feel to have a person suspended a few inches above the bed, watching my face to see whether I knew what I was doing. I got her safely into her wheelchair, and then I went into the supply room and stood there for a minute because my hands were shaking. I had taken the job in May 2023 partly because I needed to pay rent and partly because I wanted to find out, before spending years preparing for medicine, whether I liked taking care of people when the work was hard and unglamorous. Nearly four years later, I still work there.
+        annotations:
+          - kind: strength
+            highlight: "watching my face to see whether I knew what I was doing"
+            title: An opening without manufactured drama
+            body: |
+              No emergency, no diagnosis — a routine transfer seen from the patient's side.
+              It establishes responsibility and her honesty about fear in a few lines.
+          - kind: strength
+            highlight: "Nearly four years later, I still work there."
+            title: Duration as evidence
+            body: |
+              This plain sentence does more than any adjective could: it answers "did you
+              like it when it was hard?" with time. Keep it.
+      - text: |
+          Most of what I do is not complicated, but it is constant. On a day shift I have ten to fourteen residents, and on nights up to eighteen. I bathe, feed, turn, lift, weigh, and chart, and I notice things. One resident on our long-term hall had been charted as refusing showers for almost two weeks. When I helped him stand, he grabbed the grab bar and would not let go. I asked him what was wrong, and he told me he had fallen in his shower at home before he came to us. After that I offered him a shower chair, told him each step before I did it, and let him hold the sprayer. He took a shower on every one of my shifts after that. I told the charge nurse, it went into his care plan, and the next summer I helped rewrite our shower checklist for residents who had fallen. I learned that "noncompliant" is an easy word to write when you have sixteen residents and not enough time, and that it is usually the start of a question, not the answer.
+        annotations:
+          - kind: strength
+            highlight: "it is usually the start of a question, not the answer"
+            title: Specific insight, earned
+            body: |
+              Assumption → question → changed behavior → system change → a stated insight
+              that follows from the story. This is the "specific insight" pattern most
+              statements never reach.
+          - kind: note
+            highlight: "I told the charge nurse, it went into his care plan"
+            title: Framing that avoids "the aide fixed what the nurses missed"
+            body: |
+              The story could read as implicitly criticizing other staff. She routes it
+              through the charge nurse and the care plan, which keeps the tone collegial.
+          - kind: weakness
+            highlight: "One resident on our long-term hall had been charted as refusing showers"
+            title: Same story as MME 1
+            body: |
+              This is nearly word-for-word her MME 1. Readers who see both get the same
+              evidence twice. Keep it in one place; use the other space for a different
+              observation.
+      - text: |
+          In the fall of 2024 I attended a care-plan meeting for a resident who had become agitated at night after a medication change. Before his daughter arrived, the attending physician asked me what he was like on night shift and whether he was eating. I told him. Later in the meeting, I listened to him explain the plan to the daughter using what I had said along with the nurses' notes, and he changed the evening medication. I have enormous respect for the nurses I work with, and many of them have encouraged me to go into nursing. But in that meeting I realized that I want to understand the why behind a patient's care and to be part of the decision. I have always loved science, especially physiology, and medicine is where I can combine that with the patient care I already know I enjoy.
+        annotations:
+          - kind: strength
+            highlight: "the attending physician asked me what he was like on night shift"
+            title: The right scene for her motivation
+            body: |
+              This is the moment she saw the physician's distinct role: integrating many
+              observers' information and owning the decision. It is the most important
+              scene in the essay.
+          - kind: weakness
+            highlight: "I want to understand the why behind a patient's care and to be part of the decision"
+            title: The role question is gestured at, not answered
+            body: |
+              **Problem:** Nurses also understand the why and are part of decisions; as
+              written, the sentence either doesn't distinguish medicine or implies nurses
+              don't think. **Why it matters:** for an applicant with years beside nurses,
+              "why physician?" is the question a reader is most likely to carry into the
+              file. **Alternative:** say what she actually saw — someone synthesizing what
+              aides, nurses and family each see and being responsible for the plan — and add
+              the hospitalist discharge decision and the family-medicine visits from her
+              shadowing, which she never mentions. **Principle:** respect for another
+              profession is not a reason to skip the comparison; precision is how you show
+              respect.
+          - kind: weakness
+            highlight: "I have always loved science"
+            title: Stock phrase over a real preference
+            body: |
+              Her fact sheet says she liked physiology and biochemistry because they explain
+              why things happen. "I have always loved science" is broader and less true to
+              her; it also invites the question of why her early science grades were B's.
+      - text: |
+          Outside of work, I have been an adult literacy tutor at our county library since my freshman year. My first learner worked in a commercial laundry and wanted to be able to read her children's school notices. In our first month, I corrected every mistake as she read aloud, and she got quieter until she skipped a week. Our coordinator suggested I let her finish and then ask her to tell me what the passage said. It was slower, but she started talking again. Months later she brought in a pharmacy printout and asked what "take with food" meant. She had been nodding at the pharmacy counter rather than asking. I think about her every time a resident nods at me, and I now ask residents to tell me back what the nurse said about a new pill. It has made me more patient and a better listener.
+        annotations:
+          - kind: strength
+            highlight: "I think about her every time a resident nods at me"
+            title: Transfer of learning across settings
+            body: |
+              Service and clinical work connect through a concrete behavior (teach-back),
+              not through a theme word. This is evidence of the "commitment to learning"
+              competency without naming it.
+          - kind: weakness
+            highlight: "It has made me more patient and a better listener."
+            title: A summary that shrinks the paragraph
+            body: |
+              The paragraph already showed the change; this sentence converts it back into
+              two generic traits. Delete it and end on the teach-back sentence.
+      - text: |
+          My first year of college was not my strongest. I treated General Chemistry like a high school class and earned a B-minus, and it took me a while to learn how to study for science courses. Since then my grades have gone up every year, even after I started working 16 to 20 hours a week and full time in the summers. Working while in school taught me time management and gave me a reason to use my time well, since I often studied for Monday exams between twelve-hour weekend shifts.
+        annotations:
+          - kind: question
+            highlight: "My first year of college was not my strongest."
+            title: Does this paragraph need to exist?
+            body: |
+              Competing views. **For:** it frames the trend and the work hours before a
+              reader notices the B-. **Against:** a 3.58 freshman year rising to 3.89 is
+              not a problem that needs explaining; the transcript shows the trend and the
+              activities show the hours. The paragraph spends ~480 characters drawing
+              attention to a weakness the reader may not have weighted. If kept, it should
+              be two sentences.
+          - kind: weakness
+            highlight: "taught me time management"
+            title: Claim where the fact is stronger
+            body: |
+              "Studied for Monday exams between twelve-hour weekend shifts" is the evidence;
+              "taught me time management" is the claim. Keep the evidence.
+      - text: |
+          I know that becoming a physician will be challenging, and that there is a great deal I don't yet understand. But my years as a CNA have shown me what patient care really looks like, at two in the morning as well as at a family meeting. I have learned to notice small changes, to ask before I assume, and to keep showing up. I am ready to take the next step and bring these qualities to medical school and to my future patients.
+        annotations:
+          - kind: weakness
+            highlight: "I am ready to take the next step and bring these qualities to medical school and to my future patients."
+            title: A closing anyone could write
+            body: |
+              The middle sentence ("notice small changes, ask before I assume, keep showing
+              up") is genuinely hers. The first and last sentences are interchangeable with
+              thousands of statements. Closing on what she wants to *do* in medicine is
+              more useful than declaring readiness.
+          - kind: note
+            highlight: "at two in the morning as well as at a family meeting"
+            title: Nice compression
+            body: Ties the night-shift observations and the care-plan meeting together in one phrase.
+
+  - type: text
+    step: present
+    heading: Representative secondary essays (fictional school, fictional prompts)
+    body: |
+      She is pre-writing for "School R," a **fictional** in-state public MD program about
+      an hour from her hometown. Its (fictional) mission statement emphasizes training
+      physicians for the state's small towns and rural counties, primary care, and care
+      for an aging population; its (fictional) curriculum includes a longitudinal
+      community-clinic placement in year one. She has read the homepage but has not
+      attended an information session or talked to a student. Both prompts and their
+      character limits are invented for this case.
+
+  - type: essay
+    step: present
+    heading: "Secondary 1 — 'Describe a time you had to change how you communicated in order to help someone.' (fictional prompt, 2,500-character limit)"
+    label: "School R secondary 1 — draft (fictional)"
+    paragraphs:
+      - text: |
+          One of the new CNAs I trained last year had graduated from high school a few months earlier. On her second shift, we went to transfer a resident with the mechanical lift, and when the resident lifted off the bed she froze with her hand on the controls. I took over, finished the transfer, and we left the room.
+      - text: |
+          My first instinct was to talk her through every step again, faster and more firmly, the way I had been talking to her all morning. But I remembered my own first week, when I stood in the supply room after my first lift transfer because my hands were shaking. Explaining more was not going to help her. She knew the steps; she was scared of hurting someone.
+        annotations:
+          - kind: strength
+            highlight: "She knew the steps; she was scared of hurting someone."
+            title: Diagnosis before response
+            body: |
+              The pivot of the essay — she identifies the actual barrier instead of repeating
+              information. This is exactly what the prompt asks about.
+      - text: |
+          During a quiet hour that afternoon, I asked her to practice the lift on me. I lay down on an empty bed and had her lift me, lower me, and do it again, while I told her what it felt like from the sling. She laughed the first time and was steady by the third. On her next shift she did two transfers with me standing next to her and not saying anything.
+        annotations:
+          - kind: strength
+            highlight: "with me standing next to her and not saying anything"
+            title: Showing the communication change in one detail
+            body: Silence as the changed communication. Concrete and unforced.
+      - text: |
+          I have trained eleven new CNAs since January 2025, and this changed how I train. I used to think good training meant giving people all of the information. Now I try to figure out what is actually stopping someone first. Sometimes it is information, but sometimes it is fear, or not wanting to look slow in front of the nurses. I also changed the one-page sheet I give new hires to include which nurses prefer a text and which prefer an in-person report, because several trainees told me that was what they were most afraid of getting wrong. Two of the people I trained still left within a month, and I don't know if anything I did could have changed that, but I think about it.
+        annotations:
+          - kind: note
+            highlight: "Two of the people I trained still left within a month"
+            title: Honest, but the essay ends on a shrug
+            body: |
+              The candor is a strength. A final sentence about what she would try next time
+              (or what she still doesn't know) would end on agency instead of uncertainty.
+              Optional; she has ~800 characters of room.
+
+  - type: essay
+    step: present
+    heading: "Secondary 2 — 'Why School R?' (fictional prompt, 1,500-character limit)"
+    label: "School R secondary 2 — draft (fictional)"
+    paragraphs:
+      - text: |
+          I am excited to apply to School R because of its commitment to serving the people of our state. As someone who grew up in our state and has worked in healthcare here for almost four years, I would be honored to train at a school that shares my values of compassion and service to underserved communities.
+        annotations:
+          - kind: weakness
+            highlight: "shares my values of compassion and service to underserved communities"
+            title: Values language without a single fact about either side
+            body: |
+              Nothing in this sentence is specific to School R's (fictional) mission —
+              small towns, primary care, an aging population — or to her own record. She
+              has nearly four years caring for older adults in long-term care: the most
+              mission-relevant fact in her file is absent from the essay that most needs it.
+      - text: |
+          I am especially drawn to School R's pass/fail preclinical curriculum, which I believe would allow me to focus on learning rather than competing with my classmates. Early clinical exposure in the first year is also very appealing to me, since my clinical experience as a CNA has been the most important part of my preparation for medicine. I also appreciate School R's emphasis on primary care.
+        annotations:
+          - kind: weakness
+            highlight: "pass/fail preclinical curriculum"
+            title: A feature many schools share
+            body: |
+              If a sentence would be equally true pasted into another school's essay, it
+              tells the reader nothing about fit. The community-clinic placement is School R's
+              distinctive feature; "early clinical exposure" names it generically.
+      - text: |
+          Finally, School R is close to my family, which would give me a strong support system during the challenges of medical school. I believe I would thrive at School R and contribute my experience in patient care to the class.
+        annotations:
+          - kind: question
+            highlight: "School R is close to my family"
+            title: True, fine to say — but not as the closing reason
+            body: |
+              Proximity to family is a legitimate reason and in-state ties can matter to
+              public schools' missions. Placed last and alone, it reads as the real reason.
+              Paired with a commitment to practicing in the state, it becomes evidence of fit.
+
+  - type: table
+    step: present
+    heading: Draft school list (27 schools, described generically)
+    caption: "Categories only. No real school statistics are used in this case; any applicant must check each school's own published admissions data and mission."
+    columns: [Category, Count, Her reasoning]
+    rows:
+      - ["In-state public MD (all of her state's public MD programs, per her; includes School R)", 3, "\"Obviously apply in-state\""]
+      - ["In-state private MD", 1, "Close to home"]
+      - ["Out-of-state private MD, research-intensive, chosen from rankings", 11, "\"Aim high, you never know\""]
+      - ["Out-of-state public MD", 7, "Has not checked how many out-of-state applicants they interview or admit"]
+      - ["Out-of-state private MD with community/primary-care missions", 3, "Liked their websites"]
+      - ["DO programs (one in-state, one in a neighboring state)", 2, "Added \"as backups\""]
+      - ["**Total**", 27, "\"More schools = better odds.\" Has saved fees for roughly 25–30; believes she doesn't qualify for fee assistance (unverified)"]
+
+  - type: timeline
+    step: present
+    heading: Application timing plan
+    items:
+      - {when: "Aug 2026", title: "MCAT taken (510)", body: "Single attempt after ~11 weeks of prep while working 30–36 hrs/week."}
+      - {when: "Dec 2026", title: "Clinic review; secondary pre-writing begins", body: "Drafts for School R written from fictional prompts."}
+      - {when: "Spring 2027 (if retaking)", title: "Possible MCAT retake", body: "Exact test and score-release dates not stated here; check the official MCAT calendar. She hasn't asked her employer about reduced hours."}
+      - {when: "May 2027", title: "Request transcripts; finalize letters", body: "Letter writers asked by early spring."}
+      - {when: "Early June 2027", title: "Planned primary submission", body: "For matriculation in 2028. If retaking, she would either submit before the new score is released or wait."}
+      - {when: "Summer 2027", title: "Secondaries", body: "Goal: return pre-written secondaries promptly."}
+
+  - type: table
+    step: present
+    heading: Recommendation letters (planned)
+    caption: "She has waived her right to see letters. These summaries describe each relationship and what the writer said to her — not the letters' contents, which are unknown. Her university does not offer a committee letter (per her)."
+    columns: [Writer, Relationship, What is known]
+    rows:
+      - ["Director of Nursing, her facility", "Supervised her since 2023; approved her trainer role and checklist suggestions; signed off on Employee of the Quarter", "Agreed; asked for a resume and a list of things she's proud of"]
+      - ["Biochemistry professor", "Lecture of ~90; ~6 office-hour visits; A-", "Agreed: \"I'll write you a good letter, but it'll mostly be about the class.\""]
+      - ["Psychology professor (Research Methods, Health Psychology)", "Two classes of ~25; knew about her CNA job from an assignment", "Agreed enthusiastically"]
+      - ["Family medicine physician (shadowed 40 hrs, June 2024)", "Two weeks of afternoons 2.5 years ago; no contact since", "Not yet asked; she's considering it because \"schools want a physician letter\""]
+
+  - type: questions
+    step: reason
+    heading: Before we analyze — your read
+    items:
+      - "Before looking at anything else: what does a 126 / 129 / 128 / 127 profile tell you that '510' doesn't? Where else in the file do you see the same pattern?"
+      - "Would you advise a retake? What evidence would change your answer?"
+      - "What is the single most persuasive piece of evidence in this file? Is it in the personal statement?"
+      - "A reader finishes her PS and asks 'Why not nursing?' Has she answered it?"
+      - "Find two places where the application undersells something the fact sheet shows."
+      - "What would you change about the school list first, and what do you need to know before changing it?"
+      - "Which of her three questions (retake, research, list) matters most? Which matters least?"
+
+  - type: text
+    step: analysis
+    reveal: true
+    heading: "1. Strongest evidence"
+    body: |
+      - **Sustained, responsible clinical work.** About 3,950 hours of paid direct care
+        over three and a half years, with growing responsibility: day-shift move by request,
+        designated trainer for 11 new hires, a checklist change adopted on her hall, an
+        employee award. This is not exposure; it is the job itself, done long enough that
+        reliability is demonstrated rather than claimed.
+      - **An academic trajectory that rose while workload rose.** 3.58 → 3.71 → 3.82 → 3.89
+        overall and 3.40 → 3.80 in science, with A/A- in Physiology, Cell Biology, Genetics
+        and Biochemistry — upper-level courses taken while working 16–20 hours a week. No
+        withdrawals, no repeats, full loads.
+      - **Evidence of learning that transfers.** The literacy coordinator's advice ("let her
+        finish, then ask her to tell it back") becomes a teach-back habit with residents.
+        The shower story turns an individual insight into a system change. Few applicants
+        can show the same lesson operating in two settings.
+      - **Interpersonal judgment shown in specifics.** "Noncompliant ... is usually the start
+        of a question, not the answer"; the trainee who practiced the lift on the applicant;
+        "the reading thing." These are behaviors, not adjectives.
+      - **CARS 129**, consistent with her clear, economical writing in the strongest pieces.
+
+  - type: text
+    step: analysis
+    reveal: true
+    heading: "2. Potential weaknesses"
+    body: |
+      Each of these is a *possible* reader concern, not a verdict. None of them, alone or
+      together, determines an outcome.
+
+      1. **Physical-science pattern.** Chem/Phys 126 is her lowest section, and it lines up
+         with Gen Chem I B-, Calculus B, Organic I B and Physics I B. A reader may see one
+         coherent theme rather than isolated numbers. Mitigating evidence: Gen Chem II B+,
+         Physics II B+, Biochemistry A-, and a strong upward trend.
+      2. **"Why physician?" is underdeveloped.** PS ¶3: *"I want to understand the why behind
+         a patient's care and to be part of the decision."* Nurses do both. For an applicant
+         with years beside nurses, this is the question most likely to be asked, and the
+         essay steps around it.
+      3. **The "Why School R" draft is generic.** *"Shares my values of compassion and service
+         to underserved communities"* and *"pass/fail preclinical curriculum"* could be pasted
+         into almost any school's essay. Her most mission-relevant fact (years caring for
+         older adults) is absent.
+      4. **School list built on prestige and volume.** Eleven research-intensive privates
+         chosen from rankings, seven out-of-state publics whose openness to non-residents she
+         hasn't checked, DO programs as "backups." The list may not reflect where her
+         strengths are most likely to be valued.
+      5. **Letter plan includes a stale, thin letter.** The family-medicine physician has had
+         no contact with her for 2.5 years after 40 hours of observation. A short letter
+         that can say little may add less than she expects.
+      6. **Activity-list accuracy and MME use.** Trainer hours double-counted in the CNA
+         total; food pantry start date listed as January 2022, before she enrolled; MME 3 is
+         generic and MME 1 duplicates the PS.
+      7. **Modest physician-observation time.** 64 hours, last in March 2025. Her facility
+         gives her repeated contact with an attending at care-plan meetings, which is real
+         exposure, but she hasn't framed it as such.
+
+  - type: text
+    step: analysis
+    reveal: true
+    heading: "3. Important vs minor"
+    body: |
+      **Important (worth real time before June):**
+      - School list strategy (residency, mission fit, how each school treats out-of-state
+        applicants, DO as a genuine choice).
+      - The physician-motivation paragraph of the PS.
+      - "Why us" essays for her core schools, starting with School R.
+      - Letter choices.
+
+      **Moderate (decide deliberately, then move on):**
+      - The MCAT retake. It is a real question, but it is not the biggest lever in this
+        file. Her practice plateau (511, 512, 510) under the same conditions suggests a
+        retake without changed conditions would likely land near the same place; a retake
+        that does go up a few points improves one number while the list and essays still
+        need the same work.
+      - MME 3 rebuild and the PS/MME duplication.
+
+      **Minor (fix in an afternoon):**
+      - Food pantry date typo — trivial to fix, but it must be fixed; date errors invite
+        questions about care.
+      - Note that trainer hours are included in the CNA entry.
+      - Delete the stock sentences ("more patient and a better listener," "ready to take the
+        next step").
+
+      **Not a problem, despite her worry:**
+      - Lack of faculty-lab research. For many mission-focused programs it is not expected;
+        for research-intensive programs it matters more — which is a school-list question,
+        not a reason to spend three months pipetting.
+      - The gap year. She spent it doing more of the work she is applying to do.
+
+  - type: text
+    step: analysis
+    reveal: true
+    heading: "4. Missing information"
+    body: |
+      Questions an advisor would need answered before giving final advice — none of these
+      can be filled in by assumption:
+      - Would her employer allow ~24 hrs/week for 8–10 weeks if she retakes? (She hasn't asked.)
+      - Is she willing to move out of state, or does she strongly prefer to stay near family?
+        ("Probably fine with either" is not an answer to plan 27 applications around.)
+      - Does she actually want primary care/geriatrics, or is that an assumption from her job?
+        She says "open."
+      - What does she know about osteopathic medicine beyond "backup"?
+      - Has she ever talked with a physician about why medicine rather than nursing or PA?
+      - Would the facility's attending internist (who has seen her at 6–8 care-plan meetings)
+        be able and willing to write? Has she ever asked him anything beyond those meetings?
+      - What do each of her target schools require or prefer in letters? (School-specific;
+        must be checked on each school's site.)
+      - What does each out-of-state public school's own published data show about
+        non-resident applicants?
+      - Her real budget for fees, travel and possible retake costs.
+
+  - type: text
+    step: analysis
+    reveal: true
+    heading: "5. Competing interpretations"
+    body: |
+      | Feature | Reading A | Reading B | What would help distinguish them |
+      |---|---|---|---|
+      | 510 with Chem/Phys 126 | Score understates her: tested after 11 weeks while working 30–36 hrs/week; practice peaked at 512 | Score accurately reflects a physical-science ceiling also visible in early grades | A few full-length exams after targeted review under changed conditions |
+      | Avoiding the nursing comparison | Respect and humility toward colleagues | She hasn't worked out what is distinct about the physician role | Whether she can articulate it in conversation (she can, per the fact sheet) |
+      | Shower story | Initiative, empathy, systems thinking | (If framed poorly) an aide fixing what nurses missed | Her framing through the charge nurse helps; keep it |
+      | Gap year as a CNA | Maturity and deepened commitment | No new academic evidence | Senior-year 3.89 is recent; the question is minor |
+      | 64 shadowing hours | Enough, combined with years of working alongside physicians in a facility | Thin direct observation of physician work | How she describes the care-plan meetings and hospitalist observation |
+      | Grades paragraph in PS | Proactive context | Draws attention to a weakness the reader may not weight | Reader-dependent; shortening it reduces risk either way |
+
+      Different readers at different schools may weigh these differently. That variance is
+      one reason a broad, mission-matched list matters.
+
+  - type: text
+    step: analysis
+    reveal: true
+    heading: "6. Does the application communicate her actual strengths?"
+    body: |
+      **Partly.** The activities and MME 2 do; the PS mostly does; the "why us" draft and
+      MME 3 do not.
+
+      - Her clearest insight into the physician role — the hospitalist deciding whether a
+        patient could go home or needed a facility like hers, and the family-medicine visits
+        that were mostly negotiation about what patients would realistically do — **appears
+        nowhere in the application.** The PS uses one scene where three would make the case.
+      - The PS leaves about 1,100 characters unused while its weakest paragraph is the one
+        that needed the most space.
+      - Her secondary 1 trainee story is better evidence of leadership than the MME devoted
+        to leadership.
+      - School R's (fictional) mission is about small towns, primary care and aging; she has
+        lived and worked in her state her whole life and has spent four years caring for
+        older adults. The essay says "underserved communities."
+
+      Principle: when a strength exists in the record but not on the page, the fix is
+      communication, not new activities.
+
+  - type: table
+    step: analysis
+    reveal: true
+    heading: "7. Institutional alignment and strategy"
+    caption: "An illustrative reshaping, not a formula. No school-specific numbers are used; every adjustment depends on each school's own published data and mission, which she must check."
+    columns: [Category, Draft, Direction, Why, What she must verify]
+    rows:
+      - ["In-state public MD", 3, "Keep all; treat as the core", "Public schools often have missions tied to their own state; she is a lifelong resident with deep in-state clinical work", "Each school's mission, any residency preferences, secondary prompts"]
+      - ["In-state private MD", 1, "Keep if mission fits", "Proximity and in-state clinical ties may or may not matter to a private school", "Mission; whether it favors in-state applicants at all"]
+      - ["Out-of-state research-intensive private MD", 11, "Cut substantially; keep only those with a specific reason", "Her file's strengths are clinical and service-based, not research; prestige alone is not fit", "Mission; what research expectations they publish"]
+      - ["Out-of-state public MD", 7, "Keep only those whose own data show meaningful non-resident interviews/admissions", "Applying where non-residents are rarely considered spends fees with little information value", "Each school's published residency data"]
+      - ["Mission-focused (primary care, community, aging) MD", 3, "Expand", "This is where her record is most directly relevant", "Specific programs/tracks; ask students"]
+      - ["DO programs", 2, "Consider seriously, not as backups; expand if her interest is genuine", "Holistic, primary-care-oriented philosophies may fit her record; 'backup' framing tends to show in essays and interviews", "Attend an information session; learn osteopathic principles; check whether she wants this path"]
+
+  - type: decision_tree
+    step: analysis
+    reveal: true
+    heading: "The retake question, step by step"
+    root:
+      question: "Can she meaningfully change her study conditions (for example, reduce to ~24 hrs/week for 8–10 weeks and do targeted physics/general-chemistry work)?"
+      options:
+        - label: "No — same hours, same approach"
+          result: |
+            A retake under the same conditions would most likely land near the same score
+            (practice plateau 510–512). How schools view multiple attempts varies and is
+            not verified here — assume all attempts can be seen. **Lean toward applying with
+            the 510** and putting the time into the list, PS and secondaries.
+        - label: "Yes"
+          node:
+            question: "After 4–6 weeks of targeted review, do full-length practice exams consistently score meaningfully above her plateau (e.g., several in a row a few points higher, with Chem/Phys improving)?"
+            options:
+              - label: "No — still around 510–512"
+                result: |
+                  Stop. The evidence says the conditions change didn't move the score.
+                  **Apply with the 510** and redirect the time.
+              - label: "Yes"
+                node:
+                  question: "Can she test early enough that the retake doesn't delay her primary or crowd out secondary writing? (Check the official MCAT calendar for test and score-release dates; none are stated here.)"
+                  options:
+                    - label: "Yes"
+                      result: |
+                        **A retake is reasonable.** Submit the primary on schedule; keep
+                        pre-writing secondaries during prep. Even a higher score improves one
+                        number — it does not fix the list or the PS.
+                    - label: "No — it would push submission well past her plan"
+                      result: |
+                        Weigh it honestly: a later, slightly higher-scoring application versus
+                        an earlier one with stronger essays and a better list. For this
+                        applicant, the second is likely the better trade, but it is a
+                        judgment call with no guaranteed answer.
+
+  - type: text
+    step: analysis
+    reveal: true
+    heading: "8. Highest-value next steps (for this applicant)"
+    body: |
+      In order of expected value per hour:
+
+      1. **Rebuild the school list from the core outward** (see section 7). Before cutting
+         or adding, answer the two missing-information questions that drive it: geographic
+         flexibility and genuine DO interest. Attend one DO information session before
+         deciding.
+      2. **Rewrite PS paragraph 3** to answer "why physician" with what she actually
+         observed: the care-plan synthesis, the hospitalist's discharge decision, the
+         family-medicine negotiation. She has the room (~1,100 unused characters). See the
+         revision below.
+      3. **Decide the retake by a fixed date** (e.g., end of January) using the decision
+         tree: ask her employer about reduced hours; take one diagnostic full-length; if
+         conditions can't change, close the question and stop thinking about it.
+      4. **Research School R properly** — an information session, a conversation with a
+         current student, the community-clinic placement — then rewrite "Why School R" so
+         it connects the school's (fictional) mission to her four years with older adults
+         and her lifelong residency. Repeat for each core school.
+      5. **Reconsider letters.** Keep the Director of Nursing and the psychology professor
+         (both know her well). Keep or swap the biochemistry letter depending on each
+         school's requirements. Rather than a 2.5-year-old physician letter from 40 hours,
+         consider whether the facility's attending internist can speak to her work — only
+         if he knows her well enough; ask him directly whether he can write a strong letter.
+      6. **Fix the activity list.** Correct the food-pantry date; note that trainer hours
+         are included in the CNA entry; rebuild MME 3 around the trainee-lift story, and
+         use MME 1 for something the PS doesn't already say.
+
+  - type: text
+    step: analysis
+    reveal: true
+    heading: "9. Low-value or unnecessary changes"
+    body: |
+      - **Joining a lab for a few months "for real research."** A short stint added late
+        demonstrates little and competes with the essay and list work above. Research
+        matters most at schools whose missions emphasize it — a list decision.
+      - **More CNA hours.** ~4,000 hours already show sustained commitment; another 800 will
+        happen anyway and add little to how the file reads.
+      - **Retaking because forums say 510 is "below average."** A group statistic does not
+        describe how a particular reader weighs her whole file.
+      - **Adding schools for volume.** More applications in categories with poor fit add
+        fees and secondary-writing load more than information.
+      - **Polishing her voice.** The literacy MME and the shower paragraph work *because*
+        they are plain. Don't replace them with a dramatic opening or fancier vocabulary.
+      - **Deleting the hobby or the small early volunteering entries.** Harmless; the
+        furniture refinishing even shows patience and self-funding (she covered part of her
+        MCAT prep with sales).
+
+  - type: callout
+    kind: caution
+    step: analysis
+    reveal: true
+    heading: "10. Limitations of this analysis"
+    body: |
+      This is one reader's structured judgment about a fictional applicant. It cannot
+      predict any outcome, does not use school-specific data, and does not know her
+      letters' contents or how she interviews. Readers at different schools weigh the same
+      evidence differently. The retake reasoning depends on practice-test evidence that
+      doesn't exist yet. Character limits referenced are pending verification and refer to
+      the 2027 cycle; she must confirm the limits for the cycle she applies in.
+
+  - type: rewrite
+    step: improve
+    reveal: true
+    heading: "Revising the PS: motivation, grades and closing paragraphs"
+    char_limit_fact: amcas_personal_statement_chars
+    original_label: "Draft ¶3, ¶5, ¶6"
+    revised_label: "Revision"
+    pairs:
+      - original: |
+          In the fall of 2024 I attended a care-plan meeting for a resident who had become agitated at night after a medication change. Before his daughter arrived, the attending physician asked me what he was like on night shift and whether he was eating. I told him. Later in the meeting, I listened to him explain the plan to the daughter using what I had said along with the nurses' notes, and he changed the evening medication. I have enormous respect for the nurses I work with, and many of them have encouraged me to go into nursing. But in that meeting I realized that I want to understand the why behind a patient's care and to be part of the decision. I have always loved science, especially physiology, and medicine is where I can combine that with the patient care I already know I enjoy.
+        revised: |
+          In the fall of 2024 I attended a care-plan meeting for a resident who had become agitated at night after a medication change. Before his daughter arrived, the attending physician asked me what he was like on night shift and whether he was eating. I told him. Later in the meeting, I listened to him explain the plan to the daughter using what I had said along with the nurses' notes, and he changed the evening medication. Many of the nurses I work with have encouraged me to go into nursing, and I took that seriously, because they are the people I learned this job from. What that meeting showed me was a different job: taking what the aides, nurses, and family each see, deciding what it means, and being the one responsible for the plan. I saw the same thing from the other side when I shadowed a hospitalist deciding whether a patient could go home or needed a facility like mine, and in a family medicine clinic where most of each diabetes visit was working out what the patient would realistically do. I enjoyed physiology and biochemistry more than any other courses because they explain why the things I see at work happen. I want to be trained to make that kind of decision, and to answer for it.
+        note: |
+          Names the distinct role (synthesis + responsibility) without diminishing nurses;
+          adds two shadowing observations from the fact sheet; replaces "always loved
+          science" with her actual preference.
+      - original: |
+          My first year of college was not my strongest. I treated General Chemistry like a high school class and earned a B-minus, and it took me a while to learn how to study for science courses. Since then my grades have gone up every year, even after I started working 16 to 20 hours a week and full time in the summers. Working while in school taught me time management and gave me a reason to use my time well, since I often studied for Monday exams between twelve-hour weekend shifts.
+        revised: |
+          My first year of college was not my strongest; I studied for General Chemistry the way I had studied in high school. My grades have risen every year since, including the three years I worked 16 to 20 hours a week during the semester and full time in the summers.
+        note: |
+          Two sentences of context instead of five; drops the grade itself (it's on the
+          transcript) and the "time management" claim.
+      - original: |
+          I know that becoming a physician will be challenging, and that there is a great deal I don't yet understand. But my years as a CNA have shown me what patient care really looks like, at two in the morning as well as at a family meeting. I have learned to notice small changes, to ask before I assume, and to keep showing up. I am ready to take the next step and bring these qualities to medical school and to my future patients.
+        revised: |
+          I still don't know what kind of physician I will be. I know what I want to keep from the last four years: asking what is making something hard before deciding someone is difficult, letting people finish before I correct them, and passing on what I notice to the person who can act on it. In medicine, I want to be that person.
+        note: |
+          Keeps her honest "open" stance on specialty, ties back to the shower, tutoring and
+          care-plan scenes, and ends on the role she wants rather than a readiness claim.
+    changes:
+      - change: "Explicit physician-vs-nursing distinction"
+        why: "The question a reader is most likely to ask a CNA applicant; precision shows respect better than avoidance."
+        fact_basis: "Fact sheet: motivations (considered nursing; wants to integrate information and own the decision); care-plan meeting interaction."
+      - change: "Added hospitalist and family medicine observations"
+        why: "Gives the motivation claim more than one supporting scene."
+        fact_basis: "Fact sheet: shadowing interactions (discharge-planning decision; diabetes visits as negotiation)."
+      - change: "Replaced 'always loved science'"
+        why: "Stock phrase; her real preference is narrower and more credible."
+        fact_basis: "Fact sheet: enjoyed physiology and biochemistry most; likes 'the science of why things happen.'"
+      - change: "Shortened grades paragraph"
+        why: "The transcript shows the trend; less space on a minor issue."
+        fact_basis: "Fact sheet: academics by year; work hours during school."
+      - change: "New closing"
+        why: "Replaces generic readiness language with her own takeaways and the role she wants."
+        fact_basis: "Fact sheet: reflections (ask before assuming; let people finish; teach-back); motivations ('open' on specialty)."
+
+  - type: text
+    step: improve
+    reveal: true
+    heading: "Why we did not rewrite 'Why School R'"
+    body: |
+      A stronger version would require facts she doesn't yet have: what she learned at an
+      information session, what a current student told her, what specifically about the
+      community-clinic placement fits her. Writing those in for her would invent
+      experiences. Instead, the questions she needs to answer first:
+      - What, concretely, about the year-one community-clinic placement appeals to her, given
+        what she does now?
+      - Does she intend to practice in the state? In a smaller town? (Only if true.)
+      - How does four years of caring for older adults connect to the school's (fictional)
+        emphasis on an aging population?
+      - What did a current student or faculty member say that changed her picture of the
+        school?
+
+  - type: callout
+    kind: principle
+    step: generalize
+    heading: Generalizable principles
+    body: |
+      1. **Read the profile, not the total.** Section scores plus transcript reveal whether a
+         score is an isolated number or part of a pattern — and what kind.
+      2. **Retake on evidence, not anxiety.** Changed conditions and practice exams that move
+         are the reasons to retake; a forum's average is not.
+      3. **Explain the role you're choosing,** especially if you've worked beside the
+         professions you're not choosing.
+      4. **Strategy before more activity.** A mission-matched list and specific "why us"
+         essays are often worth more than additional hours.
+      5. **Put the record on the page.** If a strength exists in your experiences but not in
+         your writing, the next step is writing, not a new activity.

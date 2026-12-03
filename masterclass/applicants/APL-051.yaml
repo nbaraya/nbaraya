@@ -1,0 +1,66 @@
+id: APL-051
+label: "Tomás (fictional applicant APL-051) — emergency department volunteer"
+fictional: true
+background: |
+  Tomás is 20, a junior majoring in kinesiology at Carver Hill College, a fictional
+  mid-sized private college. He grew up in a suburb about an hour from campus; his father
+  is an HVAC technician and his mother is a middle-school office manager. No family
+  members work in health care. He is drafting activity descriptions in spring 2026 a year
+  ahead of applying and wants feedback on his clinical volunteering entry first. All
+  organizations below are fictional.
+academics:
+  institution: Carver Hill College (fictional)
+  major: Kinesiology
+  gpa_cumulative: 3.58
+  note: "Has not yet taken the MCAT"
+mcat: "Not yet taken"
+experiences:
+  - name: Emergency department volunteer
+    org_type: "Volunteer, clinical; Mercy Valley Hospital (fictional), a community hospital emergency department"
+    dates: "September 2024 – present (May 2026)"
+    hours: "About 240 total; Thursday evening shifts, 6–10 p.m. (4 hours), during the academic year and most of summer 2025"
+    training:
+      - "Six-hour hospital volunteer orientation (infection control, privacy rules, what volunteers may and may not do)"
+      - "One shadow shift with an experienced ED volunteer"
+    responsibilities:
+      - "Restocks exam rooms and supply carts (gloves, gowns, linens, emesis bags)"
+      - "Keeps the blanket warmer stocked; brings warm blankets, magazines and phone chargers to people in the waiting room"
+      - "Takes discharged patients by wheelchair to the entrance or pickup area (volunteers may transport only discharged patients, not admitted patients or patients going to imaging)"
+      - "Escorts family members from the front desk to a patient's room or back to the waiting room"
+      - "Removes used linens from rooms after discharge so environmental services can clean"
+      - "Passes requests and questions from patients and family members (bathroom, pain, 'how much longer') to the patient's nurse"
+      - "Walks the waiting room about once an hour checking whether anyone needs a blanket, charger, or directions"
+    rules_volunteers_follow:
+      - "May not give any patient food or drink without checking with the nurse"
+      - "May not share any medical information, look at charts, or tell families anything about a patient's condition"
+      - "May not help patients out of bed or onto stretchers"
+      - "Report anyone who looks unwell in the waiting room to the triage nurse immediately"
+    volume: "Roughly 12–20 brief interactions with patients or family members per shift (his estimate)"
+    accomplishments:
+      - "Asked by the volunteer coordinator in January 2026 to lead the shadow shift for two new ED volunteers"
+    interactions:
+      - "An older man who had waited about nine hours in an ED room for an inpatient bed asked Tomás for a sandwich. Tomás checked with the nurse, who said the man could not eat because he might need a procedure. Tomás brought him a warm blanket and told the nurse the man was asking about food; the nurse went in to explain. Tomás had assumed the food rule was red tape; he now understands it as a safety rule he could not have judged himself."
+      - "A woman whose mother was having a scan asked Tomás whether the scan was 'bad.' He told her he could not see medical information but would let the nurse know she had questions. The nurse came out within about ten minutes."
+      - "A woman in the waiting room said she felt faint and looked pale. Tomás told the triage nurse right away, as volunteers are trained to do; she was brought back shortly afterward. He does not know what happened next."
+    challenges:
+      - "Early shifts felt like 'busywork'; he wondered whether restocking counted as clinical experience"
+      - "Not being able to answer families' questions felt awkward at first"
+observations:
+  - "Much of what families need is to know someone has heard them and who to ask."
+  - "Nurses are interrupted constantly; requests he relays need to be short and clear."
+reflections:
+  - "He used to think volunteers did busywork; he now sees part of his job as noticing what people need and getting it to the person allowed to act on it."
+  - "The sandwich episode taught him that some rules protect patients in ways he cannot see from his position."
+motivations: |
+  Tomás is interested in medicine; he became more interested in emergency medicine after
+  watching how the ED team handles volume, but he has not decided on a specialty and is
+  honest that his clinical exposure so far is as a volunteer.
+personality: "Earnest, sociable, eager to seem useful; slightly anxious about whether his experience 'counts.'"
+writing_characteristics: |
+  Fluent and confident; picks up hospital vocabulary quickly and sometimes uses it beyond
+  what his role involved. Tends to inflate verbs when worried an activity sounds minor.
+open_questions:
+  - "Exact number of patients or family members he interacts with per shift (12–20 is his estimate)."
+  - "Whether the hospital calls the hourly waiting-room walk 'rounding' officially."
+  - "What happened to the woman who felt faint (unknown to him, and not his information to share)."
+  - "Whether he will continue past graduation."

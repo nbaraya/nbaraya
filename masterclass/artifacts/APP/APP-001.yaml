@@ -1,0 +1,782 @@
+id: APP-001
+series: Application Clinic
+subseries: High-stat applicants with hidden weaknesses
+title: "High-stat research applicant: a 523 and 1,600 research hours, and the patient who never made it into the essays"
+format: applicant_dossier
+stage: [primary, secondary, interview, decision]
+status: in_review
+fictional: true
+applicants: [APL-030]
+sources: [SRC-AMCAS-GUIDE]
+summary: |
+  A complete fictional application from a 3.95 / 523 biochemistry student with 1,600 research
+  hours and about 100 clinical hours. The numbers are not the problem. The case teaches how an
+  application can communicate scientific excellence so well that it crowds out the evidence of
+  why this person wants to take care of patients, and how to reason about MD versus MD-PhD
+  without treating either as a rescue plan.
+
+metadata:
+  alt_titles:
+    - "3.95, 523, 1,600 research hours: what is actually missing from this application?"
+    - "The strongest research applicant you will see this year, and the story she left out"
+  thumbnail: "A polished application packet with '523 / 3.95 / 1,600 h' circled in green, and one small sticky note in the margin reading 'where is the patient?'"
+  youtube_description: |
+    We review a complete (fictional) medical school application from a high-stat research
+    applicant: grades, MCAT, activities, most meaningful experiences, the full personal
+    statement, two secondary essays, school list, letters, and a hypothetical mid-cycle
+    outcome. Then we work through a 10-step diagnostic method: strongest evidence, potential
+    weaknesses, what is important versus minor, missing information, competing
+    interpretations, whether the application communicates its real strengths, institutional
+    strategy, the highest-value next steps, changes that would not help, and the limits of
+    our own analysis.
+
+    You will see why "get more clinical hours" is an incomplete answer, how a single
+    unused clinical memory can do more work than another 100 hours, and how to think about
+    MD-PhD honestly.
+
+    Everything in this case is fictional: the applicant, essays, schools, letters and outcome.
+    Nothing here predicts any real admissions decision.
+  duration_min: 30
+  audience: "Premedical students with strong metrics and heavy research, advisors, and anyone writing about research-driven motivation for medicine"
+  objective: "Diagnose how a strong application can under-communicate clinical motivation, and choose applicant-specific next steps instead of generic ones."
+  related: [APP-002, APP-003]
+
+presenter_notes:
+  hook: "This applicant has a 523, a 3.95, and a PI who calls her one of the two best undergraduates in his lab's history. By February she has seven interviews and a waitlist. What, if anything, is wrong?"
+  objective: "Show that the weaknesses in a high-stat file are often in what the writing chooses to look at, not only in the hours column."
+  discussion_points:
+    - "Let viewers form their own read of the PS before opening annotations. Most will call it excellent; it is well written."
+    - "Ask: in the PS, whose thoughts do we hear when a patient is present? (The applicant's about bacteria, or the attending's.)"
+    - "The free clinic entry is the hinge of the case. Point out it is 36 hours and gets the weakest description in the file."
+    - "Competing interpretations: let the 'physician-scientist' reading win some arguments. The hypothetical interview pattern is consistent with it, though it proves nothing."
+    - "MD-PhD: stress that the answer depends on facts we do not have (how much research she wants), and that a switch made for strategy is a poor reason."
+  highlight:
+    - "PS ¶3: 'It was my frame 412, except it was happening inside a person'"
+    - "PS ¶6: 'from the other side of the bed rail' followed by a description of the attending's cognition"
+    - "PS ¶7: 'medical school will give me the patients who make investigation necessary'"
+    - "Free clinic description: 'Gained exposure to the challenges faced by underserved populations'"
+    - "Hours table: last clinical activity ended in April of Year 2"
+    - "Committee letter: 'encouraged her to continue developing patient-facing experience'"
+  reveal_sequence:
+    - "Present: dossier, academics, MCAT, experience table, activity descriptions, MMEs"
+    - "Present: personal statement (annotations closed), two secondaries, school list, letters, hypothetical status"
+    - "Pause on 'Before we look closer' questions"
+    - "Reveal steps 1-3 (strengths, weaknesses, important vs minor)"
+    - "Reveal steps 4-6 (missing information, competing interpretations, communication)"
+    - "Open PS annotations paragraph by paragraph during step 6"
+    - "Reveal step 7 (alignment and strategy), then 8-9 (next steps, low-value changes)"
+    - "Reveal the rewrite demonstration, then step 10 (limitations), then the principles"
+  caveats:
+    - "Fictional case. The hypothetical outcome is invented to make the decision problem concrete; it is not evidence about any real school."
+    - "Do not imply 100 clinical hours is disqualifying or that any hour count is required."
+    - "Avoid claims about how MD-PhD programs evaluate applicants or how they are funded; none are verified in research/facts."
+    - "Character limits reference AMCAS facts that are pending verification."
+  key_lessons:
+    - "In a strong file, the most important weakness is often what the writing chooses to look at."
+    - "Recency and depth of patient contact carry different evidence than total hours."
+    - "An applicant's signature strength (here, noticing the uncontrolled variable) can be the bridge to clinical motivation, if the right experience is used."
+    - "MD versus MD-PhD should be decided from the applicant's actual career intentions, not from what the file happens to look like."
+    - "Next steps must be specific to the person: one unused story, one honest interview answer, one current patient-facing role."
+
+sections:
+  - type: callout
+    kind: fiction
+    body: |
+      Applicant APL-030, every essay, every letter summary, every school named below, and the
+      mid-cycle status are **fictional and hypothetical**. School names are invented. No
+      real school statistics are used. Character limits reference AMCAS limits recorded in
+      our facts file as pending verification.
+
+  - type: text
+    heading: How to use this case
+    step: present
+    body: |
+      Read the packet the way an application reviewer would: metrics first, then
+      experiences, then the writing. Before revealing any analysis, write down (1) the
+      single strongest piece of evidence in the file, (2) the one thing that worries you
+      most, and (3) what you would want to ask this applicant in an interview. Then compare
+      your notes with the ten-step diagnosis.
+
+  - type: dossier
+    heading: Applicant APL-030 (fictional)
+    step: present
+    metrics:
+      - {label: "Cumulative GPA", value: "3.95"}
+      - {label: "Science (BCPM) GPA", value: "3.93"}
+      - {label: "MCAT", value: "523 (131 / 128 / 132 / 132)"}
+      - {label: "Research", value: "~1,600 h"}
+      - {label: "Clinical", value: "100 h (+48 h shadowing)"}
+      - {label: "Community service", value: "52 h"}
+      - {label: "Schools applied", value: "22 (MD only)"}
+    body: |
+      **Background.** 21 at submission; applying straight through at the end of her third
+      year. Grew up in a mid-sized city in the same state as her university; in-state
+      resident. Her father teaches high-school chemistry and her mother is a claims analyst
+      for a regional health insurer. She did not need to work during the school year; her
+      teaching-assistant position was paid.
+
+      **Education.** Large public research university (unnamed), honors college. B.S.
+      Biochemistry with a Statistics minor, graduating at the end of Year 4. Honors thesis
+      in an antibiotic-tolerance microbiology lab. One graduate-level course (Microbial
+      Physiology, A). Humanities coursework is mostly distribution requirements plus one
+      history-of-science elective; no ethics, sociology or public health courses.
+
+      **Application timing.** Submitted early in the cycle; returned most secondaries within
+      about two weeks of receiving them.
+
+  - type: table
+    heading: Academic record by term
+    step: present
+    caption: "Upward science trend from a strong base. The only grade below A- in Year 1 was a B+ in General Chemistry I."
+    columns: [Term, Credits, Term GPA, Notes]
+    rows:
+      - ["Year 1 fall", 16, "3.86", "B+ General Chemistry I"]
+      - ["Year 1 spring", 17, "3.94", ""]
+      - ["Year 2 fall", 16, "4.00", "Organic Chemistry I, Calculus III"]
+      - ["Year 2 spring", 17, "3.93", "A- Physics II"]
+      - ["Year 3 fall", 15, "4.00", "Biochemistry I; graduate Microbial Physiology"]
+      - ["Year 3 spring", 16, "3.97", "Biochemistry II; Statistical Computing"]
+      - ["Science GPA by year", "", "Y1 3.85 · Y2 3.95 · Y3 3.98", "Cumulative BCPM 3.93"]
+
+  - type: table
+    heading: MCAT history
+    step: present
+    columns: [Attempt, Total, "Chem/Phys", CARS, "Bio/Biochem", "Psych/Soc"]
+    rows:
+      - ["Spring of Year 3 (only attempt)", 523, 131, 128, 132, 132]
+
+  - type: table
+    heading: Experiences (as entered)
+    step: present
+    caption: "Hours are the applicant's reported totals through submission. MME = designated most meaningful."
+    columns: [Experience, Type, Dates, Hours, MME]
+    rows:
+      - ["Undergraduate researcher, antibiotic-tolerance lab", "Research", "Y1 spring – present", "1,600", "Yes"]
+      - ["Teaching assistant, organic chemistry lab", "Paid employment / teaching", "Y3 fall – Y3 spring", "240", "Yes"]
+      - ["Emergency department volunteer, academic hospital", "Clinical volunteer", "Y2 Oct – Y2 Apr", "64", "Yes"]
+      - ["Free clinic intake volunteer, home city", "Clinical volunteer", "Summer after Y1", "36", ""]
+      - ["Physician shadowing (infectious disease 32 h; pediatric hospitalist 16 h)", "Shadowing", "Y2 winter; Y3 spring", "48", ""]
+      - ["Cellist, university community orchestra", "Artistic", "Y1 fall – present", "280", ""]
+      - ["Middle-school math tutor", "Community service", "Y2 fall", "30", ""]
+      - ["Food bank volunteer", "Community service", "Y1 – Y3, episodic", "22", ""]
+      - ["Conference poster: regional microbiology society chapter meeting", "Presentation", "Y3 fall", "—", ""]
+      - ["First place, life sciences, university research symposium", "Honor", "Y3 spring", "—", ""]
+      - ["Second author, manuscript in preparation (not submitted)", "Publication", "—", "—", ""]
+      - ["Dean's list (all terms); departmental scholarship; funded summer research fellowship", "Honors", "Y1 – Y3", "—", ""]
+
+  - type: variants
+    heading: Selected activity descriptions (as submitted)
+    step: present
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "Undergraduate researcher, antibiotic-tolerance lab"
+        text: |
+          I study persister cells: Pseudomonas aeruginosa that survive antibiotics without carrying resistance genes. I built a microfluidic time-lapse assay that follows about 200 single cells per field through ciprofloxacin exposure and regrowth, and wrote a Python pipeline that segments and tracks them, turning three weeks of manual counting into an overnight run. When five months of data proved to be a flow artifact, I redesigned chip loading and added a fluorescent flow-tracer control. My honors thesis applies the assay to 12 clinical isolates from patients with recurrent infections. I train two newer undergraduates on the imaging rig. Second author, manuscript in preparation.
+      - label: "Emergency department volunteer"
+        text: |
+          Volunteered in the emergency department of a large academic medical center, supporting nurses and staff in a fast-paced, high-acuity environment. Responsibilities included restocking supplies, preparing stretchers for incoming patients, and helping families navigate the department. Observing physicians make rapid decisions with incomplete information deepened my appreciation for clinical reasoning under pressure. This experience strengthened my communication skills and confirmed my commitment to a career in medicine, where I hope to combine scientific rigor with compassionate care.
+      - label: "Free clinic intake volunteer"
+        text: |
+          Assisted with patient intake at a volunteer-run free clinic serving uninsured adults. Took blood pressure and weight under nursing supervision, recorded chief complaints, and escorted patients to exam rooms. Gained exposure to the challenges faced by underserved populations and the importance of access to care.
+      - label: "Teaching assistant, organic chemistry lab"
+        text: |
+          Led a weekly three-hour organic chemistry lab section of 22 students, graded lab reports and held weekly office hours. After noticing that most failed TLC plates came from spotting too much sample, I rewrote the troubleshooting handout around that single error. One student who failed the first practical came to every office hour afterward; I had her narrate each step aloud before doing it, and she passed the second practical. Teaching taught me that most mistakes are made one step before the one you notice.
+      - label: "Cellist, university community orchestra"
+        text: |
+          I have played cello since I was eight. In the university community orchestra I sit in the second cello section, third stand, which means my job is to be exactly as loud as the person next to me. We rehearse three hours a week and perform two concerts a year. It is the one part of my week where I am not trying to be the best person in the room, and I have come to value that. In my third year I organized a chamber reading session for section members who wanted to play smaller works.
+
+  - type: variants
+    heading: Most meaningful experiences — additional remarks (as submitted)
+    step: present
+    char_limit_fact: amcas_mme_additional_chars
+    items:
+      - label: "MME 1 — Research"
+        text: |
+          The most important thing I learned in this lab came from five months of data I had to throw away. My survival curves were beautiful: tight error bars, a clear regrowth window. They were also wrong. When I finally plotted survival against each cell's position in the channel, cells near the inlet were dying far more often than cells downstream, because they saw more drug. I had been measuring my chip, not my bacteria. Redesigning the loading protocol and adding a flow-tracer control took a month; accepting that the earlier work was unusable took longer. I now design controls before I think I need them, and I am suspicious of results that look too clean. The second lesson came from outside the lab. After shadowing an infectious disease physician, I asked my PI whether our assay could be used on isolates from patients whose infections keep returning. That question became the second aim of my thesis. Research taught me how to ask a careful question; medicine showed me which questions are worth asking. I want a career that keeps both.
+      - label: "MME 2 — Teaching assistant"
+        text: |
+          Teaching changed how I think about error. In my first weeks as a TA I corrected mistakes where I found them: a smeared TLC plate, a wrong Rf value. By midsemester I noticed that almost every failed plate traced back to one earlier step, spotting too much sample, and that students could not see it because the consequence appeared twenty minutes later. I rewrote the troubleshooting handout around that single step. The student who taught me the most had failed the first practical. She came to every office hour afterward, and instead of re-explaining, I asked her to narrate each step aloud before she did it. Usually she caught her own error mid-sentence. She passed the second practical. I think about her when I imagine clinical work: the visible problem is rarely where the mistake was made, and the most useful thing a teacher, or perhaps a physician, can do is help someone slow down one step earlier.
+      - label: "MME 3 — Emergency department volunteer"
+        text: |
+          The emergency department taught me how physicians think under uncertainty. One evening an older man arrived with a high fever. I was restocking a cart outside his bay as the attending physician decided, in less than a minute, whether to draw blood cultures before starting antibiotics. Later, when the department was quieter, she explained the decision to me as a probability judgment: the cost of delaying treatment against the cost of not knowing which organism she was treating. I was struck that this was the same reasoning I use in the lab when deciding whether to run another control, compressed into seconds, with a patient's outcome depending on it. Over seven months I saw versions of this reasoning many times. I came to see emergency medicine as applied science at its most urgent. This experience showed me that the analytical skills I developed in research are not separate from clinical care but central to it, and it confirmed that I want to practice medicine where scientific thinking directly shapes what happens to patients.
+
+  - type: essay
+    heading: Personal statement (as submitted)
+    step: present
+    label: "Personal statement — APL-030 (fictional). Annotations are closed; form your own view first."
+    char_limit_fact: amcas_personal_statement_chars
+    paragraphs:
+      - text: |
+          The first time I watched a persister cell wake up, I almost missed it. I had been staring at the same field of view for six hours: two hundred Pseudomonas aeruginosa cells pinned in a microfluidic channel, flooded with ciprofloxacin and then washed clean. Nearly all of them were dead. Then, in frame 412, one cell that had been doing nothing at all began to elongate. By frame 500 it had divided. By morning it had founded a colony that was, as far as the antibiotic was concerned, brand new.
+        annotations:
+          - kind: strength
+            highlight: "in frame 412, one cell that had been doing nothing at all began to elongate"
+            title: Genuinely vivid, and genuinely hers
+            body: |
+              Few openings earn their drama this honestly. The frame numbers and cell count are
+              specific, unforced and plausible only from someone who did the work. Keep this
+              voice. The question is not whether the opening is good; it is what the rest of
+              the essay does with the reader's attention once it has it.
+      - text: |
+          That cell was not resistant. Its genome was the same as its dead neighbors'. It had simply been asleep when the drug arrived, and this kind of tolerance, rather than resistance, may help explain why some infections return after a full course of treatment. For the past three years I have tried to understand what puts these cells to sleep and what wakes them up. I built the imaging assay that lets us follow single cells through antibiotic exposure, and I wrote the Python pipeline that tracks them, which turned three weeks of manual counting into an overnight job. When my first five months of data turned out to be an artifact of uneven flow in the channel, I learned to distrust results that look too clean and to design controls before I need them.
+        annotations:
+          - kind: strength
+            highlight: "I built the imaging assay that lets us follow single cells through antibiotic exposure"
+            title: Contribution, not participation
+            body: |
+              "I built" and "I wrote" are precise, verifiable ownership claims, and the PI letter
+              corroborates them. This is the model for describing research.
+          - kind: note
+            highlight: "When my first five months of data turned out to be an artifact of uneven flow"
+            title: The same story, told three times
+            body: |
+              The flow artifact appears here, in the research MME, and as the entire
+              Calderwood setback essay. Each telling is competent; together they spend roughly
+              3,000 characters across the file on one lesson. A reader who sees it a third
+              time learns nothing new about her, and space that could carry a clinical or
+              interpersonal story is gone. Principle: across an application, each story
+              should earn one primary home; elsewhere, reference it in a clause or use a
+              different story.
+      - text: |
+          Research taught me how to ask a question carefully. Medicine is where I first understood which questions matter. During winter break of my second year I shadowed an infectious disease physician at a teaching hospital. One of her patients was a woman in her sixties whose urinary tract infection had come back four times in a year, each time sensitive to the antibiotic that had supposedly cured it. Afterward the physician walked me through the culture results and explained that nothing in them could tell her why. I recognized the problem immediately. It was my frame 412, except it was happening inside a person, and the person was tired of being sick.
+        annotations:
+          - kind: weakness
+            highlight: "It was my frame 412, except it was happening inside a person"
+            title: The patient becomes a host for the research question
+            body: |
+              **Passage:** "It was my frame 412, except it was happening inside a person."
+              **Problem:** The woman enters the essay as a container for a phenomenon the
+              applicant already cares about. What the applicant "recognized immediately" was
+              her own experiment. The fact sheet records that the patient said, "I just want
+              to know if this is going to keep happening" — a sentence about uncertainty and
+              fatigue that the essay compresses into "tired of being sick" and does not return to
+              until one sentence in the final paragraph.
+              **Why it matters:** A reader looking for motivation for clinical medicine (not
+              for clinical research) needs to see that the applicant noticed the person. Here
+              the person is the setting. **Alternative:** Keep the scientific recognition, but
+              give the patient's own words a sentence and say what the applicant made of the
+              fact that the physician could not answer her. **Principle:** When a patient
+              appears in a research-driven essay, check whose question the paragraph is
+              answering — the scientist's or the patient's.
+          - kind: strength
+            highlight: "nothing in them could tell her why"
+            title: A real link between bench and bedside
+            body: |
+              This is the honest origin of her thesis Aim 2 and it is corroborated by the PI.
+              The causal link (shadowing → question → collaboration) is a strength worth
+              keeping in any revision.
+      - text: |
+          That conversation reframed my work. I had been studying persisters because they were elegant, a puzzle about how a population hedges its bets. Afterward I began reading clinical papers alongside microbiology papers, and I asked my PI whether our assay could be adapted to isolates from patients with recurrent infections. That question became the second aim of my honors thesis, and our lab now receives de-identified isolates through a collaboration with the hospital's clinical microbiology laboratory.
+        annotations:
+          - kind: question
+            highlight: "That conversation reframed my work."
+            title: Which conversation?
+            body: |
+              The conversation that reframed her work was with the physician about culture
+              reports, not with the patient. That is fine as a fact, but it shows the pattern:
+              the people whose thinking we hear are the PI, the physician and the applicant.
+              An interviewer might reasonably ask, "What did you learn from the patient?" The
+              hypothetical interview reports suggest she did not have a ready answer.
+      - text: |
+          Since my third year I have also trained two newer undergraduates on the imaging rig. Teaching someone else to run an experiment I designed forced me to write down decisions I had been making by instinct: how long to let the channel equilibrate, which cells to exclude at the edge of the field, when a run should be abandoned. I still check their segmentation by hand more often than I probably need to. But explaining why each step exists has made my own protocol better, and it has shown me how much good science depends on whether the next person can reproduce what you did.
+        annotations:
+          - kind: note
+            highlight: "I still check their segmentation by hand more often than I probably need to"
+            title: The only self-portrait with another person is set in the lab
+            body: |
+              This is a nice, honest admission, and the only moment in the statement where we
+              see her working alongside another person. Notice that it is a lab scene. Her
+              teaching assistant experience, which shows the same trait with far more
+              interpersonal content (the student who failed the first practical), appears only
+              in the MME. A reader of the PS alone never meets the TA.
+      - text: |
+          I have also tried to understand medicine from the other side of the bed rail. As a volunteer in the emergency department of a large academic hospital, I restocked supply carts, guided families to the waiting room, and observed the pace at which physicians make decisions with incomplete information. One evening I watched an attending decide, in under a minute, whether a feverish older man needed blood cultures before antibiotics. She explained later that the decision was a probability judgment: the cost of waiting against the cost of not knowing. It was the same reasoning I use in the lab, applied under pressure and with consequences I could see.
+        annotations:
+          - kind: weakness
+            highlight: "from the other side of the bed rail"
+            title: The paragraph promises the patient's side and delivers the physician's mind
+            body: |
+              **Passage:** "the other side of the bed rail" — followed entirely by the
+              attending's reasoning. **Problem:** The sentence signals a shift toward patients
+              and families, but the only person whose interior we enter is the attending. The
+              older man has no words, no reaction, no family. **Why it matters:** This is the
+              only paragraph about her own clinical role. It is where a reader would look for
+              evidence of how she behaves around sick people, and it contains none.
+              **Alternative:** Either retitle the paragraph honestly (it is about clinical
+              reasoning, which is a legitimate interest) or replace it with the free clinic
+              encounter, where she had a role with the patient. **Principle:** A transition
+              that promises one kind of evidence and supplies another reads as evasive even
+              when it is not.
+          - kind: weakness
+            highlight: "It was the same reasoning I use in the lab"
+            title: The third analogy back to the lab
+            body: |
+              Paragraphs 3, 6 and 7 each resolve a clinical moment by mapping it onto
+              research. One mapping is insight; three is a lens the writer cannot take off. The
+              cumulative effect is the impression that medicine interests her to the extent
+              it resembles her lab.
+      - text: |
+          I want to become a physician because medicine is where the most important scientific questions originate, and where their answers finally matter. The woman with recurrent infections did not need a theory of bacterial dormancy; she needed someone who would take her question seriously and keep looking. I want to be that physician, and I want to be the kind of doctor who can return to the lab with a question that only a clinician would know to ask. My research has given me the tools to investigate; medical school will give me the patients who make investigation necessary.
+        annotations:
+          - kind: strength
+            highlight: "she needed someone who would take her question seriously and keep looking"
+            title: The best patient-centered sentence in the essay
+            body: |
+              This sentence finally puts the patient's need ahead of the scientist's interest,
+              and it is why the essay reads well on a first pass. But it arrives in the last
+              paragraph, about a patient she observed for one visit, and the next sentence
+              turns back to the lab. One sentence cannot carry the motivation case that the
+              previous five paragraphs did not build.
+          - kind: weakness
+            highlight: "medical school will give me the patients who make investigation necessary"
+            title: A closing line that frames patients as a means
+            body: |
+              **Passage:** "medical school will give me the patients who make investigation
+              necessary." **Problem:** It is an elegant chiasmus with an unfortunate meaning:
+              patients are what medical school supplies so that investigation has a purpose.
+              She almost certainly does not mean it that way — her fact sheet says she likes
+              that in medicine "the question has a person attached." **Why it matters:**
+              Closing lines are reread. A reviewer skimming for motivation will remember this
+              one. **Alternative:** End on what she wants to do for or with patients, in her
+              own plain register, and let the research ambition sit beside it rather than above
+              it. **Principle:** Read your final sentence literally, as a skeptical stranger
+              would. Elegant structure can carry a meaning you did not intend.
+          - kind: question
+            highlight: "return to the lab with a question that only a clinician would know to ask"
+            title: This is a physician-scientist statement
+            body: |
+              Read alone, this paragraph describes a physician-scientist career. A reviewer may
+              reasonably wonder why she applied MD-only, and one hypothetical interviewer asked
+              exactly that. The statement does not need to answer the MD-PhD question, but it
+              should not raise it without any sign she has considered it.
+
+  - type: variants
+    heading: Two representative secondary essays (fictional schools and prompts)
+    step: present
+    items:
+      - label: "Calderwood University School of Medicine (fictional) — 'Describe a significant setback and how you responded.' (fictional limit: 2,500 characters)"
+        text: |
+          In my second year I spent five months collecting what I believed was the central dataset of my undergraduate research: survival and regrowth curves for Pseudomonas persister cells after ciprofloxacin exposure. The curves were clean and reproducible, and I had begun drafting figures for a poster.
+
+          While preparing a supplementary plot, I graphed each cell's survival against its position in the microfluidic channel. Cells near the inlet died at a much higher rate than cells farther downstream. The drug was not reaching all cells equally. My beautiful curves reflected the geometry of my chip more than the biology of my bacteria.
+
+          I told my PI the same afternoon. The next month was spent redesigning how the chip was loaded and adding a fluorescent tracer so that every experiment would include its own measurement of flow. I reran the key conditions, and the true regrowth window turned out to be wider and more variable than my original data suggested, which was more interesting biologically and harder to explain.
+
+          I learned three things. First, results that look too clean deserve more suspicion, not less. Second, controls are cheapest when they are designed before you need them. Third, the hardest part of a setback is not the extra work but accepting that work you were proud of cannot be used. I now build a control for the most likely artifact into every new protocol, and I teach the undergraduates I train to plot their data against every variable they did not mean to change. I expect medicine to present the same temptation, a clean answer that is wrong for a reason no one thought to check, and I want to be the kind of physician who checks.
+      - label: "Harrow Ridge School of Medicine (fictional, in-state public) — 'Our mission is to prepare physicians to serve the communities of our state, including its rural and medically underserved regions. How would you contribute to this mission?' (fictional limit: 2,000 characters)"
+        text: |
+          As a lifelong resident of this state, I am excited by Harrow Ridge's commitment to the health of its communities. My research on antibiotic tolerance is directly relevant to patients in rural and underserved areas, where limited access to specialists can mean that recurrent infections are treated again and again with the same drugs without anyone asking why they return.
+
+          My honors thesis applies a single-cell imaging assay I developed to clinical isolates from patients with recurrent infections. If tolerance helps explain those recurrences, clinicians could one day choose treatments differently, and that knowledge would matter most where follow-up is hardest. I would contribute to Harrow Ridge's mission by bringing a rigorous scientific perspective to the problems that affect the state's patients, and by continuing research that connects laboratory findings to everyday clinical decisions.
+
+          I also hope to contribute as a teacher. As a teaching assistant for organic chemistry, I learned to find the step where a student's understanding first breaks down, and I would bring that same approach to peer teaching and community education.
+
+          Ultimately I hope to become a physician-scientist whose work improves care for patients across the state, including those far from academic medical centers.
+
+  - type: table
+    heading: School list (all fictional or generically described)
+    step: present
+    caption: "No real school data are used. 'Most selective' is a description of the applicant's intent, not a verified statistic."
+    columns: [Group, Count, Examples (fictional), Notes]
+    rows:
+      - ["Among the most selective research-intensive schools", 16, "Calderwood University SOM; Ashby Institute College of Medicine; Northgate University SOM", "Mostly private, mostly large cities, several in other regions of the country"]
+      - ["Mid-sized private schools with research emphasis", 4, "St. Ambrose University SOM; Lindqvist College of Medicine", ""]
+      - ["In-state public schools", 2, "Harrow Ridge SOM (mission: state's rural and underserved communities); State University College of Medicine", "Her only two in-state options on the list"]
+      - ["MD-PhD programs", 0, "—", "Applied MD only"]
+
+  - type: table
+    heading: Recommendation letters (summaries)
+    step: present
+    columns: [Writer, Summary]
+    rows:
+      - ["Principal investigator (microbiology)", "Very strong. 'One of the two best undergraduates' in his lab's history; work comparable to a second-year graduate student. Credits her with the timing of the clinical-isolate collaboration. Writes she 'would be an outstanding physician-scientist' and that he has 'encouraged her to consider whether a PhD belongs in her training.' Little on interpersonal qualities beyond reliability and training undergraduates."]
+      - ["Infectious disease physician (shadowing)", "Short and positive. Unusually informed questions about antibiotic stewardship. Notes the observation period was about four days."]
+      - ["Organic chemistry faculty / TA supervisor", "Strong. Describes the rewritten TLC handout and her patience with struggling students."]
+      - ["Premedical committee letter", "'Highly recommended' (top category). One sentence: the committee 'encouraged her to continue developing patient-facing experience,' and she responded thoughtfully."]
+
+  - type: callout
+    kind: caution
+    heading: "Hypothetical mid-cycle status (FICTIONAL)"
+    body: |
+      **This outcome is invented for teaching.** As of mid-February: 7 interview invitations
+      (6 at highly selective research-intensive schools, 1 at a mid-sized private school);
+      5 interviews completed; 1 post-interview waitlist; the rest pending. 8 pre-interview
+      rejections, including both in-state public schools. 7 schools with no decision. No
+      feedback from any school.
+
+      The applicant reports that in two interviews she was asked to describe a meaningful
+      patient interaction and both times described the ED attending's reasoning. One
+      interviewer asked, "Why not an MD-PhD?" She says she "gave a vague answer about wanting
+      to see patients."
+
+      **The decision problem:** What should she do in the remaining weeks of this cycle, and,
+      if she does not receive an acceptance, how should she decide between reapplying MD and
+      applying MD-PhD?
+
+  - type: questions
+    heading: Before we look closer
+    step: reason
+    items:
+      - "What is the single strongest piece of evidence in this file, and which document proves it?"
+      - "Count the patients who appear in the personal statement. For each, whose thoughts does the reader hear?"
+      - "Which experience in the table contains her most direct patient contact? How much space does the application give it?"
+      - "Is 100 clinical hours the problem, or is something about when and how those hours happened more important?"
+      - "The interview pattern fits several explanations. List at least two, and say what evidence would distinguish them."
+      - "Does this application read more like an MD applicant or an MD-PhD applicant? Should that change anything she does?"
+      - "If you could change only one thing before her remaining interviews, what would it be?"
+
+  - type: text
+    heading: "1. Strongest evidence"
+    step: analysis
+    reveal: true
+    body: |
+      - **Academic readiness is not in question.** A 3.95 with science GPA rising each year
+        (3.85 → 3.95 → 3.98), an A in a graduate course, and a 523 with no section below 128.
+        No reviewer needs to spend time here.
+      - **Research shows contribution, judgment and ownership, not participation.** She built
+        the assay, wrote the tracking pipeline, found her own five-month artifact by plotting
+        survival against channel position, and fixed it with a control. The PI letter
+        independently corroborates both the technical work and her role in launching the
+        clinical-isolate collaboration. "I built" claims backed by a letter are the strongest
+        kind of evidence in an application.
+      - **The research is already connected to patients.** Thesis Aim 2 exists because a
+        shadowing visit raised a question. That is a real, documented bench-to-bedside link,
+        not an asserted one.
+      - **Teaching evidence shows how she works with people.** The TA entry and MME describe
+        a specific diagnostic insight (errors originate a step earlier) and a specific
+        intervention (having the student narrate steps aloud), with an outcome. The faculty
+        letter corroborates it. This is the best interpersonal evidence in the file.
+      - **Sustained commitment.** Three-plus years in one lab, three years in orchestra.
+
+  - type: critique
+    heading: "2. Potential weaknesses (none of which guarantees any outcome)"
+    step: analysis
+    reveal: true
+    items:
+      - passage: "Experience table: ED volunteer, Y2 Oct – Y2 Apr (64 h); free clinic, summer after Y1 (36 h). No clinical activity after April of Year 2."
+        problem: "The clinical record is brief and, more importantly, not recent: her last patient-facing activity ended more than a year before submission, and none of it involved responsibility to a patient over time."
+        why: "Total hours are a crude proxy. What a reviewer is trying to learn is whether she has tested her interest in caring for patients against the reality of it. A short, old, task-limited record leaves that question open, and the committee letter signals the committee noticed the same thing."
+        alternative: "A current, recurring role with direct patient contact (see step 8) would supply evidence of a different kind, not just more of the same."
+        principle: "Evaluate clinical experience by recency, continuity and role, not only by the hours column."
+      - passage: "PS ¶3 'It was my frame 412, except it was happening inside a person'; ¶6 'from the other side of the bed rail' (followed by the attending's reasoning); ¶7 'medical school will give me the patients who make investigation necessary'"
+        problem: "Every clinical moment in the statement is resolved by mapping it onto her research or onto a physician's cognition. Patients have almost no voice, and the applicant's own behavior toward them is never shown."
+        why: "The personal statement is where the file could compensate for thin hours by showing what she noticed about people. Instead it reinforces the impression that medicine interests her as a source of scientific problems. The closing line can be read as instrumental, which she likely does not intend."
+        alternative: "Keep the opening and the research paragraph; replace ¶6 with the free clinic encounter; give the ID patient's own words a sentence; end in her plain register."
+        principle: "In research-driven essays, track whose question each paragraph answers. Motivation for medicine is shown by what you notice about patients, not only by what patients make you wonder about."
+      - passage: "MME 3 (ED): 'The emergency department taught me how physicians think under uncertainty.'"
+        problem: "Her one clinical MME is about watching the attending. Her own role (restocking) is incidental. Privately, she describes ED shifts as 'being furniture.'"
+        why: "MMEs signal what the applicant values most. Choosing an observation-only clinical experience, written as observation, tells a reader her most meaningful clinical moment did not involve a patient. In interviews, probing questions about this MME will reach the limit of her role quickly — consistent with her self-report."
+        alternative: "If she reapplies, the MME choice should follow whichever clinical role gives her a story where she acted. If the ED remains, the honest version (feeling useless, what she did about it, the teenage girl in the waiting room) is more credible than the polished one."
+        principle: "An MME is a claim about what mattered to you. A gap between the written version and how you privately describe the experience will surface under interview questioning."
+      - passage: "The flow-artifact story appears in PS ¶2, Research MME, and the entire Calderwood setback essay."
+        problem: "One good story is used three times."
+        why: "Each repetition displaces a different dimension of her. Schools that read primaries and secondaries together see the same lesson repeatedly and nothing new."
+        alternative: "Give the artifact one primary home (the MME). For the setback prompt, consider the TA student who failed the first practical, or leaving the ED feeling useless — both reveal different competencies."
+        principle: "Map every story in the application to one primary location before writing secondaries."
+      - passage: "Harrow Ridge essay: 'My research on antibiotic tolerance is directly relevant to patients in rural and underserved areas'"
+        problem: "The mission essay answers with her research and never mentions the free clinic for uninsured adults in her own hometown, her only documented contact with an underserved population."
+        why: "A mission-focused school asked how she would serve a population. She answered how her science might eventually reach it. The essay asserts relevance without evidence of engagement, and she has no rural connection documented, so her only credible material was left out."
+        alternative: "Use the free clinic encounter and be honest that her experience is limited. Do not manufacture a rural commitment the fact sheet does not support."
+        principle: "Mission essays are answered with experiences that touch the mission, honestly sized, not with the applicant's main achievement relabeled."
+      - passage: "Free clinic description: 'Gained exposure to the challenges faced by underserved populations and the importance of access to care.'"
+        problem: "Her most concrete patient encounter is replaced by a generic sentence."
+        why: "This is the single most expensive omission in the file (see step 6)."
+        alternative: "See the rewrite demonstration."
+        principle: "Short experiences can carry the strongest evidence if the description uses the specific moment."
+
+  - type: text
+    heading: "3. Important versus minor"
+    step: analysis
+    reveal: true
+    body: |
+      **Most important (likely to shape how a reader understands her):**
+      - The combination of a brief, non-recent clinical record **and** writing that never
+        shows her with a patient. Either alone might be absorbed by a strong file; together
+        they leave motivation for clinical medicine as the open question.
+      - Interview answers about patients (pending interviews are the part of this cycle she
+        can still influence).
+
+      **Moderately important:**
+      - School list composition and mission essays (strategy, step 7).
+      - Repetition of the flow-artifact story.
+      - The unaddressed MD-PhD question raised by her own PS and her PI's letter.
+
+      **Minor (would not be worth her time to fix on its own):**
+      - CARS 128. It is her lowest section, but the total and other sections leave no
+        academic concern.
+      - The Year 1 B+ in General Chemistry.
+      - Community service hours as a number. 52 episodic hours is modest; the larger issue is
+        that nothing in service or clinical work shows sustained responsibility to people
+        outside her lab and classroom. Adding a few one-off service events would not change
+        that.
+      - Lack of ethics or social science coursework.
+      - The stock phrasing in the ED description ("fast-paced, high-acuity environment",
+        "compassionate care"). It is weak, but it matters mainly as a symptom of the larger
+        communication pattern.
+      - "Manuscript in preparation." Listed honestly as unsubmitted, which is correct. It
+        should never be described as published or under review unless that becomes true.
+
+  - type: text
+    heading: "4. Missing information"
+    step: analysis
+    reveal: true
+    body: |
+      **What the schools could not see** (it exists in her history but not in the file):
+      - The free clinic encounter: a 178/104 reading, a man who could not miss a shift, a
+        nurse calling his daughter, and her conclusion that "a correct number is not a plan."
+      - Twenty minutes with a teenage girl waiting alone in the ED while her mother was
+        evaluated. She does not think it matters. We do not know what she did or said beyond
+        talking about a TV show; an editor would ask before using it.
+      - That she found the ED frustrating because she had too little to do, and stopped to
+        study for the MCAT and expand thesis hours.
+      - That the ID patient said, "I just want to know if this is going to keep happening."
+      - That she guesses she wants research to be "maybe a quarter" of her career and is
+        unsure she wants her PI's grant-writing life.
+
+      **What we do not know at all (open questions):**
+      - How much research she actually wants after talking with physician-scientists. She has
+        never had that conversation.
+      - Why she did not look for a role with more patient contact after the ED.
+      - Whether the manuscript will be submitted before interviews end.
+      - Any connection to rural communities in her state.
+      - What her interviews were actually like, beyond her own account. No school feedback
+        exists.
+
+  - type: text
+    heading: "5. Competing interpretations"
+    step: analysis
+    reveal: true
+    body: |
+      **Interpretation A: a physician-scientist in the making, read correctly by
+      research-intensive schools.** Her clinical motivation is intellectual: she is drawn to
+      medicine because it generates important questions and because the answers matter to
+      people. That is a legitimate reason to become a physician. Schools whose missions
+      emphasize research may weigh her research evidence heavily. The hypothetical pattern —
+      interview invitations concentrated at research-intensive schools, pre-interview
+      rejections at both in-state, mission-focused publics — is *consistent* with this reading.
+      It does not prove it: the pattern could reflect timing, list composition, in-state pool
+      dynamics or factors we cannot see, and a single fictional cycle is an anecdote, not data.
+
+      **Interpretation B: an outstanding scientist who has not yet tested whether she wants to
+      take care of patients.** Her clinical record is short and old, her most meaningful
+      clinical memory (as written) involves no patient, and her essays consistently convert
+      patients into research questions. Under this reading, schools are right to ask the
+      question the committee already asked, and interviews will keep probing it.
+
+      **Interpretation C: real clinical instincts, badly communicated.** The free clinic
+      encounter and the TA student show someone who notices the practical condition that
+      determines an outcome (a ride, a step one earlier) and adjusts. She undervalues
+      experiences in which she did not produce something, so she leaves them out. Under this
+      reading, much of the "weakness" is editorial.
+
+      These are not mutually exclusive. The most defensible view is probably **A and C
+      together, with B as a real risk**: she has a credible research-driven motivation and
+      some unused evidence of attentiveness to people, but the file has not shown that she has
+      chosen patient care with her eyes open.
+
+      **The MD-PhD question, with nuance.**
+      - *For:* depth and ownership of research, a PI who explicitly raises it, a PS whose
+        closing paragraph describes a physician-scientist career, an interviewer who asked.
+      - *Against:* her own words. She guesses research at "maybe a quarter" of her career, has
+        reservations about grant-driven academic life, and chose MD-only partly because a PhD
+        would "add years of doing what I already know I can do." She has never spoken at
+        length with an MD-PhD student or physician-scientist.
+      - *Unknown, and decisive:* what she wants her working week to look like in fifteen
+        years. That is an empirical question about her, answerable only by doing the
+        conversations she has not had.
+      - *What would be a poor reason:* switching to MD-PhD because her file "looks like" one or
+        because MD felt uncertain. A dual-degree applicant still has to explain why medicine,
+        not only why science, so the clinical-motivation gap does not disappear with a change
+        of degree. Conversely, staying MD-only would be a poor choice if those conversations
+        show she wants research to be the center of her career.
+      - *A middle path exists in principle:* research-oriented careers can be built after an
+        MD-only degree. How common or feasible particular routes are is not verified here, and
+        she should ask the physician-scientists she talks to rather than rely on assumptions.
+
+  - type: text
+    heading: "6. Does the application communicate her actual strengths?"
+    step: analysis
+    reveal: true
+    body: |
+      **Research: yes, perhaps over-communicated.** It appears in every paragraph of the PS, directly or by
+      analogy, and in the research MME, the ED MME (by analogy), both secondaries, and the PI
+      letter.
+
+      **Teaching and interpersonal skill: partly.** The TA entry and MME are among the best
+      writing in the file, and they are not about research. A reader who reaches MME 2
+      sees a different, warmer person than the PS suggests.
+
+      **Personality: barely.** The orchestra entry ("my job is to be exactly as loud as the
+      person next to me") is the only place her dry humor and self-awareness appear. It is a
+      non-MME entry most readers will skim.
+
+      **Attentiveness to patients: no.** This is the central communication failure, and it
+      has a specific, teachable mechanism. Her signature intellectual skill is finding the
+      uncontrolled variable: cells near the inlet saw more drug; failed TLC plates traced to
+      spotting. The free clinic encounter is **the same skill applied to a person**: the
+      blood-pressure number was correct, but the outcome depended on an uncontrolled
+      condition — a job shift and a ride. "A correct number is not a plan" is the clinical
+      twin of "I had been measuring my chip, not my bacteria."
+
+      She has a bridge between her scientific mind and patient care in her own history, and
+      she buried it under "gained exposure to the challenges faced by underserved
+      populations." The file does not lack clinical insight; it lacks the one paragraph that
+      would have shown her clinical insight is made of the same material as her research.
+
+  - type: text
+    heading: "7. Institutional alignment and strategy"
+    step: analysis
+    reveal: true
+    body: |
+      - **The list matches Interpretation A** and is heavily concentrated in highly selective
+        research-intensive schools (16 of 22). For an applicant with her metrics and research,
+        targeting research-intensive missions is reasonable. The fictional outcome suggests
+        those schools engaged with her file; we cannot infer that they did so *because of* the
+        research.
+      - **The two in-state publics were treated as safeties, not as missions.** The Harrow
+        Ridge essay repurposed her research rather than answering the mission question. Her
+        in-state residency and hometown free-clinic experience were her most credible
+        materials for that school and went unused. We do not know whether a different essay
+        would have changed anything.
+      - **No school-specific statistics are used here.** Any reapplication list should be
+        built from current, school-reported data and verified mission statements, not from
+        reputation. This case deliberately avoids real numbers because none are verified in
+        our facts file.
+      - **If reapplying,** the list should follow the decision about career shape: if MD-PhD,
+        a list of dual-degree programs she has researched; if MD, research-intensive schools
+        plus in-state and mission-aligned schools *only where she can write an honest mission
+        answer.* Adding mission schools without mission evidence adds applications, not
+        alignment.
+
+  - type: text
+    heading: "8. Highest-value next steps (specific to APL-030)"
+    step: improve
+    reveal: true
+    body: |
+      **This cycle (interviews pending):**
+      1. **Build her patient-interaction answer from the free clinic encounter.** Rehearse
+         telling it in about ninety seconds: the reading, his constraint, the nurse's call,
+         her repeat measurement, and what she concluded. Then let her connect it, briefly, to
+         how she thinks in lab. This directly addresses the question she reports missing
+         twice, and it uses only her real history.
+      2. **Have the MD-PhD conversations now, before the next interview.** Two or three
+         conversations with physician-scientists or dual-degree trainees she can reach through
+         her PI or the ID physician. Questions: what fraction of your week is research; what
+         you wish you had known; what a research career after MD-only looks like at your
+         institution. Her answer to "Why not MD-PhD?" should then be the truth: for example,
+         that she expects research to be a meaningful but minority part of her career, and
+         why. A vague answer is weaker than an honest "I've thought about it, and here is
+         where I landed."
+      3. **Restart a patient-facing role this month, with direct contact and continuity.** The
+         point is not to accumulate hours before decisions arrive; it is to (a) test, for
+         herself, whether she wants the part of medicine that is not a question, and (b) have
+         something current and true to say. Prioritize roles where she is responsible to the
+         same patients or population repeatedly (returning to free-clinic intake work if a
+         comparable clinic exists near campus is the most direct option; whether one does is
+         unknown). Avoid another role where she is "furniture."
+      4. **Update letters only with substance.** Thesis Aim 2 results, a manuscript actually
+         submitted, or the new clinical role, written plainly. No restating of the PS.
+
+      **If she reapplies:**
+      5. **Decide MD versus MD-PhD from step 2's evidence**, not from which application looks
+         stronger on paper.
+      6. **Rebuild the PS around the bridge**, not around the bacteria: keep ¶1–2, give the ID
+         patient a voice, replace ¶6 with the free clinic encounter, and rewrite the final
+         line (see the rewrite below).
+      7. **Re-choose MMEs** based on where she acted. Keep research and TA; the third should
+         be the clinical role in which she had responsibility.
+      8. **Add a letter from someone who has watched her with patients**, once such a person
+         exists.
+
+  - type: text
+    heading: "9. Low-value or unnecessary changes"
+    step: improve
+    reveal: true
+    body: |
+      - **More research hours, posters or awards.** Her research case is already made. More
+        of it deepens Interpretation B.
+      - **Retaking or worrying about the MCAT, including CARS.**
+      - **Adding warm vocabulary to the PS** ("compassion", "empathy", "human connection").
+        Adjectives do not supply the missing evidence; a specific encounter does.
+      - **Rewriting the research activity description.** It is a model entry.
+      - **Piling on shadowing hours** as a substitute for patient contact. Shadowing produced
+        her ID insight, but more observation reinforces the pattern of watching physicians
+        think.
+      - **One-off service events** to raise the service number.
+      - **Applying to many more schools of the same type.** If reapplying, change the
+        evidence and the alignment, not just the count.
+      - **Upgrading the manuscript's status in any description.** "In preparation" is
+        accurate; anything else would not be.
+
+  - type: rewrite
+    heading: "Rewrite demonstration: the free clinic entry, and PS paragraph 6"
+    step: improve
+    reveal: true
+    original_label: "As submitted"
+    revised_label: "Revised (fact-sheet facts only)"
+    pairs:
+      - original: |
+          Assisted with patient intake at a volunteer-run free clinic serving uninsured adults. Took blood pressure and weight under nursing supervision, recorded chief complaints, and escorted patients to exam rooms. Gained exposure to the challenges faced by underserved populations and the importance of access to care.
+        revised: |
+          For six Saturdays at a volunteer-run free clinic for uninsured adults in my hometown, I checked patients in, took blood pressure and weight under a nurse's supervision, recorded chief complaints and walked patients to exam rooms. One man came in for a routine blood-pressure check for a job form. His reading was 178/104. When the nurse asked him to stay to see the physician, he was frustrated: his ride was leaving and he could not miss a shift he had been offered. The nurse called his daughter to arrange a later pickup, and he stayed. I took the repeat reading. I had recorded a correct number, but the number was not a plan.
+        note: "Activity description (limit 700). Replaces the generic closing sentence with her actual encounter and her own conclusion. Duration is stated plainly rather than hidden."
+      - original: |
+          I have also tried to understand medicine from the other side of the bed rail. As a volunteer in the emergency department of a large academic hospital, I restocked supply carts, guided families to the waiting room, and observed the pace at which physicians make decisions with incomplete information. One evening I watched an attending decide, in under a minute, whether a feverish older man needed blood cultures before antibiotics. She explained later that the decision was a probability judgment: the cost of waiting against the cost of not knowing. It was the same reasoning I use in the lab, applied under pressure and with consequences I could see.
+        revised: |
+          I learned a different lesson the summer after my first year, taking blood pressures at a free clinic for uninsured adults in my hometown. One man came in for a routine check for a job form. His reading was 178/104. When the nurse asked him to stay to see the physician, he was frustrated; his ride was leaving in fifteen minutes, and he could not afford to miss the shift he had been offered. The nurse called his daughter and arranged a later pickup, and he stayed. I took his repeat reading. I had recorded a correct number, and the number was not a plan. The plan depended on a ride and a phone call. In the lab I had learned to look for the condition I had not controlled. That afternoon the uncontrolled condition was a man's job, and the person who solved it was not the one holding the cuff.
+        note: "PS ¶6. Swaps an observation of physician cognition for an encounter where she had a role. The final two sentences connect her signature lab skill to a patient, which is the bridge the original statement lacked."
+    changes:
+      - change: "Replaced 'Gained exposure to the challenges faced by underserved populations' with the specific encounter"
+        why: "A generic claim becomes evidence a reader can evaluate; it also gives interviewers something real to ask about."
+        fact_basis: "Fact sheet: free clinic interactions (178/104, ride, shift, nurse called daughter, repeat reading, 'a correct number is not a plan')."
+      - change: "Stated 'six Saturdays' explicitly"
+        why: "Honest sizing of a short experience is more credible than vagueness, and the encounter carries the weight."
+        fact_basis: "Fact sheet: free clinic dates/hours (six Saturdays, 36 h)."
+      - change: "Moved the ED attending story out of the PS"
+        why: "It can live, shortened and honest, in the ED entry; the PS needs the one encounter where she acted."
+        fact_basis: "Fact sheet: ED interactions."
+      - change: "Connected the encounter to the lab ('the condition I had not controlled')"
+        why: "Makes her research identity a route into patient care rather than a substitute for it."
+        fact_basis: "Fact sheet: flow artifact (uncontrolled variable) and free clinic reflection."
+      - change: "Did NOT add feelings, a follow-up on the man, or a claim about health equity"
+        why: "None are in the fact sheet. An editor should ask her whether she ever learned what happened to him before adding anything."
+        fact_basis: "Fact sheet open_questions."
+
+  - type: text
+    heading: "10. Limitations of this analysis"
+    step: analysis
+    reveal: true
+    body: |
+      - **Everything is fictional**, including the outcome. The invented mid-cycle pattern was
+        designed to be consistent with several interpretations and should not be read as
+        evidence about how any real school evaluates applicants.
+      - **No school gave feedback.** We cannot know why any school invited, rejected or
+        waitlisted her. Associations in her outcome are not causes.
+      - **We see letter summaries, not letters.** Tone and emphasis in the full letters could
+        change the picture.
+      - **Interview performance is self-reported.** Her account of two weak answers is a
+        useful signal, but applicants often misjudge their own interviews in both directions.
+      - **Readers differ.** A reviewer with a research background may read the PS as
+        compelling and the patient framing as natural; a clinically oriented reviewer may read
+        the same paragraphs as a warning. Our analysis privileges the second reading because it
+        identifies risk, not because it is the only valid one.
+      - **We have not evaluated her as a person in a room.** The fact sheet suggests she is
+        warmer in person than on paper; that cannot be assessed from documents.
+      - **Character limits** reference AMCAS facts pending verification.
+
+  - type: callout
+    kind: principle
+    heading: Transferable principles
+    step: generalize
+    body: |
+      1. **Track whose question each paragraph answers.** If patients only appear as sources
+         of your questions, the reader learns about your curiosity, not your care.
+      2. **Recency, continuity and role** are separate kinds of clinical evidence. Hours alone
+         measure none of them well.
+      3. **Find the bridge.** Your strongest academic habit of mind probably shows up somewhere
+         in how you treat people. That experience may be small and may be the one you think is
+         least impressive.
+      4. **One story, one home.** Map stories across the PS, MMEs and secondaries before
+         writing, so each document shows something new.
+      5. **Decide degree paths on the life you want, not on the file you have.** Ask the
+         people living that life before you choose.

@@ -43,7 +43,7 @@ td.chk { text-align: center; } td.chk input { width: 1rem; height: 1rem; }
   <div class="queue">
     <h2>Today's recording queue</h2>
     <ol id="queue"></ol>
-    <div class="empty" id="queue-empty">Add artifacts with the “+ queue” button. Drag order is the order you add them.</div>
+    <div class="empty" id="queue-empty">Add artifacts with the “+ queue” button. Use ↑ to reorder.</div>
     <div style="margin-top:.6rem"><button class="btn" id="clear-queue">Clear queue</button></div>
   </div>
 
@@ -87,9 +87,9 @@ function render() {
   $("rows").innerHTML = rows.map(d => {
     const s = st[d.id] || {};
     const open = d.built ? `<a href="../exports/${d.id}.html">Open</a> · <a href="../exports/notes/${d.id}.html">Notes</a> · <button class="linkish" data-q="${d.id}">+ queue</button>` : "";
-    return `<tr class="${d.built ? "" : "planned"}"><td>${esc(d.id)}</td>
+    return `<tr class="${d.built ? "" : "planned"}"><td style="white-space:nowrap">${esc(d.id)}</td>
       <td><div class="t">${d.built ? `<a href="../exports/${d.id}.html" style="color:inherit;text-decoration:none">${esc(d.title)}</a>` : esc(d.title)}</div>
-      <div class="s">${esc(d.subseries)}${d.summary ? " — " + esc(d.summary) : ""}</div></td>
+      <div class="s">${esc(d.subseries)}${d.summary ? " — " + esc(d.summary.length > 150 ? d.summary.slice(0, 150).replace(/\s+\S*$/, "") + "…" : d.summary) : ""}</div></td>
       <td>${esc(d.series)}</td><td>${esc((d.format || "").replace(/_/g, " "))}</td>
       <td><span class="pill ${esc(d.status)}">${esc((d.status || "").replace(/_/g, " "))}</span></td>
       <td>${d.duration || ""}</td>

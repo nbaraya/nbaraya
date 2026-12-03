@@ -1,0 +1,42 @@
+id: APL-024
+label: "Isabel Santos — club officer, underselling (WAA-005) — fictional"
+fictional: true
+background: |
+  Senior, B.S. biomedical engineering. Grew up hiking with her family; works part-time
+  in a campus lab.
+academics: {gpa: "3.66 (self-reported)", notes: "Not used in WAA-005."}
+mcat: "Not used in WAA-005."
+experiences:
+  - name: "Treasurer, Outdoors Club"
+    org_type: Registered student organization, about 60 members on the roster, 20–30 active
+    dates: "Elected April 2023; served May 2023 – May 2025 (two terms)"
+    hours: "About 3 hrs/week during semesters, about 180 total"
+    responsibilities: |
+      Manages the club's student-government allocation and member dues; processes
+      reimbursements; runs the gear-rental inventory (tents, packs, stoves).
+    accomplishments: |
+      - When she took office, the club had lost eligibility for student-government
+        funding for one semester because the previous year's expense reports were filed
+        late and some receipts were missing. She reconstructed the outstanding report
+        from bank statements and members' emailed receipts, met with the student
+        government finance officer twice, and the club's eligibility was restored for
+        the following semester.
+      - Replaced the reimbursement process (members handing receipts to whoever was at
+        the meeting) with a shared form and a rule that receipts are uploaded within a
+        week; she has filed every report on time since.
+      - Moved gear checkout from a paper sign-out sheet to a shared spreadsheet with
+        return dates; started a pre-trip gear check after a tent went out missing poles.
+    interactions: |
+      Had to tell a popular senior officer that a trip expense he had paid for could not
+      be reimbursed because it was outside the approved budget; she explained the rule
+      and helped him submit it the right way the next time.
+    challenges: |
+      Did not enjoy being "the rules person"; worried about being disliked.
+observations: Realized "boring" administrative work decides whether a club can do anything.
+motivations: Thinks treasurer "isn't real leadership" and wrote a duty list.
+reflections: Learned to say no clearly and kindly; learned that systems prevent conflicts.
+personality: Conscientious, modest, precise.
+writing_characteristics: Accurate but generic; lists duties without context or stakes.
+open_questions:
+  - Size of the budget in dollars? (She does not want to state it; not provided.)
+  - How many trips did the club run per semester? (Not provided.)

@@ -1,0 +1,11 @@
+URL: https://www.bls.gov/oes/current/oes311121.htm
+FINAL: https://www.bls.gov/oes/current/oes311121.htm
+STATUS: 403
+TITLE: Access Denied
+
+
+ Bureau of Labor Statistics
+ Access Denied
+ The BLS is committed to providing data promptly and according to established schedules. Automated retrieval programs (commonly called "robots" or "bots") can cause delays and interfere with other customers' timely access to information. Therefore, bot activity that doesn't conform to BLS usage policy is prohibited.
+ We apologize for any inconvenience. If you believe we have made an error, please contact us.
+ Please contact your administrator with the error code: 0.f018d017.1796278006.9cd80761

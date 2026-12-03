@@ -1,0 +1,67 @@
+id: APL-077
+label: "Imani Castellanos (fictional applicant; used in SEC-003)"
+fictional: true
+background: |
+  Age 25. Grew up in a mid-sized city; father drives a city bus, mother is a dental
+  hygienist. B.A. in Biology (2023) from a public university. Two gap years working as a
+  medical scribe.
+academics: "Cumulative GPA 3.64; science GPA 3.55."
+mcat: "510 (127/128/127/128), taken May 2025"
+experiences:
+  - name: Medical scribe
+    org_type: Urgent care clinic (high volume, three physicians and two PAs rotating)
+    dates: "Aug 2023 - present"
+    hours: "about 3,100"
+    responsibilities: |
+      Real-time documentation in the EHR for physicians and PAs: history of present
+      illness, review of systems (ROS), exam findings as dictated, orders queued for
+      clinician signature. Clinicians review and sign every note.
+    accomplishments: |
+      Became a scribe trainer in March 2025; has trained five new scribes. Chart-quality
+      audit scores (a monthly random sample of ten charts reviewed by the scribe company's
+      QA lead) were in the high 80s percent her first months, and 97-100 percent each month
+      since February 2024.
+    interactions: |
+      THE FAILURE (December 2023, about four months into the job):
+      - To keep up on busy evenings, Imani had begun using a saved "normal ROS" text block
+        and deleting items the patient reported, rather than documenting only what was
+        actually asked.
+      - Dr. Abernathy (fictional), reviewing a note before signing, noticed the ROS said the
+        patient "denies chest pain, denies shortness of breath" for a patient seen for an
+        ankle injury; the physician had not asked those questions. She asked Imani where it
+        came from.
+      - Imani's first instinct was to say the template was how she'd been trained; another
+        scribe had shown it to her. Instead she said she had been using it to save time and
+        did not realize how many notes had it.
+      - She told her scribe lead the same day and helped identify notes from her recent
+        shifts that needed review; clinicians corrected them via addenda. No patient harm
+        was identified.
+      - She stopped using the block entirely. She began documenting ROS items only as asked,
+        and when a clinician did not ask an ROS question she left it out rather than filling
+        it in. She keeps a sticky note on her monitor: "Only what was said."
+      - When she became a trainer, she added a 15-minute section on templates and "phantom
+        negatives" to her training; the scribe company adopted her handout for the region's
+        new-hire packet in 2025.
+    challenges: |
+      Felt ashamed; worried she'd be fired. Speed dropped for about a month; she caught up.
+  - name: Volunteer, community fridge and pantry
+    org_type: Mutual-aid group
+    dates: "2021 - present"
+    hours: "about 300"
+    responsibilities: Restocking, weekly inventory.
+    accomplishments: ""
+    interactions: ""
+    challenges: ""
+observations: |
+  - Documentation is a clinical act; a note that says more than happened is not a time-saver.
+  - She learned her own pull toward a "how I was trained" defense.
+motivations: |
+  Wants to be the clinician signing the note; interested in family medicine.
+reflections: |
+  Is clear that the physician should also review notes, but that this doesn't change her
+  responsibility. Doesn't want the essay to sound like a confession for sympathy.
+personality: Even-keeled, direct, quietly exacting.
+writing_characteristics: |
+  Plain, concrete, uses short sentences; occasional dry line. Minimal adjectives.
+open_questions:
+  - Exactly how many notes were affected? (She remembers "around thirty" over three weeks; not verified.)

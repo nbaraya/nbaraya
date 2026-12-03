@@ -1,0 +1,190 @@
+id: APL-050
+label: "Renata (fictional applicant APL-050) — ten activities, drafting the Work/Activities section in spring 2026"
+fictional: true
+background: |
+  Renata is 22, a senior biology major (minor in public health) at Lakeshore
+  State University, a fictional large public university in a mid-sized Midwestern city.
+  She is a commuter student and has lived at home throughout college. Her parents
+  immigrated from Croatia in the late 1990s; her mother learned English as an adult while
+  working as a hotel housekeeper and later became a medical office receptionist; her
+  father is a self-employed tile installer. Renata grew up speaking Croatian at home and
+  is fluent in it. She paid her share of tuition and her car through work. Her
+  grandfather (maternal), who has Parkinson's disease and speaks mostly Croatian, moved
+  into the family home in January 2024. She is drafting her Work/Activities entries in
+  spring 2026 to apply in the following cycle. All organizations named below are
+  fictional.
+academics:
+  institution: Lakeshore State University (fictional)
+  major: Biology
+  minor: Public health
+  gpa_cumulative: 3.71
+  gpa_science: 3.62
+  trajectory: "3.41 freshman year (worked 25+ hrs/week at the diner); 3.80+ every semester since fall 2023"
+mcat: "513 (128/127/129/129), taken January 2026"
+campus_context:
+  commuter_students: "About 9,000 of the university's roughly 22,000 undergraduates commute (university's own figure as Renata recalls it; fictional)"
+experiences:
+  - name: Emergency department medical scribe
+    org_type: "Paid employment, clinical; ClearChart Scribes (fictional scribe company) placed at St. Brendan Regional Medical Center (fictional) emergency department"
+    dates: "December 2023 – present (May 2026)"
+    hours: "About 1,150 total; 1–2 shifts per week of 9–10 hours during the school year, 2–3 per week in summers; includes overnight and weekend shifts"
+    responsibilities:
+      - "Real-time documentation in the EHR for a rotating group of attending physicians and physician assistants"
+      - "Writes the history of present illness, review of systems and physical exam as the physician dictates or performs them; enters medical decision making as dictated"
+      - "Tracks returning lab and imaging results and tells the physician when they are back"
+      - "Drafts discharge instructions from templates for physician review and signature"
+      - "Usually 20–28 patients per shift"
+    accomplishments:
+      - "Became a scribe trainer in August 2025; supervised shadow shifts for four new scribes"
+    interactions:
+      - "Watched one attending, whom she worked with most often, re-take a history in which the triage note said chest pain began 'today' and the patient told the attending it began 'since Sunday'; the attending changed the workup. Renata now reads triage notes as a starting point rather than a settled fact."
+      - "Noticed that the same attending asked chest-pain patients the same core questions in the same order; Renata began pre-building the note structure before entering the room."
+    challenges:
+      - "Learning medical vocabulary fast in her first month; she kept a pocket notebook of terms and abbreviations"
+      - "Overnight shifts while taking organic chemistry"
+  - name: Hospice volunteer
+    org_type: "Volunteer, clinical-adjacent; Riverbend Hospice House (fictional), an inpatient hospice facility"
+    dates: "September 2024 – present (May 2026)"
+    hours: "About 190 total; Sunday afternoons, about 3 hours, plus three vigils (2–4 hours each)"
+    responsibilities:
+      - "Completed 16 hours of volunteer training before first visit"
+      - "Companionship visits to about 4–6 patients per shift: talking, reading aloud, helping set up meal trays"
+      - "Sitting with patients so family members can take a break"
+      - "Vigil volunteer: has sat three vigils with patients who were actively dying and had no family present"
+    accomplishments: []
+    interactions:
+      - "A man (composite) answered her questions in single words for several visits. She stopped trying to make conversation and began reading the newspaper crossword aloud; after a few clues he started giving answers. They did the crossword together every week after that until his death."
+      - "After her second vigil she felt relieved when it ended and then guilty about the relief. The volunteer coordinator told her that nearly every volunteer feels this."
+    challenges:
+      - "Early on she felt she had to fill silence and 'cheer people up'"
+  - name: Undergraduate research assistant, environmental health
+    org_type: "Research, unpaid (course credit for two semesters); Lakeshore State University Department of Public Health, community lead-in-water study"
+    dates: "January 2025 – present (May 2026)"
+    hours: "About 420 total; about 8 hours per week"
+    responsibilities:
+      - "Study question: whether tap water in older rental homes (built before 1950) in the city's Eastside neighborhood has higher lead levels than water in newer housing; the study also tracks which households complete testing, because the design depends on residents collecting a first-draw sample and returning the kit"
+      - "Recruited households door to door with a graduate student"
+      - "Picked up and logged returned water samples; maintained chain-of-custody records"
+      - "Linked each sample ID to county records of the home's construction year"
+    accomplishments:
+      - "112 samples logged and linked to housing records"
+      - "In phase one only about half of households that accepted kits returned them. Renata proposed text-message reminders and a second in-person visit; in phase two about three quarters returned kits."
+      - "Presented a poster on return rates and preliminary results at Lakeshore State Undergraduate Research Day, April 2026"
+    status: "Full analysis is part of a graduate student's master's thesis, in progress. No publication."
+    interactions:
+      - "Several tenants told her at the door that they had never been told how old their pipes were"
+    challenges:
+      - "Some residents were suspicious of door-to-door visits; flyers in Spanish and English helped"
+  - name: Conversation partner, adult English program
+    org_type: "Volunteer, community service; Northgate Community Center (fictional) adult English program"
+    dates: "January 2023 – present (May 2026)"
+    hours: "About 200 total; Tuesday evenings, 90 minutes"
+    responsibilities:
+      - "Paired with one or two adult learners per session"
+      - "Plans sessions around situations learners face that week, such as a pharmacy counter, a job interview, a phone call to a landlord, or a parent-teacher conference"
+    accomplishments: []
+    interactions:
+      - "A learner who works in a hotel laundry wanted to speak for herself at her son's parent-teacher conference instead of relying on her son to interpret. They wrote out her three questions; practiced until she could ask them without the card; then practiced what to say when she did not understand the teacher's answer ('Can you say that more slowly?' / 'Can you write that down?'). She later told Renata the conference went well."
+    challenges: []
+    personal_connection: "Renata's mother learned English as an adult. Renata tries to keep sessions low-pressure; her private rule is that learners should leave having said more than she did."
+  - name: Server, then shift lead
+    org_type: "Paid employment, non-medical; Halvorsen's Diner (fictional), family-owned restaurant"
+    dates: "June 2022 – July 2024"
+    hours: "About 2,100 total; about 20 hours per week during the school year, 32 in summer"
+    responsibilities:
+      - "Server: on Saturday doubles covered a section of six or seven tables through the breakfast rush"
+      - "Shift lead from September 2023: opened on Sundays, counted the cash drawer, assigned sections, could comp checks up to $25 without calling the owner"
+      - "Trained five new servers"
+    accomplishments:
+      - "Promoted to shift lead after about 15 months"
+    why: "The job paid her share of tuition and her car payments."
+    reason_left: "Left in July 2024 when her scribe hours increased."
+    interactions:
+      - "Regulars, including a group of retired steelworkers who came every weekday morning"
+    challenges:
+      - "Freshman-year grades were lower partly because she worked 25+ hours some weeks"
+  - name: Vice president, then president, Commuter Student Association
+    org_type: "Leadership, student organization; Lakeshore State University"
+    dates: "Vice president 2023–24; president 2024–25 (term ended May 2025)"
+    hours: "About 260 total; about 4 hours per week during terms"
+    responsibilities:
+      - "When she became vice president, meetings drew about eight regular attendees; evening events conflicted with members' jobs and long drives"
+      - "As president moved meetings to lunchtime in the commuter lounge; ended evening socials after two drew almost no one"
+      - "Ran a member survey; lack of a place to leave belongings between classes was the most common concern"
+      - "Took survey results to the student affairs office; met with staff three times"
+      - "Executive board of six"
+    accomplishments:
+      - "Regular attendance grew to about 25"
+      - "Thirty day-use lockers were installed in fall 2025, after her term ended"
+    challenges:
+      - "Evening socials failed; she stopped them rather than keep trying"
+  - name: Family caregiving (grandfather)
+    org_type: "Caregiving, family"
+    dates: "January 2024 – present (May 2026)"
+    hours: "About 10 hours per week; about 1,200 total"
+    responsibilities:
+      - "Fills his weekly pill organizer"
+      - "Drives him to monthly neurology appointments and interprets (Croatian–English) during them"
+      - "Keeps the symptom log his neurologist asked the family to maintain"
+      - "Covers weekend overnights so her mother can sleep"
+    accomplishments:
+      - "Noticed his stiffness was worse on days when his midday dose ran late; the family set a phone alarm for that dose, and Renata mentioned the pattern at his next appointment"
+    challenges:
+      - "Balancing overnights with scribe shifts and coursework"
+  - name: Club rowing
+    org_type: "Athletics, student-run club team; Lakeshore State University"
+    dates: "September 2022 – December 2023 (three semesters)"
+    hours: "About 550 total; six mornings a week, 5:30–7:30 a.m., during fall and spring seasons, plus winter erg (rowing machine) training"
+    responsibilities:
+      - "Started as a novice with no rowing experience; raced in the novice women's eight; moved to the varsity four in her second fall"
+      - "Club is student-run and dues-funded; helped organize two fundraising erg-a-thons"
+    reason_left: "Stopped in December 2023 when she began overnight and weekend scribe shifts."
+    accomplishments: []
+    challenges: []
+  - name: Physician shadowing, family medicine
+    org_type: "Shadowing; a community health clinic (fictional)"
+    dates: "One week in July 2024"
+    hours: "32"
+    responsibilities:
+      - "Observed visits ranging from well-child checks to diabetes follow-ups"
+    interactions:
+      - "In one visit the physician spent most of the appointment working out a lower-cost insulin with the patient and the clinic pharmacist"
+    challenges: []
+  - name: Peer tutor, general chemistry
+    org_type: "Paid employment (campus); Lakeshore State University Chemistry Learning Center"
+    dates: "August 2024 – present (May 2026)"
+    hours: "About 330 total; 6 hours per week during semesters"
+    responsibilities:
+      - "Drop-in tutoring for General Chemistry I and II; usually 10–15 students per shift"
+      - "Runs evening exam review sessions for about 30 students twice per semester"
+    accomplishments:
+      - "Started a running list of the errors she saw most often (unit conversions inside stoichiometry problems topped it every semester) and shared it with the lead tutor, who now uses it in new-tutor training"
+    approach: "Tries to have students do the next step themselves before she explains it, even when showing them would be faster"
+    challenges: []
+observations:
+  - "In the ED, histories change between triage and the physician's room; the physician's re-questioning matters."
+  - "Hospice: comfort did not require conversation."
+  - "Her grandfather's symptoms were tied to medication timing in a way the family could observe and report."
+motivations: |
+  Renata is drawn to medicine through a mix of the ED (she likes the reasoning she watches
+  physicians do in real time) and caregiving (being the person who notices and reports).
+  She has not settled on a specialty and says so. She does not frame her interest as a
+  childhood dream.
+reflections:
+  - "She came into hospice thinking comfort meant conversation; she now lets the patient set the pace."
+  - "Feeling relief after a vigil is not a failure of compassion."
+  - "She reads a triage note as a starting hypothesis."
+  - "She is proud of the diner job and dislikes the idea of dressing it up as 'medical'."
+personality: "Practical, dry sense of humor, organized, slightly impatient with jargon, quietly proud of working through college."
+writing_characteristics: |
+  Writes best when she is concrete; drifts into résumé language ("responsibilities
+  include") when tired and into borrowed emotional language when she thinks an entry is
+  supposed to be moving. Short sentences, occasional dry asides. Undersells caregiving
+  because she does not think of it as an "activity."
+open_questions:
+  - "Exact attendance numbers for Commuter Student Association before/after (she estimates 8 and 25)."
+  - "Whether the lead-in-water study has preliminary results she is allowed to state in numbers."
+  - "Whether she wants caregiving or hospice as a most meaningful experience."
+  - "Whether the shadowing physician would be a letter writer."
+  - "Exact number of exam-review sessions she has led."
+  - "Whether the four trained scribes count is final or ongoing."

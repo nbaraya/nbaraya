@@ -1,0 +1,74 @@
+id: APL-075
+label: "Celeste Arnaud (fictional applicant; used in SEC-003)"
+fictional: true
+background: |
+  Age 22, senior Microbiology major at a large research university. Parents are
+  accountants. Applying in the upcoming cycle without a gap year.
+academics: "Cumulative GPA 3.89; science GPA 3.86."
+mcat: "518 (130/129/129/130), taken January 2026"
+experiences:
+  - name: Undergraduate researcher, microbiology lab (biofilm project)
+    org_type: University research lab (PI, one postdoc, two graduate students, four undergraduates)
+    dates: "Sep 2023 - present"
+    hours: "about 900"
+    responsibilities: |
+      Independent undergraduate project testing whether a plant-derived compound reduces
+      biofilm formation in a bacterial strain, using a crystal-violet plate assay. Prepares
+      her own stock solutions and plates; supervised day-to-day by a postdoc, Dr. Feng
+      (fictional).
+    accomplishments: |
+      Presented a poster at the university research symposium in spring 2025 (after the
+      failure described below, using repeated data). Now training one new undergraduate.
+    interactions: |
+      THE FAILURE (fall 2024, what actually happened):
+      - She took over the assay from a graduating undergraduate whose written protocol
+        listed the compound stock concentration in mg/mL in one place and in mM in another.
+        The lab's reagent log recorded the correct stock concentration.
+      - Celeste prepared a new stock without checking the reagent log, using the wrong line
+        of the protocol, so her working concentrations were about ten times too high for
+        roughly eight weeks of experiments.
+      - Around week five, she noticed her negative-control wells looked unusually variable
+        and that the compound seemed to kill the bacteria outright rather than reduce
+        biofilm. She told herself it was the plate reader, which had recently been serviced,
+        and kept running plates. She did not mention it at lab meeting.
+      - In week eight, Dr. Feng asked to see her stock-preparation notes before a lab-meeting
+        update; together they found the error in about ten minutes. Eight weeks of data
+        were unusable for the question.
+      - Dr. Feng was calm; he told her the protocol was ambiguous and also that she should
+        have flagged the odd controls immediately. The PI asked her to fix the protocol.
+      - Afterward Celeste rewrote the protocol with a single units convention, added a
+        "verify against reagent log" step with a sign-off line, and began bringing
+        anomalies to lab meeting as a standing "weird results" slide. She has kept the
+        slide every meeting since (about 25 meetings). The new undergraduate she trains
+        uses the revised protocol.
+    challenges: |
+      Felt she had wasted lab resources; was embarrassed. Has a tendency to frame setbacks
+      as system problems because it feels less personal.
+  - name: Peer tutor, general chemistry
+    org_type: University tutoring center
+    dates: "Jan 2024 - present"
+    hours: "about 250"
+    responsibilities: Drop-in tutoring.
+    accomplishments: ""
+    interactions: ""
+    challenges: ""
+  - name: Hospice volunteer (patient companion)
+    org_type: Community hospice
+    dates: "Jun 2024 - present"
+    hours: "about 140"
+    responsibilities: Weekly visits, reading, sitting with patients.
+    accomplishments: ""
+    interactions: ""
+    challenges: ""
+observations: |
+  - The ambiguous protocol was real; the decision not to check and not to speak up was hers.
+motivations: Interested in infectious disease; enjoys research.
+reflections: |
+  In conversation, readily admits she "should have said something at week five," but her
+  first drafts emphasize the protocol and communication systems.
+personality: Polished, composed, a little guarded; strong presenter.
+writing_characteristics: |
+  Fluent, professional vocabulary ("communication breakdown," "documentation practices"),
+  passive voice when describing errors.
+open_questions:
+  - Did the error affect anyone else's work or the lab's budget materially? (Not documented beyond the lost time and reagents.)

@@ -1,0 +1,69 @@
+id: APL-026
+label: "Aaron Feld — one applicant, five 'tell me about yourself' answers (INT-001) — fictional"
+fictional: true
+background: |
+  Age 24. Grew up in a small town in central Ohio. Mother is a dental hygienist; father
+  owns a small heating and air-conditioning (HVAC) repair business with two employees.
+  One younger sister, in high school. First in his family to apply to medical school.
+  Worked summers for his father's business from age 15 through college (four summers
+  full-time on installs and service calls; ride-alongs as a kid from about age six, when
+  his father would ask homeowners what the furnace sounded like). As a kid he took apart
+  household electronics (once an old VCR he could not reassemble). Played high school
+  baseball for two years; was not a serious student early in high school. A guidance
+  counselor told him he was good at chemistry.
+academics:
+  school: State university (unnamed)
+  degree: "B.S. biochemistry, May 2024; minor in Spanish"
+  gpa: "3.61 (self-reported); weaker first year (C+ in general chemistry I), A/B after"
+mcat: "511 (self-reported)"
+experiences:
+  - name: Medical assistant, family medicine practice
+    org_type: Independent family medicine practice in a small town (unnamed), three physicians
+    dates: "July 2024 – present (gap years)"
+    hours: "About 3,400 (full-time)"
+    responsibilities: |
+      Rooms patients, takes vitals and histories for the chief complaint, reconciles
+      medication lists, gives vaccines under protocol, schedules follow-ups, handles
+      prior-authorization paperwork.
+    interactions: |
+      A patient (composite; a farmer in his sixties with type 2 diabetes) repeatedly
+      missed his three-month follow-ups in late summer and fall. While rooming him,
+      Aaron asked why; the patient said harvest. Aaron mentioned it to the physician
+      (Dr. R., fictional), who began scheduling his visits in winter and early summer
+      and adjusted his plan around harvest season. Aaron now asks patients who miss
+      visits what their year looks like and notes it in the chart.
+      Aaron noticed that patients often describe symptoms imprecisely ("it feels
+      funny"), and that the physicians' follow-up questions resemble how his father
+      diagnoses a furnace from a homeowner's description ("what does it sound like,
+      when does it happen").
+  - name: Undergraduate research, plant biochemistry lab
+    dates: "Jan 2022 – May 2024"
+    hours: "About 800"
+    responsibilities: Enzyme kinetics assays on a plant enzyme; one poster at a university undergraduate research day (April 2024).
+  - name: Free clinic volunteer, intake (Saturdays)
+    dates: "Sept 2022 – present"
+    hours: "About 260"
+    responsibilities: Intake and Spanish-language check-in support (not certified interpreter).
+  - name: HVAC helper, father's business
+    dates: "Summers 2017 – 2023"
+    hours: "About 1,800"
+    responsibilities: Installs, service calls, carrying equipment, talking with homeowners.
+observations: |
+  Thinks the most useful skill he has is asking people "what does it sound like" —
+  getting a good description out of someone who doesn't have the vocabulary.
+motivations: |
+  Interested in family medicine, especially in small towns, but genuinely undecided.
+  Likes continuity — seeing the same patients repeatedly — and the problem-solving
+  of an undifferentiated complaint.
+reflections: |
+  Took a while to take school seriously; general chemistry I was a wake-up call.
+  Used to be embarrassed that his background was "trades, not medicine"; now sees it
+  as relevant.
+personality: |
+  Practical, dry humor, tends to undersell himself, warms up once talking about
+  specifics. Gets nervous with open-ended questions and either over-prepares or
+  deflects with jokes.
+hobbies: Cooks for his roommates on Sundays; restores old bicycles.
+open_questions:
+  - Has the harvest-season scheduling changed the farmer's control? (Unknown; must not be claimed.)
+  - What specifically draws him to small towns beyond having grown up in one? (Partly unarticulated.)

@@ -1,0 +1,627 @@
+id: SEC-001
+series: Secondary Essay Laboratory
+subseries: Why our school and mission alignment
+title: Five "why our school" essays
+format: variants
+stage: [secondary]
+status: in_review
+fictional: true
+applicants: [APL-070]
+sources: []
+summary: |
+  One fictional applicant, one fictional medical school, five answers to the same "why us"
+  prompt: generic, program-listing, polished flattery, earnest but mismatched, and
+  thoughtful. We run two tests on each (the swap test and the evidence test), rebuild the
+  program-listing draft, and set out how to research a real school's mission honestly,
+  including what not to do.
+metadata:
+  alt_titles:
+    - "Would your 'why us' essay work for any other school? The swap test"
+    - "Five 'why our school' essays for one school, from flattery to fit"
+  thumbnail: "A secondary essay with the school name crossed out and three other school names written over it in marker. Text: 'Still works? Problem.'"
+  youtube_description: |
+    Most "why our school" essays fail one of two tests. Swap in another school's name and
+    the essay still works. Or ask where the applicant's evidence is, and there isn't any.
+    In this workshop we read five answers to one fictional school's prompt, all by the same
+    fictional applicant (a two-year EMT with free-clinic and data experience): a generic
+    one, a program list, a polished piece of flattery, an earnest essay about a program she
+    has no evidence for, and one that connects her actual experiences to specific features
+    and says plainly what she doesn't know yet. Then we rebuild the program-list draft and
+    talk about researching a real school ethically: what to read, how to take notes, and
+    why you shouldn't name-drop faculty you've never spoken with.
+
+    The school (Kestrel Plains College of Medicine), its programs, the applicant and all
+    essays are fictional and created for teaching. Nothing here guarantees any outcome.
+  duration_min: 30
+  audience: "Applicants writing secondary essays, especially 'why us' and mission-fit prompts"
+  objective: "Test a 'why our school' essay with the swap test and the evidence test, and revise it so specific school features connect to specific things the applicant has actually done or observed."
+  related: [SEC-002, SEC-003, SCHOOL-001, INT-002, PS-004]
+presenter_notes:
+  hook: "Response 3 is the best-written essay of the five. It's also the one I'd be most worried about. Watch for why."
+  objective: "Viewers can run the swap and evidence tests on their own drafts and know what honest school research looks like."
+  discussion_points:
+    - "The school profile is the 'answer key' for specificity, the fact sheet is the answer key for evidence. A 'why us' essay is the overlap of two documents."
+    - "Response 2 is what most diligent applicants actually write. It's not bad. It is a brochure with a résumé stapled to it."
+    - "Response 3: flattery reads as conviction on first pass. The swap test exposes it once you change program names. The faculty name-drop is the integrity risk."
+    - "Response 4: earnestness is not evidence. The essay asserts a feeling ('I often felt that care was fragmented') that the fact sheet does not support, and overstates the capstone's finding."
+    - "Response 5 admits uncertainty about the school's flagship program. Discuss the competing view: a mission-driven school might want more commitment. Argue why honest interest plus evidence is usually more credible than a promise, but note readers differ."
+    - "Swap test has a limit: an essay can pass it by naming programs and still say nothing about the applicant (Response 2). That's why the evidence test exists."
+  highlight:
+    - "Response 1: 'the supportive culture at Kestrel Plains' (nothing in the profile says this)."
+    - "Response 3: 'Reading about Dr. Halvard Moen's work on interfacility transfer outcomes, I was inspired...'"
+    - "Response 3: 'every community deserves a physician who stays' (an implied promise)."
+    - "Response 4: 'my capstone research on EMS response times showed me how much location affects care' versus the fact sheet limitation."
+    - "Response 5: 'I don't want to promise the Highlands something I haven't tested.'"
+  reveal_sequence:
+    - "Fiction callout, then the school profile; read it like an applicant would, noting features."
+    - "Prompt and fact sheet summary; ask viewers which three features Dana has real evidence for."
+    - "Read all five responses straight through, no evaluations. Viewers rank them."
+    - "Viewer questions."
+    - "Reveal evaluations 1 through 5."
+    - "Swap test and evidence test table."
+    - "Cross-cutting critiques."
+    - "Rebuild Response 2."
+    - "Researching a real school ethically; transferable lessons."
+  caveats:
+    - "Kestrel Plains is invented; real schools may have similarly named programs. Never assume a real school has any of these features."
+    - "We don't know how any particular admissions reader scores 'why us' essays. These are educational judgments, not official criteria."
+    - "Word limits, prompts and whether a school even asks 'why us' vary; check each school's own secondary."
+    - "Response 5 is strong because of Dana's facts. Copying its structure without facts like hers produces a hollow imitation."
+  key_lessons:
+    - "Swap test: if another school's name fits, the essay is about medical school in general, not this one."
+    - "Evidence test: every reason you give for wanting a feature should trace to something you did or saw."
+    - "Two or three well-connected features beat seven listed ones."
+    - "Honest uncertainty is allowed; promises you can't support are not."
+    - "Research the school like a reader, not a flatterer: never name-drop people or programs you haven't actually engaged with."
+sections:
+  - type: callout
+    kind: fiction
+    body: |
+      **Everything here is fictional.** Kestrel Plains College of Medicine, the Tamarack
+      Highlands, the city of Harlow, every program and faculty name in the profile, the
+      prompt, the applicant (Dana Lindqvist) and all five essays were invented for teaching.
+      Any resemblance to a real school's programs is coincidental. No essay was submitted
+      or accepted anywhere. Do not copy these essays or borrow experiences from them.
+
+  - type: text
+    heading: What a "why us" essay is for
+    step: present
+    body: |
+      A "why our school" secondary is a matching exercise between two documents: what the
+      school actually offers and is trying to do, and what the applicant has actually done
+      and noticed. The essay lives in the overlap. Too far toward the school and it becomes
+      a brochure; too far toward the applicant and it becomes a second personal statement
+      with the school's name on top.
+
+      Below are both documents (a fictional school profile and a fact sheet summary for
+      one fictional applicant), then five responses from that same applicant. Because the
+      applicant is held constant, the differences between responses are differences in
+      choices, not in experiences.
+
+  - type: text
+    heading: "School profile (fictional): Kestrel Plains College of Medicine"
+    step: present
+    body: |
+      **Location and region.** Kestrel Plains College of Medicine (KPCOM) is located in
+      Harlow, a city of about 180,000 that serves as the medical hub for the Tamarack
+      Highlands, a 14-county region of small towns, farms, and former timber and mining
+      communities. Most Highlands towns are 20 to 120 miles from Harlow. Several small
+      hospitals in the region have reduced services in the last decade, and patients needing
+      cardiac, trauma or specialty care are usually transferred to Tamarack Regional Medical
+      Center in Harlow. The region's population is older than the state average.
+
+      **Mission statement.** "Kestrel Plains educates physicians to practice where they are
+      needed, in partnership with the communities that help train them, and studies the
+      health of small-town and rural populations so that care in the Highlands gets better,
+      not just closer."
+
+      **Class size.** 96 students per year.
+
+      **Curriculum structure.** Pass/fail grading in years one and two. An 18-month
+      systems-based preclinical curriculum, followed by clinical training.
+
+      **Distinctive programs.**
+
+      1. **Thursday Practice.** From the first month, every student spends Thursday
+         afternoons with the same community preceptor (family medicine, pediatrics or
+         internal medicine) for the full preclinical period.
+      2. **Care Beyond the Clinic.** A three-week first-year block in which students ride
+         with county EMS crews, accompany home health nurses, and work with the Tamarack
+         County community paramedic program, which visits patients at home after hospital
+         discharge and checks on frequent 911 callers.
+      3. **Second Street Clinic.** A student-run free clinic in Harlow, open Saturday
+         mornings. Students run intake, a medication assistance desk (helping patients enroll
+         in manufacturer assistance programs and track renewals), and follow-up phone calls,
+         supervised by volunteer faculty.
+      4. **Highlands Longitudinal Track.** Twelve students per class spend their entire
+         third year based in one of six small-town clinics, following a panel of patients
+         across specialties instead of rotating through block clerkships. Housing is provided.
+         Students apply during the first year.
+      5. **Community Question project.** Every student completes a required scholarly
+         project answering a question posed by a county health department or clinic partner,
+         supported by the Highlands Health Data Lab.
+
+      **Faculty research highlighted on the school's site** includes Dr. Halvard Moen's
+      studies of interfacility transfer outcomes in the region.
+
+  - type: text
+    heading: "The prompt (fictional)"
+    step: present
+    body: |
+      > *Kestrel Plains' mission asks our graduates to practice where they are needed. Why
+      > are you applying to Kestrel Plains, and what would you bring to, and take from, our
+      > curriculum and communities?* **(300 words maximum)**
+
+      This prompt was written for this workshop. Real secondary prompts, word or character
+      limits, and whether a school asks a "why us" question at all vary by school and year.
+
+  - type: dossier
+    heading: "Applicant APL-070: Dana Lindqvist (fictional) — fact sheet summary"
+    step: present
+    metrics:
+      - {label: Age, value: "25"}
+      - {label: Degree, value: "B.S. Public Health, 2023; post-bacc courses 2023-24"}
+      - {label: GPA, value: "3.58 cumulative / 3.49 science"}
+      - {label: MCAT, value: "512"}
+      - {label: Main experience, value: "EMT, county ambulance, about 2,300 hours since Aug 2023"}
+    body: |
+      - **EMT on a county ambulance service** (suburban and outlying township coverage).
+        About one shift in four on the transfer unit, moving patients from two small
+        critical-access hospitals at the county's edge to the regional cardiac and trauma
+        center, a 55-75 minute drive. A transfer patient asked her three times how her
+        husband, who did not drive on highways, would get to the city; Dana asked the
+        charge nurse and passed along a social work number, and never learned what
+        happened. A frequent caller (older man, COPD, lives alone) called the ambulance
+        "the only doctor that comes to me"; her county has **no community paramedic
+        program**. She once realized she'd said "cath lab" to a patient for 40 minutes
+        without explaining it.
+      - **Free clinic medication assistance desk**, about 260 hours (2021-2023). After a
+        patient rationed insulin for about two weeks because renewal paperwork went to an
+        old address, she replaced the paper renewal calendar with a shared spreadsheet with
+        reminder dates. She finds the work tedious and says so.
+      - **Capstone/research**, about 400 hours: coded county EMS call data in R; compared
+        response times for township versus suburban addresses. Her mentor asked whether
+        longer township times reflected distance or staffing; **she couldn't tell from the
+        data** and wrote it up as a limitation.
+      - Grocery cashier and shift lead through college.
+      - **What she thinks:** undecided between emergency medicine and family medicine.
+        **Has never lived in a small town and doesn't know whether she'd be happy in one.**
+        No clinic-based primary care experience. No documented contact with rural
+        physicians or with Kestrel Plains.
+      - **Voice:** short declarative sentences, dry, understated; dislikes grand statements.
+
+  - type: variants
+    heading: Five responses from the same applicant
+    step: present
+    items:
+      - label: "Response 1"
+        context: "243 words"
+        text: |
+          I am applying to Kestrel Plains College of Medicine because I am looking for a medical school that will challenge me academically while supporting me as a person. Throughout my journey toward medicine, I have learned that the best physicians combine scientific excellence with compassion, and I believe Kestrel Plains offers the ideal environment for developing both.
+
+          As an EMT, I have cared for patients during some of the most stressful moments of their lives. These experiences taught me the importance of clear communication, teamwork, and remaining calm under pressure. I want to attend a school that values these qualities and offers early clinical exposure so students can begin building these skills from day one.
+
+          I am also drawn to Kestrel Plains' commitment to service and to underserved communities. My work at a free clinic showed me how barriers to access affect patient outcomes, and I hope to continue serving vulnerable populations as a medical student and physician.
+
+          Finally, I value collaborative learning. I thrive when working with peers who push me to grow, and I believe the supportive culture at Kestrel Plains would allow me to become the best physician I can be. In return, I would contribute my work ethic, my experience in emergency care, and my dedication to patients.
+
+          I am confident that Kestrel Plains is the right place for me to pursue my goal of becoming a compassionate, skilled physician, and I would be honored to join your community.
+        verdict: "Generic: fails the swap test"
+        evaluation: |
+          **What it does well.** It is clean, courteous, and error-free, and it mentions
+          two real experiences (EMT work, free clinic). Nothing in it is false.
+
+          **The core problem.** Replace "Kestrel Plains" with any other school name and not
+          one sentence breaks. The only school-specific claims are ones every school would
+          accept as true of itself: "commitment to service," "early clinical exposure,"
+          "supportive culture." The phrase ==the supportive culture at Kestrel Plains== is
+          worse than generic: nothing in the profile says anything about culture, so the
+          applicant is asserting something she cannot know. A reader at Kestrel Plains learns
+          that Dana wants to go to medical school, not that she wants to go *here*.
+
+          **The experiences are summarized, not used.** "These experiences taught me the
+          importance of clear communication" converts 2,300 hours into a claim any applicant
+          could make. Dana has a genuinely relevant example (saying "cath lab" for 40
+          minutes without explaining it) and the essay doesn't use it.
+
+          **Why it matters.** A "why us" essay is one of the few places a school can see
+          whether you've thought about its mission. A generic answer doesn't hurt because it
+          is wrong; it hurts because it wastes the one place you could show you've done that
+          thinking. It also reads as a sign that the essay was pre-written and reused.
+
+          **Principle.** Every sentence about the school should be one that would be false,
+          or at least odd, at another school.
+      - label: "Response 2"
+        context: "250 words"
+        text: |
+          Kestrel Plains offers a curriculum that matches my goals at every stage. In the first two years, pass/fail grading would let me focus on mastery rather than competition, and the 18-month preclinical curriculum would get me into clinical work sooner. Thursday Practice would pair me with a community preceptor from my first month, building my clinical skills early.
+
+          The Care Beyond the Clinic block, with time alongside EMS crews, home health nurses, and community paramedics, would build on my two years as an EMT. Second Street Clinic would let me continue the free-clinic work I did at a medication assistance desk, and I would be excited to volunteer there throughout medical school.
+
+          In my third year, I would apply to the Highlands Longitudinal Track. Following a panel of patients across specialties for a full year in a small-town clinic would give me a continuity that traditional block rotations cannot. The Community Question project would let me apply the R and data-cleaning skills I developed in my capstone on EMS response times to a question that matters to a county health department.
+
+          Finally, Kestrel Plains' mission of training physicians to practice where they are needed resonates with me. I want to serve patients who face barriers to care, and Kestrel Plains' programs would prepare me to do that.
+
+          From Thursday Practice to the Highlands Track, Kestrel Plains offers the opportunities I am looking for, and I would bring my experience in emergency care, free-clinic work, and data analysis to its community.
+        verdict: "Program list: passes swap, fails evidence"
+        evaluation: |
+          **What it does well.** This is what most careful applicants write, and it is
+          better than Response 1. It names seven real features of the school accurately and
+          pairs several with a real experience (EMT with Care Beyond the Clinic; medication
+          desk with Second Street; capstone with Community Question). It passes the swap test:
+          change the school name and the program names stop making sense.
+
+          **The core problem: pairing is not connecting.** Each paragraph follows the same
+          formula: *feature, then résumé line, then "would build on."* We learn that Dana's
+          résumé contains an EMT job and that Kestrel Plains contains an EMS block. We never
+          learn what Dana noticed on the ambulance that makes her want to see what community
+          paramedics do. The fact sheet has that answer (a frequent caller in a county
+          without a community paramedic program) and the essay leaves it on the table.
+
+          **Too many features, none explained.** Pass/fail grading and an 18-month
+          preclinical curriculum are offered by many schools, so mentioning them adds length
+          without adding fit; ==would get me into clinical work sooner== is a reason any
+          applicant could give. Seven features in 250 words is about 35 words each, which
+          is enough to name a program and not enough to say why it matters to this person.
+
+          **A quiet overstatement.** ==In my third year, I would apply to the Highlands Longitudinal Track== states a plan Dana hasn't actually formed; the fact sheet says
+          she doesn't know whether she would be happy in a small town. It isn't a lie (she
+          might apply), but it is the kind of confident sentence that invites an interviewer
+          to ask "why rural?" and get an answer she doesn't have.
+
+          **Mission sentence.** ==Kestrel Plains' mission ... resonates with me== is the
+          weakest line. "Resonates" is a claim; the essay doesn't show which part of the
+          mission connects to what.
+
+          **Principle.** Choose the two or three features where you can explain *why*
+          from your own experience, and spend your words on the why. Listing proves you read
+          the website; connecting proves you thought about it. (We rebuild this response
+          below.)
+      - label: "Response 3"
+        context: "261 words"
+        text: |
+          Some medical schools talk about serving communities. Kestrel Plains was built to do it. When I first read your mission, to educate physicians "to practice where they are needed," I felt something rare in this process: recognition. Here was a school that understood what medicine is for.
+
+          Kestrel Plains' commitment to the Tamarack Highlands is visionary. As small hospitals struggle and patients travel long distances for care, your college has chosen not to look away. The Highlands Longitudinal Track, Second Street Clinic, and the Community Question project are not just programs; they are a promise to the people of the region, and they reflect a culture of humility and partnership that I deeply admire. Reading about Dr. Halvard Moen's work on interfacility transfer outcomes, I was inspired by the way Kestrel Plains faculty turn research into real change.
+
+          My own path has prepared me to honor that promise. As an EMT, I have transported patients from small hospitals to a regional center, and I have seen how distance shapes care. Those drives taught me that geography should never determine destiny.
+
+          Kestrel Plains would not just train me to be a doctor; it would teach me to be the kind of doctor the Highlands deserves. I would bring the same dedication your faculty and students show every day, and I would be proud to carry your mission forward wherever I practice.
+
+          Few schools inspire me the way Kestrel Plains does. It would be a privilege to learn among people who believe, as I do, that every community deserves a physician who stays.
+        verdict: "Polished flattery: highest risk"
+        evaluation: |
+          **Why it persuades on first read.** It has rhythm, confidence and a strong opening
+          contrast. It quotes the mission, names the region and three programs, and connects
+          to Dana's real transfer runs. Many readers would call it the best-written of the
+          five. It is also the one most likely to backfire.
+
+          **Problem 1: praise in place of reasons.** ==visionary==, ==chosen not to look away==, ==a culture of humility and partnership that I deeply admire==. These
+          sentences tell the school what it is. The school already has an opinion of itself;
+          it asked what Dana would bring and take. Of 261 words, roughly half describe the
+          school's virtues. Do a modified swap test: replace the three program names with
+          another school's programs, and the essay still works, because the programs are
+          only listed as evidence of virtue, never connected to Dana.
+
+          **Problem 2: the faculty name-drop.** ==Reading about Dr. Halvard Moen's work on interfacility transfer outcomes, I was inspired...== Nothing in the fact sheet says
+          Dana has read his work; she presumably saw his name on the website. This is the
+          most common integrity trap in "why us" essays. If an interviewer at Kestrel Plains
+          asks, "What did you find interesting in Dr. Moen's work?" there is no good answer.
+          And here it is especially wasteful: Dana *does* have firsthand experience with
+          interfacility transfers. If she had actually read a study of transfer outcomes, the
+          honest version ("I've done about one transfer shift in four for two years; I
+          wondered whether X, and Dr. Moen's paper on Y...") would be powerful. Without that,
+          the name is decoration.
+
+          **Problem 3: the slogan replaces the observation.** ==Those drives taught me that geography should never determine destiny.== Dana has a specific, unresolved story
+          (the woman worried about her husband) that shows exactly what distance does to a
+          family. The slogan is more quotable and says less.
+
+          **Problem 4: promises she can't back.** ==every community deserves a physician who stays== implies Dana intends to be that physician. The fact sheet says she
+          doesn't know whether she'd be happy in a small town. Mission-driven schools are
+          likely to read mission language closely, so borrowing it as a promise is risky:
+          it invites questions she can't answer.
+
+          **Voice.** This doesn't sound like Dana, who writes in short, dry, understated
+          sentences. An essay that reads differently from the rest of the application
+          is noticeable.
+
+          **Principle.** Admiration is not a reason. Replace each compliment with what you
+          would *do* with the feature and why, based on something you've done.
+      - label: "Response 4"
+        context: "285 words"
+        text: |
+          The Highlands Longitudinal Track is the reason I am applying to Kestrel Plains. I have always been drawn to the idea of practicing in a small town, where a physician knows patients not as chart numbers but as neighbors: the teacher at the school, the man who runs the hardware store, the family down the road. I want to be that kind of doctor.
+
+          Growing up in the suburbs, I often felt that care was fragmented and impersonal. In a small community, I imagine continuity happens naturally. You see the same patients at the clinic and at the grocery store, and you care for whole families across generations. The Highlands Track, with its year-long placement in a small-town clinic and its panel of patients followed across specialties, would let me begin practicing that kind of medicine as a student.
+
+          I know rural medicine has challenges. Resources are limited, and physicians must be resourceful generalists. But I believe those challenges would make me a better physician, and I am ready to embrace them. I would welcome the chance to learn from preceptors who have built their lives in these communities.
+
+          My work as an EMT has prepared me to think on my feet with limited resources, and my capstone research on EMS response times showed me how much location affects care for people in outlying townships. I would bring that perspective, along with my enthusiasm, to the Highlands Track and the towns that host it.
+
+          Ultimately, I hope to return to a community like the ones in the Tamarack Highlands after residency and build a practice where I can care for people over a lifetime. Kestrel Plains is the school that can help me get there.
+        verdict: "Earnest but mismatched"
+        evaluation: |
+          **What it does well.** It is sincere and focused: one program, explored in some
+          depth, with a clear reason (continuity). It acknowledges challenges. It passes the
+          swap test. An inexperienced reader might rate it highly for "fit."
+
+          **The core problem: the interest is real; the evidence is imagined.** The essay is
+          built on ==I imagine continuity happens naturally== and ==the teacher at the school, the man who runs the hardware store==. These are images of small-town life, not
+          observations from it. Dana has never lived in a small town and has no documented
+          contact with rural clinics or physicians. A reader at a school whose whole mission
+          is rural care has probably read many essays with the hardware-store image and can
+          tell projection from experience.
+
+          **Romanticizing is a recognizable risk.** "Neighbors," "whole families across
+          generations," "challenges would make me a better physician": rural practice
+          appears as a reward rather than a job with costs (isolation, call burden,
+          limited backup). ==I am ready to embrace them== is a claim of readiness with
+          nothing behind it.
+
+          **An unsupported feeling.** ==Growing up in the suburbs, I often felt that care was fragmented and impersonal.== The fact sheet contains no such experience. Whether or
+          not Dana half-believes it, it is there to set up a contrast, not because it
+          happened. Essays that manufacture a backstory to fit a program are the ones
+          interviews unravel.
+
+          **An overstated finding.** ==my capstone research on EMS response times showed me how much location affects care== goes further than her research did. Her own
+          write-up said she couldn't separate distance from staffing. An interviewer who
+          asks about the capstone will hear a more careful answer than the essay gave,
+          which undercuts the essay.
+
+          **The promise.** ==I hope to return to a community like the ones in the Tamarack Highlands== commits to something she has told no one, including herself.
+
+          **What's salvageable.** Her real interest in continuity is genuine and connects
+          to something true: as an EMT she sees patients for under an hour and never learns
+          what happened. That is a better foundation for interest in the Highlands Track
+          than a hardware store.
+
+          **Principle.** It is fine to be interested in a program you have no experience
+          with. Say so, and say what draws you, in terms of things you *have* seen. Don't
+          build a past to fit it.
+      - label: "Response 5"
+        context: "297 words"
+        text: |
+          Most of what I know about distance in medicine, I learned in the back of an ambulance. About one shift in four, my crew runs transfers from two small hospitals at the edge of our county to the regional cardiac center. On one drive, a woman headed for a catheterization asked me three times how her husband would get to the city, because he didn't drive on highways. I didn't know. I asked the charge nurse, passed along a social work number, and never learned what happened.
+
+          That drive is why the Care Beyond the Clinic block caught my attention. I've only seen the stretch between hospitals. I want to see what home health nurses and community paramedics see before anyone calls 911. Our county has no community paramedic program; a man my crew saw almost monthly called the ambulance "the only doctor that comes to me." I want to understand what such a program changes, and what it can't.
+
+          I can also contribute. At a free clinic's medication desk, I replaced a paper renewal calendar with a shared spreadsheet after a patient rationed insulin for two weeks because his paperwork went to an old address. Second Street has the same desk. I know how tedious that work is, and how much rides on it.
+
+          What I don't know yet is whether I belong in the Highlands Longitudinal Track. I have never lived in a small town, and I don't want to promise the Highlands something I haven't tested. My capstone found longer EMS response times for township addresses, but I couldn't tell whether distance or staffing explained them. I'd bring that kind of question to a Community Question project, and I'd want my first two years here to help me answer a similar one about myself.
+        verdict: "Thoughtful and specific, with tradeoffs"
+        evaluation: |
+          **Why it works.** Three features (Care Beyond the Clinic, Second Street's
+          medication desk, Community Question), each tied to something Dana did or saw, and
+          each with a *reason*, not just a pairing:
+
+          - Care Beyond the Clinic connects to two observations: the transfer patient whose
+            family logistics no one had planned for, and the frequent caller in a county
+            with no community paramedic program. She explains what she wants to learn
+            (==what such a program changes, and what it can't==), which also shows she
+            isn't assuming the program is a solution.
+          - The medication desk paragraph shows contribution with a concrete action and its
+            cause. ==I know how tedious that work is, and how much rides on it== is honest
+            in a way that signals she has actually done it.
+          - The capstone is described *accurately*, including its limitation. Compare
+            Response 4's overstatement.
+
+          **The honest paragraph.** ==I don't want to promise the Highlands something I haven't tested== addresses the school's flagship program by declining to fake a
+          commitment. It then turns that uncertainty into a reason to attend (the first two
+          years as a test), which is itself an answer to "what would you take from our
+          curriculum."
+
+          **It sounds like her.** Short sentences, no adjectives doing the work, a dry
+          closing turn. The opening line makes a modest claim and immediately supports it.
+
+          **Competing interpretation.** Some readers at a mission-driven school may want a
+          clearer statement of intent to practice in underserved or rural areas, and could
+          read the last paragraph as lukewarm. That is a real tradeoff. The counterargument:
+          a commitment without evidence is easy to write and easy to discount, while
+          interest plus evidence plus candor is harder to fake. If Dana *does* come to want
+          rural practice (for example after visiting or talking with rural physicians), she
+          should say so, with that evidence. She shouldn't write it before it's true.
+
+          **What it could still do better.** It uses 297 of 300 words, leaving no room;
+          "take from" is mostly implied. The mission statement's research clause ("studies
+          the health of small-town and rural populations") is touched only through the
+          Community Question line. And it never mentions Thursday Practice, which would
+          give her the clinic-based continuity she has never had; a version that traded
+          the capstone sentence for that could be equally strong.
+
+          **Principle.** Specific feature + specific experience + a reason that links them +
+          honesty about what you don't know.
+
+  - type: questions
+    heading: Before the analysis
+    step: reason
+    items:
+      - "Rank the five responses before reading the evaluations. Did you rank Response 3 above or below Response 2? Why?"
+      - "Which three Kestrel Plains features does Dana have real evidence for? Which features does she have none for?"
+      - "Find every sentence in Responses 1 and 3 that would still be true at a different medical school."
+      - "Response 4 sounds sincere. What, specifically, would an interviewer ask that it couldn't survive?"
+      - "Response 5 openly says Dana doesn't know whether she belongs in the school's flagship program. Is that a risk or a strength? Make the case both ways."
+      - "Where in Response 3 does the applicant claim knowledge she probably doesn't have?"
+
+  - type: table
+    heading: The swap test and the evidence test
+    step: analysis
+    reveal: true
+    caption: |
+      **Swap test:** replace the school's name (and, harder version, its program names)
+      with another school's. Does the essay still work? If yes, it's about medical school,
+      not this school. **Evidence test:** for each reason given, can you point to a line in
+      the applicant's fact sheet that supports it? Judgments are ours, for teaching.
+    columns: [Response, "Swap test (name only)", "Swap test (name + programs)", Evidence test, What fails]
+    rows:
+      - ["1 Generic", "Fails: works anywhere", "Fails", "Weak: experiences mentioned only as claims", "No school-specific content; asserts a 'supportive culture' it can't know"]
+      - ["2 Program list", "Passes", "Partly fails: features are interchangeable labels", "Partial: experiences paired, never explained", "Breadth over depth; plan for Highlands Track not supported"]
+      - ["3 Flattery", "Passes", "Fails: praise works for any mission-driven school", "Fails in places: faculty name-drop, implied commitment", "Compliments instead of reasons; integrity risk"]
+      - ["4 Mismatched", "Passes", "Passes", "Fails: rural interest rests on imagined scenes and an unsupported backstory", "Projection; overstated research finding; unearned promise"]
+      - ["5 Thoughtful", "Passes", "Passes", "Passes: every reason traces to a fact-sheet line", "Tight on words; 'take from' implied; one feature (Thursday Practice) unused"]
+
+  - type: critique
+    heading: Four patterns worth catching in your own draft
+    step: analysis
+    reveal: true
+    items:
+      - passage: "Response 1: \"I believe the supportive culture at Kestrel Plains would allow me to become the best physician I can be.\""
+        problem: |
+          A claim about the school that nothing in the applicant's research supports.
+          "Culture," "community," "collaborative environment" are the most common
+          unsupported assertions in "why us" essays.
+        why: |
+          Applicants rarely know a school's culture before interviewing. Asserting it
+          signals either reuse of a template or a guess dressed as knowledge.
+        alternative: |
+          If you have actually learned something about culture (from a current student, an
+          admissions event, the school's own description), say where you learned it and
+          what specifically struck you. Otherwise, leave culture out.
+        principle: Only claim to know what you could explain the source of.
+      - passage: "Response 3: \"Reading about Dr. Halvard Moen's work on interfacility transfer outcomes, I was inspired...\""
+        problem: |
+          A faculty name used as proof of interest, with no sign the applicant read or
+          engaged with the work.
+        why: |
+          Faculty members may read or interview. A name-drop that can't survive one
+          follow-up question damages credibility for the rest of the application. It also
+          crowds out Dana's real, firsthand transfer experience.
+        alternative: |
+          Mention faculty only if you have read the work (say what you read and what
+          question it raised) or spoken with them. Otherwise write about the program, not
+          the person.
+        principle: Never name-drop people you haven't engaged with.
+      - passage: "Response 4: \"Growing up in the suburbs, I often felt that care was fragmented and impersonal.\""
+        problem: |
+          A backstory invented (or inflated) to set up a contrast with the program the
+          applicant wants.
+        why: |
+          It's not on the fact sheet. Essays bent to fit a program produce answers that
+          don't match the applicant in interview. Even small fabrications are an integrity
+          problem.
+        alternative: |
+          Use the true contrast: as an EMT Dana sees patients for under an hour and never
+          learns what happened. That honestly motivates interest in continuity.
+        principle: Fit the school to your evidence, never your evidence to the school.
+      - passage: "Response 2: \"Seven features in 250 words\""
+        problem: Every feature is named; none is explained.
+        why: |
+          Listing proves website reading. Readers can't distinguish this applicant from
+          others who read the same website.
+        alternative: Cut to two or three features and spend the words on why.
+        principle: Depth of connection beats breadth of coverage.
+
+  - type: rewrite
+    heading: Rebuilding Response 2
+    step: improve
+    reveal: true
+    original_label: "Response 2 (program list)"
+    revised_label: "Revision (same applicant, same facts)"
+    pairs:
+      - original: |
+          Kestrel Plains offers a curriculum that matches my goals at every stage. In the first two years, pass/fail grading would let me focus on mastery rather than competition, and the 18-month preclinical curriculum would get me into clinical work sooner. Thursday Practice would pair me with a community preceptor from my first month, building my clinical skills early.
+        revised: |
+          My clinical experience so far is episodic. As an EMT I meet patients for under an hour, hand them off, and almost never learn what happened next. Thursday Practice is the part of Kestrel Plains I'd feel first: the same preceptor, every week, for the whole preclinical period. I've never worked in a clinic, and I'd like to find out whether I'm drawn to emergency medicine because I like it or because it's the only medicine I've seen.
+        note: Pass/fail and the 18-month curriculum are cut (common to many schools; no personal reason). Thursday Practice is kept and given a reason from the fact sheet (episodic care; undecided EM vs FM; no clinic experience).
+      - original: |
+          The Care Beyond the Clinic block, with time alongside EMS crews, home health nurses, and community paramedics, would build on my two years as an EMT. Second Street Clinic would let me continue the free-clinic work I did at a medication assistance desk, and I would be excited to volunteer there throughout medical school.
+        revised: |
+          Second Street Clinic's medication desk is where I could help from the first Saturday. At a free clinic, I set up a shared renewal spreadsheet with reminder dates after a patient rationed insulin for two weeks because his paperwork went to an old address. I'd bring that habit of checking the boring steps.
+        note: '"Would build on" becomes a specific contribution with its cause. Care Beyond the Clinic is dropped here to keep depth; Response 5 shows a version built around it instead.'
+      - original: |
+          In my third year, I would apply to the Highlands Longitudinal Track. Following a panel of patients across specialties for a full year in a small-town clinic would give me a continuity that traditional block rotations cannot. The Community Question project would let me apply the R and data-cleaning skills I developed in my capstone on EMS response times to a question that matters to a county health department.
+        revised: |
+          The Highlands Longitudinal Track appeals to me, but I've never lived in a small town, and I'd want my first two years to tell me whether I'd be good at it. The Community Question project is easier to commit to. My capstone found that township addresses waited longer for ambulances, and my mentor asked whether distance or staffing explained it. I couldn't answer from the data. I'd like to work on a question where a county partner can tell me what the data leaves out.
+        note: The unsupported plan to apply to the Highlands Track becomes honest interest. The capstone is described with its real limitation, which also gives a reason to want a community partner.
+      - original: |
+          Finally, Kestrel Plains' mission of training physicians to practice where they are needed resonates with me. I want to serve patients who face barriers to care, and Kestrel Plains' programs would prepare me to do that.
+        revised: ""
+        note: Removed. The mission connection is now shown by the paragraphs above rather than asserted with "resonates."
+      - original: |
+          From Thursday Practice to the Highlands Track, Kestrel Plains offers the opportunities I am looking for, and I would bring my experience in emergency care, free-clinic work, and data analysis to its community.
+        revised: |
+          I can't tell you yet where I'll practice. I can tell you what I'd do here first: show up on Saturdays, ask my Thursday preceptor what happens to patients after they leave, and find out whether distance looks different from a clinic than it does from an ambulance.
+        note: A summary of the résumé becomes a concrete statement of what she'd do, ending on the theme (distance, continuity) the essay actually developed.
+    changes:
+      - change: "Cut from seven features to three (Thursday Practice, Second Street, Community Question)"
+        why: Room to explain why each matters to this applicant.
+        fact_basis: "Fact sheet: EMT (episodic contact); medication desk spreadsheet; capstone and its limitation."
+      - change: "Added the reason for Thursday Practice"
+        why: Turns a listed feature into a genuine question the applicant wants answered.
+        fact_basis: "Fact sheet: undecided between EM and FM; no clinic-based primary care experience."
+      - change: "Replaced 'I would apply to the Highlands Track' with honest interest"
+        why: Removes an unsupported plan an interviewer could probe.
+        fact_basis: "Fact sheet: has never lived in a small town; doesn't know if she'd be happy in one."
+      - change: "Described the capstone with its limitation"
+        why: Accuracy, and it shows the intellectual honesty the Community Question project needs.
+        fact_basis: "Fact sheet: mentor's distance-versus-staffing question; written up as a limitation."
+      - change: "Deleted the 'resonates' mission sentence"
+        why: Claim without content; the essay now shows the connection.
+        fact_basis: "n/a (deletion)"
+
+  - type: text
+    heading: Researching a real school's mission ethically
+    step: generalize
+    body: |
+      For a real school, the profile above doesn't arrive pre-written. You assemble it.
+      A workable approach:
+
+      1. **Start from the school's own words.** Read its mission statement, curriculum
+         pages, and the secondary prompt itself. Programs change; confirm a program is
+         current on the school's own site rather than relying on forums or old posts.
+      2. **Build two columns.** Left: the school's distinctive features (skip anything most
+         schools offer). Right: your fact-sheet lines (experiences, observations, open
+         questions you genuinely have). Draw lines only where you can explain the
+         connection in a sentence that starts with something you did or saw.
+      3. **Choose two or three connections** and write those. If you find none, that is
+         useful information about your school list, not a reason to invent one.
+      4. **Use real contact if you have it.** If you attended an information session or
+         spoke with a current student, you can mention what you learned and from whom,
+         in general terms. Don't overstate it ("my conversations with faculty" after one
+         webinar).
+      5. **Ask what you'd do there.** The best "why us" sentences are about action: what
+         you'd show up for, what question you'd bring.
+
+      **What not to do:**
+
+      - Don't name-drop faculty, deans or researchers whose work you haven't read or who
+        you haven't spoken with. If you mention someone's work, be ready to discuss it.
+      - Don't claim contact you didn't have ("when I spoke with Dr. X" after reading a bio).
+      - Don't copy the mission statement back with adjectives attached. Quoting a phrase is
+        fine if you then say something specific about it.
+      - Don't promise a career path (rural practice, primary care, research) you have no
+        evidence for, just because the mission mentions it.
+      - Don't invent or inflate a backstory to fit a program.
+      - Don't cite rankings, statistics or outcomes you haven't verified on the school's or
+        another authoritative source; and remember they rarely say anything about *you*.
+      - Don't reuse one "why us" essay across schools with names swapped. The swap test
+        exists because readers can tell.
+
+  - type: callout
+    kind: principle
+    body: |
+      A "why us" essay is persuasive when a reader at that school could not have received
+      it from anyone else, about any other school. That requires both halves: features only
+      this school has, and reasons only this applicant has.
+
+  - type: text
+    heading: Transferable lessons and limits of this analysis
+    step: generalize
+    body: |
+      - **Run both tests on your draft.** Swap the school name and the program names. Then
+        highlight every reason and write next to it the experience it comes from. Unmatched
+        reasons are either unsupported or need a sentence of evidence.
+      - **Replace praise with plans.** For every compliment ("visionary," "innovative"),
+        write instead what you'd *do* with that feature.
+      - **Candor about uncertainty is allowed.** You can be interested in a program you
+        haven't tested. Say what draws you and what you'd want to learn.
+      - **Accuracy carries over to interviews.** Describe your own work, including its
+        limits, the way you would aloud. Overstatements in a secondary become awkward
+        follow-up questions.
+      - **Keep your voice.** A "why us" essay that sounds unlike your personal statement
+        is noticeable.
+
+      **Limits.** These are educational judgments about a fictional school. Real schools
+      weigh secondaries differently, and we can't know how any reader scores a particular
+      essay. Some readers may prefer more explicit commitment than Response 5 gives; the
+      response to that is evidence, not a stronger promise.

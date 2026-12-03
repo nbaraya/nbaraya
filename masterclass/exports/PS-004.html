@@ -1,0 +1,616 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>PS-004 · Ten personal statement introductions</title><style>/* Masterclass presentation styles — one visual identity for every artifact. */
+:root {
+  --fs: 18px;
+  --bg: #f7f6f3;
+  --paper: #ffffff;
+  --ink: #1d1d1f;
+  --ink-2: #55555a;
+  --ink-3: #85858b;
+  --rule: #e3e1dc;
+  --accent: #1f4e79;
+  --accent-soft: #e8eef5;
+  --good: #1f6f43;
+  --good-soft: #e6f2ea;
+  --bad: #9a3412;
+  --bad-soft: #fbece4;
+  --note: #6b5b00;
+  --note-soft: #fbf6dc;
+  --q: #5b3f8c;
+  --q-soft: #efe9f7;
+  --serif: "Iowan Old Style", "Charter", "Georgia", "Cambria", serif;
+  --sans: -apple-system, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono: "SF Mono", "Menlo", "Consolas", monospace;
+}
+* { box-sizing: border-box; }
+html { font-size: var(--fs); }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans);
+  line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 2rem 6rem; }
+.narrow { max-width: 820px; }
+
+/* top bar */
+.bar { position: sticky; top: 0; z-index: 20; background: rgba(247,246,243,.96);
+  border-bottom: 1px solid var(--rule); backdrop-filter: blur(6px); }
+.bar .wrap { display: flex; align-items: center; gap: .6rem; padding-top: .5rem;
+  padding-bottom: .5rem; flex-wrap: wrap; font-size: .72rem; }
+.bar .crumb { color: var(--ink-3); margin-right: auto; text-decoration: none; }
+.bar button, .btn { font: inherit; font-size: .72rem; border: 1px solid var(--rule);
+  background: var(--paper); color: var(--ink); padding: .3rem .7rem; border-radius: 6px;
+  cursor: pointer; }
+.bar button:hover, .btn:hover { border-color: var(--accent); }
+.bar button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.seg { display: inline-flex; }
+.seg button { border-radius: 0; margin-left: -1px; }
+.seg button:first-child { border-radius: 6px 0 0 6px; }
+.seg button:last-child { border-radius: 0 6px 6px 0; }
+
+/* header */
+header.art { padding: 2.6rem 0 1.2rem; }
+.kicker { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--accent); font-weight: 600; }
+h1 { font-family: var(--serif); font-weight: 600; font-size: 2.1rem; line-height: 1.2;
+  margin: .4rem 0 .6rem; letter-spacing: -.01em; }
+.summary { font-size: 1.02rem; color: var(--ink-2); max-width: 760px; margin: 0; }
+h2 { font-family: var(--serif); font-weight: 600; font-size: 1.45rem; margin: 0 0 .9rem;
+  line-height: 1.25; }
+h3 { font-size: 1rem; margin: 1.2rem 0 .4rem; }
+section.sec { background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+  padding: 1.8rem 2rem; margin: 1.4rem 0; }
+.step-tag { float: right; font-size: .62rem; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; padding: .1rem .55rem; }
+.md p { margin: 0 0 .9rem; }
+.md p:last-child { margin-bottom: 0; }
+.md ul, .md ol { margin: 0 0 .9rem; padding-left: 1.3rem; }
+.md li { margin: .25rem 0; }
+mark { background: #fff1a8; padding: 0 .1em; }
+.md table, table.data { border-collapse: collapse; width: 100%; font-size: .82rem; margin: .4rem 0 1rem; }
+.md th, .md td, table.data th, table.data td { border-bottom: 1px solid var(--rule);
+  padding: .5rem .6rem; text-align: left; vertical-align: top; }
+.md th, table.data th { font-weight: 600; color: var(--ink-2); background: #faf9f6; }
+.caption { font-size: .74rem; color: var(--ink-3); margin-top: .4rem; }
+
+/* reveal mechanics */
+.reveal-gate { display: none; }
+body.recording .sec.revealable:not(.shown) > .sec-body { display: none; }
+body.recording .sec.revealable:not(.shown) > .reveal-gate { display: block; }
+.reveal-gate button { font: inherit; font-size: .8rem; padding: .55rem 1rem;
+  border: 1px dashed var(--accent); color: var(--accent); background: var(--accent-soft);
+  border-radius: 8px; cursor: pointer; }
+
+/* callouts */
+.callout { border-left: 4px solid var(--accent); background: var(--accent-soft);
+  padding: .9rem 1.2rem; border-radius: 0 8px 8px 0; margin: 1.2rem 0; font-size: .9rem; }
+.callout.fiction { border-color: #8a6d1c; background: #fbf6e6; }
+.callout.caution { border-color: var(--bad); background: var(--bad-soft); }
+.callout.principle { border-color: var(--good); background: var(--good-soft); }
+.callout.data { border-color: var(--accent); }
+.callout .lbl { font-weight: 700; font-size: .68rem; text-transform: uppercase;
+  letter-spacing: .07em; display: block; margin-bottom: .2rem; color: var(--ink-2); }
+
+/* questions */
+ol.questions { counter-reset: q; list-style: none; padding: 0; margin: 0; }
+ol.questions li { counter-increment: q; position: relative; padding: .6rem 0 .6rem 2.6rem;
+  border-bottom: 1px solid var(--rule); font-size: 1.02rem; }
+ol.questions li:last-child { border-bottom: 0; }
+ol.questions li::before { content: counter(q); position: absolute; left: 0; top: .55rem;
+  width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--q-soft); color: var(--q);
+  font-weight: 700; font-size: .8rem; display: flex; align-items: center; justify-content: center; }
+
+/* essay */
+.essay-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em;
+  color: var(--ink-3); margin-bottom: .8rem; display: flex; justify-content: space-between; gap: 1rem; }
+.essay-tools { margin: 0 0 1rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+.para-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; position: relative; }
+.essay.annotating .para-row { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.para-text { font-family: var(--serif); font-size: 1.08rem; line-height: 1.75; }
+.para-text p { margin: 0 0 1.1rem; }
+.pnum { position: absolute; left: -1.9rem; top: .25rem; font: 600 .62rem var(--sans);
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; width: 1.35rem;
+  height: 1.35rem; display: flex; align-items: center; justify-content: center; cursor: pointer;
+  background: var(--paper); }
+.pnum.has { color: var(--accent); border-color: var(--accent); }
+.para-notes { display: none; }
+.essay.annotating .para-notes { display: block; }
+.essay.annotating .para-row:not(.open) .para-notes .anno { display: none; }
+.essay.annotating .para-row:not(.open) .para-notes .anno-closed { display: block; }
+.anno-closed { display: none; font-size: .72rem; color: var(--ink-3); padding-top: .3rem; cursor: pointer; }
+.anno { font-size: .8rem; border-left: 3px solid var(--ink-3); padding: .45rem .8rem;
+  margin: 0 0 .8rem; background: #faf9f6; border-radius: 0 6px 6px 0; }
+.anno.strength { border-color: var(--good); background: var(--good-soft); }
+.anno.weakness { border-color: var(--bad); background: var(--bad-soft); }
+.anno.note { border-color: var(--note); background: var(--note-soft); }
+.anno.question { border-color: var(--q); background: var(--q-soft); }
+.anno .t { font-weight: 700; display: block; margin-bottom: .15rem; }
+.anno p { margin: 0 0 .4rem; } .anno p:last-child { margin: 0; }
+mark.hl { background: transparent; }
+.essay.annotating .para-row.open mark.hl.strength { background: #cfe9d8; }
+.essay.annotating .para-row.open mark.hl.weakness { background: #f6d5c3; }
+.essay.annotating .para-row.open mark.hl.note { background: #f4e9a8; }
+.essay.annotating .para-row.open mark.hl.question { background: #e2d7f2; }
+.count { font: .72rem var(--sans); color: var(--ink-3); }
+.count.over { color: var(--bad); font-weight: 700; }
+
+/* rewrite */
+.rw-tools { margin-bottom: 1rem; }
+table.rw { width: 100%; border-collapse: collapse; table-layout: fixed; }
+table.rw th { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3);
+  text-align: left; padding: 0 1rem .6rem 0; }
+table.rw td { vertical-align: top; padding: .9rem 1.2rem .9rem 0; border-top: 1px solid var(--rule);
+  font-family: var(--serif); font-size: 1rem; line-height: 1.7; }
+table.rw td.empty { color: var(--ink-3); font-style: italic; font-family: var(--sans); font-size: .8rem; }
+table.rw tr.note td { border-top: 0; padding-top: 0; font-family: var(--sans); font-size: .78rem;
+  color: var(--ink-2); }
+table.rw tr.note td div { background: var(--note-soft); border-left: 3px solid var(--note);
+  padding: .4rem .7rem; border-radius: 0 6px 6px 0; }
+.rw.hide-notes tr.note { display: none; }
+.rw.only-original .col-rev, .rw.only-revised .col-orig { display: none; }
+.rw.only-original td, .rw.only-revised td { font-size: 1.08rem; }
+
+/* variants */
+.variant { border: 1px solid var(--rule); border-radius: 8px; padding: 1.1rem 1.3rem; margin: 0 0 1rem; }
+.variant .vh { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  margin-bottom: .5rem; }
+.variant .vl { font-weight: 700; font-size: .85rem; }
+.variant .vt { font-family: var(--serif); font-size: 1.03rem; line-height: 1.7; }
+.variant .vt p { margin: 0 0 .8rem; }
+.verdict { display: inline-block; font-size: .68rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .06em; padding: .15rem .55rem; border-radius: 99px; background: var(--accent-soft);
+  color: var(--accent); }
+.v-eval { margin-top: .8rem; padding-top: .8rem; border-top: 1px dashed var(--rule); font-size: .88rem; }
+body.recording .variant:not(.shown) .v-eval, body.recording .variant:not(.shown) .verdict { display: none; }
+.v-btn { display: none; }
+body.recording .variant:not(.shown) .v-btn { display: inline-block; }
+
+/* critique */
+.crit { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.crit:first-child { border-top: 0; padding-top: 0; }
+.crit .passage { font-family: var(--serif); font-style: italic; background: #faf9f6;
+  border-left: 3px solid var(--ink-3); padding: .5rem .9rem; margin-bottom: .6rem; }
+.crit dl { display: grid; grid-template-columns: 9rem 1fr; gap: .35rem 1rem; margin: 0; font-size: .88rem; }
+.crit dt { font-weight: 700; color: var(--ink-2); font-size: .72rem; text-transform: uppercase;
+  letter-spacing: .05em; padding-top: .2rem; }
+.crit dd { margin: 0; }
+body.recording .crit:not(.shown) dl { display: none; }
+.c-btn { display: none; }
+body.recording .crit:not(.shown) .c-btn { display: inline-block; }
+
+/* dossier */
+.metrics { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: .8rem;
+  margin-bottom: 1.2rem; }
+.metric { border: 1px solid var(--rule); border-radius: 8px; padding: .7rem .9rem; }
+.metric .ml { font-size: .66rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); }
+.metric .mv { font-size: 1.05rem; font-weight: 600; margin-top: .1rem; }
+
+/* timeline */
+.tl { border-left: 2px solid var(--rule); margin-left: .5rem; padding-left: 1.4rem; }
+.tl-item { position: relative; margin-bottom: 1.2rem; }
+.tl-item::before { content: ""; position: absolute; left: -1.85rem; top: .45rem; width: .7rem;
+  height: .7rem; border-radius: 50%; background: var(--accent); }
+.tl-when { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--accent);
+  font-weight: 700; }
+.tl-title { font-weight: 600; }
+
+/* decision tree */
+.dt-node { border: 1px solid var(--rule); border-radius: 8px; padding: .8rem 1rem; margin: .5rem 0; }
+.dt-q { font-weight: 600; }
+.dt-opt { margin: .5rem 0 0 1.2rem; }
+.dt-opt > summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.dt-leaf { background: var(--good-soft); border-radius: 6px; padding: .5rem .8rem; margin-top: .4rem; font-size: .9rem; }
+
+/* directory */
+.dir-tools { display: flex; gap: .6rem; flex-wrap: wrap; margin-bottom: .8rem; }
+.dir-tools input, .dir-tools select { font: inherit; font-size: .78rem; padding: .35rem .6rem;
+  border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); }
+.dir-tools input { min-width: 260px; }
+.dir-entry { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.dir-entry h3 { margin: 0 0 .1rem; font-size: 1rem; }
+.dir-entry .org { color: var(--ink-2); font-size: .82rem; }
+.dir-entry dl { display: grid; grid-template-columns: 10rem 1fr; gap: .25rem 1rem; font-size: .82rem;
+  margin: .6rem 0 0; }
+.dir-entry dt { color: var(--ink-3); }
+.dir-entry dd { margin: 0; }
+.dir-count { font-size: .74rem; color: var(--ink-3); align-self: center; }
+
+/* chart */
+.chart-q { font-weight: 600; margin-bottom: .6rem; }
+.chart svg { max-width: 100%; height: auto; font-family: var(--sans); }
+.chart .tip { position: fixed; pointer-events: none; background: #1d1d1f; color: #fff; font-size: .72rem;
+  padding: .35rem .55rem; border-radius: 5px; opacity: 0; transition: opacity .1s; z-index: 50; }
+.chart-anno { font-size: .85rem; margin: .8rem 0 0; padding-left: 1.2rem; }
+details.tableview { margin-top: .8rem; font-size: .78rem; }
+details.tableview summary { cursor: pointer; color: var(--accent); }
+
+/* notes page */
+.notes h2 { margin-top: 2rem; }
+.notes ul { padding-left: 1.2rem; }
+.meta-grid { display: grid; grid-template-columns: 12rem 1fr; gap: .4rem 1rem; font-size: .86rem; }
+.meta-grid dt { color: var(--ink-3); }
+.meta-grid dd { margin: 0; }
+.score { display: inline-block; min-width: 1.6rem; text-align: center; font-weight: 700;
+  border-radius: 5px; padding: 0 .3rem; background: var(--good-soft); color: var(--good); }
+.score.low { background: var(--bad-soft); color: var(--bad); }
+
+footer.art { font-size: .72rem; color: var(--ink-3); margin-top: 3rem; border-top: 1px solid var(--rule);
+  padding-top: 1rem; }
+@media print { .bar, .reveal-gate, .v-btn, .c-btn, .essay-tools, .rw-tools { display: none !important; }
+  body.recording .sec.revealable > .sec-body { display: block !important; } }
+</style></head><body class=""><div class="bar"><div class="wrap"><a class="crumb" href="../dashboard/index.html">← Library</a><a class="btn" href="notes/PS-004.html">Presenter notes</a><span class="seg"><button data-mode="recording">Recording mode</button><button data-mode="study">Study mode</button></span><button id="reveal-all">Reveal all</button><button id="reset-reveals">Reset</button><button data-fs="-1">A−</button><button data-fs="1">A+</button></div></div><div class="wrap"><header class="art"><div class="kicker">Personal Statement Masterclass · PS-004</div><h1>Ten personal statement introductions</h1><p class="summary">Ten opening paragraphs from ten fictional applicants, each using a different approach:
+patient scenes (one that works, one that doesn't), a quotation, a childhood memory, a
+thesis statement, a non-clinical scene, a question, a plain factual opening, a job
+outside healthcare, and a definition. We judge each by what it promises and whether the
+essay behind it can deliver. No opening structure wins automatically.</p></header><div class="callout fiction"><span class="lbl">Fictional educational example</span>All applicants, essays, patients, letters and outcomes on this page are invented for teaching. They are not real people, were not submitted to any school, and must not be copied as anyone’s own experience.</div><div class="callout fiction"><span class="lbl">Fictional educational example</span><div class="md"><p><strong>Everything here is fictional.</strong> The ten applicants, their essays, the patients
+(composites), and named facilities such as Linden Court, Harbor Hospice,
+Tri-County Power, Bayview Regional Medical Center and Eastside Community Clinic are
+invented for teaching. No essay was submitted or accepted anywhere. Do not copy
+these openings; their value is in the reasoning.</p></div></div><section class="sec" id="s1"><span class="step-tag">present</span><h2>How to read an opening</h2><div class="sec-body"><div class="md"><p>An opening paragraph does three jobs at once. It tells the reader <strong>who is on the
+page</strong>, it sets the <strong>kind of essay</strong> this will be (a story, an argument, a
+reflection), and it makes a <strong>promise</strong>: something the reader now expects to
+understand by the end.</p>
+<p>So instead of asking "is this a good type of opening?", we ask three questions:</p>
+<ol>
+<li><strong>What does it promise?</strong> Name the expectation in one sentence.</li>
+<li><strong>Can the essay deliver it?</strong> For each applicant we have a short profile of what
+   the rest of their essay actually contains. An opening that promises a story
+   the essay never tells is worse than a plain one.</li>
+<li><strong>Who is acting?</strong> Is the applicant doing, deciding, noticing, or only watching?</li>
+</ol>
+<p>Each opening below comes from a different fictional applicant, with one line of
+context. They are deliberately mixed in quality, and several are polished enough
+to be persuasive on a first read.</p></div></div></section><section class="sec" id="s2"><span class="step-tag">present</span><h2>Ten openings</h2><div class="sec-body"><div class="variant"><div class="vh"><span class="vl">A — Patient scene (emergency department)</span><span><span class="count">742 characters</span> <span class="verdict">Polished, but promises the wrong essay</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">Kendra, 22, biology senior; ED scribe for about 1,100 hours.</div><div class="vt"><p>The monitor's alarm cut through the noise of the emergency department like a knife. "He's coding!" someone shouted, and in an instant the room filled with people. I pressed myself against the wall, clutching my tablet, as the attending physician calmly called out orders. Compressions. Epinephrine. Another round. Time seemed to slow down. I watched the team move as one, each person knowing exactly what to do, and I realized I was witnessing something extraordinary: strangers working together for the life of a man none of them had met before that night. After twenty minutes, the physician quietly called the time of death. As the room emptied, I stayed frozen in place, and in that moment I knew I wanted to be the one leading that room.</p></div><div class="v-eval md"><p><strong>What it promises.</strong> An essay about wanting to lead in high-stakes
+resuscitation — about the drama and command of emergency medicine.</p>
+<p><strong>Why it persuades at first.</strong> It is fluent, paced, and has a clear arc
+(alarm, action, death, decision). Many readers' first reaction is "vivid."</p>
+<p><strong>What an experienced reader notices.</strong>
+- <em>Who is acting:</em> "I pressed myself against the wall, clutching my tablet."
+  Kendra is a spectator in her own opening. That is honest — scribes do not
+  run codes — but it means the paragraph's energy belongs to other people.
+- <em>Stock language:</em> "cut through the noise ... like a knife," "time seemed to
+  slow down," "move as one." These are the phrases readers have seen in many
+  code scenes, so the scene stops feeling like Kendra's.
+- <em>The patient as backdrop:</em> a man dies, and the paragraph's final beat is
+  Kendra's career decision. Readers who think about patients first can find
+  that sequence uncomfortable, even if Kendra meant no disrespect.
+- <em>The conclusion outruns the evidence:</em> "I knew I wanted to be the one leading
+  that room" is a decision based on watching twenty minutes, and it sets up a
+  motivation (command in a crisis) that the essay must then defend.</p>
+<p><strong>Can the essay deliver?</strong> No. Her profile says the rest of the essay is about
+clinical reasoning, a frequently returning heart-failure patient, and chronic
+disease. The code never returns. The opening promises an emergency-medicine
+leadership essay and then delivers a quieter, more interesting one, so the
+first paragraph actively misleads. She chose the scene because "it's the most
+dramatic thing I've seen" — which is a reason it is memorable to her, not a
+reason it belongs here.</p>
+<p><strong>Better path.</strong> Open on the material the essay is actually about (see the
+demonstration rewrite below). Drama is not the problem; mismatch is.</p></div></div><div class="variant"><div class="vh"><span class="vl">B — Patient scene (skilled nursing facility)</span><span><span class="count">738 characters</span> <span class="verdict">Works — the same genre as A, done well</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">Marisol, 25, postbac student; certified nursing assistant since 2023.</div><div class="vt"><p>For my first two weeks at Linden Court, the resident in room 14 refused his Tuesday shower, and every Tuesday I wrote "resident declined" on the flow sheet and moved on to the next room. In the third week I asked him why. He didn't answer the question I asked. He said the bathroom on that hall was "a meat locker." I checked: the exhaust fan ran constantly, and the vent blew directly onto the shower chair. I asked maintenance whether the fan could be turned off during showers, and when they said no, I started bringing two towels warm from the laundry dryer and draping one over his shoulders before he undressed. He showered that Tuesday. "Declined" had been accurate on the flow sheet for two weeks. It had not been the whole story.</p></div><div class="v-eval md"><p><strong>What it promises.</strong> An essay about the gap between what gets documented and
+what is happening with a person, written by someone who closes that gap with
+practical action.</p>
+<p><strong>Why it works.</strong>
+- <em>Agency in every sentence:</em> "I asked him why," "I checked," "I asked
+  maintenance," "I started bringing two towels." Compare A, where the applicant
+  watches. Here she is the one who changes the outcome, at a scale that is
+  completely believable for a CNA.
+- <em>Small stakes, honestly told.</em> No one's life is saved. A man takes a shower.
+  Because the stakes are modest, the reader trusts the narrator.
+- <em>She implicates herself.</em> "Every Tuesday I wrote 'resident declined' ... and
+  moved on" admits she did the easy thing for two weeks. That admission is what
+  makes the turn credible.
+- <em>The patient is a person with a reason,</em> not a backdrop. His phrase "a meat
+  locker" is quoted, and it is the clue.</p>
+<p><strong>Risks.</strong> The closing two sentences explain the moral ("not the whole story").
+Some readers would prefer to end on "He showered that Tuesday" and let the next
+paragraph draw the conclusion. That is a judgment call, not an error. The
+bigger risk is downstream: if every paragraph is another "I noticed what others
+missed" anecdote, the essay starts to sound self-congratulatory.</p>
+<p><strong>Can the essay deliver?</strong> Yes. Her profile has two more examples on the same
+theme, a reflection on charting, and a genuine decision (medicine versus
+nursing) that gives the essay somewhere to go beyond the anecdote.</p>
+<p><strong>A versus B.</strong> Both are patient scenes. What separates them is not the genre
+but who acts, whose words appear, and whether the essay that follows is about
+the same thing.</p></div></div><div class="variant"><div class="vh"><span class="vl">C — Quotation</span><span><span class="count">644 characters</span> <span class="verdict">Weak — borrowed authority plus a roadmap</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">Ethan, 21, microbiology junior; research in an antibiotic-resistance lab and hospital transport volunteering.</div><div class="vt"><p>"The good physician treats the disease; the great physician treats the patient who has the disease." Sir William Osler's words have guided me throughout my journey toward medicine. As a volunteer at Bayview Regional Medical Center, I saw physicians who embodied this philosophy, taking time to know their patients as people rather than diagnoses. As a researcher studying antibiotic resistance, I came to appreciate the science behind disease. Medicine, I have learned, requires both: the rigor to understand illness and the humanity to understand the person experiencing it. It is this balance that I hope to bring to my career as a physician.</p></div><div class="v-eval md"><p><strong>What it promises.</strong> An essay arguing that medicine requires both science and
+humanity — which is to say, a promise almost every applicant could make.</p>
+<p><strong>Problems an inexperienced reader might miss.</strong>
+- <em>Someone else speaks first.</em> The first sentence the reader reads is not
+  Ethan's. Readers want to meet the applicant; a quotation spends the most
+  valuable line on another person.
+- <em>Unverified attribution.</em> This line circulates widely with Osler's name on
+  it. We have not verified that he wrote it in this form, and medical
+  quotations are frequently misattributed. An applicant who opens with one
+  takes on the burden of getting it right; a reader who knows the attribution
+  is disputed will notice.
+- <em>The quote states a consensus.</em> No reader disagrees with it, so it creates
+  no tension and no question.
+- <em>It summarizes the whole essay.</em> Volunteer paragraph, research paragraph,
+  "both," "balance" — the reader now knows the structure and conclusion, which
+  removes any reason to keep reading closely.
+- <em>Generic observation:</em> "taking time to know their patients as people rather
+  than diagnoses" describes something he saw, but not a specific moment.</p>
+<p><strong>Can the essay deliver?</strong> It can deliver the claim, but only generically. His
+profile contains something far better that the opening buries: five months
+troubleshooting an assay that gave inconsistent results until he traced it to
+an incubator with uneven temperature. That is a story about persistence and
+scientific reasoning that only Ethan can tell, and it currently sits in one
+sentence of paragraph four.</p>
+<p><strong>When can a quotation work?</strong> When the quoted words belong to someone in the
+applicant's life and are themselves a puzzle — a line said by a patient,
+a supervisor, a parent — rather than a famous aphorism that settles the
+question before it is asked.</p></div></div><div class="variant"><div class="vh"><span class="vl">D — Childhood origin</span><span><span class="count">563 characters</span> <span class="verdict">Works, with a short leash</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">Joaquín, 24, rural EMT for about 2,400 hours while finishing prerequisites.</div><div class="vt"><p>I was eight years old the night my younger brother stopped being able to breathe. I remember the sound more than anything — a thin whistle on every inhale — and my mother on the phone with the nurse line, repeating our address twice. I remember the paramedic who knelt down to my eye level while his partner worked, and explained what each piece of equipment was for, as though I had a right to know. My brother was fine by morning. I did not think about that paramedic again for almost ten years, until I was the one carrying the bag up a stranger's front steps.</p></div><div class="v-eval md"><p><strong>What it promises.</strong> An essay about explaining things to frightened people,
+told by someone who now stands where the paramedic stood.</p>
+<p><strong>Why it works despite the common warning against childhood openings.</strong>
+- <em>It uses one memory for one detail.</em> The paragraph does not argue that a
+  childhood scare created a lifelong calling. It isolates a single behavior —
+  the paramedic explaining "as though I had a right to know" — that Joaquín now
+  practices on his own calls.
+- <em>It leaves childhood fast.</em> The last sentence jumps ten years to the present
+  and puts him in the action: "carrying the bag up a stranger's front steps."
+- <em>It admits forgetting.</em> "I did not think about that paramedic again for almost
+  ten years" is unusually honest and defuses the "I always knew" cliché.</p>
+<p><strong>Risks.</strong> Memories from age eight are partly reconstructed (his profile says
+the memory is hazy), and the paramedic's explanations are recalled with
+suspicious tidiness. Readers who encounter many childhood-hospital openings may
+skim the first two sentences before reaching the pivot. If the next paragraph
+returns to childhood, the opening's advantage disappears.</p>
+<p><strong>Can the essay deliver?</strong> Yes: the profile's body is about long rural
+transports, explaining to families, and wanting the decisions that happen after
+the hand-off. The opening's promise is exactly that essay's theme.</p>
+<p><strong>Lesson.</strong> "Don't open with childhood" is shorthand for "don't build a
+motivation on a story you can't remember and haven't tested." A childhood
+opening that is brief, specific and immediately connected to adult experience
+can be one of the strongest choices.</p></div></div><div class="variant"><div class="vh"><span class="vl">E — Thesis statement</span><span><span class="count">642 characters</span> <span class="verdict">Clear and credible; risks reading like a report</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">Nadia, 22, public health senior; community health worker intern in diabetes outreach.</div><div class="vt"><p>I want to become a physician for three reasons: I am fascinated by how chronic disease develops over decades rather than days, I have seen through my work as a community health worker how much of that development happens outside the clinic, and I want a career in which I can act on both of those facts at once. Over the past two years, I have called patients to remind them about appointments, helped them fill out insurance renewals, and sat with them while they described what managing diabetes actually looks like in a household with one car and two jobs. These experiences have shaped my understanding of what medicine can and cannot do.</p></div><div class="v-eval md"><p><strong>What it promises.</strong> A three-part argument for why she wants medicine, with
+each reason developed in turn.</p>
+<p><strong>Strengths.</strong> Directness is underrated. In two sentences the reader knows her
+interest (chronic disease), her experience (CHW work), and her angle (what
+happens outside the clinic). "A household with one car and two jobs" is a
+concrete, unsentimental detail. Some readers — especially those reading many
+essays in a sitting — appreciate an applicant who gets to the point.</p>
+<p><strong>Weaknesses.</strong>
+- <em>The numbered structure promises a report.</em> "Three reasons" tells the reader
+  the essay will be three blocks, and her profile confirms it. Reports are easy
+  to follow and hard to remember.
+- <em>The best idea is the vaguest sentence.</em> "What medicine can and cannot do" is
+  the most interesting claim here, and it is left abstract. The profile says
+  she saves it for the conclusion, so the reader waits the whole essay for it.
+- <em>"These experiences have shaped my understanding"</em> is the kind of sentence
+  that could end almost any paragraph in any essay.</p>
+<p><strong>Can the essay deliver?</strong> Yes, in the sense that the essay contains each
+promised part. Whether it delivers something memorable depends on moving the
+"cannot do" idea forward and making it specific — which requires asking Nadia
+what, exactly, she has concluded.</p>
+<p><strong>Tradeoff.</strong> A thesis opening trades suspense for clarity. That is a fine trade
+for a writer whose body paragraphs are rich; it is a risky one when the body is
+also summary.</p></div></div><div class="variant"><div class="vh"><span class="vl">F — In-medias-res scene outside medicine (robotics)</span><span><span class="count">556 characters</span> <span class="verdict">Strong scene, broken promise</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">Devon, 22, biochemistry senior; lab research and hospice volunteering in college; high school robotics.</div><div class="vt"><p>Four minutes before our quarterfinal match, the robot's left arm stopped responding. Marcus was already on his back under the chassis with a flashlight in his teeth; Priya was scrolling through code on a laptop balanced on a folding chair. I was the drive coach, which meant my job was to decide whether we would compete with one arm or forfeit. I chose one arm. We lost 41 to 38, and it was the best match we played all season, because for two and a half minutes six exhausted teenagers made a broken machine do something it had never been designed to do.</p></div><div class="v-eval md"><p><strong>What it promises.</strong> An essay about a person who makes decisions under time
+pressure with incomplete information, who values a team's effort over the
+result, and who will show us that judgment again.</p>
+<p><strong>Why it is good writing.</strong> Compressed, specific, and the applicant is the
+decision-maker: "my job was to decide ... I chose one arm." The losing score is a
+nice choice — it signals he isn't selling a victory. Many essays would be
+improved by opening with this much confidence.</p>
+<p><strong>The problem is structural.</strong> His profile says robotics never returns. The
+rest of the essay is lab research and hospice visits. The reader finishes the
+essay still waiting to learn what the one-arm decision has to do with medicine.
+That is a bait-and-switch: a vivid hook used for energy rather than meaning.
+It also spends the first paragraph on high school, which is not wrong in itself
+but needs a reason.</p>
+<p><strong>Two possible fixes, both requiring information we don't have.</strong> If something
+in lab or hospice involved a similar decision (continue with an imperfect tool,
+or stop?), the robotics scene could frame it — ask Devon. If nothing does, the
+scene should be cut, however good it is.</p>
+<p><strong>Lesson.</strong> Judge a hook by its return. A non-clinical opening can be excellent
+— see I — but only if the essay comes back to it.</p></div></div><div class="variant"><div class="vh"><span class="vl">G — Question</span><span><span class="count">522 characters</span> <span class="verdict">Weak — a big question with a borrowed answer</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">Caroline, 23, English graduate completing prerequisites; hospice volunteer for about 200 hours.</div><div class="vt"><p>What does it mean to heal someone who cannot be cured? This question has followed me since I began volunteering at Harbor Hospice. In a culture that often equates medicine with fixing, hospice care offers a different vision: one in which comfort, dignity, and presence are forms of healing in their own right. Through my time at the bedside, I have come to believe that healing is not always about adding years to life, but about adding life to years. It is this broader understanding of healing that draws me to medicine.</p></div><div class="v-eval md"><p><strong>What it promises.</strong> A philosophical essay on healing versus curing.</p>
+<p><strong>Why it disappoints.</strong>
+- <em>The question is rhetorical.</em> She answers it within three sentences, with a
+  phrase readers have heard many times ("adding life to years"). A question
+  that the writer immediately answers with a familiar saying creates no
+  curiosity.
+- <em>Generalization in place of observation:</em> "In a culture that often equates
+  medicine with fixing" is a claim about everyone, offered without evidence,
+  in the space where her own experience should be.
+- <em>No person, no room, no moment.</em> Two hundred hours of hospice visits and not
+  one detail from them appears.
+- <em>The promise exceeds the format.</em> No personal statement can resolve what
+  healing means; the reader knows the essay will either restate the platitude or
+  change the subject.</p>
+<p><strong>Can the essay deliver?</strong> Not this promise. But her profile contains an
+excellent essay: her discomfort with silence, a coordinator telling her silence
+was allowed, reading box scores to a retired machinist, and his "You're still
+here." She chose the big question because she thought it "sounded like an
+essay" — a common and understandable instinct, especially for strong writers.</p>
+<p><strong>When does a question opening work?</strong> When it is a question the applicant
+actually asked at a specific moment, with an answer that isn't obvious — "Why
+did he want the box scores read aloud when he could no longer follow the
+season?" — rather than a question about the nature of medicine.</p></div></div><div class="variant"><div class="vh"><span class="vl">H — Understated factual opening</span><span><span class="count">630 characters</span> <span class="verdict">Strong — earns trust through restraint</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">Benjamin, 24, psychology graduate; overnight direct support professional at a group home since 2022.</div><div class="vt"><p>For three years I have worked the overnight shift at a group home for four men with developmental disabilities, from 10 p.m. to 8 a.m., three nights a week. Most of the job is not dramatic. I do bed checks every two hours, log seizure activity for one resident, restock the medication cart for the morning staff, and make breakfast. One resident wakes at 4:30 every morning and needs to hear, in the same words each time, what day it is and who is coming on shift. I have said those words more than four hundred times. I did not expect that repetition to teach me anything about medicine. It did, though not in the way I expected.</p></div><div class="v-eval md"><p><strong>What it promises.</strong> An essay about what reliability and repetition taught
+him, from someone who has done unglamorous work for a long time.</p>
+<p><strong>Why it works.</strong>
+- <em>Facts do the persuading.</em> Three years, 10 p.m. to 8 a.m., three nights a week.
+  The reader does the math on commitment without being told to admire it.
+- <em>"Most of the job is not dramatic"</em> is disarming. It tells the reader he will
+  not inflate, and so everything that follows is more believable.
+- <em>A specific, strange detail:</em> "in the same words each time ... more than four
+  hundred times." That number is his own estimate (about 150 shifts a year), and
+  it lands because it is about repetition, not achievement.</p>
+<p><strong>Weakness.</strong> The final sentence — "though not in the way I expected" — is a
+teaser. It promises a twist without giving any hint of its direction, and it is
+the only sentence in the paragraph that any applicant could have written.
+Ending on "I have said those words more than four hundred times" would be
+stronger; the next paragraph can begin the explanation.</p>
+<p><strong>Can the essay deliver?</strong> Yes, and more interestingly than the teaser
+suggests: his profile says a change in that 4:30 routine preceded a urinary
+tract infection the day staff then caught. Repetition became clinical
+information. That is a genuine insight about baselines.</p>
+<p><strong>Tradeoff.</strong> A quiet opening risks being skimmed by a tired reader. It wins
+when the details are this precise; it loses when "understated" becomes "vague."</p></div></div><div class="variant"><div class="vh"><span class="vl">I — Work scene outside healthcare</span><span><span class="count">674 characters</span> <span class="verdict">Strong, if the essay resists over-connecting</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">Gabriela, 28, part-time biology student; four years in a utility call center's shutoff queue.</div><div class="vt"><p>The shutoff queue at Tri-County Power was the one nobody wanted. Callers on that line had already received two notices and a door hanger, and most of them opened with anger, because anger is easier than saying you cannot pay. I worked that queue for four years. I learned that I had about ninety seconds before a call became a fight, and that the fastest way through was not to explain the policy but to ask what had changed — a lost job, a hospital stay, a furnace that broke and sent the bill through the roof. I was not a healthcare worker. But I spent four years talking with people on the worst day of their month, and I want to explain how that brought me to medicine.</p></div><div class="v-eval md"><p><strong>What it promises.</strong> An essay about a person who learned to find the real
+problem behind a hostile first sentence, and who will show how that skill and
+those people led her to medicine.</p>
+<p><strong>Why it works.</strong>
+- <em>Unexpected setting, immediately concrete:</em> "two notices and a door hanger."
+  The reader learns a world in one line.
+- <em>A real insight, stated as her observation:</em> "anger is easier than saying you
+  cannot pay." It is a claim, but one she has four years of calls behind.
+- <em>Transferable skill shown, not named:</em> "ask what had changed" is, in effect,
+  history-taking, and she doesn't call it that. The reader makes the
+  connection, which is more persuasive than being told.
+- <em>Honest positioning:</em> "I was not a healthcare worker" pre-empts the suspicion
+  that she will overclaim.</p>
+<p><strong>Risks.</strong> "I want to explain how that brought me to medicine" is signposting —
+serviceable, but the paragraph would be stronger ending one sentence earlier or
+on a sharper line. The bigger danger is downstream: if the essay argues that a
+call center is basically a clinic, readers will push back. Her profile helps
+here — she has a specific caller whose bill spiked after a hospital stay, and
+free clinic intake work to show she has tested the interest in a clinical
+setting.</p>
+<p><strong>Can the essay deliver?</strong> Likely, though one open question matters: was there
+a particular call that moved her toward medicine, or was it gradual? Either is
+fine, but the essay should not invent a turning point.</p></div></div><div class="variant"><div class="vh"><span class="vl">J — Definition (from the applicant&#x27;s own field)</span><span><span class="count">647 characters</span> <span class="verdict">Strong — a definition that belongs to her</span> <button class="btn v-btn">Reveal evaluation</button></span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">Farah, 22, linguistics senior with a chemistry minor; volunteer Arabic interpreter at a free clinic.</div><div class="vt"><p>Linguists who study conversation have a word for the moment a speaker stops to fix a misunderstanding: repair. "Sorry — I meant Tuesday, not Thursday." Most repairs take less than a second, and most of us never notice we make them. I noticed them for the first time in a seminar on conversation analysis, transcribing a recording of a family dinner frame by frame. I noticed their absence a year later, interpreting Arabic at a free clinic, when a patient nodded through a full explanation of his new insulin dose, said "yes, yes, thank you," and had understood almost none of it. Nobody repaired anything, because nobody knew anything was broken.</p></div><div class="v-eval md"><p><strong>What it promises.</strong> An essay about how understanding fails silently in
+clinical conversations, from someone who has both an academic framework for it
+and direct experience of it.</p>
+<p><strong>Why it works where "Webster's defines..." fails.</strong> The familiar dictionary
+opening borrows authority from a reference book and defines a word everyone
+already knows. Farah defines a term from <em>her own</em> discipline, one most readers
+don't know, and uses it to make them see something new. The definition is
+evidence of intellectual engagement, not decoration.</p>
+<ul>
+<li><em>Two scenes, one concept:</em> the seminar ("frame by frame") and the clinic. The
+  paragraph shows an idea traveling from coursework into practice.</li>
+<li><em>The final sentence earns its abstraction:</em> "Nobody repaired anything,
+  because nobody knew anything was broken" generalizes only after the specific
+  patient has been shown.</li>
+</ul>
+<p><strong>Risks.</strong> The frame could turn into a lecture; the essay must stay with people,
+not terminology. The reader will immediately ask <em>how she found out</em> he hadn't
+understood — her profile answers it (the nurse used teach-back and he could not
+repeat the dose), and the next paragraph should say so, or readers may wonder
+whether she is claiming a judgment that wasn't hers. There is also a quiet
+question about interpreter role boundaries that the essay should handle with
+care.</p>
+<p><strong>Can the essay deliver?</strong> Yes: she changed her practice (now flags apparent
+agreement to the clinician) and has a reason to want the clinician's role.</p></div></div></div></section><section class="sec" id="s3"><span class="step-tag">reason</span><h2>Before the evaluations</h2><div class="sec-body"><ol class="questions"><li>Rank the ten from strongest to weakest before revealing anything. Which two are hardest to place, and why?</li><li>A and B are both patient scenes. List three differences that are not about the topic.</li><li>For each opening, finish this sentence: 'By the end of this essay, I expect to understand ___.'</li><li>Which openings put someone else's words before the applicant's? Does that ever help?</li><li>F and I both open outside medicine. What would the rest of each essay have to do for the opening to pay off?</li><li>Find the weakest sentence in H. Why might the writer have added it?</li></ol></div></section><section class="sec revealable" id="s4"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Demonstration — rebuilding two openings from the applicant&#x27;s own facts</button></div><div class="sec-body"><h2>Demonstration — rebuilding two openings from the applicant&#x27;s own facts</h2><div class="md"><p>The point is not to replace a "bad type" with a "good type." Both rewrites below
+use only facts in the applicants' profiles (APL-020, profiles A and G). Where we
+would need more, we list the question instead of inventing an answer.</p></div></div></section><section class="sec revealable" id="s5"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Kendra (A): from the code she watched to the question she asked</button></div><div class="sec-body"><h2>Kendra (A): from the code she watched to the question she asked</h2><div class="rw-wrap"><div class="rw-tools"><span class="seg"><button class="btn on" data-view="both">Side by side</button><button class="btn" data-view="original">Original only</button><button class="btn" data-view="revised">Revised only</button></span> <button class="btn" data-act="notes">Revision notes</button></div><table class="rw hide-notes"><tr><th class="col-orig">Original opening · <span class="count">742 characters</span></th><th class="col-rev">Rebuilt opening · <span class="count">499 characters</span></th></tr><tr><td class="col-orig"><p>The monitor's alarm cut through the noise of the emergency department like a knife. "He's coding!" someone shouted, and in an instant the room filled with people. I pressed myself against the wall, clutching my tablet, as the attending physician calmly called out orders. Compressions. Epinephrine. Another round. Time seemed to slow down. I watched the team move as one, each person knowing exactly what to do, and I realized I was witnessing something extraordinary: strangers working together for the life of a man none of them had met before that night. After twenty minutes, the physician quietly called the time of death. As the room emptied, I stayed frozen in place, and in that moment I knew I wanted to be the one leading that room.</p></td><td class="col-rev"><p>By my fourth month as an emergency department scribe, I could type an attending's physical exam as fast as she dictated it. What I still could not do was predict which tests she would order. One night a man with heart failure came back to the department again, and Dr. M. ordered fewer tests for him than I expected. After the shift I asked her why. More tests, she said, would not change what she did that night. His real problem was that he could not afford his diuretic and had been rationing it.</p></td></tr><tr class="note"><td colspan="2"><div>The rebuilt opening promises the essay Kendra actually wrote: clinical reasoning, a returning patient, chronic disease. She now asks a question instead of watching from a wall.</div></td></tr></table></div><h3>Revision decisions</h3><table class="data"><tr><th>Change</th><th>Why</th><th>Fact-sheet basis</th></tr><tr><td>Replaced the code scene with the heart-failure conversation</td><td>The code never returns in her essay; the heart-failure patient and Dr. M.'s reasoning are its real subject.</td><td>APL-020 A: interactions (Dr. M. explained fewer tests; patient rationing diuretic); planned_essay_body</td></tr><tr><td>Opened on a skill she had and one she lacked</td><td>Shows growth and curiosity without claiming either; sets up a question the essay answers.</td><td>APL-020 A: 'by her fourth month she could type an attending's exam as fast as it was dictated, but could not predict which tests'</td></tr><tr><td>Did not add what happened to the patient or what she changed afterward</td><td>Unknown. Both are listed as open questions to ask Kendra before the next draft.</td><td>APL-020 A: open_questions</td></tr></table></div></section><section class="sec revealable" id="s6"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Caroline (G): from a question about healing to a room with a person in it</button></div><div class="sec-body"><h2>Caroline (G): from a question about healing to a room with a person in it</h2><div class="rw-wrap"><div class="rw-tools"><span class="seg"><button class="btn on" data-view="both">Side by side</button><button class="btn" data-view="original">Original only</button><button class="btn" data-view="revised">Revised only</button></span> <button class="btn" data-act="notes">Revision notes</button></div><table class="rw hide-notes"><tr><th class="col-orig">Original opening · <span class="count">522 characters</span></th><th class="col-rev">Rebuilt opening · <span class="count">521 characters</span></th></tr><tr><td class="col-orig"><p>What does it mean to heal someone who cannot be cured? This question has followed me since I began volunteering at Harbor Hospice. In a culture that often equates medicine with fixing, hospice care offers a different vision: one in which comfort, dignity, and presence are forms of healing in their own right. Through my time at the bedside, I have come to believe that healing is not always about adding years to life, but about adding life to years. It is this broader understanding of healing that draws me to medicine.</p></td><td class="col-rev"><p>For my first several visits with a retired machinist at Harbor Hospice, I talked for most of the hour, about anything that would keep the room from going quiet. He had asked me to read him the baseball box scores from the newspaper, and I treated them as one more thing to fill the time. It was a volunteer coordinator who told me that silence was allowed. After that, I read the box scores and then simply sat. On one visit he slept for most of the hour. When he woke, he looked over at me and said, "You're still here."</p></td></tr><tr class="note"><td colspan="2"><div>Her real subject — discomfort with silence and learning presence — replaces the abstract question. The paragraph ends on his words, not her conclusion.</div></td></tr></table></div><h3>Revision decisions</h3><table class="data"><tr><th>Change</th><th>Why</th><th>Fact-sheet basis</th></tr><tr><td>Removed the rhetorical question and "adding life to years"</td><td>The question was answered at once with a familiar phrase, creating no curiosity.</td><td>Not a fact change; deletion.</td></tr><tr><td>Built the opening around her discomfort and the coordinator's advice</td><td>Shows a change in behavior, the strongest evidence of reflection.</td><td>APL-020 G: interactions (talked constantly; coordinator said silence was allowed; started sitting)</td></tr><tr><td>Ended on "You're still here" without interpreting it</td><td>Her profile says she has not said what she made of it; the next paragraph should come from her, so we ask rather than supply a meaning.</td><td>APL-020 G: interactions; open_questions</td></tr></table></div></section><section class="sec revealable" id="s7"><span class="step-tag">generalize</span><div class="reveal-gate"><button>Reveal: Comparative view</button></div><div class="sec-body"><h2>Comparative view</h2><div style="overflow-x:auto"><table class="data"><tr><th>Opening</th><th>Approach</th><th>Promise to the reader</th><th>Applicant acting or watching?</th><th>Can the essay deliver?</th><th>Verdict</th></tr><tr><td>A</td><td>Patient scene (ED code)</td><td>I want to lead in a crisis</td><td>Watching</td><td>No — essay is about reasoning and chronic care</td><td>Polished, wrong essay</td></tr><tr><td>B</td><td>Patient scene (SNF shower)</td><td>The chart isn't the whole story</td><td>Acting</td><td>Yes — two more examples and a real decision</td><td>Works</td></tr><tr><td>C</td><td>Famous quotation</td><td>Medicine needs science and humanity</td><td>Absent (quote speaks)</td><td>Only generically; best material buried</td><td>Weak</td></tr><tr><td>D</td><td>Childhood memory</td><td>Explaining to frightened people</td><td>Watching, then acting (pivot)</td><td>Yes — same theme as EMT body</td><td>Works, short leash</td></tr><tr><td>E</td><td>Thesis statement</td><td>Three reasons, explained in turn</td><td>Telling</td><td>Yes, but key idea is vague and late</td><td>Clear; report-like</td></tr><tr><td>F</td><td>Non-clinical scene (robotics)</td><td>Decisions under pressure</td><td>Acting</td><td>No — robotics never returns</td><td>Strong scene, broken promise</td></tr><tr><td>G</td><td>Rhetorical question</td><td>What healing means</td><td>Absent (abstraction)</td><td>No — promise exceeds the form</td><td>Weak</td></tr><tr><td>H</td><td>Understated facts</td><td>What repetition taught me</td><td>Acting (routine)</td><td>Yes — routine change as clinical signal</td><td>Strong</td></tr><tr><td>I</td><td>Job outside healthcare</td><td>Finding the real problem behind anger</td><td>Acting</td><td>Likely, if it avoids over-connecting</td><td>Strong</td></tr><tr><td>J</td><td>Field-specific definition</td><td>Silent misunderstanding in clinic</td><td>Noticing, then acting</td><td>Yes — changed her practice</td><td>Strong</td></tr></table></div><div class="caption">Verdicts judge each opening against its own essay's profile (APL-020), not against a single ideal structure.</div></div></section><section class="sec revealable" id="s8"><span class="step-tag">generalize</span><div class="reveal-gate"><button>Reveal: Principles that transfer</button></div><div class="sec-body"><h2>Principles that transfer</h2><div class="md"><ol>
+<li><strong>Judge an opening by its essay.</strong> The same paragraph can be right for one essay
+   and wrong for another. F is better writing than E, and E is the better opening
+   for its essay, because E's essay delivers what E promises.</li>
+<li><strong>Structure type predicts little.</strong> Patient scenes produced one of the weakest and
+   one of the strongest openings here. A childhood opening worked. A definition
+   worked. What predicted quality was agency, specificity and fit.</li>
+<li><strong>Put the applicant in motion.</strong> Count the verbs whose subject is "I" and that
+   describe doing, deciding or noticing — not feeling or watching. B, F, H, I and
+   J are full of them; A and G have almost none.</li>
+<li><strong>Borrowed openings delay you.</strong> Famous quotes, dictionary definitions and
+   big questions start with someone else's authority. Use one only if it is truly
+   yours — a phrase someone said to you, a term from your own field, a question you
+   actually asked.</li>
+<li><strong>Don't summarize the essay in the introduction.</strong> C and, to a lesser degree, E
+   tell the reader the structure and conclusion. An opening should create a
+   question the essay answers, not answer it in advance.</li>
+<li><strong>Cut the teaser.</strong> "Not in the way I expected," "I want to explain how" and
+   "these experiences shaped me" are the weakest sentences in otherwise strong
+   openings. Stop one line earlier.</li>
+<li><strong>Write or revise the opening last.</strong> Many weak openings (A, F, G) were chosen
+   for drama or "essay-ness" before the writer knew what the essay was about.
+   Once the body is drafted, ask: what does this essay actually argue, and which
+   of my own moments introduces that?</li>
+<li><strong>The deletion test.</strong> Remove your first paragraph and reread. If the essay
+   loses nothing, the paragraph was a warm-up. If it loses its central question,
+   keep it — and make sure the essay answers that question.</li>
+</ol></div></div></section><div class="callout principle"><span class="lbl">Principle</span><div class="md"><p>There is no best opening structure. There is an opening that promises what your
+essay delivers, puts you on the page doing something, and uses details only you
+could supply.</p></div></div><footer class="art"><p>The Free Medical School Admissions Masterclass. Educational material only; not an official admissions rubric and not a prediction of any individual outcome.</p></footer></div><script>// Masterclass artifact page behaviour: recording/study modes, reveals, font size,
+// essay annotations, rewrite views, directory filters, chart tooltips.
+(function () {
+  const body = document.body;
+  const LS = window.localStorage;
+  const fsKey = "mc_fontsize";
+  const modeKey = "mc_mode";
+  function setFs(px) { document.documentElement.style.setProperty("--fs", px + "px"); LS.setItem(fsKey, px); }
+  setFs(parseInt(LS.getItem(fsKey) || "18", 10));
+  document.querySelectorAll("[data-fs]").forEach(b => b.addEventListener("click", () => {
+    const cur = parseInt(LS.getItem(fsKey) || "18", 10);
+    setFs(Math.max(13, Math.min(28, cur + parseInt(b.dataset.fs, 10))));
+  }));
+
+  function setMode(m) {
+    body.classList.toggle("recording", m === "recording");
+    document.querySelectorAll("[data-mode]").forEach(b => b.classList.toggle("on", b.dataset.mode === m));
+    LS.setItem(modeKey, m);
+  }
+  const urlMode = new URLSearchParams(location.search).get("mode");
+  setMode(urlMode || LS.getItem(modeKey) || "recording");
+  document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
+
+  // section reveals
+  document.querySelectorAll(".reveal-gate button").forEach(b => b.addEventListener("click", () => {
+    b.closest(".sec").classList.add("shown");
+  }));
+  // per-item reveals (variants, critiques)
+  document.querySelectorAll(".v-btn, .c-btn").forEach(b => b.addEventListener("click", () => {
+    b.closest(".variant, .crit").classList.add("shown");
+  }));
+  const resetBtn = document.getElementById("reset-reveals");
+  if (resetBtn) resetBtn.addEventListener("click", () => {
+    document.querySelectorAll(".shown").forEach(e => e.classList.remove("shown"));
+    document.querySelectorAll(".essay").forEach(e => e.classList.remove("annotating"));
+    document.querySelectorAll(".para-row.open").forEach(e => e.classList.remove("open"));
+    window.scrollTo({ top: 0 });
+  });
+  const allBtn = document.getElementById("reveal-all");
+  if (allBtn) allBtn.addEventListener("click", () => {
+    document.querySelectorAll(".sec.revealable, .variant, .crit").forEach(e => e.classList.add("shown"));
+  });
+
+  // essay annotations
+  document.querySelectorAll(".essay").forEach(es => {
+    const t = es.querySelector("[data-act=annotate]");
+    const all = es.querySelector("[data-act=openall]");
+    if (t) t.addEventListener("click", () => { es.classList.toggle("annotating"); t.classList.toggle("on"); });
+    if (all) all.addEventListener("click", () => {
+      es.classList.add("annotating"); if (t) t.classList.add("on");
+      es.querySelectorAll(".para-row").forEach(r => r.classList.add("open"));
+    });
+    es.querySelectorAll(".para-row").forEach(r => {
+      const open = () => { es.classList.add("annotating"); if (t) t.classList.add("on"); r.classList.toggle("open"); };
+      const n = r.querySelector(".pnum.has"); if (n) n.addEventListener("click", open);
+      const c = r.querySelector(".anno-closed"); if (c) c.addEventListener("click", open);
+    });
+  });
+
+  // rewrite views
+  document.querySelectorAll(".rw-wrap").forEach(w => {
+    const tbl = w.querySelector("table.rw");
+    w.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => {
+      tbl.classList.remove("only-original", "only-revised");
+      if (b.dataset.view !== "both") tbl.classList.add("only-" + b.dataset.view);
+      w.querySelectorAll("[data-view]").forEach(x => x.classList.toggle("on", x === b));
+    }));
+    const nb = w.querySelector("[data-act=notes]");
+    if (nb) nb.addEventListener("click", () => { tbl.classList.toggle("hide-notes"); nb.classList.toggle("on"); });
+  });
+
+  // directories
+  document.querySelectorAll(".directory").forEach(d => {
+    const q = d.querySelector("input.dq");
+    const sels = d.querySelectorAll("select.df");
+    const entries = d.querySelectorAll(".dir-entry");
+    const cnt = d.querySelector(".dir-count");
+    function apply() {
+      const term = (q.value || "").toLowerCase();
+      let shown = 0;
+      entries.forEach(e => {
+        let ok = !term || e.textContent.toLowerCase().includes(term);
+        sels.forEach(s => { if (s.value && e.dataset[s.dataset.field] !== s.value) ok = false; });
+        e.style.display = ok ? "" : "none"; if (ok) shown++;
+      });
+      cnt.textContent = shown + " of " + entries.length + " shown";
+    }
+    q.addEventListener("input", apply); sels.forEach(s => s.addEventListener("change", apply)); apply();
+  });
+
+  // chart tooltips
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  tip.parentElement.classList.add("chart");
+  document.querySelectorAll("[data-tip]").forEach(el => {
+    el.addEventListener("mousemove", ev => { tip.textContent = el.dataset.tip; tip.style.opacity = 1;
+      tip.style.left = (ev.clientX + 12) + "px"; tip.style.top = (ev.clientY + 12) + "px"; });
+    el.addEventListener("mouseleave", () => { tip.style.opacity = 0; });
+  });
+})();
+</script></body></html>

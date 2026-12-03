@@ -1,0 +1,16 @@
+Source: https://www.broadinstitute.org/bsrp/broad-summer-research-program-bsrp
+Retrieved 2026-12-03 via the WebFetch tool (curl and headless Chromium both returned HTTP 403).
+This is the tool's extraction of the page, not the raw HTML. Treat as a summary of the official page.
+
+Program dates: June 7 to August 6, 2027 (9 weeks)
+Application opens October 26, 2026; application due January 10, 2027, 11:59 PM ET;
+letters of recommendation due January 11, 2027, 11:59 PM ET; notifications by mid-March.
+Eligibility: enrolled in an accredited four-year U.S. college or university (including Puerto Rico
+or other U.S. territories) for Fall 2026; expected graduation December 2027 or later; majoring in
+physical, biological, or computer science, engineering, or mathematics; minimum 3.2 GPA; strong
+interest in pursuing a Ph.D. or M.D./Ph.D.; legally authorized to work in the U.S. when applying
+(no sponsorship); available for the full 9 weeks (no other courses, prep programs, or outside
+employment); no prior research experience required.
+Stipend: $5,400. Housing: paid housing at partner university housing facilities.
+Travel: domestic travel to and from Boston.
+Materials: online application, five short essays, unofficial transcript(s), CV/resume, two letters.

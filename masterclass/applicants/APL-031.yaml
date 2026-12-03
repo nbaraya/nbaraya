@@ -1,0 +1,234 @@
+id: APL-031
+label: "Research-heavy post-baccalaureate technician (APP-003) — fictional"
+fictional: true
+used_in: [APP-003]
+locked: true
+
+background:
+  summary: |
+    Fictional applicant. 24 at the time of this review; uses he/him. Grew up in a small town
+    in a largely agricultural region of his home state. Mother is a dental hygienist; father
+    leads a county road-maintenance crew. Older sister is a nurse (labor and delivery) in
+    another state; he mentions her rarely and she is not part of any essay.
+    Worked 15 hours per week at the campus library circulation desk all four years of
+    college to cover living costs.
+  education: |
+    Regional public university (unnamed) in his home state. B.S. Biology, minor in
+    Chemistry. Graduated two years before this review.
+  current: |
+    Research Technician II (full-time, salaried) in a zebrafish cardiac-regeneration lab at
+    an academic medical center in a different city in the same state, since the summer after
+    graduation (about 1 year 10 months at the time of review; about 2 years by planned
+    submission).
+
+academics:
+  cumulative_gpa: 3.56
+  science_gpa: 3.47
+  by_year:
+    - {year: "Year 1", gpa: 3.12, bcpm: 2.95, note: "C+ in General Chemistry II; first year working 15 h/week"}
+    - {year: "Year 2", gpa: 3.48, bcpm: 3.38, note: "B in Organic Chemistry I, B+ in Organic Chemistry II"}
+    - {year: "Year 3", gpa: 3.79, bcpm: 3.72, note: "Joined Drosophila lab; A in Genetics, A- in Biochemistry"}
+    - {year: "Year 4", gpa: 3.86, bcpm: 3.84, note: "A in Cell Biology, A in Developmental Biology; honors research credit"}
+  notes: |
+    No post-baccalaureate coursework. He attributes Year 1 to "not knowing how to study and
+    working more than I should have," without any dramatic event.
+
+mcat:
+  attempts:
+    - {when: "Summer after graduation", total: 504, cpbs: 126, cars: 125, bbls: 127, psbb: 126}
+    - {when: "Spring of first technician year", total: 511, cpbs: 128, cars: 127, bbls: 128, psbb: 128}
+  notes: Studied for the second attempt on evenings and weekends while working full-time.
+
+experiences:
+  - name: Research Technician II, zebrafish cardiac-regeneration lab
+    org_type: Research (paid employment, academic medical center)
+    dates: "Summer after graduation – present"
+    hours: 3700
+    hours_note: "~40 h/week; reported as 3,700 through review; ~4,000 by planned submission"
+    responsibilities: |
+      Performs ventricular cryoinjuries on anesthetized adult zebrafish (more than 600 to date):
+      a liquid-nitrogen-cooled probe is held against the ventricle for 23 seconds. Processes
+      hearts for histology (AFOG staining: fibrin red, collagen blue, muscle orange-brown) and
+      confocal imaging. Measures scar area (in square microns) on serial sections.
+      Manages breeding and husbandry schedules for the lab's 14 transgenic lines. Trains
+      rotating graduate students and summer students on cryoinjury.
+    accomplishments: |
+      Changed the post-injury recovery protocol (warmed recovery water and shortened
+      anesthesia exposure); 7-day post-injury survival in the lab rose from 81% to 94%
+      over the following six months.
+      Wrote a semi-automated Fiji (ImageJ) macro for scar quantification. Per-section
+      analysis time fell from about 15 minutes to about 2. On 120 sections, the macro's
+      agreement with each of two blinded human raters (ICC 0.93 and 0.91) was higher than
+      the raters' agreement with each other (ICC 0.84).
+      FIRST AUTHOR (1st of 3; postdoc 2nd; PI senior) on a short technical note describing
+      both, published in a peer-reviewed methods journal of modest readership (fictional:
+      Journal of Developmental Methods). He did all experiments and wrote the first draft.
+      MIDDLE AUTHOR (3rd of 8) on a research article in a widely read cardiovascular
+      biology journal (fictional: Cardiac Regeneration Research). The paper reports that a
+      subset of macrophages promotes scar resolution after cryoinjury. His contribution:
+      performed the cryoinjuries and AFOG histology, and quantified scar area, for Figures 3
+      and 4 (96 fish). He did NOT design the study, generate the transgenic macrophage lines,
+      or perform the flow cytometry or macrophage-depletion experiments; those were done by
+      the first-author postdoc and a graduate student.
+      Poster on the methods work at a national zebrafish research conference (Year 1 of job).
+    interactions: |
+      Disagreement with the first-author postdoc during the macrophage study: she wanted to
+      exclude several fish whose injuries "looked too small" after histology. He argued that
+      excluding them after seeing results could bias the comparison, and proposed defining
+      exclusion criteria (injury area below a set fraction of ventricle area, measured by the
+      macro) before unblinding. After a lab-meeting discussion the PI agreed. The criteria
+      excluded two of the fish she had flagged and kept three. He wrote the criteria into the
+      lab protocol. He says the postdoc was "annoyed for about a week, then started using it."
+    challenges: |
+      Repetitive work; he says he sometimes misses "seeing anything that isn't a fish."
+
+  - name: Undergraduate researcher, Drosophila sleep / behavioral genetics lab
+    org_type: Research (university)
+    dates: "Year 3 fall – Year 4 spring (incl. summer between)"
+    hours: 450
+    responsibilities: |
+      Ran activity-monitor sleep assays on mutant fly lines; maintained fly stocks;
+      analyzed sleep-bout data in a spreadsheet template written by a graduate student.
+    accomplishments: |
+      Middle author (4th of 6) on a paper in a mid-tier genetics journal; he generated the
+      sleep data for one supplementary figure. Honors research poster (university, Year 4).
+    interactions: |
+      Credits the graduate student mentor with teaching him to keep a real lab notebook.
+
+  - name: EMT, campus emergency medical service (volunteer)
+    org_type: Clinical volunteer
+    dates: "Year 4 fall"
+    hours: 60
+    responsibilities: |
+      EMT-B certified after a course in Year 3 spring. Rode scheduled shifts as a crew
+      member: took vital signs, helped the crew chief with assessments, documented.
+    interactions: |
+      Most calls were intoxicated students. One call: a student had a seizure in a dorm
+      stairwell. Afterward she was embarrassed and kept apologizing. While the crew chief
+      completed the assessment, he told her she did not need to apologize and asked about her
+      classes; she relaxed and answered. He says he "liked being the calm one."
+    challenges: |
+      Stopped after one semester because of the library job plus honors research. Whether his
+      EMT certification is still current is not documented.
+
+  - name: Hospice companion volunteer
+    org_type: Clinical volunteer (hospice program; visits at a nursing facility)
+    dates: "Began 4 months before this review – present"
+    hours: 32
+    hours_note: "12-hour volunteer training + weekly ~1-hour visits with each of two patients"
+    responsibilities: |
+      Weekly companionship visits to two hospice patients at a nursing facility.
+      Conversation, reading aloud, walking alongside a patient when an aide is present.
+    interactions: |
+      Patient 1 (composite): a retired machinist in his eighties with heart failure. They talk
+      mostly about lathes and tools. When the applicant explained his fish research, the man
+      laughed and said, "The fish get a better deal." The man's stated goal is to walk to the
+      dining room on his own; some weeks he makes it with an aide beside them, some weeks he
+      does not.
+      Patient 2 (composite): a woman with dementia who rarely speaks. He reads to her. He does
+      not know whether she knows he is there and finds the visits uncomfortable.
+    reflections: |
+      "In the lab I measure scar area in square microns. He measures the walk to the dining
+      room." He has started to think a physician has to be able to hold both measurements,
+      and that the second is the one the patient lives in. About the second patient: "I am
+      still learning what my job is in that room."
+      Before starting, he expected to dislike hospice because "nothing gets fixed."
+
+  - name: Physician shadowing, cardiology
+    org_type: Shadowing
+    dates: "First technician year (several half-days)"
+    hours: 40
+    responsibilities: |
+      Shadowed a cardiologist who collaborates with the lab: outpatient heart-failure clinic,
+      echocardiography reading sessions, observed one cardiac catheterization.
+    interactions: |
+      Remembers patients' ejection-fraction numbers more clearly than their faces; says so
+      himself. Remembers the cardiologist adjusting a patient's diuretic plan around his
+      fishing trips.
+
+  - name: Science outreach, public library ("Fish Heart Saturdays")
+    org_type: Community service
+    dates: "Technician years, quarterly"
+    hours: 30
+    responsibilities: |
+      Co-organized, with a graduate student, six Saturday sessions at a public library where
+      children looked at live zebrafish larvae hearts under a dissecting microscope.
+
+  - name: Food pantry volunteer
+    org_type: Community service
+    dates: "Year 2 – Year 4"
+    hours: 40
+    responsibilities: Monthly shifts stocking shelves at a campus-area food pantry.
+
+  - name: Circulation desk assistant, campus library
+    org_type: Paid employment
+    dates: "Year 1 – Year 4"
+    hours: 1300
+    responsibilities: Checkout, shelving, opening/closing shifts; trained new student workers in Year 4.
+
+recommendations:
+  - writer: Principal investigator (zebrafish lab)
+    summary: |
+      Strong. Describes the survival improvement and the macro, calls him "the most careful
+      technician I have hired," and describes the exclusion-criteria episode as evidence of
+      integrity. States: "I have less basis to comment on his clinical aptitude."
+  - writer: Postdoctoral fellow (first author on the macrophage paper)
+    summary: |
+      Positive, specific about his technical reliability and teaching of rotating students;
+      mentions the exclusion criteria "improved our paper."
+  - writer: Undergraduate Drosophila lab PI
+    summary: Solid; notes his upward academic trend and that he worked throughout college.
+  - writer: Cardiologist (shadowing)
+    summary: Brief and generic; based on several half-days.
+  - writer: None from a clinical supervisor
+    summary: The hospice program has a volunteer coordinator who has met him at training and check-ins.
+
+application_draft:
+  status: "Pre-submission. Drafts complete; not yet submitted."
+  planned_submission: "Early in the upcoming cycle"
+  school_list_draft:
+    total: 18
+    composition: |
+      All fictional/generic. 9 among the most selective research-intensive schools;
+      5 mid-sized schools with research emphasis; 3 in-state public schools (one, Prairie
+      State College of Medicine — fictional — states a mission of training physicians for
+      small towns); 1 out-of-state public. MD only.
+  mme_choices_draft: [Research technician, Undergraduate Drosophila research, Campus EMS]
+  decision_problem: |
+    HYPOTHETICAL: His PI has offered a third year with promotion to Research Technician III
+    and the possibility of a first-author research paper. He is deciding whether to submit
+    this cycle with revised materials or wait a year. He also asked how to list and
+    describe the macrophage paper.
+
+observations:
+  - His own first-author methods work is his most independent accomplishment; the draft materials lead with the middle-author paper.
+  - The hospice experience contains his clearest clinical thinking and is one sentence in the PS.
+  - In the seizure call he acted to put a patient at ease; this is not in the PS.
+
+motivations: |
+  What he actually thinks (from an advising conversation, fictional): he wanted to go to
+  medical school before he worked in a lab, but research made him worry he would "only be
+  useful to fish." Shadowing showed him the heart-failure patients his work is
+  theoretically for. He likes being "the calm one." He did not expect hospice to matter to
+  him. He thinks he wants to do some research as a physician but has not thought about
+  what proportion.
+
+personality: |
+  Earnest, careful, conscientious to the point of rigidity about procedure; quietly funny in
+  conversation; uncomfortable claiming credit and, paradoxically, inclined to borrow
+  prestige from the big paper because he thinks the methods paper "doesn't count."
+
+writing_characteristics: |
+  Formal, methods-section register: long sentences, passive voice, heavy jargon (AFOG,
+  cryoinjury, ventricle) left unexplained. Defaults to lists of tasks. Becomes plain,
+  concrete and warmer when he tells a story about a specific person, which he rarely does.
+  Uses "we" and "our study" loosely.
+
+open_questions:
+  - Is his EMT certification current, or can it be renewed? (Unknown.)
+  - Does his medical center have an outpatient cardiac rehabilitation program that takes volunteers? (Unknown.)
+  - Would the hospice volunteer coordinator write a letter, and after how long? (Unknown.)
+  - What proportion of his career does he want in research? (Unknown; he has not considered it.)
+  - Would a third research year realistically produce a first-author research paper? (Unknown; PI said "possibly.")
+  - Anything about the dementia patient beyond his discomfort and reading aloud? (Unknown.)
+  - Did the man in heart-failure clinic or the seizure patient say anything else he remembers? (Unknown.)

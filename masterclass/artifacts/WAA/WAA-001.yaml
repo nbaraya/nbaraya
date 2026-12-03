@@ -1,0 +1,954 @@
+id: WAA-001
+series: Work and Activities Masterclass
+subseries: Complete activities-section strategy
+title: Ten activity descriptions compared
+format: variants
+stage: [primary]
+status: in_review
+fictional: true
+applicants: [APL-050]
+sources: [SRC-AMCAS-GUIDE]
+summary: |
+  One fictional applicant, ten Work/Activities entries: a scribe job, hospice, research,
+  English conversation tutoring, a diner job, a student-club presidency, caring for a
+  grandfather, club rowing, a week of shadowing and chemistry tutoring. For each we compare
+  her draft with a stronger version and explain why each kind of activity calls for a
+  different way of writing. Some entries earn reflection. Some should be two plain sentences.
+metadata:
+  alt_titles:
+    - "Not every activity description should be a mini personal statement"
+    - "Ten AMCAS activity descriptions: what each type of experience needs"
+  thumbnail: "Ten index cards in a grid, each with a different word stamped on it (SCALE, QUESTION, REFLECTION, ONE SENTENCE...), and the 700 counter in the corner"
+  youtube_description: |
+    One fictional applicant, ten activity descriptions, ten different jobs to do. A paid
+    job needs scale and responsibility. Research needs a question and your contribution.
+    Hospice can earn a little reflection. A week of shadowing may need only two sentences.
+    We read each of Renata's drafts, show where the weak ones go wrong (some of them look
+    polished), compare a stronger version, and list the questions you should ask yourself
+    before rewriting your own entries.
+
+    All applicants and experiences in this video are fictional and invented for teaching.
+    Character limits refer to the AMCAS Work/Activities description limit as recorded in
+    the course's fact file; check the current applicant guide for your cycle.
+  duration_min: 38
+  audience: "Applicants drafting their Work/Activities section, and advisors who edit them"
+  objective: "Viewers can identify what kind of information each type of activity needs and choose a writing approach (factual, scale-and-responsibility, question-and-contribution, or reflective) to match it."
+  related: [WAA-002, WAA-003]
+presenter_notes:
+  hook: "Here are ten activity descriptions from one applicant. Three of them look great at first glance and one of those three is the weakest on the page. Which one?"
+  objective: "Different activities need different information; matching the writing approach to the activity matters more than polishing every entry the same way."
+  discussion_points:
+    - "Start with the overview table so viewers see the whole section before any single entry."
+    - "Hospice draft (2A) is the 'looks strong, isn't' case: lyrical, but says almost nothing she did."
+    - "Diner (5A) vs 5C: the forced medicine analogy is the most common mistake for non-medical jobs."
+    - "Shadowing (9A vs 9C): length should follow substance; 32 hours does not support a paragraph about transformation."
+    - "Caregiving (7A): undersold, not overwritten; the fix is adding facts, not adding feeling."
+    - "ESL tutoring (4A): already good. Show that sometimes the right edit is small."
+    - "Leadership intermediate (6B) quietly implies she caused the lockers; timing matters."
+  highlight:
+    - "2A: 'held the hands of patients in their final days' and 'the most powerful medicine is simply being present'"
+    - "5A: 'Just like a doctor, a server must...'"
+    - "6A: 'represented over 9,000 commuter students' and 'Under my leadership'"
+    - "3A: 'Assisted graduate students with data collection and analysis'"
+    - "9C at 295 characters next to 9A at 625"
+    - "The approach table in the final section"
+  reveal_sequence:
+    - "Fiction note, applicant snapshot, overview table (present)"
+    - "Questions before we look closer (reason)"
+    - "Entries 1-10: show experience notes, read draft aloud, ask viewers to predict the problem, reveal draft evaluation, then intermediate (if any), then strong, then 'What changed' section"
+    - "Suggested pacing: spend most time on 2 (hospice), 5 (diner), 6 (leadership), 9 (shadowing); move quickly through 4, 8 and 10"
+    - "Matching approach to activity (generalize)"
+    - "Questions to ask yourself before rewriting (generalize)"
+  caveats:
+    - "Renata and all organizations are fictional; do not suggest viewers adopt her details."
+    - "The 700-character limit is from the course fact file (pending verification for the cycle); tell viewers to confirm in their own cycle's applicant guide."
+    - "There is no single correct version of any entry; strong versions are one good option."
+    - "Do not claim any reader or school prefers a specific style; these are reasoned editorial judgments."
+  key_lessons:
+    - "Ask what a reader needs to know about this specific activity before you write a word."
+    - "Paid jobs: scale, responsibility, why you worked. Do not force a medical analogy."
+    - "Research: the question, your contribution, accurate status."
+    - "Reflection is earned by a specific moment; most entries need one sentence of it or none."
+    - "Short activities can be short. A tight factual entry is not a weak entry."
+sections:
+  - type: callout
+    kind: fiction
+    body: |
+      Renata (applicant APL-050), her family, and every hospital, hospice, diner, clinic,
+      university and community center on this page are fictional. The descriptions were
+      written for teaching and were never submitted anywhere. Use the reasoning, not the
+      details.
+
+  - type: dossier
+    heading: The applicant (fictional)
+    step: present
+    metrics:
+      - {label: Year, value: "Senior, biology major, public health minor"}
+      - {label: GPA, value: "3.71 cumulative (3.41 freshman year, 3.80+ since fall 2023)"}
+      - {label: MCAT, value: "513"}
+      - {label: Context, value: "Commuter student; worked through college; grandfather with Parkinson's disease lives with the family"}
+    body: |
+      Renata is drafting her Work/Activities section. She writes well when she is concrete
+      and drifts in two directions when she isn't: into résumé language when she is tired,
+      and into borrowed emotional language when she thinks an entry is "supposed to be
+      moving." She undersells caregiving because she doesn't think of it as an activity.
+      Each entry below shows the facts from her notes (the locked fact sheet), her draft, and a
+      stronger version that uses only those facts.
+
+  - type: table
+    heading: The ten entries at a glance
+    step: present
+    caption: "Hours are approximate totals as of spring 2026 (from the fact sheet). The last column is our editorial judgment, explained entry by entry below."
+    columns: [Entry, Type, Dates, Hours, "What a reader most needs from this entry"]
+    rows:
+      - ["1. ED medical scribe", "Paid, clinical", "Dec 2023 – present", "~1,150", "Scope, volume, accurate verbs; one observation about clinical reasoning"]
+      - ["2. Hospice volunteer", "Volunteer, clinical-adjacent", "Sep 2024 – present", "~190", "What she actually does, then reflection anchored to a moment"]
+      - ["3. Lead-in-water research", "Research", "Jan 2025 – present", "~420", "The question, her specific contribution, accurate status"]
+      - ["4. English conversation partner", "Community service", "Jan 2023 – present", "~200", "What a session looks like; one concrete example"]
+      - ["5. Diner server / shift lead", "Paid, non-medical", "Jun 2022 – Jul 2024", "~2,100", "Scale, responsibility, promotion, why she worked"]
+      - ["6. Commuter Student Assoc. president", "Leadership", "2023–2025", "~260", "Problem, decisions, outcome, honest attribution"]
+      - ["7. Caring for grandfather", "Family caregiving", "Jan 2024 – present", "~1,200", "Concrete tasks and time; no apology, no melodrama"]
+      - ["8. Club rowing", "Athletics", "Sep 2022 – Dec 2023", "~550", "Commitment and progression, stated plainly"]
+      - ["9. Family medicine shadowing", "Shadowing", "One week, Jul 2024", "32", "Facts; at most one observation"]
+      - ["10. Chemistry peer tutor", "Paid, campus", "Aug 2024 – present", "~330", "Volume and how she teaches, not a job posting"]
+
+  - type: questions
+    heading: Before we look closer
+    step: reason
+    items:
+      - "Skim all ten drafts first. Which three look strongest? Hold that answer until the end."
+      - "Should every entry end with what the applicant learned? What happens to a section where all fifteen entries do?"
+      - "Renata's diner job has nothing to do with medicine. Should her description try to connect it?"
+      - "A week of shadowing and two years of caregiving: should they get similar amounts of space?"
+      - "What is the difference between an entry that is short because it is undeveloped and one that is short because it is finished?"
+
+  # ---------------------------------------------------------------- 1. Scribe
+  - type: text
+    heading: "Entry 1 — ED medical scribe: experience notes"
+    step: present
+    body: |
+      From the fact sheet:
+
+      - Paid scribe, St. Brendan Regional Medical Center ED (fictional), Dec 2023 – present, ~1,150 hours; 9–10 hour shifts including overnights and weekends.
+      - Documents HPI, review of systems and exam as the physician dictates; enters decision-making as dictated; tells physicians when labs and imaging return; drafts discharge instructions for physician review. Usually 20–28 patients per shift; rotating attendings and PAs.
+      - Trainer since August 2025; supervised shadow shifts for four new scribes.
+      - Watched an attending re-take a history: triage note said chest pain began "today," the patient said "since Sunday," and the workup changed. Renata now reads triage notes as a starting point.
+
+  - type: variants
+    heading: "Entry 1 — two descriptions"
+    step: analysis
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "1A — Renata's draft"
+        text: |
+          Worked as an emergency department scribe for physicians at a busy regional hospital. Documented patient encounters in real time in the electronic health record, including history of present illness, review of systems, physical exam findings, and medical decision making. Tracked lab and imaging results and alerted physicians when they were available. Promoted to trainer. This experience gave me invaluable exposure to the fast-paced environment of emergency medicine and taught me the importance of teamwork, communication, and attention to detail in delivering high-quality patient care.
+        verdict: "Accurate but interchangeable"
+        evaluation: |
+          The first four sentences are accurate and use correct scope verbs ("documented,"
+          "tracked," "alerted"); that already puts this draft ahead of many scribe entries
+          that claim to "assist with patient care." The problems are what's missing and how
+          it ends.
+
+          - **No scale.** "A busy regional hospital" asks the reader to take busyness on
+            trust. Shift length and patients per shift (20–28) are the facts that show it.
+          - **"Promoted to trainer"** is the most distinctive fact in the entry and gets
+            three words. It doesn't say when, or what training involved.
+          - **The final sentence could close any scribe entry in the country.** "Teamwork,
+            communication, and attention to detail" are claims; "high-quality patient
+            care" is not something a scribe delivers, so the sentence quietly drifts out of
+            scope.
+
+          Roughly a quarter of the characters go to a sentence that tells the reader nothing
+          about Renata.
+      - label: "1C — Stronger version"
+        text: |
+          Scribed 9–10 hour ED shifts, usually 20–28 patients per shift, for a rotating group of attending physicians and PAs. I wrote the HPI, review of systems and exam as the physician dictated, told physicians when labs and imaging came back, and drafted discharge instructions for their review. Since August 2025 I have also trained new scribes, supervising shadow shifts for four so far. The habit I value most came from watching one attending re-take a history: the triage note said chest pain began "today," the patient said "since Sunday," and the workup changed. I now read a triage note as a starting point, not a settled fact.
+        verdict: "Strong"
+        evaluation: |
+          Same job, but now the reader can picture a shift. Volume and length establish
+          scale; "for their review" keeps discharge instructions inside a scribe's scope;
+          the trainer role has a date and a number.
+
+          The last two sentences replace the generic claim with one observation and the
+          habit it produced. Note how small that reflection is. It doesn't say the
+          experience confirmed her calling. It shows that she watched how a physician thinks
+          and changed how she reads a chart. For a scribe, that is the most useful kind of
+          insight: it shows attention to clinical reasoning rather than proximity to it.
+
+          Abbreviations (HPI, ED, PA) are fine here; medical readers know them, and the
+          characters they save are better spent on content.
+
+  - type: text
+    heading: "Entry 1 — what changed and why"
+    step: improve
+    reveal: true
+    body: |
+      **Why this type of entry needs this approach.** A paid clinical job is first a job:
+      the reader wants to know how much responsibility she had and at what volume. Scribing
+      also invites overclaiming because scribes are in the room for clinical decisions.
+      Accurate verbs (wrote, documented, told, drafted for review) protect credibility.
+
+      **Specific differences.** (1) "Busy" became numbers. (2) The trainer role went from three
+      words to a sentence with a date and a count. (3) The generic closing was replaced by one
+      observation and one behavior change, all from the fact sheet.
+
+      **Character counts.** 1A: 590. 1C: 628 (limit 700).
+
+      **Questions to ask before rewriting a scribe entry.** How many patients per shift? How
+      long are shifts, and do they include nights? What exactly do you write, and what do
+      physicians write themselves? Have you trained or audited anyone? Is there one thing you
+      watched a clinician do that changed how you work?
+
+      **Transferable lesson.** Replace adjectives about the setting ("busy," "fast-paced")
+      with the numbers that made it that way.
+
+  # ---------------------------------------------------------------- 2. Hospice
+  - type: text
+    heading: "Entry 2 — Hospice volunteer: experience notes"
+    step: present
+    body: |
+      - Riverbend Hospice House (fictional), inpatient hospice; Sep 2024 – present; ~190 hours; Sunday afternoons, about 3 hours.
+      - 16 hours of training. Companionship visits to 4–6 patients per shift: talking, reading aloud, setting up meal trays; sitting with patients so families can take a break.
+      - Has sat three vigils with patients who were actively dying and had no family present.
+      - A man answered in single words for several visits. She stopped trying to make conversation and read the newspaper crossword aloud; after a few clues he started giving answers. They did the crossword weekly after that.
+      - After her second vigil she felt relieved it was over, then guilty. The coordinator told her nearly every volunteer feels this.
+
+  - type: variants
+    heading: "Entry 2 — three descriptions"
+    step: analysis
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "2A — Renata's draft"
+        text: |
+          Every Sunday, I entered rooms where time moved differently. As a hospice volunteer, I held the hands of patients in their final days, listened to their life stories, and offered comfort to grieving families. I learned that sometimes the most powerful medicine is simply being present. Sitting vigil with dying patients taught me more about compassion than any classroom ever could, and it showed me the kind of physician I hope to become: one who sees the whole person, not just the disease.
+        verdict: "Polished, but nearly empty"
+        evaluation: |
+          This is the draft most people pick as one of the strongest on the page. It has
+          rhythm, a confident opening, and an ending that points to medicine. Read it again
+          asking only "what did she do?"
+
+          - **"Rooms where time moved differently"** is atmosphere, not information. It costs
+            about 60 characters.
+          - **"Held the hands of patients in their final days, listened to their life
+            stories"** is the kind of image readers have seen many times in hospice
+            entries. Nothing in it is wrong, but nothing in it is hers; the crossword is
+            hers.
+          - **"Offered comfort to grieving families"** stretches the fact sheet. What she
+            actually does for families is concrete and more believable: she sits with
+            patients so families can take a break.
+          - **"The most powerful medicine is simply being present"** and **"more than any
+            classroom ever could"** are conclusions borrowed from the genre. They also make
+            claims about medicine that a volunteer is not positioned to make.
+          - **Missing:** training, frequency, number of patients, and the vigils as a
+            distinct responsibility (they are arguably the most serious thing she does).
+
+          The deepest problem is that the draft states the lesson (presence matters) and
+          skips the evidence (the man who wouldn't talk until the crossword). The reader
+          has to take the insight on faith.
+      - label: "2B — Intermediate: facts only"
+        text: |
+          Volunteer at an inpatient hospice house on Sunday afternoons, after 16 hours of training. I make companionship visits to four to six patients per shift, read aloud, help set up meal trays, and sit with patients so family members can take a break. I have also sat three vigils with patients who were actively dying and had no family present.
+        verdict: "Credible, incomplete"
+        evaluation: |
+          Stripping the decoration reveals a solid set of responsibilities, and the vigils
+          now stand out on their own. This version is accurate and would not hurt her.
+
+          For many activities, this is where we would stop. Hospice is different: a reader
+          will reasonably wonder how a 21-year-old handles sitting with dying strangers, and
+          Renata has a specific, unglamorous answer. With 360 characters still available,
+          leaving it out wastes the entry's best material.
+      - label: "2C — Stronger version"
+        text: |
+          Sunday-afternoon companionship visits at an inpatient hospice house, after 16 hours of training: reading aloud, setting up meal trays, sitting with patients so families can take a break. I have also sat three vigils with patients who were actively dying and had no family present. I came in thinking comfort meant conversation. One man answered my questions in single words until I gave up and read the newspaper crossword aloud; after a few clues, he started giving answers. We did the crossword every week after that. I have learned to let the patient set the pace, and that feeling relieved when a vigil ends is not a failure of compassion; our coordinator says nearly every volunteer feels it.
+        verdict: "Strong; reflection earned"
+        evaluation: |
+          The first half is 2B, compressed. The second half follows a simple sequence:
+          **assumption → moment → changed behavior.** "I came in thinking comfort meant
+          conversation" names the assumption; the crossword shows it failing; "let the
+          patient set the pace" is the change.
+
+          The last clause is the most mature sentence in her whole section. Admitting relief
+          after a vigil risks sounding cold, but it does the opposite. It shows honest
+          self-observation and that she used the supervision available to her. Compare
+          "taught me more about compassion than any classroom": 2C never uses the word
+          compassion as a claim, and the reader comes away with better evidence of it.
+
+          A competing view: some advisors would cut the coordinator clause to save space.
+          It's a reasonable call. We keep it because it shows she sought and used
+          support, which is relevant to anyone heading into medicine.
+
+  - type: text
+    heading: "Entry 2 — what changed and why"
+    step: improve
+    reveal: true
+    body: |
+      **Why this type of entry needs this approach.** Hospice is one of the few activities
+      where a reader actively wonders how the applicant handled it emotionally. That makes
+      reflection relevant rather than decorative, but only if it's anchored to something that
+      happened. Lyrical language is a warning sign in hospice entries because the genre
+      supplies it ready-made.
+
+      **Specific differences.** 2A spends most of its characters on atmosphere and borrowed
+      conclusions; 2C spends them on responsibilities (half) and one moment plus what it
+      changed (half). "Offered comfort to grieving families" became the more accurate "sitting
+      with patients so families can take a break."
+
+      **Character counts.** 2A: 491. 2B: 340. 2C: 697 (limit 700).
+
+      **Questions to ask before rewriting.** What do you physically do on a shift? Was there a
+      patient whose response surprised you? What did you believe about this work before you
+      started that turned out to be wrong? Is there a feeling you've had there that you were
+      not proud of, and what did you do with it?
+
+      **Transferable lesson.** If a sentence could appear in anyone's hospice entry, replace it
+      with the one thing that happened only to you.
+
+  # ---------------------------------------------------------------- 3. Research
+  - type: text
+    heading: "Entry 3 — Lead-in-water research: experience notes"
+    step: present
+    body: |
+      - Lakeshore State Department of Public Health community study; Jan 2025 – present; ~420 hours; ~8 hours/week.
+      - Question: does tap water in older rental homes (pre-1950) in the Eastside neighborhood have more lead than in newer housing? The study also tracks which households complete testing, because it depends on tenants returning first-draw samples.
+      - Recruited households door to door with a graduate student; logged 112 samples; chain-of-custody records; linked samples to county construction-year records.
+      - Phase one: about half of households that accepted kits returned them. She proposed text reminders plus a second visit; phase two: about three quarters.
+      - Poster at Undergraduate Research Day, April 2026. Full analysis is part of a graduate student's thesis in progress. No publication.
+
+  - type: variants
+    heading: "Entry 3 — three descriptions"
+    step: analysis
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "3A — Renata's draft"
+        text: |
+          Undergraduate research assistant in an environmental health lab investigating disparities in lead exposure in older housing. Assisted graduate students with data collection and analysis. Participated in community outreach and engagement. Gained valuable experience in research methods, community-engaged research, and public health. Presented findings at Undergraduate Research Day.
+        verdict: "Participation, not contribution"
+        evaluation: |
+          Every verb here is passive or vague: "assisted," "participated," "gained."
+          "Assisted graduate students with data collection and analysis" could describe
+          entering numbers into a spreadsheet or designing the sampling plan; the reader
+          cannot tell which, and will tend to assume the smaller version.
+
+          The research question is gestured at ("disparities in lead exposure") but never
+          stated, and her most important contribution, the change that raised the return
+          rate, isn't mentioned at all. "Presented findings" is also slightly loose: the
+          poster reported return rates and *preliminary* results.
+      - label: "3B — Intermediate: tasks named"
+        text: |
+          Research assistant on a community study of lead in tap water in rental homes built before 1950. I recruited households door to door, picked up and logged water samples, kept chain-of-custody records, and matched each sample to county records on the home's construction year. Presented a poster at Undergraduate Research Day (April 2026).
+        verdict: "Specific tasks, no reasoning"
+        evaluation: |
+          Much better: the reader now knows what the study is and what she did with her
+          hands. What's still missing is *why* any of it matters and any moment where she
+          made a decision. As written, she could be a reliable pair of hands. The fact sheet
+          says she was more than that.
+      - label: "3C — Stronger version"
+        text: |
+          Does tap water in our city's older rental homes carry more lead than water in newer housing, and who gets left out when testing depends on tenants returning a sample kit? I recruited households door to door with a graduate student, logged 112 samples, and linked each to county records of the home's construction year. In phase one, only about half of households that accepted kits returned them. I proposed text reminders plus a second visit; in phase two, about three quarters did. I presented our return rates and preliminary results as a poster at Undergraduate Research Day (April 2026). The full analysis is part of a graduate student's thesis, still in progress.
+        verdict: "Strong"
+        evaluation: |
+          Opening with the question works here because the question is short and concrete.
+          (It would not work for a project whose question needs three lines of background;
+          see WAA-003.) The second half of the question also sets up her contribution: the
+          return-rate problem is part of what the study is about, so her fix is a
+          contribution to the science, not just logistics.
+
+          The status sentence is precise: a poster, preliminary results, analysis ongoing in
+          someone else's thesis. That accuracy protects her in interviews.
+
+          One caution: "about half" and "about three quarters" are her estimates. Before
+          submitting she should confirm the figures with the graduate student. The change
+          also coincides with phase two; the entry says what happened after her proposal
+          without claiming it was the only cause, which is the right restraint.
+
+  - type: text
+    heading: "Entry 3 — what changed and why"
+    step: improve
+    reveal: true
+    body: |
+      **Why this type of entry needs this approach.** A research reader wants three things:
+      what question the project asks, what *you* did (ideally a decision, not only tasks), and
+      where the work stands. Skills lists and "gained experience in research methods" answer
+      none of them.
+
+      **Specific differences.** 3A → 3B replaces vague verbs with tasks. 3B → 3C adds the
+      question and the one decision that shows judgment, and turns "presented findings" into
+      an accurate status line.
+
+      **Character counts.** 3A: 382. 3B: 337. 3C: 669 (limit 700).
+
+      **Questions to ask before rewriting.** In one sentence, what is the project trying to
+      find out? What did you do that someone else would otherwise have had to do? Did you
+      ever change a procedure, notice a problem, or propose something? What exactly did you
+      present, and where? Is anything published, submitted, or only planned? (Say exactly
+      which.)
+
+      **Transferable lesson.** "Assisted with" is where contribution goes to disappear. Name
+      the task, then name the decision.
+
+  # ---------------------------------------------------------------- 4. ESL
+  - type: text
+    heading: "Entry 4 — English conversation partner: experience notes"
+    step: present
+    body: |
+      - Northgate Community Center (fictional) adult English program; Jan 2023 – present; ~200 hours; Tuesday evenings, 90 minutes.
+      - Paired with one or two adult learners; plans sessions around situations they face that week (pharmacy counter, job interview, call to a landlord, parent-teacher conference).
+      - A learner who works in a hotel laundry wanted to speak for herself at her son's parent-teacher conference. They wrote out three questions, practiced until she could ask them without the card, then practiced what to say when she didn't understand ("Can you say that more slowly?" / "Can you write that down?").
+      - Renata's mother learned English as an adult. Her private rule: learners should leave having said more than she did.
+
+  - type: variants
+    heading: "Entry 4 — two descriptions"
+    step: analysis
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "4A — Renata's draft"
+        text: |
+          Weekly volunteer conversation partner for adults learning English at a community center. I am usually paired with one or two learners for 90 minutes. I plan topics based on what they need in daily life, like doctor's appointments, job interviews, or talking with their children's teachers. One learner, who works in a hotel laundry, wanted to be able to speak at parent-teacher conferences, so we practiced the questions she wanted to ask until she could say them without her notes. Because my mom learned English as an adult, I know how tiring it is to feel like no one understands you, and I try to make our sessions relaxed and fun.
+        verdict: "Already good"
+        evaluation: |
+          This is one of Renata's best drafts, and it's worth saying so: it has
+          frequency, format, a concrete example, and a personal connection that isn't
+          overstated. An editor who rewrites this from scratch is probably making it worse.
+
+          Small issues:
+
+          - **"Doctor's appointments"** isn't among the situations in her notes (pharmacy
+            counter, job interview, landlord call, conference). It may be true, but it may
+            also be a reflexive nod toward medicine. Ask before keeping it.
+          - The example stops one step early. Her notes include the more interesting part:
+            they practiced what to say when she *didn't* understand the answer. That shows
+            Renata thinking about real conversations, not scripts.
+          - **"I know how tiring it is to feel like no one understands you"** claims
+            her mother's experience as her own. Renata grew up fluent; the honest connection
+            is that she watched her mother, which is what shapes how she runs sessions.
+          - **"Relaxed and fun"** is fine but generic; her private rule is sharper.
+      - label: "4C — Light edit"
+        text: |
+          Tuesday-evening conversation partner for adults learning English at a community center, usually with one or two learners for 90 minutes. I plan each session around something they face that week: a pharmacy counter, a job interview, a call to a landlord. One learner, who works in a hotel laundry, wanted to speak for herself at her son's parent-teacher conference. We wrote out her three questions and practiced until she could ask them without the card, then practiced what to say when she didn't understand an answer ("Can you write that down?"). My mother learned English as an adult, so I keep sessions low-pressure. My rule: learners should leave having said more than I did.
+        verdict: "Strong"
+        evaluation: |
+          The structure is unchanged. The edits: situations taken from her notes rather than
+          a medical-sounding example; "speak for herself" (from the notes) explains why the
+          conference mattered without commentary; the example now includes the
+          not-understanding step; the family connection is stated as her mother's
+          experience, not hers; and "relaxed and fun" became her actual rule, which tells
+          the reader how she teaches.
+
+          The final sentence is the kind of reflection that fits a service entry: a working
+          principle, not a revelation.
+
+  - type: text
+    heading: "Entry 4 — what changed and why"
+    step: improve
+    reveal: true
+    body: |
+      **Why this type of entry needs this approach.** Ongoing community service is judged on
+      consistency, what the work actually involves, and how the applicant treats the people
+      served. One concrete example usually does more than a list of activities. A medical tie
+      is not required; a service entry can be about service.
+
+      **Specific differences.** Five small edits, no restructuring. Each edit either replaced
+      something unverified with something from the notes or replaced a general phrase with her
+      own words.
+
+      **Character counts.** 4A: 635. 4C: 680 (limit 700).
+
+      **Questions to ask before rewriting.** What situations do learners actually bring in?
+      Did you ever add medical topics, or did that word slip in? What's the next step after the
+      example: did anything happen? What do you do differently because of your family's
+      experience?
+
+      **Transferable lesson.** Recognize a good draft. When an entry already has frequency,
+      format and one specific example, edit for accuracy and precision and stop.
+
+  # ---------------------------------------------------------------- 5. Diner
+  - type: text
+    heading: "Entry 5 — Diner server and shift lead: experience notes"
+    step: present
+    body: |
+      - Halvorsen's Diner (fictional), family-owned; Jun 2022 – Jul 2024; ~2,100 hours; ~20 hrs/week in school, 32 in summer.
+      - Saturday doubles: section of six or seven tables through the breakfast rush.
+      - Shift lead from Sep 2023: opened Sundays, counted the drawer, assigned sections, could comp checks up to $25 without calling the owner. Trained five new servers.
+      - Paid her share of tuition and her car. Left July 2024 when scribe hours increased.
+      - She is proud of this job and dislikes dressing it up as "medical."
+
+  - type: variants
+    heading: "Entry 5 — two descriptions"
+    step: analysis
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "5A — Renata's draft"
+        text: |
+          Worked as a server at a busy family-owned diner during college. This job taught me many skills that will be valuable as a physician. Just like a doctor, a server must listen carefully to each customer's needs, multitask under pressure, and work as part of a team. Dealing with difficult customers taught me patience and empathy. I was promoted to shift lead, where I developed my leadership skills. Working while attending school full-time taught me time management and resilience.
+        verdict: "Forced analogy; undersells the job"
+        evaluation: |
+          This is the most common mistake in non-medical employment entries, and it comes
+          from a good instinct: the applicant worries that the job looks irrelevant, so she
+          builds a bridge to medicine.
+
+          - **"Just like a doctor, a server must..."** invites the reader to compare taking a
+            breakfast order with taking a history. The comparison doesn't flatter either
+            one, and experienced readers have seen it many times.
+          - **Every sentence after the first is a claimed skill** (patience, empathy,
+            leadership, time management, resilience). None comes with evidence.
+          - **What's missing is what makes the job impressive:** about 2,100 hours, 20 a week
+            during the school year, a promotion with cash and comp authority, five trained
+            servers, and the reason she worked: to pay tuition. Those facts show the
+            reliability and responsibility the draft only claims.
+          - "During college" is also inaccurate: she left in July 2024.
+
+          The irony: the draft is trying to look relevant to medicine, and in doing so it
+          hides the facts a reader would actually value.
+      - label: "5C — Stronger version"
+        text: |
+          Server, then shift lead from September 2023, at a family-owned diner. I worked about 20 hours a week during the school year and 32 in summer, which paid my share of tuition and my car. On Saturday doubles I covered a section of six or seven tables through the breakfast rush. As shift lead I opened on Sundays, counted the drawer, assigned sections, and could comp checks up to $25 without calling the owner. I trained five new servers. I left in July 2024 when my scribe hours increased.
+        verdict: "Strong; deliberately plain"
+        evaluation: |
+          No mention of medicine, no lessons, no adjectives, and it's far stronger. The
+          reader sees volume, a promotion, trust with money and judgment (the $25 comp
+          authority is a small, telling detail), training others, and the financial reason
+          she worked. The last sentence closes the loop so the end date doesn't look like
+          she quit.
+
+          At 488 characters it leaves space unused, which is fine. Adding a reflective
+          sentence would only re-introduce the problem. If she wanted one more fact, the
+          weekday regulars (retired steelworkers) could add texture, but nothing is missing.
+
+          The work-hours sentence also gives context for her 3.41 freshman GPA without
+          making an excuse. She doesn't need to connect them; a reader can.
+
+  - type: text
+    heading: "Entry 5 — what changed and why"
+    step: improve
+    reveal: true
+    body: |
+      **Why this type of entry needs this approach.** Non-medical employment is evaluated as
+      employment: hours, duration, responsibility, advancement, trust, and (when relevant) why
+      you needed to work. Those facts speak to reliability and maturity on their own. A
+      sentence that explains how the job resembles medicine almost always weakens the entry.
+
+      **Specific differences.** Every claimed skill was deleted and replaced with a fact that
+      demonstrates it: "leadership skills" → opened Sundays, assigned sections, trained five;
+      "time management and resilience" → 20 hours a week while in school.
+
+      **Character counts.** 5A: 481. 5C: 488 (limit 700).
+
+      **Questions to ask before rewriting.** How many hours a week, for how long? Were you
+      promoted, and what could you do afterward that you couldn't before? Did you handle money,
+      open or close, train anyone? Why did you work? Why did you stop?
+
+      **Transferable lesson.** Don't translate a job into medicine. Describe it well enough
+      that the reader does the translating.
+
+  # ---------------------------------------------------------------- 6. Leadership
+  - type: text
+    heading: "Entry 6 — Commuter Student Association: experience notes"
+    step: present
+    body: |
+      - Vice president 2023–24; president 2024–25 (term ended May 2025); ~260 hours; executive board of six.
+      - When she became VP, meetings drew about eight regulars; evening events conflicted with members' jobs and drives.
+      - As president: moved meetings to lunch in the commuter lounge; ended evening socials after two drew almost no one. Regular attendance grew to about 25.
+      - Member survey: no place to leave belongings between classes was the top concern. Took results to student affairs; met with staff three times.
+      - Thirty day-use lockers installed fall 2025, after her term ended.
+      - The university has about 9,000 commuters (her recollection of the university's figure).
+
+  - type: variants
+    heading: "Entry 6 — three descriptions"
+    step: analysis
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "6A — Renata's draft"
+        text: |
+          As President of the Commuter Student Association, I led a six-member executive board and represented over 9,000 commuter students. I organized events, managed our budget, collaborated with university administration, and advocated for commuter needs. Under my leadership, engagement grew significantly and we achieved several important initiatives. This role developed my leadership, communication, and organizational skills.
+        verdict: "Title-driven, inflated"
+        evaluation: |
+          The entry leans on the title and borrows scale it doesn't have.
+
+          - **"Represented over 9,000 commuter students"** turns the size of the campus
+            commuter population into the size of her constituency. About 25 people attended
+            regularly. A reader who notices the gap will discount the rest of the entry, and
+            an interviewer may ask.
+          - **"Organized events, managed our budget, collaborated with university
+            administration"** is a list of what any club president does. "Budget" isn't in
+            her notes at all.
+          - **"Engagement grew significantly" and "several important initiatives"** withhold
+            the two concrete results she actually has (8 → about 25; the lockers).
+          - The real story (diagnosing *why* commuters didn't come, cutting what wasn't
+            working, using a survey to pick one problem) is invisible.
+      - label: "6B — Intermediate: results named"
+        text: |
+          Vice president (2023–24) and president (2024–25) of the Commuter Student Association. Moved meetings to lunchtime, ran a member survey, and met with the student affairs office about commuter concerns. Regular attendance grew from about 8 to about 25 members, and the university installed 30 day-use lockers for commuters. Led a six-member executive board.
+        verdict: "Better; quietly overclaims"
+        evaluation: |
+          The concrete results are now visible. But look at the locker sentence: placed right
+          after her actions, with no date, it implies she got the lockers installed during
+          her presidency. They were installed after her term ended, and many people besides
+          her may have contributed to the decision. The facts are all true; the arrangement
+          suggests more than they support.
+
+          It also still lists actions without the reasoning that connects them: *why* lunch?
+          *Why* a survey?
+      - label: "6C — Stronger version"
+        text: |
+          When I became vice president, our meetings drew about eight regulars. Commuters have jobs and long drives home, and our events were in the evening. As president (2024–25), I moved meetings to lunch in the commuter lounge and ended the evening socials after two drew almost no one; regular attendance grew to about 25. I surveyed members, and the most common complaint was having nowhere to leave a bag between classes. I took the results to the student affairs office and met with staff three times. The university installed 30 day-use lockers in fall 2025, after my term ended.
+        verdict: "Strong"
+        evaluation: |
+          This is structured as problem → diagnosis → decisions → results. The reader sees
+          judgment, including the willingness to stop something that wasn't working (the
+          evening socials), which is rarer in leadership entries than starting new things.
+
+          "After my term ended" is a small honesty that makes the whole entry more
+          credible. It doesn't claim sole credit; it states what she did and what happened.
+
+          The title appears only as context ("As president"). The board size was dropped; it
+          added little. One risk: "about eight" and "about 25" are her estimates (listed as an
+          open question). If an officer has sign-in sheets, she should check.
+
+  - type: text
+    heading: "Entry 6 — what changed and why"
+    step: improve
+    reveal: true
+    body: |
+      **Why this type of entry needs this approach.** Leadership entries are judged on what
+      changed because the applicant was there: the problem, her decisions, and results stated
+      with honest attribution. The title is the least informative part.
+
+      **Specific differences.** "Represented 9,000" was removed. "Engagement grew significantly"
+      became 8 → about 25. Unconnected actions became a sequence with reasons. The locker
+      outcome got its date back.
+
+      **Character counts.** 6A: 424. 6B: 355. 6C: 578 (limit 700).
+
+      **Questions to ask before rewriting.** What was the problem when you started? What did
+      you decide, and why? What did you stop doing? What changed, and how do you know? What
+      happened after you left, and how much of it can you honestly attribute to your work?
+
+      **Transferable lesson.** Watch for true facts arranged to imply more than they show. The
+      fix is often a date or a short clause ("after my term ended").
+
+  # ---------------------------------------------------------------- 7. Caregiving
+  - type: text
+    heading: "Entry 7 — Caring for her grandfather: experience notes"
+    step: present
+    body: |
+      - Grandfather with Parkinson's disease, speaks mostly Croatian; moved in January 2024; ~10 hours/week; ~1,200 hours.
+      - Fills his weekly pill organizer; drives him to monthly neurology appointments and interprets; keeps the symptom log his neurologist asked for; covers weekend overnights so her mother can sleep.
+      - Noticed his stiffness was worse on days his midday dose ran late; the family set a phone alarm, and she told the neurologist about the pattern.
+      - She doesn't think of this as an "activity."
+
+  - type: variants
+    heading: "Entry 7 — two descriptions"
+    step: analysis
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "7A — Renata's draft"
+        text: |
+          Family responsibilities. I help take care of my grandfather, who has Parkinson's disease and lives with my family.
+        verdict: "Undersold"
+        evaluation: |
+          The opposite failure from the hospice draft: not overwritten but barely written.
+          Applicants often do this with caregiving because it feels private, or because they
+          worry it will look like a bid for sympathy.
+
+          The result is that roughly 1,200 hours of real responsibility, including
+          interpreting at specialist visits and keeping a symptom log for a neurologist,
+          reads like a footnote. "Help take care of" could mean an occasional visit. A
+          reader may also wonder why the entry exists at all.
+
+          The fix is *not* to add emotion. It's to add the same kind of facts she would put
+          in a job entry.
+      - label: "7C — Stronger version"
+        text: |
+          My grandfather, who has Parkinson's disease and speaks mostly Croatian, moved in with my family in January 2024. I fill his weekly pill organizer, drive him to monthly neurology appointments and interpret during them, and keep the symptom log his neurologist asked for. I noticed his stiffness was worse on days his midday dose ran late, so we set a phone alarm for it, and I told his neurologist about the pattern at the next visit. On weekends I cover overnights so my mother can sleep.
+        verdict: "Strong; matter-of-fact"
+        evaluation: |
+          Plain sentences, concrete tasks, and one observation that shows exactly the
+          habit medicine values: she noticed a pattern, acted on it within her role (a phone
+          alarm), and reported it to the clinician rather than adjusting anything herself.
+
+          There is no sentence about what caregiving taught her, and none is needed. The tone
+          is calm, which signals that she has carried this without drama. The last sentence
+          says a great deal about the family's situation in eleven words.
+
+          Note the restraint in "I told his neurologist about the pattern": it does not claim
+          the neurologist changed anything, because the fact sheet doesn't say so.
+
+  - type: text
+    heading: "Entry 7 — what changed and why"
+    step: improve
+    reveal: true
+    body: |
+      **Why this type of entry needs this approach.** Caregiving is substantial responsibility
+      and deserves an entry written like one: tasks, time, duration. Applicants tend to either
+      hide it or dramatize it. The strongest versions are factual, and any reflection comes
+      through an observation rather than a statement.
+
+      **Specific differences.** "Help take care of" became four specific tasks, a start date,
+      the interpreting role, and the dose-timing observation.
+
+      **Character counts.** 7A: 114. 7C: 488 (limit 700).
+
+      **Questions to ask before rewriting.** What do you do each week, specifically? How many
+      hours? Do you coordinate with clinicians, interpret, manage medications or schedules? Did
+      you ever notice something and report it? How has it shaped your schedule (and does the
+      reader need to know that to read the rest of your application)?
+
+      **Transferable lesson.** If you would describe it as a job when someone else did it for
+      pay, describe it with the same specificity when you do it for family.
+
+  # ---------------------------------------------------------------- 8. Rowing
+  - type: text
+    heading: "Entry 8 — Club rowing: experience notes"
+    step: present
+    body: |
+      - Student-run club team; Sep 2022 – Dec 2023 (three semesters); ~550 hours; six mornings a week, 5:30–7:30 a.m., in fall and spring, plus winter erg training.
+      - Started as a novice with no experience; novice women's eight; varsity four her second fall.
+      - Club is dues-funded; she helped organize two fundraising erg-a-thons.
+      - Stopped in December 2023 when overnight and weekend scribe shifts began.
+
+  - type: variants
+    heading: "Entry 8 — two descriptions"
+    step: analysis
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "8A — Renata's draft"
+        text: |
+          Member of the club rowing team. Rowing taught me the true meaning of discipline, teamwork, and resilience. Waking up at 5 a.m. every morning and pushing through grueling workouts showed me that I can overcome any challenge. In a boat, everyone must move as one, which taught me how to work with others toward a common goal. These lessons will serve me well as a future physician.
+        verdict: "Clichés in place of facts"
+        evaluation: |
+          Four of five sentences are lessons, and each is the lesson every rowing entry
+          claims. "The true meaning of discipline," "overcome any challenge," "move as
+          one": a reader skims past these. Meanwhile the facts that make this entry
+          respectable (six mornings a week, novice to varsity in a year, fundraising) are
+          missing, as are the dates. Without an end date and a reason, a reader might
+          wonder whether she quit.
+      - label: "8C — Stronger version"
+        text: |
+          Rowed for the student-run club team for three semesters: six mornings a week (5:30–7:30 a.m.) in fall and spring, plus winter erg training. I started as a novice with no rowing experience, raced in the novice women's eight, and moved to the varsity four my second fall. The club runs on dues, and I helped organize two fundraising erg-a-thons. I stopped in December 2023 when I started overnight and weekend scribe shifts.
+        verdict: "Strong"
+        evaluation: |
+          The schedule shows the discipline; the progression shows improvement; the
+          fundraising shows she contributed beyond her seat; the last sentence explains the
+          ending. Every claim in 8A is now demonstrated rather than asserted, and the entry
+          uses fewer words to do it.
+
+  - type: text
+    heading: "Entry 8 — what changed and why"
+    step: improve
+    reveal: true
+    body: |
+      **Why this type of entry needs this approach.** Athletics entries are about commitment
+      over time, progression, and any role beyond participating. The schedule does more work
+      than any adjective.
+
+      **Specific differences.** Every lesson sentence was deleted; schedule, progression,
+      fundraising and the reason for stopping were added.
+
+      **Character counts.** 8A: 379. 8C: 422 (limit 700).
+
+      **Questions to ask before rewriting.** How often and how early? Did you start from
+      zero? Did you move up, captain, coach, fundraise, organize? Why did you stop, if you did?
+
+      **Transferable lesson.** When a time commitment is demanding, state the schedule and let
+      it speak.
+
+  # ---------------------------------------------------------------- 9. Shadowing
+  - type: text
+    heading: "Entry 9 — Family medicine shadowing: experience notes"
+    step: present
+    body: |
+      - Community health clinic (fictional); one week in July 2024; 32 hours.
+      - Observed visits from well-child checks to diabetes follow-ups.
+      - In one visit, the physician spent most of the appointment working out a lower-cost insulin with the patient and the clinic pharmacist.
+
+  - type: variants
+    heading: "Entry 9 — two descriptions"
+    step: analysis
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "9A — Renata's draft"
+        text: |
+          Shadowed a family medicine physician at a community health clinic. Observing patient visits ranging from diabetes management to well-child checks gave me a window into the continuity of care that primary care offers. I witnessed firsthand how a physician builds long-term relationships with patients and families, addressing not only their medical needs but also their social and emotional well-being. When one patient could not afford her insulin, I watched as the doctor took the time to find a solution. This experience solidified my desire to pursue medicine and showed me the profound impact a caring physician can have.
+        verdict: "Inflated for 32 hours"
+        evaluation: |
+          The problem is proportion. A week of observation is presented as a
+          transformative experience.
+
+          - **"Continuity of care" and "long-term relationships"** cannot be observed in one
+            week. She saw single visits; she inferred the rest. An attentive reader notices
+            the gap between what a week allows and what the entry claims.
+          - **"Witnessed firsthand," "solidified my desire," "profound impact"** are phrases
+            readers see constantly and do not count as evidence.
+          - **No hours or dates.** The reader can't judge the scale, and the inflated tone
+            makes it look larger than it was, which can backfire when the hours appear
+            elsewhere.
+          - The insulin visit is the one real detail and it's blurred ("find a solution").
+            The specific version (the pharmacist, a lower-cost option) is more interesting.
+      - label: "9C — Stronger version"
+        text: |
+          Shadowed a family physician at a community health clinic for 32 hours over one week in July 2024, observing visits from well-child checks to diabetes follow-ups. In one visit the physician spent most of the appointment working out a lower-cost insulin with the patient and the clinic pharmacist.
+        verdict: "Strong; appropriately short"
+        evaluation: |
+          Two sentences, 295 characters, and nothing is missing. The first sentence gives
+          the facts a reader needs; the second gives one concrete observation without
+          interpreting it. A reader can draw the conclusion (much of primary care is about
+          the obstacles around treatment) without being told.
+
+          Leaving 400+ characters unused is the right choice. The entry's brevity signals
+          that she knows the difference between watching for a week and doing the work.
+          Her substantive clinical story lives in entries 1, 2 and 7.
+
+          Whether to list a short shadowing stint as its own entry or combine it with other
+          shadowing is a strategic choice that depends on how many entries she has; this
+          example assumes she lists it separately.
+
+  - type: text
+    heading: "Entry 9 — what changed and why"
+    step: improve
+    reveal: true
+    body: |
+      **Why this type of entry needs this approach.** Short-term observation is real but
+      limited. The reader wants hours, setting, and range, and perhaps one concrete thing you
+      noticed. Reflection that exceeds what the experience could support reads as inflation.
+
+      **Specific differences.** Removed every claim about relationships, continuity and impact;
+      added hours and dates; made the insulin detail specific. Length fell by more than half.
+
+      **Character counts.** 9A: 625. 9C: 295 (limit 700).
+
+      **Questions to ask before rewriting.** How many hours over how many days? What range of
+      visits? Is there one specific thing you saw that you could describe without interpreting
+      it? Are you claiming to have learned something that a week could not show you?
+
+      **Transferable lesson.** Length should match substance. A short activity described in one
+      or two exact sentences reads as judgment, not laziness.
+
+  # ---------------------------------------------------------------- 10. Tutor
+  - type: text
+    heading: "Entry 10 — Chemistry peer tutor: experience notes"
+    step: present
+    body: |
+      - Paid, Lakeshore State Chemistry Learning Center; Aug 2024 – present; ~330 hours; 6 hours/week.
+      - Drop-in tutoring for General Chemistry I and II; usually 10–15 students per shift. Evening exam reviews for about 30 students twice a semester.
+      - Started a running list of the most common errors (unit conversions inside stoichiometry problems topped it every semester); the lead tutor now uses it in new-tutor training.
+      - Makes students try the next step before she explains, even when showing them would be faster.
+
+  - type: variants
+    heading: "Entry 10 — two descriptions"
+    step: analysis
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "10A — Renata's draft"
+        text: |
+          Peer Tutor, Chemistry Learning Center. Responsibilities include providing drop-in tutoring for General Chemistry I and II students, explaining concepts, assisting students with homework problems, leading exam review sessions, and maintaining a welcoming and inclusive learning environment. Attend tutor training meetings. Work collaboratively with other tutors and Learning Center staff.
+        verdict: "Job posting, not a job"
+        evaluation: |
+          This reads like the advertisement she answered. "Responsibilities include"
+          describes the position, not her. No volume (students per shift, review size), no
+          contribution (the error list), and no sense of how she teaches. "Maintaining a
+          welcoming and inclusive learning environment" is institutional language that
+          tells the reader nothing about what she does when a student is stuck.
+
+          This is Renata's tired-writing mode. It isn't wrong; it's simply blank.
+      - label: "10C — Stronger version"
+        text: |
+          Paid drop-in tutor for General Chemistry I and II, six hours a week, usually 10–15 students per shift. Students kept getting stuck on the same few things, so I started a running list of the errors I saw most often (unit conversions inside stoichiometry problems topped it every semester) and gave it to our lead tutor, who now uses it in new-tutor training. Twice a semester I run evening exam reviews for about 30 students. I make students try the next step themselves before I explain it, even when showing them would be faster.
+        verdict: "Strong"
+        evaluation: |
+          Volume up front, then a contribution that outlasted her shifts (the error list now
+          used in training), then scale (exam reviews), then her teaching method in one
+          sentence. The parenthetical about unit conversions is a small detail that proves
+          she actually paid attention; it's the kind of thing only a real tutor would know.
+
+          The final sentence is a working principle with a cost attached ("even when
+          showing them would be faster"), which makes it believable.
+
+  - type: text
+    heading: "Entry 10 — what changed and why"
+    step: improve
+    reveal: true
+    body: |
+      **Why this type of entry needs this approach.** Teaching and tutoring entries should
+      show how you teach and whether you improved anything, not list the duties of the
+      position.
+
+      **Specific differences.** Job-posting phrasing removed; volume, a lasting contribution,
+      and her method added.
+
+      **Character counts.** 10A: 387. 10C: 530 (limit 700).
+
+      **Questions to ask before rewriting.** How many students, how often? What mistakes do you
+      see most? Did you create anything others now use? What do you do when a student is stuck
+      that another tutor might not?
+
+      **Transferable lesson.** "Responsibilities include" is a signal that you are describing
+      the role, not yourself. Rewrite in the first person, with numbers.
+
+  # ---------------------------------------------------------------- Generalize
+  - type: table
+    heading: Matching the approach to the activity
+    step: generalize
+    reveal: true
+    caption: "Editorial guidance from this case, not an official rule. Character counts are for the stronger versions; the limit is the 700-character description limit recorded in the course fact file (pending verification for the current cycle)."
+    columns: [Activity type, Lead with, Reflection budget, Common trap, "Renata's strong version"]
+    rows:
+      - ["Paid clinical job (scribe, CNA, MA)", "Scope, volume, accurate verbs", "One observation", "Overclaiming clinical responsibility; generic closing", "1C · 628"]
+      - ["Hospice / end-of-life volunteering", "What you do, then a moment", "Up to half the entry, if anchored", "Lyrical clichés; borrowed conclusions", "2C · 697"]
+      - ["Research", "Question, contribution, accurate status", "Usually none; the decision is the evidence", "\"Assisted with\"; technique lists; status inflation", "3C · 669"]
+      - ["Ongoing community service", "Format plus one concrete example", "A working principle", "Forcing a medical tie", "4C · 680"]
+      - ["Non-medical employment", "Hours, responsibility, advancement, why you worked", "None needed", "\"Just like a doctor...\"", "5C · 488"]
+      - ["Leadership", "Problem, decisions, results with honest attribution", "Implicit in decisions", "Title, borrowed scale, implied credit", "6C · 578"]
+      - ["Family caregiving", "Tasks, time, duration", "Through an observation", "Hiding it or dramatizing it", "7C · 488"]
+      - ["Athletics", "Schedule, progression, extra roles", "None needed", "Discipline/teamwork clichés", "8C · 422"]
+      - ["Short-term shadowing", "Hours, setting, range", "One concrete detail at most", "Inflation beyond what was observable", "9C · 295"]
+      - ["Teaching / tutoring", "Volume, method, lasting contribution", "A principle with a cost", "Job-posting language", "10C · 530"]
+
+  - type: text
+    heading: What the whole section shows
+    step: generalize
+    reveal: true
+    body: |
+      Go back to the three drafts you picked as strongest at the start. If your list
+      included 2A (hospice) or 9A (shadowing), notice that those are the section's two most
+      inflated entries, while 4A (English tutoring), which looks plainer, is genuinely strong. Polish and emotional
+      vocabulary are easy to mistake for quality on a quick read.
+
+      Read the ten strong versions together and notice:
+
+      - **Only one of ten (hospice) gives reflection more than two sentences;** the scribe,
+        tutoring and English entries each spend a sentence or two on it, and the rest none. That is deliberate. If every entry ends with a lesson, the
+        lessons start to look like a template and the ones that matter get lost.
+      - **Lengths range from 295 to 697 characters.** Using the full limit is not a goal.
+        Using the space that the experience supports is.
+      - **None of the non-medical entries mentions medicine.** The reader assembles the
+        picture: someone who worked 20 hours a week, carried family responsibility, taught,
+        and kept showing up at 5:30 a.m.
+      - **Every strong version uses only facts from her notes.** Where a number was an
+        estimate, the analysis flagged it for checking rather than rounding it up.
+
+      A caution about this exercise: these are reasoned editorial judgments, not a scoring
+      rubric, and readers differ. Some will prefer a little more reflection in the scribe
+      entry or none in the tutoring entry. What should not vary is accuracy, proportion,
+      and specificity.
+
+  - type: callout
+    kind: principle
+    step: generalize
+    body: |
+      Before writing any entry, ask: *what does a reader need to know about this particular
+      activity to understand what I did and what it shows?* For a job, that's scale and
+      responsibility. For research, the question and your contribution. For hospice,
+      possibly how you handled it. For a week of shadowing, very little. Then write that, and
+      stop.
+
+  - type: questions
+    heading: Questions to ask yourself before rewriting any entry
+    step: generalize
+    items:
+      - "What kind of activity is this, and what does a reader most need to know about that kind?"
+      - "Which of my sentences could appear unchanged in someone else's entry? What would replace each with a fact only I have?"
+      - "Where am I claiming a skill or a lesson instead of showing the fact that demonstrates it?"
+      - "Is any verb claiming more than my role allowed (assessed, treated, provided care, represented, led)?"
+      - "Are any true facts arranged to imply credit or scale I didn't have?"
+      - "Is the length proportional to the experience, or am I filling space?"
+      - "If I reflect, is it anchored to a specific moment, and does it say what changed in what I do?"

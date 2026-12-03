@@ -1,0 +1,646 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>APP-001 · High-stat research applicant: a 523 and 1,600 research hours, and the patient who never made it into the essays</title><style>/* Masterclass presentation styles — one visual identity for every artifact. */
+:root {
+  --fs: 18px;
+  --bg: #f7f6f3;
+  --paper: #ffffff;
+  --ink: #1d1d1f;
+  --ink-2: #55555a;
+  --ink-3: #85858b;
+  --rule: #e3e1dc;
+  --accent: #1f4e79;
+  --accent-soft: #e8eef5;
+  --good: #1f6f43;
+  --good-soft: #e6f2ea;
+  --bad: #9a3412;
+  --bad-soft: #fbece4;
+  --note: #6b5b00;
+  --note-soft: #fbf6dc;
+  --q: #5b3f8c;
+  --q-soft: #efe9f7;
+  --serif: "Iowan Old Style", "Charter", "Georgia", "Cambria", serif;
+  --sans: -apple-system, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono: "SF Mono", "Menlo", "Consolas", monospace;
+}
+* { box-sizing: border-box; }
+html { font-size: var(--fs); }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans);
+  line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 2rem 6rem; }
+.narrow { max-width: 820px; }
+
+/* top bar */
+.bar { position: sticky; top: 0; z-index: 20; background: rgba(247,246,243,.96);
+  border-bottom: 1px solid var(--rule); backdrop-filter: blur(6px); }
+.bar .wrap { display: flex; align-items: center; gap: .6rem; padding-top: .5rem;
+  padding-bottom: .5rem; flex-wrap: wrap; font-size: .72rem; }
+.bar .crumb { color: var(--ink-3); margin-right: auto; text-decoration: none; }
+.bar button, .btn { font: inherit; font-size: .72rem; border: 1px solid var(--rule);
+  background: var(--paper); color: var(--ink); padding: .3rem .7rem; border-radius: 6px;
+  cursor: pointer; }
+.bar button:hover, .btn:hover { border-color: var(--accent); }
+.bar button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.seg { display: inline-flex; }
+.seg button { border-radius: 0; margin-left: -1px; }
+.seg button:first-child { border-radius: 6px 0 0 6px; }
+.seg button:last-child { border-radius: 0 6px 6px 0; }
+
+/* header */
+header.art { padding: 2.6rem 0 1.2rem; }
+.kicker { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--accent); font-weight: 600; }
+h1 { font-family: var(--serif); font-weight: 600; font-size: 2.1rem; line-height: 1.2;
+  margin: .4rem 0 .6rem; letter-spacing: -.01em; }
+.summary { font-size: 1.02rem; color: var(--ink-2); max-width: 760px; margin: 0; }
+h2 { font-family: var(--serif); font-weight: 600; font-size: 1.45rem; margin: 0 0 .9rem;
+  line-height: 1.25; }
+h3 { font-size: 1rem; margin: 1.2rem 0 .4rem; }
+section.sec { background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+  padding: 1.8rem 2rem; margin: 1.4rem 0; }
+.step-tag { float: right; font-size: .62rem; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; padding: .1rem .55rem; }
+.md p { margin: 0 0 .9rem; }
+.md p:last-child { margin-bottom: 0; }
+.md ul, .md ol { margin: 0 0 .9rem; padding-left: 1.3rem; }
+.md li { margin: .25rem 0; }
+mark { background: #fff1a8; padding: 0 .1em; }
+.md table, table.data { border-collapse: collapse; width: 100%; font-size: .82rem; margin: .4rem 0 1rem; }
+.md th, .md td, table.data th, table.data td { border-bottom: 1px solid var(--rule);
+  padding: .5rem .6rem; text-align: left; vertical-align: top; }
+.md th, table.data th { font-weight: 600; color: var(--ink-2); background: #faf9f6; }
+.caption { font-size: .74rem; color: var(--ink-3); margin-top: .4rem; }
+
+/* reveal mechanics */
+.reveal-gate { display: none; }
+body.recording .sec.revealable:not(.shown) > .sec-body { display: none; }
+body.recording .sec.revealable:not(.shown) > .reveal-gate { display: block; }
+.reveal-gate button { font: inherit; font-size: .8rem; padding: .55rem 1rem;
+  border: 1px dashed var(--accent); color: var(--accent); background: var(--accent-soft);
+  border-radius: 8px; cursor: pointer; }
+
+/* callouts */
+.callout { border-left: 4px solid var(--accent); background: var(--accent-soft);
+  padding: .9rem 1.2rem; border-radius: 0 8px 8px 0; margin: 1.2rem 0; font-size: .9rem; }
+.callout.fiction { border-color: #8a6d1c; background: #fbf6e6; }
+.callout.caution { border-color: var(--bad); background: var(--bad-soft); }
+.callout.principle { border-color: var(--good); background: var(--good-soft); }
+.callout.data { border-color: var(--accent); }
+.callout .lbl { font-weight: 700; font-size: .68rem; text-transform: uppercase;
+  letter-spacing: .07em; display: block; margin-bottom: .2rem; color: var(--ink-2); }
+
+/* questions */
+ol.questions { counter-reset: q; list-style: none; padding: 0; margin: 0; }
+ol.questions li { counter-increment: q; position: relative; padding: .6rem 0 .6rem 2.6rem;
+  border-bottom: 1px solid var(--rule); font-size: 1.02rem; }
+ol.questions li:last-child { border-bottom: 0; }
+ol.questions li::before { content: counter(q); position: absolute; left: 0; top: .55rem;
+  width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--q-soft); color: var(--q);
+  font-weight: 700; font-size: .8rem; display: flex; align-items: center; justify-content: center; }
+
+/* essay */
+.essay-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em;
+  color: var(--ink-3); margin-bottom: .8rem; display: flex; justify-content: space-between; gap: 1rem; }
+.essay-tools { margin: 0 0 1rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+.para-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; position: relative; }
+.essay.annotating .para-row { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.para-text { font-family: var(--serif); font-size: 1.08rem; line-height: 1.75; }
+.para-text p { margin: 0 0 1.1rem; }
+.pnum { position: absolute; left: -1.9rem; top: .25rem; font: 600 .62rem var(--sans);
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; width: 1.35rem;
+  height: 1.35rem; display: flex; align-items: center; justify-content: center; cursor: pointer;
+  background: var(--paper); }
+.pnum.has { color: var(--accent); border-color: var(--accent); }
+.para-notes { display: none; }
+.essay.annotating .para-notes { display: block; }
+.essay.annotating .para-row:not(.open) .para-notes .anno { display: none; }
+.essay.annotating .para-row:not(.open) .para-notes .anno-closed { display: block; }
+.anno-closed { display: none; font-size: .72rem; color: var(--ink-3); padding-top: .3rem; cursor: pointer; }
+.anno { font-size: .8rem; border-left: 3px solid var(--ink-3); padding: .45rem .8rem;
+  margin: 0 0 .8rem; background: #faf9f6; border-radius: 0 6px 6px 0; }
+.anno.strength { border-color: var(--good); background: var(--good-soft); }
+.anno.weakness { border-color: var(--bad); background: var(--bad-soft); }
+.anno.note { border-color: var(--note); background: var(--note-soft); }
+.anno.question { border-color: var(--q); background: var(--q-soft); }
+.anno .t { font-weight: 700; display: block; margin-bottom: .15rem; }
+.anno p { margin: 0 0 .4rem; } .anno p:last-child { margin: 0; }
+mark.hl { background: transparent; }
+.essay.annotating .para-row.open mark.hl.strength { background: #cfe9d8; }
+.essay.annotating .para-row.open mark.hl.weakness { background: #f6d5c3; }
+.essay.annotating .para-row.open mark.hl.note { background: #f4e9a8; }
+.essay.annotating .para-row.open mark.hl.question { background: #e2d7f2; }
+.count { font: .72rem var(--sans); color: var(--ink-3); }
+.count.over { color: var(--bad); font-weight: 700; }
+
+/* rewrite */
+.rw-tools { margin-bottom: 1rem; }
+table.rw { width: 100%; border-collapse: collapse; table-layout: fixed; }
+table.rw th { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3);
+  text-align: left; padding: 0 1rem .6rem 0; }
+table.rw td { vertical-align: top; padding: .9rem 1.2rem .9rem 0; border-top: 1px solid var(--rule);
+  font-family: var(--serif); font-size: 1rem; line-height: 1.7; }
+table.rw td.empty { color: var(--ink-3); font-style: italic; font-family: var(--sans); font-size: .8rem; }
+table.rw tr.note td { border-top: 0; padding-top: 0; font-family: var(--sans); font-size: .78rem;
+  color: var(--ink-2); }
+table.rw tr.note td div { background: var(--note-soft); border-left: 3px solid var(--note);
+  padding: .4rem .7rem; border-radius: 0 6px 6px 0; }
+.rw.hide-notes tr.note { display: none; }
+.rw.only-original .col-rev, .rw.only-revised .col-orig { display: none; }
+.rw.only-original td, .rw.only-revised td { font-size: 1.08rem; }
+
+/* variants */
+.variant { border: 1px solid var(--rule); border-radius: 8px; padding: 1.1rem 1.3rem; margin: 0 0 1rem; }
+.variant .vh { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  margin-bottom: .5rem; }
+.variant .vl { font-weight: 700; font-size: .85rem; }
+.variant .vt { font-family: var(--serif); font-size: 1.03rem; line-height: 1.7; }
+.variant .vt p { margin: 0 0 .8rem; }
+.verdict { display: inline-block; font-size: .68rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .06em; padding: .15rem .55rem; border-radius: 99px; background: var(--accent-soft);
+  color: var(--accent); }
+.v-eval { margin-top: .8rem; padding-top: .8rem; border-top: 1px dashed var(--rule); font-size: .88rem; }
+body.recording .variant:not(.shown) .v-eval, body.recording .variant:not(.shown) .verdict { display: none; }
+.v-btn { display: none; }
+body.recording .variant:not(.shown) .v-btn { display: inline-block; }
+
+/* critique */
+.crit { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.crit:first-child { border-top: 0; padding-top: 0; }
+.crit .passage { font-family: var(--serif); font-style: italic; background: #faf9f6;
+  border-left: 3px solid var(--ink-3); padding: .5rem .9rem; margin-bottom: .6rem; }
+.crit dl { display: grid; grid-template-columns: 9rem 1fr; gap: .35rem 1rem; margin: 0; font-size: .88rem; }
+.crit dt { font-weight: 700; color: var(--ink-2); font-size: .72rem; text-transform: uppercase;
+  letter-spacing: .05em; padding-top: .2rem; }
+.crit dd { margin: 0; }
+body.recording .crit:not(.shown) dl { display: none; }
+.c-btn { display: none; }
+body.recording .crit:not(.shown) .c-btn { display: inline-block; }
+
+/* dossier */
+.metrics { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: .8rem;
+  margin-bottom: 1.2rem; }
+.metric { border: 1px solid var(--rule); border-radius: 8px; padding: .7rem .9rem; }
+.metric .ml { font-size: .66rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); }
+.metric .mv { font-size: 1.05rem; font-weight: 600; margin-top: .1rem; }
+
+/* timeline */
+.tl { border-left: 2px solid var(--rule); margin-left: .5rem; padding-left: 1.4rem; }
+.tl-item { position: relative; margin-bottom: 1.2rem; }
+.tl-item::before { content: ""; position: absolute; left: -1.85rem; top: .45rem; width: .7rem;
+  height: .7rem; border-radius: 50%; background: var(--accent); }
+.tl-when { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--accent);
+  font-weight: 700; }
+.tl-title { font-weight: 600; }
+
+/* decision tree */
+.dt-node { border: 1px solid var(--rule); border-radius: 8px; padding: .8rem 1rem; margin: .5rem 0; }
+.dt-q { font-weight: 600; }
+.dt-opt { margin: .5rem 0 0 1.2rem; }
+.dt-opt > summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.dt-leaf { background: var(--good-soft); border-radius: 6px; padding: .5rem .8rem; margin-top: .4rem; font-size: .9rem; }
+
+/* directory */
+.dir-tools { display: flex; gap: .6rem; flex-wrap: wrap; margin-bottom: .8rem; }
+.dir-tools input, .dir-tools select { font: inherit; font-size: .78rem; padding: .35rem .6rem;
+  border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); }
+.dir-tools input { min-width: 260px; }
+.dir-entry { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.dir-entry h3 { margin: 0 0 .1rem; font-size: 1rem; }
+.dir-entry .org { color: var(--ink-2); font-size: .82rem; }
+.dir-entry dl { display: grid; grid-template-columns: 10rem 1fr; gap: .25rem 1rem; font-size: .82rem;
+  margin: .6rem 0 0; }
+.dir-entry dt { color: var(--ink-3); }
+.dir-entry dd { margin: 0; }
+.dir-count { font-size: .74rem; color: var(--ink-3); align-self: center; }
+
+/* chart */
+.chart-q { font-weight: 600; margin-bottom: .6rem; }
+.chart svg { max-width: 100%; height: auto; font-family: var(--sans); }
+.chart .tip { position: fixed; pointer-events: none; background: #1d1d1f; color: #fff; font-size: .72rem;
+  padding: .35rem .55rem; border-radius: 5px; opacity: 0; transition: opacity .1s; z-index: 50; }
+.chart-anno { font-size: .85rem; margin: .8rem 0 0; padding-left: 1.2rem; }
+details.tableview { margin-top: .8rem; font-size: .78rem; }
+details.tableview summary { cursor: pointer; color: var(--accent); }
+
+/* notes page */
+.notes h2 { margin-top: 2rem; }
+.notes ul { padding-left: 1.2rem; }
+.meta-grid { display: grid; grid-template-columns: 12rem 1fr; gap: .4rem 1rem; font-size: .86rem; }
+.meta-grid dt { color: var(--ink-3); }
+.meta-grid dd { margin: 0; }
+.score { display: inline-block; min-width: 1.6rem; text-align: center; font-weight: 700;
+  border-radius: 5px; padding: 0 .3rem; background: var(--good-soft); color: var(--good); }
+.score.low { background: var(--bad-soft); color: var(--bad); }
+
+footer.art { font-size: .72rem; color: var(--ink-3); margin-top: 3rem; border-top: 1px solid var(--rule);
+  padding-top: 1rem; }
+@media print { .bar, .reveal-gate, .v-btn, .c-btn, .essay-tools, .rw-tools { display: none !important; }
+  body.recording .sec.revealable > .sec-body { display: block !important; } }
+</style></head><body class=""><div class="bar"><div class="wrap"><a class="crumb" href="../dashboard/index.html">← Library</a><a class="btn" href="notes/APP-001.html">Presenter notes</a><span class="seg"><button data-mode="recording">Recording mode</button><button data-mode="study">Study mode</button></span><button id="reveal-all">Reveal all</button><button id="reset-reveals">Reset</button><button data-fs="-1">A−</button><button data-fs="1">A+</button></div></div><div class="wrap"><header class="art"><div class="kicker">Application Clinic · APP-001</div><h1>High-stat research applicant: a 523 and 1,600 research hours, and the patient who never made it into the essays</h1><p class="summary">A complete fictional application from a 3.95 / 523 biochemistry student with 1,600 research
+hours and about 100 clinical hours. The numbers are not the problem. The case teaches how an
+application can communicate scientific excellence so well that it crowds out the evidence of
+why this person wants to take care of patients, and how to reason about MD versus MD-PhD
+without treating either as a rescue plan.</p></header><div class="callout fiction"><span class="lbl">Fictional educational example</span>All applicants, essays, patients, letters and outcomes on this page are invented for teaching. They are not real people, were not submitted to any school, and must not be copied as anyone’s own experience.</div><div class="callout fiction"><span class="lbl">Fictional educational example</span><div class="md"><p>Applicant APL-030, every essay, every letter summary, every school named below, and the
+mid-cycle status are <strong>fictional and hypothetical</strong>. School names are invented. No
+real school statistics are used. Character limits reference AMCAS limits recorded in
+our facts file as pending verification.</p></div></div><section class="sec" id="s1"><span class="step-tag">present</span><h2>How to use this case</h2><div class="sec-body"><div class="md"><p>Read the packet the way an application reviewer would: metrics first, then
+experiences, then the writing. Before revealing any analysis, write down (1) the
+single strongest piece of evidence in the file, (2) the one thing that worries you
+most, and (3) what you would want to ask this applicant in an interview. Then compare
+your notes with the ten-step diagnosis.</p></div></div></section><section class="sec" id="s2"><span class="step-tag">present</span><h2>Applicant APL-030 (fictional)</h2><div class="sec-body"><div class="metrics"><div class="metric"><div class="ml">Cumulative GPA</div><div class="mv">3.95</div></div><div class="metric"><div class="ml">Science (BCPM) GPA</div><div class="mv">3.93</div></div><div class="metric"><div class="ml">MCAT</div><div class="mv">523 (131 / 128 / 132 / 132)</div></div><div class="metric"><div class="ml">Research</div><div class="mv">~1,600 h</div></div><div class="metric"><div class="ml">Clinical</div><div class="mv">100 h (+48 h shadowing)</div></div><div class="metric"><div class="ml">Community service</div><div class="mv">52 h</div></div><div class="metric"><div class="ml">Schools applied</div><div class="mv">22 (MD only)</div></div></div><div class="md"><p><strong>Background.</strong> 21 at submission; applying straight through at the end of her third
+year. Grew up in a mid-sized city in the same state as her university; in-state
+resident. Her father teaches high-school chemistry and her mother is a claims analyst
+for a regional health insurer. She did not need to work during the school year; her
+teaching-assistant position was paid.</p>
+<p><strong>Education.</strong> Large public research university (unnamed), honors college. B.S.
+Biochemistry with a Statistics minor, graduating at the end of Year 4. Honors thesis
+in an antibiotic-tolerance microbiology lab. One graduate-level course (Microbial
+Physiology, A). Humanities coursework is mostly distribution requirements plus one
+history-of-science elective; no ethics, sociology or public health courses.</p>
+<p><strong>Application timing.</strong> Submitted early in the cycle; returned most secondaries within
+about two weeks of receiving them.</p></div></div></section><section class="sec" id="s3"><span class="step-tag">present</span><h2>Academic record by term</h2><div class="sec-body"><div style="overflow-x:auto"><table class="data"><tr><th>Term</th><th>Credits</th><th>Term GPA</th><th>Notes</th></tr><tr><td>Year 1 fall</td><td>16</td><td>3.86</td><td>B+ General Chemistry I</td></tr><tr><td>Year 1 spring</td><td>17</td><td>3.94</td><td></td></tr><tr><td>Year 2 fall</td><td>16</td><td>4.00</td><td>Organic Chemistry I, Calculus III</td></tr><tr><td>Year 2 spring</td><td>17</td><td>3.93</td><td>A- Physics II</td></tr><tr><td>Year 3 fall</td><td>15</td><td>4.00</td><td>Biochemistry I; graduate Microbial Physiology</td></tr><tr><td>Year 3 spring</td><td>16</td><td>3.97</td><td>Biochemistry II; Statistical Computing</td></tr><tr><td>Science GPA by year</td><td></td><td>Y1 3.85 · Y2 3.95 · Y3 3.98</td><td>Cumulative BCPM 3.93</td></tr></table></div><div class="caption">Upward science trend from a strong base. The only grade below A- in Year 1 was a B+ in General Chemistry I.</div></div></section><section class="sec" id="s4"><span class="step-tag">present</span><h2>MCAT history</h2><div class="sec-body"><div style="overflow-x:auto"><table class="data"><tr><th>Attempt</th><th>Total</th><th>Chem/Phys</th><th>CARS</th><th>Bio/Biochem</th><th>Psych/Soc</th></tr><tr><td>Spring of Year 3 (only attempt)</td><td>523</td><td>131</td><td>128</td><td>132</td><td>132</td></tr></table></div></div></section><section class="sec" id="s5"><span class="step-tag">present</span><h2>Experiences (as entered)</h2><div class="sec-body"><div style="overflow-x:auto"><table class="data"><tr><th>Experience</th><th>Type</th><th>Dates</th><th>Hours</th><th>MME</th></tr><tr><td>Undergraduate researcher, antibiotic-tolerance lab</td><td>Research</td><td>Y1 spring – present</td><td>1,600</td><td>Yes</td></tr><tr><td>Teaching assistant, organic chemistry lab</td><td>Paid employment / teaching</td><td>Y3 fall – Y3 spring</td><td>240</td><td>Yes</td></tr><tr><td>Emergency department volunteer, academic hospital</td><td>Clinical volunteer</td><td>Y2 Oct – Y2 Apr</td><td>64</td><td>Yes</td></tr><tr><td>Free clinic intake volunteer, home city</td><td>Clinical volunteer</td><td>Summer after Y1</td><td>36</td><td></td></tr><tr><td>Physician shadowing (infectious disease 32 h; pediatric hospitalist 16 h)</td><td>Shadowing</td><td>Y2 winter; Y3 spring</td><td>48</td><td></td></tr><tr><td>Cellist, university community orchestra</td><td>Artistic</td><td>Y1 fall – present</td><td>280</td><td></td></tr><tr><td>Middle-school math tutor</td><td>Community service</td><td>Y2 fall</td><td>30</td><td></td></tr><tr><td>Food bank volunteer</td><td>Community service</td><td>Y1 – Y3, episodic</td><td>22</td><td></td></tr><tr><td>Conference poster: regional microbiology society chapter meeting</td><td>Presentation</td><td>Y3 fall</td><td>—</td><td></td></tr><tr><td>First place, life sciences, university research symposium</td><td>Honor</td><td>Y3 spring</td><td>—</td><td></td></tr><tr><td>Second author, manuscript in preparation (not submitted)</td><td>Publication</td><td>—</td><td>—</td><td></td></tr><tr><td>Dean's list (all terms); departmental scholarship; funded summer research fellowship</td><td>Honors</td><td>Y1 – Y3</td><td>—</td><td></td></tr></table></div><div class="caption">Hours are the applicant's reported totals through submission. MME = designated most meaningful.</div></div></section><section class="sec" id="s6"><span class="step-tag">present</span><h2>Selected activity descriptions (as submitted)</h2><div class="sec-body"><div class="variant"><div class="vh"><span class="vl">Undergraduate researcher, antibiotic-tolerance lab</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">680 / 700 characters</span>  </span></div><div class="vt"><p>I study persister cells: Pseudomonas aeruginosa that survive antibiotics without carrying resistance genes. I built a microfluidic time-lapse assay that follows about 200 single cells per field through ciprofloxacin exposure and regrowth, and wrote a Python pipeline that segments and tracks them, turning three weeks of manual counting into an overnight run. When five months of data proved to be a flow artifact, I redesigned chip loading and added a fluorescent flow-tracer control. My honors thesis applies the assay to 12 clinical isolates from patients with recurrent infections. I train two newer undergraduates on the imaging rig. Second author, manuscript in preparation.</p></div></div><div class="variant"><div class="vh"><span class="vl">Emergency department volunteer</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">588 / 700 characters</span>  </span></div><div class="vt"><p>Volunteered in the emergency department of a large academic medical center, supporting nurses and staff in a fast-paced, high-acuity environment. Responsibilities included restocking supplies, preparing stretchers for incoming patients, and helping families navigate the department. Observing physicians make rapid decisions with incomplete information deepened my appreciation for clinical reasoning under pressure. This experience strengthened my communication skills and confirmed my commitment to a career in medicine, where I hope to combine scientific rigor with compassionate care.</p></div></div><div class="variant"><div class="vh"><span class="vl">Free clinic intake volunteer</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">312 / 700 characters</span>  </span></div><div class="vt"><p>Assisted with patient intake at a volunteer-run free clinic serving uninsured adults. Took blood pressure and weight under nursing supervision, recorded chief complaints, and escorted patients to exam rooms. Gained exposure to the challenges faced by underserved populations and the importance of access to care.</p></div></div><div class="variant"><div class="vh"><span class="vl">Teaching assistant, organic chemistry lab</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">512 / 700 characters</span>  </span></div><div class="vt"><p>Led a weekly three-hour organic chemistry lab section of 22 students, graded lab reports and held weekly office hours. After noticing that most failed TLC plates came from spotting too much sample, I rewrote the troubleshooting handout around that single error. One student who failed the first practical came to every office hour afterward; I had her narrate each step aloud before doing it, and she passed the second practical. Teaching taught me that most mistakes are made one step before the one you notice.</p></div></div><div class="variant"><div class="vh"><span class="vl">Cellist, university community orchestra</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">485 / 700 characters</span>  </span></div><div class="vt"><p>I have played cello since I was eight. In the university community orchestra I sit in the second cello section, third stand, which means my job is to be exactly as loud as the person next to me. We rehearse three hours a week and perform two concerts a year. It is the one part of my week where I am not trying to be the best person in the room, and I have come to value that. In my third year I organized a chamber reading session for section members who wanted to play smaller works.</p></div></div></div></section><section class="sec" id="s7"><span class="step-tag">present</span><h2>Most meaningful experiences — additional remarks (as submitted)</h2><div class="sec-body"><div class="variant"><div class="vh"><span class="vl">MME 1 — Research</span><span><span class="count" title="AMCAS most-meaningful-experience additional remarks limit (characters incl. spaces)">1,044 / 1,325 characters</span>  </span></div><div class="vt"><p>The most important thing I learned in this lab came from five months of data I had to throw away. My survival curves were beautiful: tight error bars, a clear regrowth window. They were also wrong. When I finally plotted survival against each cell's position in the channel, cells near the inlet were dying far more often than cells downstream, because they saw more drug. I had been measuring my chip, not my bacteria. Redesigning the loading protocol and adding a flow-tracer control took a month; accepting that the earlier work was unusable took longer. I now design controls before I think I need them, and I am suspicious of results that look too clean. The second lesson came from outside the lab. After shadowing an infectious disease physician, I asked my PI whether our assay could be used on isolates from patients whose infections keep returning. That question became the second aim of my thesis. Research taught me how to ask a careful question; medicine showed me which questions are worth asking. I want a career that keeps both.</p></div></div><div class="variant"><div class="vh"><span class="vl">MME 2 — Teaching assistant</span><span><span class="count" title="AMCAS most-meaningful-experience additional remarks limit (characters incl. spaces)">909 / 1,325 characters</span>  </span></div><div class="vt"><p>Teaching changed how I think about error. In my first weeks as a TA I corrected mistakes where I found them: a smeared TLC plate, a wrong Rf value. By midsemester I noticed that almost every failed plate traced back to one earlier step, spotting too much sample, and that students could not see it because the consequence appeared twenty minutes later. I rewrote the troubleshooting handout around that single step. The student who taught me the most had failed the first practical. She came to every office hour afterward, and instead of re-explaining, I asked her to narrate each step aloud before she did it. Usually she caught her own error mid-sentence. She passed the second practical. I think about her when I imagine clinical work: the visible problem is rarely where the mistake was made, and the most useful thing a teacher, or perhaps a physician, can do is help someone slow down one step earlier.</p></div></div><div class="variant"><div class="vh"><span class="vl">MME 3 — Emergency department volunteer</span><span><span class="count" title="AMCAS most-meaningful-experience additional remarks limit (characters incl. spaces)">1,042 / 1,325 characters</span>  </span></div><div class="vt"><p>The emergency department taught me how physicians think under uncertainty. One evening an older man arrived with a high fever. I was restocking a cart outside his bay as the attending physician decided, in less than a minute, whether to draw blood cultures before starting antibiotics. Later, when the department was quieter, she explained the decision to me as a probability judgment: the cost of delaying treatment against the cost of not knowing which organism she was treating. I was struck that this was the same reasoning I use in the lab when deciding whether to run another control, compressed into seconds, with a patient's outcome depending on it. Over seven months I saw versions of this reasoning many times. I came to see emergency medicine as applied science at its most urgent. This experience showed me that the analytical skills I developed in research are not separate from clinical care but central to it, and it confirmed that I want to practice medicine where scientific thinking directly shapes what happens to patients.</p></div></div></div></section><section class="sec" id="s8"><span class="step-tag">present</span><h2>Personal statement (as submitted)</h2><div class="sec-body"><div class="essay"><div class="essay-label"><span>Personal statement — APL-030 (fictional). Annotations are closed; form your own view first.</span><span class="count" title="AMCAS personal comments essay limit (characters incl. spaces)">4,216 / 5,300 characters</span></div><div class="essay-tools"><button class="btn" data-act="annotate">Annotations</button><button class="btn" data-act="openall">Open all annotations</button><span class="count">Click a paragraph number to reveal its notes</span></div><div style="padding-left:1.9rem"><div class="para-row"><span class="pnum has">1</span><div class="para-text"><p>The first time I watched a persister cell wake up, I almost missed it. I had been staring at the same field of view for six hours: two hundred Pseudomonas aeruginosa cells pinned in a microfluidic channel, flooded with ciprofloxacin and then washed clean. Nearly all of them were dead. Then, <mark class="hl strength">in frame 412, one cell that had been doing nothing at all began to elongate</mark>. By frame 500 it had divided. By morning it had founded a colony that was, as far as the antibiotic was concerned, brand new.</p></div><div class="para-notes"><div class="anno-closed">¶1 — 1 annotation (click to open)</div><div class="anno strength"><span class="t">Genuinely vivid, and genuinely hers</span><div class="md"><p>Few openings earn their drama this honestly. The frame numbers and cell count are
+specific, unforced and plausible only from someone who did the work. Keep this
+voice. The question is not whether the opening is good; it is what the rest of
+the essay does with the reader's attention once it has it.</p></div></div></div></div><div class="para-row"><span class="pnum has">2</span><div class="para-text"><p>That cell was not resistant. Its genome was the same as its dead neighbors'. It had simply been asleep when the drug arrived, and this kind of tolerance, rather than resistance, may help explain why some infections return after a full course of treatment. For the past three years I have tried to understand what puts these cells to sleep and what wakes them up. <mark class="hl strength">I built the imaging assay that lets us follow single cells through antibiotic exposure</mark>, and I wrote the Python pipeline that tracks them, which turned three weeks of manual counting into an overnight job. <mark class="hl note">When my first five months of data turned out to be an artifact of uneven flow</mark> in the channel, I learned to distrust results that look too clean and to design controls before I need them.</p></div><div class="para-notes"><div class="anno-closed">¶2 — 2 annotations (click to open)</div><div class="anno strength"><span class="t">Contribution, not participation</span><div class="md"><p>"I built" and "I wrote" are precise, verifiable ownership claims, and the PI letter
+corroborates them. This is the model for describing research.</p></div></div><div class="anno note"><span class="t">The same story, told three times</span><div class="md"><p>The flow artifact appears here, in the research MME, and as the entire
+Calderwood setback essay. Each telling is competent; together they spend roughly
+3,000 characters across the file on one lesson. A reader who sees it a third
+time learns nothing new about her, and space that could carry a clinical or
+interpersonal story is gone. Principle: across an application, each story
+should earn one primary home; elsewhere, reference it in a clause or use a
+different story.</p></div></div></div></div><div class="para-row"><span class="pnum has">3</span><div class="para-text"><p>Research taught me how to ask a question carefully. Medicine is where I first understood which questions matter. During winter break of my second year I shadowed an infectious disease physician at a teaching hospital. One of her patients was a woman in her sixties whose urinary tract infection had come back four times in a year, each time sensitive to the antibiotic that had supposedly cured it. Afterward the physician walked me through the culture results and explained that <mark class="hl strength">nothing in them could tell her why</mark>. I recognized the problem immediately. <mark class="hl weakness">It was my frame 412, except it was happening inside a person</mark>, and the person was tired of being sick.</p></div><div class="para-notes"><div class="anno-closed">¶3 — 2 annotations (click to open)</div><div class="anno weakness"><span class="t">The patient becomes a host for the research question</span><div class="md"><p><strong>Passage:</strong> "It was my frame 412, except it was happening inside a person."
+<strong>Problem:</strong> The woman enters the essay as a container for a phenomenon the
+applicant already cares about. What the applicant "recognized immediately" was
+her own experiment. The fact sheet records that the patient said, "I just want
+to know if this is going to keep happening" — a sentence about uncertainty and
+fatigue that the essay compresses into "tired of being sick" and does not return to
+until one sentence in the final paragraph.
+<strong>Why it matters:</strong> A reader looking for motivation for clinical medicine (not
+for clinical research) needs to see that the applicant noticed the person. Here
+the person is the setting. <strong>Alternative:</strong> Keep the scientific recognition, but
+give the patient's own words a sentence and say what the applicant made of the
+fact that the physician could not answer her. <strong>Principle:</strong> When a patient
+appears in a research-driven essay, check whose question the paragraph is
+answering — the scientist's or the patient's.</p></div></div><div class="anno strength"><span class="t">A real link between bench and bedside</span><div class="md"><p>This is the honest origin of her thesis Aim 2 and it is corroborated by the PI.
+The causal link (shadowing → question → collaboration) is a strength worth
+keeping in any revision.</p></div></div></div></div><div class="para-row"><span class="pnum has">4</span><div class="para-text"><p><mark class="hl question">That conversation reframed my work.</mark> I had been studying persisters because they were elegant, a puzzle about how a population hedges its bets. Afterward I began reading clinical papers alongside microbiology papers, and I asked my PI whether our assay could be adapted to isolates from patients with recurrent infections. That question became the second aim of my honors thesis, and our lab now receives de-identified isolates through a collaboration with the hospital's clinical microbiology laboratory.</p></div><div class="para-notes"><div class="anno-closed">¶4 — 1 annotation (click to open)</div><div class="anno question"><span class="t">Which conversation?</span><div class="md"><p>The conversation that reframed her work was with the physician about culture
+reports, not with the patient. That is fine as a fact, but it shows the pattern:
+the people whose thinking we hear are the PI, the physician and the applicant.
+An interviewer might reasonably ask, "What did you learn from the patient?" The
+hypothetical interview reports suggest she did not have a ready answer.</p></div></div></div></div><div class="para-row"><span class="pnum has">5</span><div class="para-text"><p>Since my third year I have also trained two newer undergraduates on the imaging rig. Teaching someone else to run an experiment I designed forced me to write down decisions I had been making by instinct: how long to let the channel equilibrate, which cells to exclude at the edge of the field, when a run should be abandoned. <mark class="hl note">I still check their segmentation by hand more often than I probably need to</mark>. But explaining why each step exists has made my own protocol better, and it has shown me how much good science depends on whether the next person can reproduce what you did.</p></div><div class="para-notes"><div class="anno-closed">¶5 — 1 annotation (click to open)</div><div class="anno note"><span class="t">The only self-portrait with another person is set in the lab</span><div class="md"><p>This is a nice, honest admission, and the only moment in the statement where we
+see her working alongside another person. Notice that it is a lab scene. Her
+teaching assistant experience, which shows the same trait with far more
+interpersonal content (the student who failed the first practical), appears only
+in the MME. A reader of the PS alone never meets the TA.</p></div></div></div></div><div class="para-row"><span class="pnum has">6</span><div class="para-text"><p>I have also tried to understand medicine <mark class="hl weakness">from the other side of the bed rail</mark>. As a volunteer in the emergency department of a large academic hospital, I restocked supply carts, guided families to the waiting room, and observed the pace at which physicians make decisions with incomplete information. One evening I watched an attending decide, in under a minute, whether a feverish older man needed blood cultures before antibiotics. She explained later that the decision was a probability judgment: the cost of waiting against the cost of not knowing. <mark class="hl weakness">It was the same reasoning I use in the lab</mark>, applied under pressure and with consequences I could see.</p></div><div class="para-notes"><div class="anno-closed">¶6 — 2 annotations (click to open)</div><div class="anno weakness"><span class="t">The paragraph promises the patient&#x27;s side and delivers the physician&#x27;s mind</span><div class="md"><p><strong>Passage:</strong> "the other side of the bed rail" — followed entirely by the
+attending's reasoning. <strong>Problem:</strong> The sentence signals a shift toward patients
+and families, but the only person whose interior we enter is the attending. The
+older man has no words, no reaction, no family. <strong>Why it matters:</strong> This is the
+only paragraph about her own clinical role. It is where a reader would look for
+evidence of how she behaves around sick people, and it contains none.
+<strong>Alternative:</strong> Either retitle the paragraph honestly (it is about clinical
+reasoning, which is a legitimate interest) or replace it with the free clinic
+encounter, where she had a role with the patient. <strong>Principle:</strong> A transition
+that promises one kind of evidence and supplies another reads as evasive even
+when it is not.</p></div></div><div class="anno weakness"><span class="t">The third analogy back to the lab</span><div class="md"><p>Paragraphs 3, 6 and 7 each resolve a clinical moment by mapping it onto
+research. One mapping is insight; three is a lens the writer cannot take off. The
+cumulative effect is the impression that medicine interests her to the extent
+it resembles her lab.</p></div></div></div></div><div class="para-row"><span class="pnum has">7</span><div class="para-text"><p>I want to become a physician because medicine is where the most important scientific questions originate, and where their answers finally matter. The woman with recurrent infections did not need a theory of bacterial dormancy; <mark class="hl strength">she needed someone who would take her question seriously and keep looking</mark>. I want to be that physician, and I want to be the kind of doctor who can <mark class="hl question">return to the lab with a question that only a clinician would know to ask</mark>. My research has given me the tools to investigate; <mark class="hl weakness">medical school will give me the patients who make investigation necessary</mark>.</p></div><div class="para-notes"><div class="anno-closed">¶7 — 3 annotations (click to open)</div><div class="anno strength"><span class="t">The best patient-centered sentence in the essay</span><div class="md"><p>This sentence finally puts the patient's need ahead of the scientist's interest,
+and it is why the essay reads well on a first pass. But it arrives in the last
+paragraph, about a patient she observed for one visit, and the next sentence
+turns back to the lab. One sentence cannot carry the motivation case that the
+previous five paragraphs did not build.</p></div></div><div class="anno weakness"><span class="t">A closing line that frames patients as a means</span><div class="md"><p><strong>Passage:</strong> "medical school will give me the patients who make investigation
+necessary." <strong>Problem:</strong> It is an elegant chiasmus with an unfortunate meaning:
+patients are what medical school supplies so that investigation has a purpose.
+She almost certainly does not mean it that way — her fact sheet says she likes
+that in medicine "the question has a person attached." <strong>Why it matters:</strong>
+Closing lines are reread. A reviewer skimming for motivation will remember this
+one. <strong>Alternative:</strong> End on what she wants to do for or with patients, in her
+own plain register, and let the research ambition sit beside it rather than above
+it. <strong>Principle:</strong> Read your final sentence literally, as a skeptical stranger
+would. Elegant structure can carry a meaning you did not intend.</p></div></div><div class="anno question"><span class="t">This is a physician-scientist statement</span><div class="md"><p>Read alone, this paragraph describes a physician-scientist career. A reviewer may
+reasonably wonder why she applied MD-only, and one hypothetical interviewer asked
+exactly that. The statement does not need to answer the MD-PhD question, but it
+should not raise it without any sign she has considered it.</p></div></div></div></div></div></div></div></section><section class="sec" id="s9"><span class="step-tag">present</span><h2>Two representative secondary essays (fictional schools and prompts)</h2><div class="sec-body"><div class="variant"><div class="vh"><span class="vl">Calderwood University School of Medicine (fictional) — &#x27;Describe a significant setback and how you responded.&#x27; (fictional limit: 2,500 characters)</span><span>  </span></div><div class="vt"><p>In my second year I spent five months collecting what I believed was the central dataset of my undergraduate research: survival and regrowth curves for Pseudomonas persister cells after ciprofloxacin exposure. The curves were clean and reproducible, and I had begun drafting figures for a poster.</p><p>While preparing a supplementary plot, I graphed each cell's survival against its position in the microfluidic channel. Cells near the inlet died at a much higher rate than cells farther downstream. The drug was not reaching all cells equally. My beautiful curves reflected the geometry of my chip more than the biology of my bacteria.</p><p>I told my PI the same afternoon. The next month was spent redesigning how the chip was loaded and adding a fluorescent tracer so that every experiment would include its own measurement of flow. I reran the key conditions, and the true regrowth window turned out to be wider and more variable than my original data suggested, which was more interesting biologically and harder to explain.</p><p>I learned three things. First, results that look too clean deserve more suspicion, not less. Second, controls are cheapest when they are designed before you need them. Third, the hardest part of a setback is not the extra work but accepting that work you were proud of cannot be used. I now build a control for the most likely artifact into every new protocol, and I teach the undergraduates I train to plot their data against every variable they did not mean to change. I expect medicine to present the same temptation, a clean answer that is wrong for a reason no one thought to check, and I want to be the kind of physician who checks.</p></div></div><div class="variant"><div class="vh"><span class="vl">Harrow Ridge School of Medicine (fictional, in-state public) — &#x27;Our mission is to prepare physicians to serve the communities of our state, including its rural and medically underserved regions. How would you contribute to this mission?&#x27; (fictional limit: 2,000 characters)</span><span>  </span></div><div class="vt"><p>As a lifelong resident of this state, I am excited by Harrow Ridge's commitment to the health of its communities. My research on antibiotic tolerance is directly relevant to patients in rural and underserved areas, where limited access to specialists can mean that recurrent infections are treated again and again with the same drugs without anyone asking why they return.</p><p>My honors thesis applies a single-cell imaging assay I developed to clinical isolates from patients with recurrent infections. If tolerance helps explain those recurrences, clinicians could one day choose treatments differently, and that knowledge would matter most where follow-up is hardest. I would contribute to Harrow Ridge's mission by bringing a rigorous scientific perspective to the problems that affect the state's patients, and by continuing research that connects laboratory findings to everyday clinical decisions.</p><p>I also hope to contribute as a teacher. As a teaching assistant for organic chemistry, I learned to find the step where a student's understanding first breaks down, and I would bring that same approach to peer teaching and community education.</p><p>Ultimately I hope to become a physician-scientist whose work improves care for patients across the state, including those far from academic medical centers.</p></div></div></div></section><section class="sec" id="s10"><span class="step-tag">present</span><h2>School list (all fictional or generically described)</h2><div class="sec-body"><div style="overflow-x:auto"><table class="data"><tr><th>Group</th><th>Count</th><th>Examples (fictional)</th><th>Notes</th></tr><tr><td>Among the most selective research-intensive schools</td><td>16</td><td>Calderwood University SOM; Ashby Institute College of Medicine; Northgate University SOM</td><td>Mostly private, mostly large cities, several in other regions of the country</td></tr><tr><td>Mid-sized private schools with research emphasis</td><td>4</td><td>St. Ambrose University SOM; Lindqvist College of Medicine</td><td></td></tr><tr><td>In-state public schools</td><td>2</td><td>Harrow Ridge SOM (mission: state's rural and underserved communities); State University College of Medicine</td><td>Her only two in-state options on the list</td></tr><tr><td>MD-PhD programs</td><td>0</td><td>—</td><td>Applied MD only</td></tr></table></div><div class="caption">No real school data are used. 'Most selective' is a description of the applicant's intent, not a verified statistic.</div></div></section><section class="sec" id="s11"><span class="step-tag">present</span><h2>Recommendation letters (summaries)</h2><div class="sec-body"><div style="overflow-x:auto"><table class="data"><tr><th>Writer</th><th>Summary</th></tr><tr><td>Principal investigator (microbiology)</td><td>Very strong. 'One of the two best undergraduates' in his lab's history; work comparable to a second-year graduate student. Credits her with the timing of the clinical-isolate collaboration. Writes she 'would be an outstanding physician-scientist' and that he has 'encouraged her to consider whether a PhD belongs in her training.' Little on interpersonal qualities beyond reliability and training undergraduates.</td></tr><tr><td>Infectious disease physician (shadowing)</td><td>Short and positive. Unusually informed questions about antibiotic stewardship. Notes the observation period was about four days.</td></tr><tr><td>Organic chemistry faculty / TA supervisor</td><td>Strong. Describes the rewritten TLC handout and her patience with struggling students.</td></tr><tr><td>Premedical committee letter</td><td>'Highly recommended' (top category). One sentence: the committee 'encouraged her to continue developing patient-facing experience,' and she responded thoughtfully.</td></tr></table></div></div></section><section class="sec" id="s12"><h2>Hypothetical mid-cycle status (FICTIONAL)</h2><div class="sec-body"><div class="callout caution"><span class="lbl">Caution</span><div class="md"><p><strong>This outcome is invented for teaching.</strong> As of mid-February: 7 interview invitations
+(6 at highly selective research-intensive schools, 1 at a mid-sized private school);
+5 interviews completed; 1 post-interview waitlist; the rest pending. 8 pre-interview
+rejections, including both in-state public schools. 7 schools with no decision. No
+feedback from any school.</p>
+<p>The applicant reports that in two interviews she was asked to describe a meaningful
+patient interaction and both times described the ED attending's reasoning. One
+interviewer asked, "Why not an MD-PhD?" She says she "gave a vague answer about wanting
+to see patients."</p>
+<p><strong>The decision problem:</strong> What should she do in the remaining weeks of this cycle, and,
+if she does not receive an acceptance, how should she decide between reapplying MD and
+applying MD-PhD?</p></div></div></div></section><section class="sec" id="s13"><span class="step-tag">reason</span><h2>Before we look closer</h2><div class="sec-body"><ol class="questions"><li>What is the single strongest piece of evidence in this file, and which document proves it?</li><li>Count the patients who appear in the personal statement. For each, whose thoughts does the reader hear?</li><li>Which experience in the table contains her most direct patient contact? How much space does the application give it?</li><li>Is 100 clinical hours the problem, or is something about when and how those hours happened more important?</li><li>The interview pattern fits several explanations. List at least two, and say what evidence would distinguish them.</li><li>Does this application read more like an MD applicant or an MD-PhD applicant? Should that change anything she does?</li><li>If you could change only one thing before her remaining interviews, what would it be?</li></ol></div></section><section class="sec revealable" id="s14"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 1. Strongest evidence</button></div><div class="sec-body"><h2>1. Strongest evidence</h2><div class="md"><ul>
+<li><strong>Academic readiness is not in question.</strong> A 3.95 with science GPA rising each year
+  (3.85 → 3.95 → 3.98), an A in a graduate course, and a 523 with no section below 128.
+  No reviewer needs to spend time here.</li>
+<li><strong>Research shows contribution, judgment and ownership, not participation.</strong> She built
+  the assay, wrote the tracking pipeline, found her own five-month artifact by plotting
+  survival against channel position, and fixed it with a control. The PI letter
+  independently corroborates both the technical work and her role in launching the
+  clinical-isolate collaboration. "I built" claims backed by a letter are the strongest
+  kind of evidence in an application.</li>
+<li><strong>The research is already connected to patients.</strong> Thesis Aim 2 exists because a
+  shadowing visit raised a question. That is a real, documented bench-to-bedside link,
+  not an asserted one.</li>
+<li><strong>Teaching evidence shows how she works with people.</strong> The TA entry and MME describe
+  a specific diagnostic insight (errors originate a step earlier) and a specific
+  intervention (having the student narrate steps aloud), with an outcome. The faculty
+  letter corroborates it. This is the best interpersonal evidence in the file.</li>
+<li><strong>Sustained commitment.</strong> Three-plus years in one lab, three years in orchestra.</li>
+</ul></div></div></section><section class="sec revealable" id="s15"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 2. Potential weaknesses (none of which guarantees any outcome)</button></div><div class="sec-body"><h2>2. Potential weaknesses (none of which guarantees any outcome)</h2><div class="crit"><div class="passage">Experience table: ED volunteer, Y2 Oct – Y2 Apr (64 h); free clinic, summer after Y1 (36 h). No clinical activity after April of Year 2.</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>The clinical record is brief and, more importantly, not recent: her last patient-facing activity ended more than a year before submission, and none of it involved responsibility to a patient over time.</p></dd><dt>Why it matters</dt><dd class='md'><p>Total hours are a crude proxy. What a reviewer is trying to learn is whether she has tested her interest in caring for patients against the reality of it. A short, old, task-limited record leaves that question open, and the committee letter signals the committee noticed the same thing.</p></dd><dt>Alternative</dt><dd class='md'><p>A current, recurring role with direct patient contact (see step 8) would supply evidence of a different kind, not just more of the same.</p></dd><dt>Principle</dt><dd class='md'><p>Evaluate clinical experience by recency, continuity and role, not only by the hours column.</p></dd></dl></div><div class="crit"><div class="passage">PS ¶3 'It was my frame 412, except it was happening inside a person'; ¶6 'from the other side of the bed rail' (followed by the attending's reasoning); ¶7 'medical school will give me the patients who make investigation necessary'</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>Every clinical moment in the statement is resolved by mapping it onto her research or onto a physician's cognition. Patients have almost no voice, and the applicant's own behavior toward them is never shown.</p></dd><dt>Why it matters</dt><dd class='md'><p>The personal statement is where the file could compensate for thin hours by showing what she noticed about people. Instead it reinforces the impression that medicine interests her as a source of scientific problems. The closing line can be read as instrumental, which she likely does not intend.</p></dd><dt>Alternative</dt><dd class='md'><p>Keep the opening and the research paragraph; replace ¶6 with the free clinic encounter; give the ID patient's own words a sentence; end in her plain register.</p></dd><dt>Principle</dt><dd class='md'><p>In research-driven essays, track whose question each paragraph answers. Motivation for medicine is shown by what you notice about patients, not only by what patients make you wonder about.</p></dd></dl></div><div class="crit"><div class="passage">MME 3 (ED): 'The emergency department taught me how physicians think under uncertainty.'</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>Her one clinical MME is about watching the attending. Her own role (restocking) is incidental. Privately, she describes ED shifts as 'being furniture.'</p></dd><dt>Why it matters</dt><dd class='md'><p>MMEs signal what the applicant values most. Choosing an observation-only clinical experience, written as observation, tells a reader her most meaningful clinical moment did not involve a patient. In interviews, probing questions about this MME will reach the limit of her role quickly — consistent with her self-report.</p></dd><dt>Alternative</dt><dd class='md'><p>If she reapplies, the MME choice should follow whichever clinical role gives her a story where she acted. If the ED remains, the honest version (feeling useless, what she did about it, the teenage girl in the waiting room) is more credible than the polished one.</p></dd><dt>Principle</dt><dd class='md'><p>An MME is a claim about what mattered to you. A gap between the written version and how you privately describe the experience will surface under interview questioning.</p></dd></dl></div><div class="crit"><div class="passage">The flow-artifact story appears in PS ¶2, Research MME, and the entire Calderwood setback essay.</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>One good story is used three times.</p></dd><dt>Why it matters</dt><dd class='md'><p>Each repetition displaces a different dimension of her. Schools that read primaries and secondaries together see the same lesson repeatedly and nothing new.</p></dd><dt>Alternative</dt><dd class='md'><p>Give the artifact one primary home (the MME). For the setback prompt, consider the TA student who failed the first practical, or leaving the ED feeling useless — both reveal different competencies.</p></dd><dt>Principle</dt><dd class='md'><p>Map every story in the application to one primary location before writing secondaries.</p></dd></dl></div><div class="crit"><div class="passage">Harrow Ridge essay: 'My research on antibiotic tolerance is directly relevant to patients in rural and underserved areas'</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>The mission essay answers with her research and never mentions the free clinic for uninsured adults in her own hometown, her only documented contact with an underserved population.</p></dd><dt>Why it matters</dt><dd class='md'><p>A mission-focused school asked how she would serve a population. She answered how her science might eventually reach it. The essay asserts relevance without evidence of engagement, and she has no rural connection documented, so her only credible material was left out.</p></dd><dt>Alternative</dt><dd class='md'><p>Use the free clinic encounter and be honest that her experience is limited. Do not manufacture a rural commitment the fact sheet does not support.</p></dd><dt>Principle</dt><dd class='md'><p>Mission essays are answered with experiences that touch the mission, honestly sized, not with the applicant's main achievement relabeled.</p></dd></dl></div><div class="crit"><div class="passage">Free clinic description: 'Gained exposure to the challenges faced by underserved populations and the importance of access to care.'</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>Her most concrete patient encounter is replaced by a generic sentence.</p></dd><dt>Why it matters</dt><dd class='md'><p>This is the single most expensive omission in the file (see step 6).</p></dd><dt>Alternative</dt><dd class='md'><p>See the rewrite demonstration.</p></dd><dt>Principle</dt><dd class='md'><p>Short experiences can carry the strongest evidence if the description uses the specific moment.</p></dd></dl></div></div></section><section class="sec revealable" id="s16"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 3. Important versus minor</button></div><div class="sec-body"><h2>3. Important versus minor</h2><div class="md"><p><strong>Most important (likely to shape how a reader understands her):</strong>
+- The combination of a brief, non-recent clinical record <strong>and</strong> writing that never
+  shows her with a patient. Either alone might be absorbed by a strong file; together
+  they leave motivation for clinical medicine as the open question.
+- Interview answers about patients (pending interviews are the part of this cycle she
+  can still influence).</p>
+<p><strong>Moderately important:</strong>
+- School list composition and mission essays (strategy, step 7).
+- Repetition of the flow-artifact story.
+- The unaddressed MD-PhD question raised by her own PS and her PI's letter.</p>
+<p><strong>Minor (would not be worth her time to fix on its own):</strong>
+- CARS 128. It is her lowest section, but the total and other sections leave no
+  academic concern.
+- The Year 1 B+ in General Chemistry.
+- Community service hours as a number. 52 episodic hours is modest; the larger issue is
+  that nothing in service or clinical work shows sustained responsibility to people
+  outside her lab and classroom. Adding a few one-off service events would not change
+  that.
+- Lack of ethics or social science coursework.
+- The stock phrasing in the ED description ("fast-paced, high-acuity environment",
+  "compassionate care"). It is weak, but it matters mainly as a symptom of the larger
+  communication pattern.
+- "Manuscript in preparation." Listed honestly as unsubmitted, which is correct. It
+  should never be described as published or under review unless that becomes true.</p></div></div></section><section class="sec revealable" id="s17"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 4. Missing information</button></div><div class="sec-body"><h2>4. Missing information</h2><div class="md"><p><strong>What the schools could not see</strong> (it exists in her history but not in the file):
+- The free clinic encounter: a 178/104 reading, a man who could not miss a shift, a
+  nurse calling his daughter, and her conclusion that "a correct number is not a plan."
+- Twenty minutes with a teenage girl waiting alone in the ED while her mother was
+  evaluated. She does not think it matters. We do not know what she did or said beyond
+  talking about a TV show; an editor would ask before using it.
+- That she found the ED frustrating because she had too little to do, and stopped to
+  study for the MCAT and expand thesis hours.
+- That the ID patient said, "I just want to know if this is going to keep happening."
+- That she guesses she wants research to be "maybe a quarter" of her career and is
+  unsure she wants her PI's grant-writing life.</p>
+<p><strong>What we do not know at all (open questions):</strong>
+- How much research she actually wants after talking with physician-scientists. She has
+  never had that conversation.
+- Why she did not look for a role with more patient contact after the ED.
+- Whether the manuscript will be submitted before interviews end.
+- Any connection to rural communities in her state.
+- What her interviews were actually like, beyond her own account. No school feedback
+  exists.</p></div></div></section><section class="sec revealable" id="s18"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 5. Competing interpretations</button></div><div class="sec-body"><h2>5. Competing interpretations</h2><div class="md"><p><strong>Interpretation A: a physician-scientist in the making, read correctly by
+research-intensive schools.</strong> Her clinical motivation is intellectual: she is drawn to
+medicine because it generates important questions and because the answers matter to
+people. That is a legitimate reason to become a physician. Schools whose missions
+emphasize research may weigh her research evidence heavily. The hypothetical pattern —
+interview invitations concentrated at research-intensive schools, pre-interview
+rejections at both in-state, mission-focused publics — is <em>consistent</em> with this reading.
+It does not prove it: the pattern could reflect timing, list composition, in-state pool
+dynamics or factors we cannot see, and a single fictional cycle is an anecdote, not data.</p>
+<p><strong>Interpretation B: an outstanding scientist who has not yet tested whether she wants to
+take care of patients.</strong> Her clinical record is short and old, her most meaningful
+clinical memory (as written) involves no patient, and her essays consistently convert
+patients into research questions. Under this reading, schools are right to ask the
+question the committee already asked, and interviews will keep probing it.</p>
+<p><strong>Interpretation C: real clinical instincts, badly communicated.</strong> The free clinic
+encounter and the TA student show someone who notices the practical condition that
+determines an outcome (a ride, a step one earlier) and adjusts. She undervalues
+experiences in which she did not produce something, so she leaves them out. Under this
+reading, much of the "weakness" is editorial.</p>
+<p>These are not mutually exclusive. The most defensible view is probably <strong>A and C
+together, with B as a real risk</strong>: she has a credible research-driven motivation and
+some unused evidence of attentiveness to people, but the file has not shown that she has
+chosen patient care with her eyes open.</p>
+<p><strong>The MD-PhD question, with nuance.</strong>
+- <em>For:</em> depth and ownership of research, a PI who explicitly raises it, a PS whose
+  closing paragraph describes a physician-scientist career, an interviewer who asked.
+- <em>Against:</em> her own words. She guesses research at "maybe a quarter" of her career, has
+  reservations about grant-driven academic life, and chose MD-only partly because a PhD
+  would "add years of doing what I already know I can do." She has never spoken at
+  length with an MD-PhD student or physician-scientist.
+- <em>Unknown, and decisive:</em> what she wants her working week to look like in fifteen
+  years. That is an empirical question about her, answerable only by doing the
+  conversations she has not had.
+- <em>What would be a poor reason:</em> switching to MD-PhD because her file "looks like" one or
+  because MD felt uncertain. A dual-degree applicant still has to explain why medicine,
+  not only why science, so the clinical-motivation gap does not disappear with a change
+  of degree. Conversely, staying MD-only would be a poor choice if those conversations
+  show she wants research to be the center of her career.
+- <em>A middle path exists in principle:</em> research-oriented careers can be built after an
+  MD-only degree. How common or feasible particular routes are is not verified here, and
+  she should ask the physician-scientists she talks to rather than rely on assumptions.</p></div></div></section><section class="sec revealable" id="s19"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 6. Does the application communicate her actual strengths?</button></div><div class="sec-body"><h2>6. Does the application communicate her actual strengths?</h2><div class="md"><p><strong>Research: yes, perhaps over-communicated.</strong> It appears in every paragraph of the PS, directly or by
+analogy, and in the research MME, the ED MME (by analogy), both secondaries, and the PI
+letter.</p>
+<p><strong>Teaching and interpersonal skill: partly.</strong> The TA entry and MME are among the best
+writing in the file, and they are not about research. A reader who reaches MME 2
+sees a different, warmer person than the PS suggests.</p>
+<p><strong>Personality: barely.</strong> The orchestra entry ("my job is to be exactly as loud as the
+person next to me") is the only place her dry humor and self-awareness appear. It is a
+non-MME entry most readers will skim.</p>
+<p><strong>Attentiveness to patients: no.</strong> This is the central communication failure, and it
+has a specific, teachable mechanism. Her signature intellectual skill is finding the
+uncontrolled variable: cells near the inlet saw more drug; failed TLC plates traced to
+spotting. The free clinic encounter is <strong>the same skill applied to a person</strong>: the
+blood-pressure number was correct, but the outcome depended on an uncontrolled
+condition — a job shift and a ride. "A correct number is not a plan" is the clinical
+twin of "I had been measuring my chip, not my bacteria."</p>
+<p>She has a bridge between her scientific mind and patient care in her own history, and
+she buried it under "gained exposure to the challenges faced by underserved
+populations." The file does not lack clinical insight; it lacks the one paragraph that
+would have shown her clinical insight is made of the same material as her research.</p></div></div></section><section class="sec revealable" id="s20"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 7. Institutional alignment and strategy</button></div><div class="sec-body"><h2>7. Institutional alignment and strategy</h2><div class="md"><ul>
+<li><strong>The list matches Interpretation A</strong> and is heavily concentrated in highly selective
+  research-intensive schools (16 of 22). For an applicant with her metrics and research,
+  targeting research-intensive missions is reasonable. The fictional outcome suggests
+  those schools engaged with her file; we cannot infer that they did so <em>because of</em> the
+  research.</li>
+<li><strong>The two in-state publics were treated as safeties, not as missions.</strong> The Harrow
+  Ridge essay repurposed her research rather than answering the mission question. Her
+  in-state residency and hometown free-clinic experience were her most credible
+  materials for that school and went unused. We do not know whether a different essay
+  would have changed anything.</li>
+<li><strong>No school-specific statistics are used here.</strong> Any reapplication list should be
+  built from current, school-reported data and verified mission statements, not from
+  reputation. This case deliberately avoids real numbers because none are verified in
+  our facts file.</li>
+<li><strong>If reapplying,</strong> the list should follow the decision about career shape: if MD-PhD,
+  a list of dual-degree programs she has researched; if MD, research-intensive schools
+  plus in-state and mission-aligned schools <em>only where she can write an honest mission
+  answer.</em> Adding mission schools without mission evidence adds applications, not
+  alignment.</li>
+</ul></div></div></section><section class="sec revealable" id="s21"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: 8. Highest-value next steps (specific to APL-030)</button></div><div class="sec-body"><h2>8. Highest-value next steps (specific to APL-030)</h2><div class="md"><p><strong>This cycle (interviews pending):</strong>
+1. <strong>Build her patient-interaction answer from the free clinic encounter.</strong> Rehearse
+   telling it in about ninety seconds: the reading, his constraint, the nurse's call,
+   her repeat measurement, and what she concluded. Then let her connect it, briefly, to
+   how she thinks in lab. This directly addresses the question she reports missing
+   twice, and it uses only her real history.
+2. <strong>Have the MD-PhD conversations now, before the next interview.</strong> Two or three
+   conversations with physician-scientists or dual-degree trainees she can reach through
+   her PI or the ID physician. Questions: what fraction of your week is research; what
+   you wish you had known; what a research career after MD-only looks like at your
+   institution. Her answer to "Why not MD-PhD?" should then be the truth: for example,
+   that she expects research to be a meaningful but minority part of her career, and
+   why. A vague answer is weaker than an honest "I've thought about it, and here is
+   where I landed."
+3. <strong>Restart a patient-facing role this month, with direct contact and continuity.</strong> The
+   point is not to accumulate hours before decisions arrive; it is to (a) test, for
+   herself, whether she wants the part of medicine that is not a question, and (b) have
+   something current and true to say. Prioritize roles where she is responsible to the
+   same patients or population repeatedly (returning to free-clinic intake work if a
+   comparable clinic exists near campus is the most direct option; whether one does is
+   unknown). Avoid another role where she is "furniture."
+4. <strong>Update letters only with substance.</strong> Thesis Aim 2 results, a manuscript actually
+   submitted, or the new clinical role, written plainly. No restating of the PS.</p>
+<p><strong>If she reapplies:</strong>
+5. <strong>Decide MD versus MD-PhD from step 2's evidence</strong>, not from which application looks
+   stronger on paper.
+6. <strong>Rebuild the PS around the bridge</strong>, not around the bacteria: keep ¶1–2, give the ID
+   patient a voice, replace ¶6 with the free clinic encounter, and rewrite the final
+   line (see the rewrite below).
+7. <strong>Re-choose MMEs</strong> based on where she acted. Keep research and TA; the third should
+   be the clinical role in which she had responsibility.
+8. <strong>Add a letter from someone who has watched her with patients</strong>, once such a person
+   exists.</p></div></div></section><section class="sec revealable" id="s22"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: 9. Low-value or unnecessary changes</button></div><div class="sec-body"><h2>9. Low-value or unnecessary changes</h2><div class="md"><ul>
+<li><strong>More research hours, posters or awards.</strong> Her research case is already made. More
+  of it deepens Interpretation B.</li>
+<li><strong>Retaking or worrying about the MCAT, including CARS.</strong></li>
+<li><strong>Adding warm vocabulary to the PS</strong> ("compassion", "empathy", "human connection").
+  Adjectives do not supply the missing evidence; a specific encounter does.</li>
+<li><strong>Rewriting the research activity description.</strong> It is a model entry.</li>
+<li><strong>Piling on shadowing hours</strong> as a substitute for patient contact. Shadowing produced
+  her ID insight, but more observation reinforces the pattern of watching physicians
+  think.</li>
+<li><strong>One-off service events</strong> to raise the service number.</li>
+<li><strong>Applying to many more schools of the same type.</strong> If reapplying, change the
+  evidence and the alignment, not just the count.</li>
+<li><strong>Upgrading the manuscript's status in any description.</strong> "In preparation" is
+  accurate; anything else would not be.</li>
+</ul></div></div></section><section class="sec revealable" id="s23"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Rewrite demonstration: the free clinic entry, and PS paragraph 6</button></div><div class="sec-body"><h2>Rewrite demonstration: the free clinic entry, and PS paragraph 6</h2><div class="rw-wrap"><div class="rw-tools"><span class="seg"><button class="btn on" data-view="both">Side by side</button><button class="btn" data-view="original">Original only</button><button class="btn" data-view="revised">Revised only</button></span> <button class="btn" data-act="notes">Revision notes</button></div><table class="rw hide-notes"><tr><th class="col-orig">As submitted · <span class="count">966 characters</span></th><th class="col-rev">Revised (fact-sheet facts only) · <span class="count">1,429 characters</span></th></tr><tr><td class="col-orig"><p>Assisted with patient intake at a volunteer-run free clinic serving uninsured adults. Took blood pressure and weight under nursing supervision, recorded chief complaints, and escorted patients to exam rooms. Gained exposure to the challenges faced by underserved populations and the importance of access to care.</p></td><td class="col-rev"><p>For six Saturdays at a volunteer-run free clinic for uninsured adults in my hometown, I checked patients in, took blood pressure and weight under a nurse's supervision, recorded chief complaints and walked patients to exam rooms. One man came in for a routine blood-pressure check for a job form. His reading was 178/104. When the nurse asked him to stay to see the physician, he was frustrated: his ride was leaving and he could not miss a shift he had been offered. The nurse called his daughter to arrange a later pickup, and he stayed. I took the repeat reading. I had recorded a correct number, but the number was not a plan.</p></td></tr><tr class="note"><td colspan="2"><div>Activity description (limit 700). Replaces the generic closing sentence with her actual encounter and her own conclusion. Duration is stated plainly rather than hidden.</div></td></tr><tr><td class="col-orig"><p>I have also tried to understand medicine from the other side of the bed rail. As a volunteer in the emergency department of a large academic hospital, I restocked supply carts, guided families to the waiting room, and observed the pace at which physicians make decisions with incomplete information. One evening I watched an attending decide, in under a minute, whether a feverish older man needed blood cultures before antibiotics. She explained later that the decision was a probability judgment: the cost of waiting against the cost of not knowing. It was the same reasoning I use in the lab, applied under pressure and with consequences I could see.</p></td><td class="col-rev"><p>I learned a different lesson the summer after my first year, taking blood pressures at a free clinic for uninsured adults in my hometown. One man came in for a routine check for a job form. His reading was 178/104. When the nurse asked him to stay to see the physician, he was frustrated; his ride was leaving in fifteen minutes, and he could not afford to miss the shift he had been offered. The nurse called his daughter and arranged a later pickup, and he stayed. I took his repeat reading. I had recorded a correct number, and the number was not a plan. The plan depended on a ride and a phone call. In the lab I had learned to look for the condition I had not controlled. That afternoon the uncontrolled condition was a man's job, and the person who solved it was not the one holding the cuff.</p></td></tr><tr class="note"><td colspan="2"><div>PS ¶6. Swaps an observation of physician cognition for an encounter where she had a role. The final two sentences connect her signature lab skill to a patient, which is the bridge the original statement lacked.</div></td></tr></table></div><h3>Revision decisions</h3><table class="data"><tr><th>Change</th><th>Why</th><th>Fact-sheet basis</th></tr><tr><td>Replaced 'Gained exposure to the challenges faced by underserved populations' with the specific encounter</td><td>A generic claim becomes evidence a reader can evaluate; it also gives interviewers something real to ask about.</td><td>Fact sheet: free clinic interactions (178/104, ride, shift, nurse called daughter, repeat reading, 'a correct number is not a plan').</td></tr><tr><td>Stated 'six Saturdays' explicitly</td><td>Honest sizing of a short experience is more credible than vagueness, and the encounter carries the weight.</td><td>Fact sheet: free clinic dates/hours (six Saturdays, 36 h).</td></tr><tr><td>Moved the ED attending story out of the PS</td><td>It can live, shortened and honest, in the ED entry; the PS needs the one encounter where she acted.</td><td>Fact sheet: ED interactions.</td></tr><tr><td>Connected the encounter to the lab ('the condition I had not controlled')</td><td>Makes her research identity a route into patient care rather than a substitute for it.</td><td>Fact sheet: flow artifact (uncontrolled variable) and free clinic reflection.</td></tr><tr><td>Did NOT add feelings, a follow-up on the man, or a claim about health equity</td><td>None are in the fact sheet. An editor should ask her whether she ever learned what happened to him before adding anything.</td><td>Fact sheet open_questions.</td></tr></table></div></section><section class="sec revealable" id="s24"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 10. Limitations of this analysis</button></div><div class="sec-body"><h2>10. Limitations of this analysis</h2><div class="md"><ul>
+<li><strong>Everything is fictional</strong>, including the outcome. The invented mid-cycle pattern was
+  designed to be consistent with several interpretations and should not be read as
+  evidence about how any real school evaluates applicants.</li>
+<li><strong>No school gave feedback.</strong> We cannot know why any school invited, rejected or
+  waitlisted her. Associations in her outcome are not causes.</li>
+<li><strong>We see letter summaries, not letters.</strong> Tone and emphasis in the full letters could
+  change the picture.</li>
+<li><strong>Interview performance is self-reported.</strong> Her account of two weak answers is a
+  useful signal, but applicants often misjudge their own interviews in both directions.</li>
+<li><strong>Readers differ.</strong> A reviewer with a research background may read the PS as
+  compelling and the patient framing as natural; a clinically oriented reviewer may read
+  the same paragraphs as a warning. Our analysis privileges the second reading because it
+  identifies risk, not because it is the only valid one.</li>
+<li><strong>We have not evaluated her as a person in a room.</strong> The fact sheet suggests she is
+  warmer in person than on paper; that cannot be assessed from documents.</li>
+<li><strong>Character limits</strong> reference AMCAS facts pending verification.</li>
+</ul></div></div></section><section class="sec" id="s25"><span class="step-tag">generalize</span><h2>Transferable principles</h2><div class="sec-body"><div class="callout principle"><span class="lbl">Principle</span><div class="md"><ol>
+<li><strong>Track whose question each paragraph answers.</strong> If patients only appear as sources
+   of your questions, the reader learns about your curiosity, not your care.</li>
+<li><strong>Recency, continuity and role</strong> are separate kinds of clinical evidence. Hours alone
+   measure none of them well.</li>
+<li><strong>Find the bridge.</strong> Your strongest academic habit of mind probably shows up somewhere
+   in how you treat people. That experience may be small and may be the one you think is
+   least impressive.</li>
+<li><strong>One story, one home.</strong> Map stories across the PS, MMEs and secondaries before
+   writing, so each document shows something new.</li>
+<li><strong>Decide degree paths on the life you want, not on the file you have.</strong> Ask the
+   people living that life before you choose.</li>
+</ol></div></div></div></section><footer class="art"><h3>Sources</h3><ul></ul><p>The Free Medical School Admissions Masterclass. Educational material only; not an official admissions rubric and not a prediction of any individual outcome.</p></footer></div><script>// Masterclass artifact page behaviour: recording/study modes, reveals, font size,
+// essay annotations, rewrite views, directory filters, chart tooltips.
+(function () {
+  const body = document.body;
+  const LS = window.localStorage;
+  const fsKey = "mc_fontsize";
+  const modeKey = "mc_mode";
+  function setFs(px) { document.documentElement.style.setProperty("--fs", px + "px"); LS.setItem(fsKey, px); }
+  setFs(parseInt(LS.getItem(fsKey) || "18", 10));
+  document.querySelectorAll("[data-fs]").forEach(b => b.addEventListener("click", () => {
+    const cur = parseInt(LS.getItem(fsKey) || "18", 10);
+    setFs(Math.max(13, Math.min(28, cur + parseInt(b.dataset.fs, 10))));
+  }));
+
+  function setMode(m) {
+    body.classList.toggle("recording", m === "recording");
+    document.querySelectorAll("[data-mode]").forEach(b => b.classList.toggle("on", b.dataset.mode === m));
+    LS.setItem(modeKey, m);
+  }
+  const urlMode = new URLSearchParams(location.search).get("mode");
+  setMode(urlMode || LS.getItem(modeKey) || "recording");
+  document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
+
+  // section reveals
+  document.querySelectorAll(".reveal-gate button").forEach(b => b.addEventListener("click", () => {
+    b.closest(".sec").classList.add("shown");
+  }));
+  // per-item reveals (variants, critiques)
+  document.querySelectorAll(".v-btn, .c-btn").forEach(b => b.addEventListener("click", () => {
+    b.closest(".variant, .crit").classList.add("shown");
+  }));
+  const resetBtn = document.getElementById("reset-reveals");
+  if (resetBtn) resetBtn.addEventListener("click", () => {
+    document.querySelectorAll(".shown").forEach(e => e.classList.remove("shown"));
+    document.querySelectorAll(".essay").forEach(e => e.classList.remove("annotating"));
+    document.querySelectorAll(".para-row.open").forEach(e => e.classList.remove("open"));
+    window.scrollTo({ top: 0 });
+  });
+  const allBtn = document.getElementById("reveal-all");
+  if (allBtn) allBtn.addEventListener("click", () => {
+    document.querySelectorAll(".sec.revealable, .variant, .crit").forEach(e => e.classList.add("shown"));
+  });
+
+  // essay annotations
+  document.querySelectorAll(".essay").forEach(es => {
+    const t = es.querySelector("[data-act=annotate]");
+    const all = es.querySelector("[data-act=openall]");
+    if (t) t.addEventListener("click", () => { es.classList.toggle("annotating"); t.classList.toggle("on"); });
+    if (all) all.addEventListener("click", () => {
+      es.classList.add("annotating"); if (t) t.classList.add("on");
+      es.querySelectorAll(".para-row").forEach(r => r.classList.add("open"));
+    });
+    es.querySelectorAll(".para-row").forEach(r => {
+      const open = () => { es.classList.add("annotating"); if (t) t.classList.add("on"); r.classList.toggle("open"); };
+      const n = r.querySelector(".pnum.has"); if (n) n.addEventListener("click", open);
+      const c = r.querySelector(".anno-closed"); if (c) c.addEventListener("click", open);
+    });
+  });
+
+  // rewrite views
+  document.querySelectorAll(".rw-wrap").forEach(w => {
+    const tbl = w.querySelector("table.rw");
+    w.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => {
+      tbl.classList.remove("only-original", "only-revised");
+      if (b.dataset.view !== "both") tbl.classList.add("only-" + b.dataset.view);
+      w.querySelectorAll("[data-view]").forEach(x => x.classList.toggle("on", x === b));
+    }));
+    const nb = w.querySelector("[data-act=notes]");
+    if (nb) nb.addEventListener("click", () => { tbl.classList.toggle("hide-notes"); nb.classList.toggle("on"); });
+  });
+
+  // directories
+  document.querySelectorAll(".directory").forEach(d => {
+    const q = d.querySelector("input.dq");
+    const sels = d.querySelectorAll("select.df");
+    const entries = d.querySelectorAll(".dir-entry");
+    const cnt = d.querySelector(".dir-count");
+    function apply() {
+      const term = (q.value || "").toLowerCase();
+      let shown = 0;
+      entries.forEach(e => {
+        let ok = !term || e.textContent.toLowerCase().includes(term);
+        sels.forEach(s => { if (s.value && e.dataset[s.dataset.field] !== s.value) ok = false; });
+        e.style.display = ok ? "" : "none"; if (ok) shown++;
+      });
+      cnt.textContent = shown + " of " + entries.length + " shown";
+    }
+    q.addEventListener("input", apply); sels.forEach(s => s.addEventListener("change", apply)); apply();
+  });
+
+  // chart tooltips
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  tip.parentElement.classList.add("chart");
+  document.querySelectorAll("[data-tip]").forEach(el => {
+    el.addEventListener("mousemove", ev => { tip.textContent = el.dataset.tip; tip.style.opacity = 1;
+      tip.style.left = (ev.clientX + 12) + "px"; tip.style.top = (ev.clientY + 12) + "px"; });
+    el.addEventListener("mouseleave", () => { tip.style.opacity = 0; });
+  });
+})();
+</script></body></html>

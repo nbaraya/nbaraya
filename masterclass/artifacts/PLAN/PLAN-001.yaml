@@ -1,0 +1,461 @@
+id: PLAN-001
+series: Applicant Development Roadmaps
+subseries: College-year-specific roadmaps
+title: Building a premed application from freshman year
+format: roadmap
+stage: [exploration, development]
+status: in_review
+fictional: true
+applicants: [APL-061]
+sources: []
+summary: |
+  A realistic four-year roadmap for a fictional freshman who works 15 hours a week at a large
+  public university and has no physicians in the family. It sequences academics in general
+  terms, builds exploration before commitment, shows what to stop doing, and maps the decision
+  points (a rough first semester, whether medicine is still the goal, when to take the MCAT,
+  apply after junior year or take a gap year).
+
+metadata:
+  alt_titles:
+    - "A Realistic Premed Plan for Freshmen Who Have to Work"
+    - "Freshman to Applicant: Four Years, Four Decisions (and What to Quit)"
+  thumbnail: "A four-lane road map from 'Freshman fall' to 'Apply?' with two forks marked 'Is this still the goal?' and 'Now or gap year?'; a dining-hall name tag pinned to the start."
+  youtube_description: |
+    Most premed roadmaps assume you have unlimited time, a family doctor to shadow and a summer
+    you don't need to get paid for. This one doesn't. We follow a fictional freshman at a large
+    public university who works 15 hours a week, placed into precalculus, and just got his first
+    C+ on a biology exam, and build a four-year plan around his real constraints: course
+    sequencing (in general terms; requirements vary by school), finding out whether he actually
+    wants to be a physician, turning paid work into clinical experience, what to stop doing, and
+    the decision points that matter most. Includes decision trees for a rough first semester and
+    for the "apply after junior year or take a gap year" question, plus common traps and
+    alternative pathways.
+
+    Applicant is fictional. No school's requirements are stated here: check each school's
+    current published requirements and your own advising office.
+  duration_min: 26
+  audience: "First- and second-year college students considering medicine, especially those who work, attend large public universities, or have no physicians in the family"
+  objective: "Students can build a flexible multi-year plan around their own constraints, with explicit decision points and criteria for changing course, instead of following a generic checklist."
+  related: [PLAN-002, PLAN-003, WAA-001, OPP-001]
+
+presenter_notes:
+  hook: "Caleb is six weeks into college: B- in chemistry, C+ in biology, 15 hours a week in the dish room, four clubs, and no idea what a doctor does all day. What should he do this week, and what should he quit?"
+  objective: "Teach that a roadmap is a sequence of decisions with criteria, not a list of boxes; constraints (work, money, distance) shape it legitimately."
+  discussion_points:
+    - "Freshman fall is diagnostic: the C+ is information about study method and load, not a verdict."
+    - "The first real question is not 'how do I get in' but 'do I want this job, as opposed to PT or PA?'"
+    - "Paid work is legitimate experience; the plan converts it into clinical work when possible rather than adding unpaid hours on top."
+    - "Stopping things is part of the plan."
+    - "Two decision points carry most of the weight: end of sophomore year and spring of junior year."
+  highlight:
+    - "Fact sheet: 'I liked Jen's job more than the surgeon's... But I only saw fifteen minutes of the surgeon.'"
+    - "Weekly time budget table: where the hours actually go."
+    - "Timeline: the 'Stop' line in each stage."
+    - "Decision tree 2: the 'not yet' branches are normal outcomes, not failures."
+  reveal_sequence:
+    - "Present Caleb, his schedule and his time budget."
+    - "Questions: ask viewers what they would change this week."
+    - "Reveal 'What freshman fall is telling us.'"
+    - "Walk the timeline stage by stage."
+    - "Reveal the stop-doing table."
+    - "Walk decision tree 1 (rough semester) then decision tree 2 (sophomore/junior)."
+    - "Reveal common traps."
+    - "Reveal alternative pathways; close with generalizations."
+  caveats:
+    - "Do not state any course as universally required; requirements vary by school and change. Say this on camera."
+    - "No hour minimums and no ideal activity counts: there are none that apply to everyone."
+    - "Certification courses (nursing assistant, EMT) have state- and program-specific requirements and costs; we do not state them."
+    - "Application and MCAT timing are described generically; check the current cycle's published dates."
+  key_lessons:
+    - "Plan around your real constraints; the strongest roadmap for a working student converts work into experience rather than stacking unpaid hours."
+    - "Test the career before you optimize the application: see physicians, PAs and PTs at work early."
+    - "Every stage should include something you stop doing."
+    - "Decide when to apply based on readiness criteria, not on a default timeline; a gap year is a normal path."
+    - "A rough first semester calls for a diagnosis (method or load?), not panic."
+
+sections:
+  - type: callout
+    kind: fiction
+    body: |
+      Caleb Ndiaye, his family, his university and everyone he meets are fictional. This plan is
+      an illustration of reasoning, not a template to copy.
+
+  - type: text
+    heading: Meet Caleb
+    step: present
+    body: |
+      Caleb is in his first semester at Great Plains State University (fictional), a large
+      public university three hours from his rural hometown. His mother is a rural postal
+      carrier; his father runs a two-person heating and air-conditioning repair business; his
+      older sister is a dental hygienist. Nobody in his family has applied to professional
+      school. He pays his living costs with need-based aid, a loan, and **15 hours a week in the
+      dining hall**. No car.
+
+      He wants to be a doctor, "probably sports medicine or orthopedics." The reason traces to a
+      torn ACL in his junior year of high school: surgery in a city 70 minutes away and seven
+      months of physical therapy at home. He remembers his physical therapist far better than his
+      surgeon. In his own words:
+
+      > "I liked Jen's job more than the surgeon's, from what I could see. But I only saw fifteen
+      > minutes of the surgeon."
+
+      Asked what physicians do day to day, he says he doesn't really know.
+
+  - type: dossier
+    heading: Caleb at mid-semester, freshman fall (fictional)
+    step: present
+    metrics:
+      - {label: General Chemistry I, value: "B- on exam 1"}
+      - {label: Intro Biology I, value: "C+ on exam 1"}
+      - {label: Precalculus, value: "B+ so far"}
+      - {label: First-Year Writing, value: "A- so far"}
+      - {label: Work, value: "15 h/week dining hall"}
+      - {label: Clubs joined, value: "4 in the first month"}
+    body: |
+      Placed into precalculus (his high school offered calculus only online). Never needed to
+      study much in high school; studies in his dorm room with his roommate around; has not been
+      to office hours. On the chemistry exam: "I thought I knew it because the homework made
+      sense." His dining shifts overlap the Tuesday/Thursday evening chemistry review sessions.
+      His supervisor has offered him a student shift-lead role next year.
+
+  - type: table
+    heading: Where Caleb's week actually goes
+    step: present
+    caption: "Caleb's own estimate for a typical October week (illustrative, fictional). The point is the total, not the numbers in any single row."
+    columns: [Commitment, Hours per week, Notes]
+    rows:
+      - ["Class and lab time", "16", "15 credits; two science labs"]
+      - ["Studying (current)", "10–12", "Mostly rereading notes and doing homework"]
+      - ["Dining hall", "15", "Evenings plus Saturday brunch"]
+      - ["Four clubs", "5–6", "Pre-health club, intramural basketball, hiking club, EMS info sessions"]
+      - ["Commuting on foot / meals / errands", "10", "No car"]
+      - ["Sleep", "about 49", "About seven hours a night"]
+      - ["Everything else", "remaining", "Friends, calls home, rest"]
+
+  - type: callout
+    kind: caution
+    body: |
+      **Requirements vary.** No course, activity, hour total or test date in this roadmap is a
+      universal medical school requirement. Each school publishes its own coursework
+      requirements and recommendations, and they differ and change. Caleb should check the
+      current requirements of schools he is considering and meet with his university's
+      pre-health advising (if it has one) every year.
+
+  - type: questions
+    heading: Your turn first
+    step: reason
+    items:
+      - "If you were Caleb's advisor, what would you change this week, before the next exam?"
+      - "Is the C+ a problem with how he studies, how much he is carrying, or both? What evidence would tell you?"
+      - "Which of his four clubs would you keep, and on what basis?"
+      - "He needs paid summer work. Does that hurt his application? How could it help?"
+      - "He isn't sure whether he wants to be a physician, a PT or a PA. When should he find out, and how?"
+
+  - type: text
+    heading: What freshman fall is telling us
+    step: analysis
+    reveal: true
+    body: |
+      **The exam grades are diagnostic.** His own quote names the mechanism: homework that "made
+      sense" felt like mastery, but recognizing a worked solution is not the same as producing
+      one under time pressure. That is a study-method problem first. Load is a second factor:
+      two lab sciences plus 15 work hours, with work scheduled on top of the review sessions.
+
+      **What to do this week:**
+
+      - Ask Ms. Kowalczyk to move two evening shifts off Tuesday/Thursday so he can attend
+        chemistry review. Reliable workers usually have some leverage over scheduling; he has
+        been told he is reliable.
+      - Go to one office hour in biology before the next exam, bringing specific missed
+        questions. Treat it as a skill to practice, not a confession.
+      - Replace rereading with practice: closed-book problems, old exams if the course provides
+        them, explaining a mechanism aloud without notes.
+      - Move studying to the library.
+
+      **What he does not need yet:** a research lab, a club officer position, or a decision about
+      specialty. **What he does need by the end of sophomore year:** enough direct contact with
+      physicians, PAs and PTs to say honestly which job he wants.
+
+  - type: timeline
+    heading: The four-year roadmap (primary path, with flexibility built in)
+    step: analysis
+    reveal: true
+    items:
+      - when: "Freshman fall (now)"
+        title: "Stabilize academics; explore lightly"
+        body: |
+          **Academics:** fix study method (see above). Keep the current schedule unless the
+          advisor and instructors suggest otherwise; withdrawal and grade policies vary by
+          university, so he should ask before acting.
+          **Exploration:** attend pre-health club meetings for information. Go to the EMS info
+          session to learn what it involves.
+          **Stop:** two of the four clubs by winter break (keep the one he enjoys most and the one
+          that gives him useful information).
+      - when: "Freshman winter break"
+        title: "First career reconnaissance"
+        body: |
+          Ask Jen (his former physical therapist) and the hometown family-medicine clinic whether
+          he could spend a day or two observing. Ask his sister what she sees physicians, PAs and
+          hygienists do in her work. Write down what he notices, not just the hours.
+      - when: "Freshman spring"
+        title: "Continue the sequence; start one clinical experience"
+        body: |
+          **Academics:** continue the introductory science sequence at a load his fall results
+          justify. If fall went poorly because of load, it is reasonable to spread courses out
+          (for example, taking calculus or another math course with only one lab science); the
+          timeline can stretch. The relevant math and science sequence depends on his major and
+          the schools he considers; check with an advisor.
+          **Experience:** one clinical or patient-facing activity within walking distance or on a
+          bus line, at a pace he can sustain (for example, a weekly hospital or clinic volunteer
+          shift, or a campus EMS role if the info session suggests it is feasible).
+          **Meet the pre-health advisor** (or a faculty mentor if no office exists).
+      - when: "Summer after freshman year"
+        title: "Paid work is fine; add a clinical question to it"
+        body: |
+          Hardware store again, or other paid work. Use a few days to observe in the hometown
+          clinic or PT practice if they agreed. Investigate (costs and requirements vary by state)
+          whether a nursing-assistant or EMT course could let him earn money in a clinical setting
+          during sophomore year.
+          **Stop:** assuming summers must be unpaid "opportunities" to count.
+      - when: "Sophomore fall"
+        title: "Convert work into clinical work if possible"
+        body: |
+          **Academics:** next courses in the science sequence (often including organic chemistry
+          at many universities; sequencing varies). Use the study methods that worked.
+          **Experience:** if a paid clinical job near campus is available (nursing assistant,
+          patient transport, dietary aide, clinic front desk, etc.) at comparable pay, replace the
+          dining hall with it. This is the single highest-value move in the plan: the same hours,
+          now spent around patients.
+          **Tradeoff to name:** the dining-hall shift-lead offer is real leadership; declining it
+          costs something. Taking the clinical job is still the better trade for Caleb because
+          his biggest gap is not leadership, it is knowing what patient care involves.
+      - when: "Sophomore spring"
+        title: "DECISION POINT 1: Is medicine still the goal? (see decision tree 2)"
+        body: |
+          By now he should have seen physicians, a PA and a PT at work, and have months of
+          patient contact. Write a one-page honest answer: which job, and why that one?
+          **Stop:** any activity he has done for a year without learning anything new from it.
+      - when: "Summer after sophomore year"
+        title: "Deepen, don't widen"
+        body: |
+          More hours in the clinical job if it pays; continue something service-oriented he
+          actually cares about (his church food-box work, or something near campus). Research is
+          an option if a question genuinely interests him; it is not required, and he should not
+          give up paid work for it unless it pays or he can afford to.
+      - when: "Junior fall"
+        title: "Depth, responsibility, and MCAT planning"
+        body: |
+          **Academics:** continue coursework; check the AAMC's current MCAT content outline
+          against the courses he has taken and will take before any test date.
+          **Experience:** look for more responsibility in what he already does (training new
+          hires, a shift-lead role in the clinical job) rather than new activities.
+          **Plan:** pick a tentative MCAT window based on when his coursework covers the content
+          and when he can carve out study time with work.
+      - when: "Junior spring"
+        title: "DECISION POINT 2: Apply after junior year or take a gap year?"
+        body: |
+          Use the readiness questions in decision tree 2. If applying without a gap year, the
+          primary application is typically submitted in the late spring or summer after junior
+          year, which means the MCAT must fit before or early in that cycle (check the current
+          cycle's dates). If a gap year is chosen, he has another full year to work, test and
+          build depth.
+      - when: "Summer after junior year"
+        title: "Path A: apply. Path B: test or build."
+        body: |
+          **Path A:** submit, then secondaries, while working.
+          **Path B:** study for and take the MCAT, or keep working and save money, depending on
+          when he plans to test.
+      - when: "Senior year"
+        title: "Path A: interviews. Path B: finish strong, take the MCAT if not yet taken."
+        body: |
+          **Path A:** interviews while finishing coursework; keep working if he can.
+          **Path B:** strong final semesters; MCAT if not yet taken; ask for letters from people
+          who know his work while memories are fresh.
+      - when: "After graduation (Path B)"
+        title: "Gap year: full-time clinical work and apply"
+        body: |
+          Full-time clinical employment (possibly the same job, with more responsibility) while
+          applying. See PLAN-002 for gap-year planning.
+
+  - type: table
+    heading: What to stop doing (the part most roadmaps leave out)
+    step: analysis
+    reveal: true
+    caption: "There is no ideal number of activities and no universal hour minimum. The test is whether each commitment is still producing learning, income, contribution or genuine enjoyment."
+    columns: [Commitment, When to reconsider, Signal to stop, What replaces it]
+    rows:
+      - ["Two of the four clubs", "Freshman winter break", "Attending without a role or real interest", "Study time and sleep"]
+      - ["Studying in the dorm with roommate present", "Now", "Exam 1 results", "Library, office hours, practice problems"]
+      - ["Dining hall job", "Sophomore fall", "A clinical job at similar pay becomes available", "Paid clinical work"]
+      - ["A volunteer role with no patient contact or learning after a year", "End of sophomore year", "Nothing new to report about it in months", "A role with more responsibility or contact"]
+      - ["More shadowing after the questions are answered", "When the answers repeat", "Notes from the last three days say the same things", "Direct patient-facing work"]
+      - ["Pre-health club", "Any time", "Only attending meetings for information he already has", "Keep only if it gives useful information or a real role"]
+      - ["Intramural basketball", "Probably never", "Only if it crowds out sleep or grades", "Not everything must serve the application"]
+
+  - type: decision_tree
+    heading: "Decision tree 1: First semester went worse than expected"
+    step: analysis
+    reveal: true
+    root:
+      question: "How did the science courses end up at the end of freshman fall?"
+      options:
+        - label: "A or B range"
+          result: |
+            Continue the sequence. Keep the study methods that worked and protect the review
+            sessions.
+        - label: "B- / C range"
+          node:
+            question: "Was the main cause study method, load, or both?"
+            options:
+              - label: "Mostly method (he understood homework but couldn't produce answers on exams)"
+                result: |
+                  Keep the sequence; change methods (practice testing, office hours, study
+                  groups). Watch the spring results as the real test of the fix.
+              - label: "Mostly load (work + two labs left no time)"
+                result: |
+                  Spread the science sequence over more semesters, adjust work hours if
+                  financially possible, and accept that the timeline stretches. How schools view
+                  summer or community-college coursework varies; check before relying on it.
+              - label: "Both"
+                result: |
+                  Fix method first, reduce load in spring, and plan for a probable gap year so
+                  that nothing has to be crammed.
+        - label: "C- or below, or a withdrawal"
+          result: |
+            Talk with an advisor about the university's repeat and withdrawal policies before
+            deciding anything. One rough semester does not end the path, and a sustained upward
+            trend is visible on a transcript, but it does not erase earlier grades; plan for
+            extra time (a gap year, or later additional coursework) rather than rushing.
+            Also ask honestly whether the trouble was the subject, the circumstances, or both.
+
+  - type: decision_tree
+    heading: "Decision tree 2: End of sophomore year to spring of junior year"
+    step: analysis
+    reveal: true
+    root:
+      question: "After seeing physicians, PAs and PTs at work and months of patient contact, is medicine still the goal?"
+      options:
+        - label: "No, or another health career fits better"
+          result: |
+            That is a successful outcome of exploration, not a failure. Caleb's biology
+            coursework and patient-care experience may be relevant to other paths (physical
+            therapy, PA, athletic training, nursing, public health); each has its own
+            requirements, which he must check directly.
+        - label: "Not sure yet"
+          result: |
+            Keep the coursework on track (it keeps options open), add direct exposure to the
+            specific jobs he is comparing, and revisit in junior fall. A later decision usually
+            means a later application, which is fine.
+        - label: "Yes"
+          node:
+            question: "Is his academic record trending toward readiness, and does he have sustained clinical experience he can reflect on specifically?"
+            options:
+              - label: "Yes to both"
+                node:
+                  question: "Can he prepare for the MCAT during junior year while working, and have the relevant coursework done in time?"
+                  options:
+                    - label: "Yes"
+                      result: |
+                        Path A: test in junior year (spring is a common choice for this path;
+                        timing depends on coursework and score release relative to the cycle)
+                        and apply in the cycle after junior year.
+                    - label: "No, or only by cutting work he can't afford to cut"
+                      result: |
+                        Path B: gap year. Take the MCAT after junior year or during senior year
+                        when prepared, and apply after graduation. Do not take the MCAT before
+                        being ready because a timeline says so.
+              - label: "Academics not there yet"
+                result: |
+                  Path B with more time: strengthen the record over junior and senior years;
+                  consider additional coursework after graduation if needed. A gap year (or
+                  two) is a normal route.
+              - label: "Experience is thin"
+                result: |
+                  Path B: plan a gap year of full-time clinical work. Applying with experience he
+                  cannot reflect on specifically gives readers little to evaluate.
+
+  - type: critique
+    heading: Common traps for Caleb (and students like him)
+    step: analysis
+    reveal: true
+    items:
+      - passage: "Joining four organizations in the first month."
+        problem: "Breadth without roles. Each takes evening hours from a student who already works 15."
+        why: |
+          A list of memberships says little to a reader; sustained involvement and responsibility
+          say more. Meanwhile, the hours come out of study time in the semester that sets his
+          academic trajectory.
+        alternative: "Try them in fall, keep one or two by winter break, and look for a role in one later."
+        principle: "Commit by subtraction: sample widely, then keep what you will actually deepen."
+      - passage: "Counting hours toward an imagined target."
+        problem: "No universal minimum exists; a target number turns experiences into quotas."
+        why: |
+          Readers evaluate what an applicant did, learned and contributed. Hours chosen to hit a
+          number often produce experiences the applicant cannot describe specifically.
+        alternative: "Track what he notices and does in each shift, alongside the hours."
+        principle: "Hours are evidence of sustained commitment only when there is something to say about them."
+      - passage: "Treating the dining hall and hardware store as 'not real' experience."
+        problem: "Working students often underrate paid work and try to add unpaid activities on top."
+        why: |
+          Employment shows reliability, responsibility and context (he worked while studying).
+          Stacking unpaid hours on top of a job risks both grades and sleep.
+        alternative: "Keep the work; convert it to clinical work when an equivalent job is available."
+        principle: "Work is experience. The best upgrade is often changing where you work, not adding more."
+      - passage: "Assuming he wants to be a physician without seeing physicians work."
+        problem: "His only data point is fifteen minutes with a surgeon and seven months with a PT he admired."
+        why: |
+          Without direct exposure he can neither choose well among health careers nor explain
+          convincingly why medicine. Discovering the mismatch in junior year is costly.
+        alternative: "Observe physicians, PAs and PTs in freshman and sophomore years; write down the differences."
+        principle: "Test the career before optimizing the application."
+      - passage: "Starting research because 'everyone premed does it.'"
+        problem: "Research is valuable when it answers a question he cares about; it is not a universal requirement."
+        why: |
+          An unpaid lab position could displace the paid clinical job that addresses his
+          actual gap.
+        alternative: "Consider research only if a question genuinely interests him and the arrangement is financially workable."
+        principle: "Choose experiences for what they teach you, not because they appear on other people's lists."
+      - passage: "Taking the MCAT or applying on a default schedule."
+        problem: "The 'apply after junior year' path is one option, not the standard."
+        why: "Applying before readiness can mean applying twice; a planned gap year often costs less than a rushed cycle."
+        alternative: "Use decision tree 2's criteria in junior spring."
+        principle: "Decide timing by readiness, not by calendar."
+
+  - type: text
+    heading: Alternative pathways
+    step: analysis
+    reveal: true
+    body: |
+      - **If his GPA dips freshman year and recovers:** the plan above already absorbs this.
+        Expect to explain the trend briefly and specifically if asked, and lean toward a gap
+        year so the upward trend has more semesters behind it.
+      - **If grades stay in the B-/C range through sophomore year:** talk with an advisor about
+        whether medicine on a longer timeline (additional coursework after graduation) makes
+        sense, and look honestly at related careers. Both are legitimate.
+      - **If money gets tighter:** prioritize paid work, even non-clinical, over unpaid
+        activities; plan a longer timeline with full-time clinical employment after graduation.
+      - **If he decides on physical therapy or PA:** much of the plan transfers (science
+        coursework, patient care work), but those programs have their own coursework and
+        experience requirements he must check directly.
+      - **If he discovers interest in rural primary care:** that would give his hometown
+        observations (one family-medicine clinic, weeks-long waits) a direction worth exploring
+        further through shadowing and service in rural settings.
+
+  - type: text
+    heading: What generalizes beyond Caleb
+    step: generalize
+    body: |
+      1. **Write your constraints down first** (work hours, money, transportation, family duties).
+         A plan that ignores them fails in October.
+      2. **Diagnose before reacting** to a bad grade: method, load or circumstance?
+      3. **Explore before you commit**: see the actual job, and the neighboring jobs, early.
+      4. **Upgrade, don't stack**: change where your existing hours go before adding new ones.
+      5. **Put a "stop" on every stage of your plan.**
+      6. **Name your decision points and criteria in advance**, so a gap year is a choice
+         rather than a consolation.
+
+  - type: callout
+    kind: principle
+    body: |
+      A good premed roadmap is a short list of decisions with honest criteria, built around the
+      life you actually have. It should tell you what to stop doing as clearly as what to start.

@@ -1,0 +1,503 @@
+id: WAA-005
+series: Work and Activities Workshop
+subseries: Leadership, employment and other experiences
+title: Leadership without inflated titles
+format: variants
+stage: [development, primary]
+status: in_review
+fictional: true
+applicants: [APL-021, APL-022, APL-023, APL-024, APL-025]
+sources: [SRC-AMCAS-GUIDE]
+summary: |
+  Five fictional leadership entries for the AMCAS Work/Activities section: an impressive
+  title with little underneath, a crew member with no title who runs the closing shift, a
+  founder, a club treasurer, and a team co-captain. We read each entry the way a reader
+  would (with no access to the truth), then reveal what actually happened, list the
+  questions to ask before rewriting, and rebuild each entry from real facts only.
+metadata:
+  alt_titles:
+    - "'Executive Director' vs. 'crew member': which one actually led?"
+    - "How to write leadership in AMCAS activities without inflating anything"
+  thumbnail: "Two name badges side by side: a glossy 'EXECUTIVE DIRECTOR' badge and a grease-stained 'CREW MEMBER' badge. Caption: 'Guess who led.'"
+  youtube_description: |
+    Admissions readers see a lot of impressive titles. What they are looking for is
+    responsibility: what you were trusted with, what you noticed, what you changed, and
+    what happened. In this workshop we take five fictional leadership entries (an
+    Executive Director, a restaurant crew member, a founder, a club treasurer and a rugby
+    co-captain), compare what each entry claims with what actually happened, and rewrite
+    each one using only real facts — no invented numbers, no invented impact, every
+    entry within the 700-character description limit.
+
+    All applicants and organizations are fictional. Character limits are as recorded in
+    our facts file and are being verified against the current AMCAS applicant guide.
+    Nothing here guarantees any admissions outcome.
+  duration_min: 30
+  audience: "Applicants drafting AMCAS Work/Activities entries, especially those unsure whether their experience 'counts' as leadership"
+  objective: "Write leadership entries that show responsibility, initiative and teamwork through verifiable specifics rather than titles, adjectives or claimed impact."
+  related: [WAA-001, WAA-004, WAA-006, PS-004, INT-001]
+presenter_notes:
+  hook: "Read the five entries and pick the strongest leader. Most people pick the Executive Director. After the reveal, most people change their answer."
+  objective: "Viewers can audit their own entries for inflated claims and know what to ask themselves before rewriting."
+  discussion_points:
+    - "The reader never sees the fact sheet. An entry is the only evidence. So we start by reading only the entries."
+    - "Inflation and underselling are the same mistake: both replace what happened with a category ('led a team', 'managed budget')."
+    - "Claimed impact you can't know (Jordan's 'delivered to children in need', Leah's 'lasting difference') is a credibility risk, not a strength."
+    - "Small honest numbers beat large vague ones: 'two shifts unstaffed in October, none in March'."
+    - "Leadership includes the unglamorous: a checklist, a reimbursement form, a handoff. These are evidence of judgment."
+    - "Teamwork shows when the applicant credits others accurately (librarian reserved the room; coach adopted the progression; manager approved)."
+  highlight:
+    - "Jordan original: 'Under my leadership, GHOI organized multiple large-scale supply drives that delivered essential resources to children in need internationally.'"
+    - "Marcus original: 'Trained new employees.' versus revision: 'scheduled me as the only experienced employee on Tuesday and Thursday closes'."
+    - "Leah original: 'making a lasting difference in their academic success' (never measured)."
+    - "Isabel original: 'Managed club budget' — hides the funding-eligibility rescue."
+    - "Danielle original: 'I led the team to a winning 6-3 season.'"
+  reveal_sequence:
+    - "Fiction callout; framing text on titles versus responsibility."
+    - "Five entries as submitted; viewers rank them (questions)."
+    - "Reveal: what actually happened (experience notes)."
+    - "Reveal: critique of each original."
+    - "Questions to ask before rewriting."
+    - "Five rewrites, one at a time, with change logs."
+    - "Comparison table, then transferable lessons."
+  caveats:
+    - "The 700-character limit comes from our facts file (status pending verification); confirm in the current AMCAS applicant guide."
+    - "Entry type labels and how AMCAS categorizes experiences are not covered here; we focus on the description text."
+    - "Some readers will still value Jordan's title; we are not claiming titles are worthless, only that they are not evidence on their own."
+    - "Rewrites are shown at near the limit for teaching; shorter entries can be just as effective."
+    - "Do not copy these entries; the facts belong to fictional people."
+  key_lessons:
+    - "A title is a claim; responsibility, duration, actions and honest outcomes are the evidence."
+    - "Never claim impact you cannot know. Report what you did and what you observed."
+    - "Leadership often lives in jobs and unglamorous roles; name what you were trusted with."
+    - "Credit others precisely; it shows teamwork and makes your own role clearer."
+    - "Before rewriting, ask questions; when the answer is 'unknown', leave it out."
+sections:
+  - type: callout
+    kind: fiction
+    body: |
+      **All applicants, organizations and entries here are fictional** (fact sheets
+      APL-021 to APL-025). The restaurant, library program, clubs and church partner are
+      invented or unnamed. Do not copy these entries. Character counts use the AMCAS
+      Work/Activities description limit recorded in our facts file
+      (`amcas_activity_description_chars`, pending verification against the current
+      applicant guide).
+
+  - type: text
+    heading: Titles are claims, not evidence
+    step: present
+    body: |
+      A leadership entry is read by someone who has never met you and cannot check what
+      you did. All they have is the text. That puts a specific burden on the writer: the
+      entry has to show **what you were responsible for**, **what you noticed and
+      decided**, **how you worked with others**, and **what actually happened** — in
+      700 characters.
+
+      Two opposite habits defeat this. Some applicants **inflate**: big title, mission
+      language, impact they never measured. Others **undersell**: a flat list of duties
+      that hides the one thing they did that nobody else would have. Both habits replace
+      the experience with a category.
+
+      Below are five entries as the applicants first wrote them. Read them as a reader
+      would — without any other information.
+
+  - type: variants
+    heading: Five entries as submitted
+    step: present
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "1 — Executive Director, Global Health Outreach Initiative"
+        context: "Jordan, junior, neuroscience. Student organization."
+        text: |
+          As Executive Director of the Global Health Outreach Initiative, I spearheaded efforts to address global health disparities by mobilizing students to support underserved communities abroad. I oversaw all organizational operations, led a team of dedicated volunteers, and served as the primary liaison with community partners. Under my leadership, GHOI organized multiple large-scale supply drives that delivered essential resources to children in need internationally. I also developed innovative systems to streamline volunteer engagement. This role strengthened my leadership, communication, and cultural competency skills and deepened my commitment to health equity as a future physician.
+        verdict: "Impressive title, thin substance"
+      - label: "2 — Crew member, fast-casual restaurant"
+        context: "Marcus, senior, biology. Paid employment since 2021."
+        text: |
+          Crew member at a fast-casual restaurant. Responsibilities include food preparation, operating the grill and register, providing customer service, maintaining cleanliness and food safety standards, and closing the restaurant. Trained new employees. Worked in a fast-paced environment while balancing a full course load. Developed time management, teamwork, and communication skills.
+        verdict: "No title, real leadership — hidden"
+      - label: "3 — Founder, Homework Help Hour"
+        context: "Leah, senior, chemistry. Volunteer tutoring at a public library."
+        text: |
+          Founded Homework Help Hour, a community-based educational initiative dedicated to empowering underserved youth through free academic support. As Founder, I identified a critical gap in educational resources, partnered with the public library, and built the program from the ground up, recruiting and training a team of volunteer tutors. Homework Help Hour grew rapidly, serving dozens of students and making a lasting difference in their academic success and confidence. I ensured the program's sustainability by developing a leadership succession plan. This experience taught me that one person can create meaningful change in their community.
+        verdict: "Real founding, written as a pitch deck"
+      - label: "4 — Treasurer, Outdoors Club"
+        context: "Isabel, senior, biomedical engineering. Club officer, two terms."
+        text: |
+          Treasurer of the Outdoors Club. Managed club budget and member dues. Processed reimbursements and submitted expense reports to student government. Maintained gear rental inventory. Attended weekly officer meetings and assisted with trip planning. Elected for two consecutive terms.
+        verdict: "Officer duty list hiding a rescue"
+      - label: "5 — Co-captain, Women's Club Rugby"
+        context: "Danielle, senior, exercise science. Club sport, captain since 2024."
+        text: |
+          As co-captain of the Women's Club Rugby team, I led the team to a winning 6-3 season. I motivated my teammates at every practice and match, set the tone for a culture of hard work and commitment, and served as a role model for younger players. I ran practices, mentored rookies, and resolved team conflicts. Being captain taught me how to lead under pressure and bring out the best in others, skills I will carry into my career as a physician.
+        verdict: "Captaincy credited with the team's results"
+
+  - type: questions
+    heading: Read like a reader
+    step: reason
+    items:
+      - "Using only the text, rank the five applicants by how much leadership responsibility you think they had. What is your evidence for each ranking?"
+      - "Which entry sounds most impressive? Which sentence in it could you actually verify if you were in the room?"
+      - "Find every claim of impact or outcome. For each, how could the applicant know it is true?"
+      - "Entry 2 never uses the word 'lead.' Is there any hint of leadership in it?"
+      - "If you could ask each applicant one question before rewriting, what would it be?"
+
+  - type: text
+    heading: "Reveal: what actually happened (from the locked fact sheets)"
+    step: analysis
+    reveal: true
+    body: |
+      **1 — Jordan (APL-021).** The title passed to him when the previous director
+      graduated; no one else wanted it. The club has about nine active members. Over
+      the year he ran nine monthly meetings and organized two supply drives of donated
+      hygiene items and school supplies; a local church shipped them through its existing
+      mission program. He does not know what happened to the items and never had contact
+      with recipients. Two concrete contributions: he replaced an email sign-up chain with
+      a shift spreadsheet (two shifts went unstaffed in October, none in March), and he
+      asked the church coordinator what was useful and changed the collection list. A
+      planned spring service trip was cancelled after fundraising fell short; he says he
+      started too late.
+
+      **2 — Marcus (APL-022).** Crew member since June 2021, about 3,100 hours. Never
+      promoted, but since spring 2023 the general manager schedules him as the only
+      experienced employee on Tuesday and Thursday closes with two or three newer crew.
+      The manager asks him to shadow most new hires; he estimates about 15. After a close
+      when the walk-in cooler was left ajar and food was discarded, he wrote a closing
+      checklist the manager adopted for every close. He noticed new hires on grill caused
+      most rush backlogs and, with approval, starts them on register. He helped a new
+      employee who froze mid-rush; she is still employed there.
+
+      **3 — Leah (APL-023).** The library's youth librarian mentioned the need; Leah
+      proposed a drop-in session and the librarian reserved the room (Tue/Thu 4–6 p.m.).
+      Four students the first day; 10–15 per session by fall 2024, per her own sign-in
+      sheets. Six regular volunteer tutors over two years. A two-page tutor guide. After
+      two sessions with one tutor for nine kids, a two-tutor minimum. She spent her last
+      semester handing off coordination; the program was still running in March 2025.
+      Not a registered nonprofit. No grades or outcomes were collected; student
+      demographics were not recorded.
+
+      **4 — Isabel (APL-024).** When she took office, the club had lost student-government
+      funding eligibility for a semester because the previous year's expense reports were
+      late and receipts were missing. She rebuilt the report from bank statements and
+      emailed receipts, met twice with the finance officer, and eligibility was restored.
+      She replaced an ad-hoc receipt process with a form and a one-week rule and has filed
+      every report on time since; moved gear checkout to a spreadsheet; added pre-trip
+      gear checks after a tent went out missing poles.
+
+      **5 — Danielle (APL-025).** Elected co-captain in her fourth season; had never
+      played before college. Runs new-player sessions each fall; built a pads-before-contact
+      progression the coach adopted as standard. Brought back a rookie who quit after a
+      hard first contact practice. Runs practice with her co-captain from the coach's
+      plan when the volunteer coach is absent. Took a playing-time conflict to the coach
+      with both players. The 6–3 record is a team result; she has no retention counts.
+
+  - type: critique
+    heading: What each original gets wrong
+    step: analysis
+    reveal: true
+    items:
+      - passage: "Jordan: 'Under my leadership, GHOI organized multiple large-scale supply drives that delivered essential resources to children in need internationally.'"
+        problem: |
+          Two drives become "multiple large-scale" drives, and items handed to a church
+          become resources "delivered ... to children in need." Jordan does not know where
+          the items went. "Led a team of dedicated volunteers" describes nine club members;
+          "cultural competency skills" are claimed from an experience with no contact with
+          the communities involved.
+        why: |
+          Readers who see many entries learn to discount mission language, and claims the
+          applicant can't support can surface in an interview ("Tell me about the
+          children you served"). The entry also buries his two genuine contributions —
+          the spreadsheet and the item list — under the phrase "innovative systems."
+        alternative: |
+          State the real scale, credit the church for shipping, and describe the two
+          things he changed with the one honest outcome he has (shift coverage). Mentioning
+          the cancelled trip and his own late start is optional but shows maturity.
+        principle: "Claim only the outcomes you observed. Scale stated honestly reads as integrity; scale inflated reads as risk."
+      - passage: "Marcus: 'Trained new employees.' and 'Developed time management, teamwork, and communication skills.'"
+        problem: |
+          The two most important facts — that his manager trusts him as the only
+          experienced person on two closes a week, and that he wrote the checklist every
+          close now uses — are absent. "Trained new employees" compresses about 15 people
+          and a real method into three words. The skills sentence names categories
+          instead of showing them, and the passive duty-list style removes him from his
+          own entry.
+        why: |
+          A reader cannot infer responsibility from a job description. This entry reads
+          as a typical part-time job, when the experience shows sustained trust, initiative
+          (checklist, register-first) and care for coworkers — strong evidence of
+          reliability and teamwork, competencies an admissions reader is looking for.
+        alternative: |
+          Lead with the trust (scheduled as the only experienced closer), then the
+          initiative (checklist after a specific failure; register-first after noticing a
+          pattern), then one human moment (the new hire who froze).
+        principle: "Leadership is what you are trusted with, not what you are called. If there is no title, name the responsibility."
+      - passage: "Leah: 'empowering underserved youth' ... 'serving dozens of students and making a lasting difference in their academic success and confidence.'"
+        problem: |
+          "Underserved" characterizes students whose circumstances she never recorded.
+          "Dozens" is vague where she has real numbers (4 at the start, 10–15 per session
+          later). "Lasting difference in their academic success" is an outcome she never
+          measured. "Identified a critical gap" and "partnered with the public library"
+          reverse the real sequence: the librarian named the need and offered the room.
+        why: |
+          Founder entries are read with some skepticism because they are easy to inflate.
+          The pitch-deck tone triggers that skepticism, while her real specifics (sign-in
+          sheets, tutor guide, two-tutor minimum, handoff) would dispel it. Taking credit
+          for the librarian's idea also obscures her actual strength: acting on someone
+          else's observation and building something that outlasted her.
+        alternative: |
+          Tell the real origin, give her own numbers with their source, show one
+          operational decision (two-tutor minimum), and end with the handoff and the fact
+          that the program continued.
+        principle: "For founder entries, sustainability and honesty about origins persuade more than mission statements."
+      - passage: "Isabel: 'Managed club budget and member dues. Processed reimbursements and submitted expense reports to student government.'"
+        problem: |
+          Accurate, but it describes the role any treasurer holds. It omits that she took
+          office during a funding suspension, rebuilt the overdue report, negotiated with
+          the finance officer, restored eligibility, and fixed the process so it hasn't
+          recurred. "Attended weekly officer meetings" spends characters on attendance.
+        why: |
+          Club officer entries are common, and readers can't distinguish one treasurer
+          from another without context. Hers contains a problem, a fix, a result she can
+          document, and a prevention step — exactly the evidence of responsibility and
+          judgment a reader can't otherwise see.
+        alternative: |
+          Open with the problem she inherited, then what she did, the documented result,
+          and the system changes. Keep re-election as a brief closing fact.
+        principle: "For officer roles, the context you walked into is the story. A duty list describes the position, not you."
+      - passage: "Danielle: 'I led the team to a winning 6-3 season. I motivated my teammates at every practice and match, set the tone for a culture of hard work...'"
+        problem: |
+          A team's record is credited to one co-captain. "Motivated," "set the tone,"
+          "role model," and "bring out the best in others" are self-assessments with no
+          examples. "Resolved team conflicts" overstates what she did (she brought a
+          conflict to the coach). Her best material — the rookie progression the coach
+          adopted, the rookie she brought back — is reduced to "mentored rookies."
+        why: |
+          Readers know a record has many causes. Claiming it suggests either inflation or a
+          misunderstanding of teamwork, which is the competency the entry is meant to show.
+          Specific actions let a reader judge leadership for themselves.
+        alternative: |
+          Drop the record or mention it neutrally; show the progression, the rookie, and
+          the practices she runs, with the coach credited.
+        principle: "Credit the team for team results; claim the specific things you built or did."
+
+  - type: text
+    heading: Questions to ask before rewriting
+    step: improve
+    reveal: true
+    body: |
+      A good editor asks before writing. Where the answer is "I don't know," the fact
+      stays out of the entry.
+
+      **Jordan:** How many members were active? How did you get the title? What happened
+      to the items after the church took them — do you know? What did *you* change that
+      wouldn't have happened otherwise? Is there any record of how much was collected?
+      *(Answers: about nine; it passed to him; no; the spreadsheet and item list; no
+      records — so no quantity appears.)*
+
+      **Marcus:** Who decides who closes? Why you? How many people have you trained, and
+      how do you do it? Was there a moment you fixed something that was going wrong? Has
+      anything you introduced become standard? *(Answers: the manager; tenure and
+      trust; about 15, by shadowing; the cooler incident; the checklist. Any change in
+      waste since the checklist: no data — so no claim.)*
+
+      **Leah:** Whose idea was it originally? How many students came at the start and
+      later, and how do you know? What went wrong and what did you change? What happened
+      when you left? Did you collect grades? *(Answers: the librarian's observation, her
+      proposal; 4, then 10–15, from sign-in sheets; one tutor for nine kids; handoff,
+      still running in March 2025; no grades — so no academic-impact claim.)*
+
+      **Isabel:** What was the club's situation when you took office? What exactly did
+      you do? Can you document the result? What's different now? Is there a budget figure
+      you're comfortable sharing? *(Answers: funding suspended; rebuilt report, met
+      finance officer; eligibility restored; form and one-week rule; she prefers not to
+      give the figure — so none appears.)*
+
+      **Danielle:** How did you become captain? What do you do that the other captain or
+      the coach doesn't? Is there one teammate whose experience changed because of you?
+      Do you have retention numbers? *(Answers: elected; new-player sessions and the
+      progression; the rookie who returned; no numbers — so retention is not claimed.)*
+
+  - type: rewrite
+    heading: "Entry 1 rebuilt — Jordan"
+    step: improve
+    reveal: true
+    char_limit_fact: amcas_activity_description_chars
+    pairs:
+      - original: |
+          As Executive Director of the Global Health Outreach Initiative, I spearheaded efforts to address global health disparities by mobilizing students to support underserved communities abroad. I oversaw all organizational operations, led a team of dedicated volunteers, and served as the primary liaison with community partners. Under my leadership, GHOI organized multiple large-scale supply drives that delivered essential resources to children in need internationally. I also developed innovative systems to streamline volunteer engagement. This role strengthened my leadership, communication, and cultural competency skills and deepened my commitment to health equity as a future physician.
+        revised: |
+          The director title passed to me when the previous director of this 9-member club graduated. I ran our monthly meetings and organized two drives for donated hygiene items and school supplies, which a local church shipped through its existing mission program. Before the second drive, I asked the church's coordinator what was actually useful; she said no used clothing, yes to new toothbrushes and pencils, so I rewrote our collection list. I also replaced our email sign-up chain with a shared shift spreadsheet: two collection shifts went unstaffed in October, none in March. Our planned spring service trip was cancelled after we fell short on fundraising, which I started too late.
+        note: "Smaller and more credible. The title appears only in the entry's title field; the description explains how he got it and what he actually did."
+    changes:
+      - change: Stated real scale and how the title was acquired
+        why: Pre-empts a reader's skepticism and removes interview risk.
+        fact_basis: "APL-021: about 9 active members; title passed when previous director graduated"
+      - change: Credited the church with shipping; removed 'delivered to children in need'
+        why: He does not know the items' destination or use.
+        fact_basis: "APL-021: shipped via church mission program; no knowledge of recipients"
+      - change: Replaced 'innovative systems' with the spreadsheet and its observed effect
+        why: The only outcome he can document.
+        fact_basis: "APL-021: October two unstaffed shifts, March none"
+      - change: Added the item-list change after asking the coordinator
+        why: Shows listening to a partner before acting, a more meaningful lesson than 'cultural competency.'
+        fact_basis: "APL-021: interactions (coordinator's guidance; list changed)"
+      - change: Included the cancelled trip and his late start
+        why: Optional, but honest ownership of a shortfall reads as maturity. Jordan should decide whether to keep it.
+        fact_basis: "APL-021: challenges"
+
+  - type: rewrite
+    heading: "Entry 2 rebuilt — Marcus"
+    step: improve
+    reveal: true
+    char_limit_fact: amcas_activity_description_chars
+    pairs:
+      - original: |
+          Crew member at a fast-casual restaurant. Responsibilities include food preparation, operating the grill and register, providing customer service, maintaining cleanliness and food safety standards, and closing the restaurant. Trained new employees. Worked in a fast-paced environment while balancing a full course load. Developed time management, teamwork, and communication skills.
+        revised: |
+          My title has always been crew member, but since 2023 my manager has scheduled me as the only experienced employee on Tuesday and Thursday closes, with two or three newer crew. He asks me to shadow most new hires for their first shifts; I have trained about 15. After a close when the walk-in cooler was left ajar and the morning crew had to discard food, I wrote a one-page closing checklist now used on every close. New hires on grill caused most rush backlogs, so with my manager's approval I start them on register. When one froze mid-rush, I covered the line, talked with her after close, and moved her to prep for two shifts. She still works with us.
+        note: "Nearly twice as long, and every added sentence is a responsibility or decision. The duties list is gone; readers can assume a crew member works the grill."
+    changes:
+      - change: Opened by naming the absent title and the actual responsibility
+        why: "Turns 'no title' into a point in his favor: trust without promotion."
+        fact_basis: "APL-022: official title crew member; scheduled as only experienced closer since spring 2023"
+      - change: "'Trained new employees' became shadowing about 15 new hires"
+        why: Gives scale and method; 'about' keeps it honest because it is an estimate.
+        fact_basis: "APL-022: estimates about 15; no exact count"
+      - change: Added the checklist and the cooler incident that prompted it
+        why: Initiative in response to a real failure, adopted store-wide.
+        fact_basis: "APL-022: accomplishments (checklist adopted for all closes)"
+      - change: Added register-first and credited manager approval
+        why: Shows pattern recognition and appropriate deference to authority.
+        fact_basis: "APL-022: accomplishments"
+      - change: Removed 'balancing a full course load' and the skills list
+        why: Workload belongs in hours fields and elsewhere in the application; skills are now shown, not named. No waste reduction is claimed because there is no data.
+        fact_basis: "APL-022: open_questions"
+
+  - type: rewrite
+    heading: "Entry 3 rebuilt — Leah"
+    step: improve
+    reveal: true
+    char_limit_fact: amcas_activity_description_chars
+    pairs:
+      - original: |
+          Founded Homework Help Hour, a community-based educational initiative dedicated to empowering underserved youth through free academic support. As Founder, I identified a critical gap in educational resources, partnered with the public library, and built the program from the ground up, recruiting and training a team of volunteer tutors. Homework Help Hour grew rapidly, serving dozens of students and making a lasting difference in their academic success and confidence. I ensured the program's sustainability by developing a leadership succession plan. This experience taught me that one person can create meaningful change in their community.
+        revised: |
+          Our branch library's youth librarian told me middle schoolers came in after school with homework and no one to help. I proposed a drop-in session, and she reserved the community room Tuesdays and Thursdays, 4-6 p.m. Four students came the first day; by fall 2024 my sign-in sheets showed 10-15 per session. I recruited six regular volunteer tutors, paired students by subject, and wrote a short tutor guide (ask the student to explain the problem before helping). After two sessions with one tutor for nine kids, I set a two-tutor minimum. I spent my last semester handing coordination to a sophomore; the program was still running when I checked in March 2025.
+        note: "The founding is still clearly hers — she proposed and built it — but the librarian gets credit for spotting the need. Growth is shown with numbers and their source."
+    changes:
+      - change: Told the real origin, crediting the librarian
+        why: Accurate; also shows she listens and acts on others' observations.
+        fact_basis: "APL-023: librarian mentioned the need; Leah proposed the session"
+      - change: Replaced 'dozens' and 'grew rapidly' with 4 and 10-15 per session, citing sign-in sheets
+        why: Precise numbers with a source are more persuasive and verifiable.
+        fact_basis: "APL-023: accomplishments (sign-in sheets kept)"
+      - change: Removed 'underserved youth' and 'lasting difference in their academic success'
+        why: Demographics were not recorded and outcomes were not measured.
+        fact_basis: "APL-023: open_questions"
+      - change: Added the two-tutor minimum after an understaffed session
+        why: Evidence of operational judgment when something went wrong.
+        fact_basis: "APL-023: challenges"
+      - change: "'Succession plan' became the actual handoff and its result"
+        why: Concrete and checkable; sustainability is shown, not asserted.
+        fact_basis: "APL-023: handed off Jan 2025; still running March 2025"
+
+  - type: rewrite
+    heading: "Entry 4 rebuilt — Isabel"
+    step: improve
+    reveal: true
+    char_limit_fact: amcas_activity_description_chars
+    pairs:
+      - original: |
+          Treasurer of the Outdoors Club. Managed club budget and member dues. Processed reimbursements and submitted expense reports to student government. Maintained gear rental inventory. Attended weekly officer meetings and assisted with trip planning. Elected for two consecutive terms.
+        revised: |
+          When I was elected, our club had lost student-government funding for a semester because the prior year's expense reports were late and receipts were missing. I rebuilt the overdue report from bank statements and members' emailed receipts and met twice with the student government finance officer; our eligibility was restored the next semester. I replaced handing receipts to whoever was at the meeting with a shared form and a one-week upload rule, and have filed every report on time since. I moved gear checkout to a spreadsheet with return dates and added a pre-trip gear check after a tent went out missing its poles. Re-elected for a second term.
+        note: "Same role, same facts; the revision adds context and sequence (problem, action, result, prevention). No dollar figure, because she chose not to share one."
+    changes:
+      - change: Opened with the funding suspension she inherited
+        why: Context makes ordinary duties meaningful.
+        fact_basis: "APL-024: club had lost eligibility for one semester"
+      - change: Described the reconstruction and meetings, and the documented result
+        why: Shows persistence and a verifiable outcome.
+        fact_basis: "APL-024: rebuilt from bank statements and receipts; met finance officer twice; eligibility restored"
+      - change: Replaced 'processed reimbursements' with the system change and its track record
+        why: Prevention is stronger evidence of judgment than repair.
+        fact_basis: "APL-024: shared form, one-week rule; every report on time since"
+      - change: Cut 'attended weekly officer meetings'
+        why: Attendance is not contribution; characters went to the story.
+        fact_basis: "Deletion."
+      - change: Kept re-election as a closing fact
+        why: Peer confirmation of trust; brief.
+        fact_basis: "APL-024: two terms"
+
+  - type: rewrite
+    heading: "Entry 5 rebuilt — Danielle"
+    step: improve
+    reveal: true
+    char_limit_fact: amcas_activity_description_chars
+    pairs:
+      - original: |
+          As co-captain of the Women's Club Rugby team, I led the team to a winning 6-3 season. I motivated my teammates at every practice and match, set the tone for a culture of hard work and commitment, and served as a role model for younger players. I ran practices, mentored rookies, and resolved team conflicts. Being captain taught me how to lead under pressure and bring out the best in others, skills I will carry into my career as a physician.
+        revised: |
+          My teammates elected me co-captain in my fourth season; I had never played rugby before college, and most of our recruits haven't either. I run the new-player sessions each fall and built a progression where rookies learn tackling technique on pads before any live contact; our coach adopted it as the standard. When a rookie stopped coming after a hard first contact practice, I texted her, learned she was afraid of tackling, and worked with her on pads one-on-one for two sessions. She rejoined drills and played our last two matches. When our volunteer coach misses weekday practice, my co-captain and I run it from the coach's plan.
+        note: "The record is gone; what she built and one teammate's experience replace it. The playing-time mediation was cut for space and could replace the last sentence if she prefers."
+    changes:
+      - change: Removed 'led the team to a winning 6-3 season'
+        why: A team result, not hers to claim. She could mention the record neutrally elsewhere if space allows.
+        fact_basis: "APL-025: record is a team result; she does not claim credit"
+      - change: Connected her own novice start to the recruits she teaches
+        why: Explains why she cares about new players without saying so.
+        fact_basis: "APL-025: had never played before college; most recruits have not"
+      - change: Added the pads-first progression and coach adoption
+        why: Concrete initiative with an observed outcome (adoption).
+        fact_basis: "APL-025: accomplishments"
+      - change: Replaced 'mentored rookies' with one rookie's return
+        why: One specific person is stronger evidence than a category.
+        fact_basis: "APL-025: interactions"
+      - change: Credited co-captain and coach for practices
+        why: Accurate role description; shows teamwork. No injury or retention claims (unknown).
+        fact_basis: "APL-025: responsibilities; open_questions"
+
+  - type: table
+    heading: Before and after at a glance
+    step: generalize
+    reveal: true
+    caption: "Character counts include spaces (limit from amcas_activity_description_chars, pending verification). Longer is not the goal; Marcus and Isabel grew because their originals omitted the story."
+    columns: ["Entry", "Original chars", "Revised chars", "Original's main problem", "What carries the revision"]
+    rows:
+      - ["1 Jordan (title, thin)", "690", "684", "Inflated scale and unknowable impact", "Honest scale; two real changes; one observed outcome"]
+      - ["2 Marcus (no title)", "381", "655", "Duty list hides trust and initiative", "Sole closer; checklist; register-first; one coworker"]
+      - ["3 Leah (founder)", "644", "661", "Pitch-deck language; unmeasured outcomes", "Real origin; sourced numbers; handoff"]
+      - ["4 Isabel (officer)", "281", "652", "Generic officer duties", "Problem inherited, fixed, prevented"]
+      - ["5 Danielle (captain)", "443", "637", "Team record claimed as personal", "Progression adopted; rookie who returned"]
+
+  - type: text
+    heading: Transferable lessons
+    step: generalize
+    reveal: true
+    body: |
+      1. **Replace the title with what you were trusted to do.** "Scheduled as the only
+         experienced employee on closes" says more than most titles. If you have an
+         impressive title, explain how you got it and what it involved.
+      2. **Never claim outcomes you cannot observe.** "Delivered to children in need,"
+         "lasting difference in academic success," "led the team to a winning season."
+         If you didn't measure it, describe what you did and what you saw instead.
+      3. **Small, sourced numbers beat large, vague ones.** "Four students the first day;
+         10-15 per session by fall 2024 (sign-in sheets)" is believable. "Dozens" is not
+         more impressive; it is less trustworthy. Use "about" for estimates.
+      4. **Look for the problem you walked into.** Officer roles and jobs often contain
+         a rescue (Isabel) or a fix after a failure (Marcus's checklist). Context turns a
+         duty into a decision.
+      5. **Credit others precisely.** The librarian reserved the room; the coach adopted
+         the progression; the manager approved the change. Precise credit shows teamwork
+         and makes your own role clearer, not smaller.
+      6. **One person beats a category.** "Mentored rookies" is a category; the rookie
+         who came back is evidence.
+      7. **Drop the skills sentence.** "Developed leadership and communication skills"
+         adds nothing a reader will credit. Use those characters for an action.
+      8. **When the answer is unknown, leave it out.** Ask yourself the editor's
+         questions first. Missing numbers are fine; invented ones are not.
+
+  - type: callout
+    kind: principle
+    body: |
+      A title tells the reader what you were called. Responsibility, actions, honest
+      outcomes and accurate credit tell them who you are. Write the second kind.

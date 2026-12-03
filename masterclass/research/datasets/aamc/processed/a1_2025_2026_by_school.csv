@@ -1,0 +1,161 @@
+state,school,applications,matriculants
+AL,Alabama-Heersink,4206,196
+,South Alabama-Whiddon,1906,79
+AR,Arkansas,3337,174
+,Walton,2021,48
+AZ,Arizona,7342,118
+,Arizona Phoenix,5831,130
+CA,California,4630,130
+,California Northstate,3412,118
+,Drew,6639,60
+,Kaiser Permanente-Tyson,6596,49
+,Loma Linda,5642,176
+,Southern Cal-Keck,9612,120
+,Stanford,9793,90
+,UC Davis,8294,139
+,UC Irvine,7440,114
+,UC Riverside,6508,90
+,UC San Diego,10400,140
+,UC San Francisco,10372,177
+,UCLA-Geffen,12474,175
+CO,Colorado,10405,181
+CT,Connecticut,5734,114
+,Quinnipiac-Netter,9426,95
+,Yale,7352,104
+DC,George Washington,17194,130
+,Georgetown,14542,203
+,Howard,8908,128
+FL,FIU-Wertheim,6013,121
+,Florida,5612,136
+,Florida Atlantic-Schmidt,4165,78
+,Florida State,6730,120
+,Miami-Miller,9912,202
+,Nova Southeastern-Patel,5790,65
+,UCF,5395,120
+,USF-Morsani,5677,131
+GA,Emory,12671,136
+,MC Georgia Augusta,3368,304
+,Mercer,1246,176
+,Morehouse,6873,110
+HI,Hawaii-Burns,2369,77
+IA,Iowa-Carver,4527,153
+IL,Carle Illinois,2889,64
+,Chicago Med Franklin,11973,203
+,Chicago-Pritzker,7738,91
+,Illinois,11273,302
+,Loyola-Stritch,13289,175
+,Northwestern-Feinberg,8610,140
+,Rush,13237,144
+,Southern Illinois,1218,80
+IN,Indiana,7822,366
+KS,Kansas,4978,211
+KY,Kentucky,5766,208
+,Louisville,5317,168
+LA,LSU New Orleans,3865,195
+,LSU Shreveport,3201,150
+,Tulane,13814,190
+MA,BU-Chobanian Avedisian,11429,138
+,Harvard,8275,165
+,Massachusetts-Chan,5630,233
+,Tufts,15455,204
+MD,Johns Hopkins,8057,118
+,Maryland,7186,171
+,Uniformed Services-Hebert,2238,177
+MI,Central Michigan,8513,104
+,Michigan,10277,168
+,Michigan State,8296,193
+,Oakland Beaumont,7492,124
+,Wayne State,10438,299
+,Western Michigan-Stryker,5897,86
+MN,Mayo-Alix,5920,109
+,Minnesota,6843,264
+MO,Missouri Columbia,3677,136
+,Missouri Kansas City,1589,134
+,Saint Louis,6672,174
+,Washington U St Louis,6138,123
+MS,Mississippi,326,170
+NC,Duke,9234,123
+,East Carolina-Brody,2267,91
+,North Carolina,6264,229
+,Wake Forest,12800,194
+ND,North Dakota,1864,75
+NE,Creighton,6162,250
+,Nebraska,2311,142
+NH,Dartmouth-Geisel,10330,96
+NJ,Cooper Rowan,4619,118
+,Hackensack Meridian,5708,166
+,Rutgers New Jersey,6479,174
+,Rutgers-RW Johnson,5112,165
+NM,New Mexico,1719,103
+NV,Nevada Reno,2382,72
+,Roseman,792,64
+,UNLV-Kerkorian,2375,66
+NY,Albany,14157,141
+,Buffalo-Jacobs,6264,186
+,CUNY,59,59
+,Columbia-Vagelos,7677,138
+,Cornell-Weill,8599,106
+,Einstein,14035,148
+,Mount Sinai-Icahn,9551,128
+,NYU Long Island-Grossman,4738,24
+,NYU-Grossman,8385,99
+,New York Medical,9525,233
+,Renaissance Stony Brook,5689,141
+,Rochester,5891,103
+,SUNY Downstate,7490,197
+,SUNY Upstate-Norton,6198,182
+,Zucker Hofstra Northwell,5368,104
+OH,Case Western Reserve,9454,216
+,Cincinnati,6636,175
+,Northeast Ohio,4883,197
+,Ohio State,8685,211
+,Toledo,6637,175
+,Wright State-Boonshoft,5986,128
+OK,Oklahoma,2590,202
+OR,Oregon,7114,150
+PA,Drexel,16547,305
+,Geisinger Commonwealth,6964,124
+,Jefferson-Kimmel,12033,286
+,Penn State,14288,150
+,Pennsylvania-Perelman,7097,153
+,Pittsburgh,11887,151
+,Temple-Katz,14278,227
+PR,Caribe,1204,75
+,Ponce,2255,194
+,Puerto Rico,801,105
+,San Juan Bautista,1553,69
+RI,Brown-Alpert,9186,144
+SC,MU South Carolina,3413,179
+,South Carolina Columbia,3011,99
+,South Carolina Greenville,4157,110
+SD,South Dakota-Sanford,1076,71
+TN,Belmont-Frist,2831,54
+,East Tennessee-Quillen,4009,78
+,Meharry,7949,115
+,Tennessee,2744,174
+,Vanderbilt,7685,95
+TX,Baylor,6073,224
+,Houston-Fertitta,5247,60
+,TCU-Burnett,6273,60
+,Texas A&M-Vashisht,6086,200
+,Texas Tech,5348,182
+,Texas Tech-Foster,4811,130
+,UT Austin-Dell,5684,50
+,UT Medical Branch-Sealy,5450,230
+,UT Rio Grande Valley,4789,55
+,UT San Antonio-Long,5774,232
+,UT Southwestern,6025,229
+,UT Tyler,4990,40
+,UTHealth Houston-McGovern,6104,240
+UT,Utah-Eccles,3085,125
+VA,Eastern Virginia ODU,7613,151
+,Virginia,7148,156
+,Virginia Commonwealth,8306,184
+,Virginia Tech Carilion,6370,55
+VT,Vermont-Larner,10377,122
+WA,U Washington,5275,280
+,Washington State-Floyd,1574,80
+WI,MC Wisconsin,10711,274
+,Wisconsin,7744,171
+WV,Marshall-Edwards,3026,82
+WV,West Virginia,6314,115

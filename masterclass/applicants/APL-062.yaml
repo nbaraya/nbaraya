@@ -1,0 +1,121 @@
+id: APL-062
+label: "Wesley Haddad (fictional) — college senior planning a gap year with several soft spots"
+fictional: true
+used_in: [PLAN-002]
+
+background: |
+  Wesley Haddad, 22. Senior (graduating May 2027) at Ridgeview College (fictional), a small
+  private liberal arts college. Neuroscience major. Grew up in Ashford (fictional), a mid-sized
+  city with one regional medical center, an inpatient rehabilitation unit attached to it, and two
+  community health centers. Father teaches high school chemistry; mother manages a dental office.
+  One younger sister in high school.
+  Plans to live with his parents in Ashford rent-free after graduation; has use of a shared
+  family car. Savings about $6,000; federal student loans of about $18,000 (repayment timing
+  depends on his loan terms, which he has not looked up).
+  Has not applied to medical school. His pre-health advisor suggested he not apply in the cycle
+  that opens right after graduation.
+
+academics:
+  gpa_overall: 3.58
+  gpa_science: 3.49
+  trend: "Freshman year 3.21 (C+ in General Chemistry I, B- in Calculus II); sophomore 3.55; junior 3.86; senior fall 3.80."
+  senior_spring_schedule: "Two neuroscience electives, a seminar and a statistics course (13 credits); lighter than previous semesters."
+
+mcat:
+  date: "August 2026"
+  score: "506 (126/127/126/127)"
+  practice_before_test: "Last four full-length practice exams: 505, 509, 507, 510."
+  conditions: "Studied while working full time in his research lab over the summer; took the test one week after the lab's grant-renewal data push."
+  his_goal: "He set himself a goal of 510 or higher; he does not have a school-specific reason for that number."
+  retake_view: "Wants to retake; worried about whether schools will view a second score well. Has not checked any school's policy."
+
+experiences:
+  - name: Undergraduate research, cognitive neuroscience (EEG) lab
+    org_type: Research
+    dates: "January 2024 – present"
+    hours: 950
+    responsibilities: "Runs EEG sessions with healthy undergraduate participants for a study of attention and working memory; preprocessing pipelines in Python; artifact rejection; literature reviews."
+    accomplishments: "Poster at a regional neuroscience meeting (fall 2025). Listed as fourth author on a manuscript in preparation (not submitted)."
+    interactions: "PI, Dr. Lindqvist (fictional), has offered him a full-time paid research assistant position in the lab after graduation."
+    challenges: "No patient contact; all participants are healthy students."
+  - name: Hospital volunteer, information and wayfinding desk
+    org_type: "Clinical-adjacent volunteering"
+    dates: "September 2024 – March 2025"
+    hours: 60
+    responsibilities: "Directed visitors, escorted people to departments, delivered flowers."
+    interactions: "Remembers escorting an elderly man to the cardiology clinic who asked him to stay while he checked in; Wesley was not sure if he was allowed to and left."
+    challenges: "Stopped when research hours increased."
+  - name: Physician shadowing, outpatient neurology
+    org_type: Shadowing
+    dates: "July 2025 (two weeks)"
+    hours: 25
+    responsibilities: "Observed a general neurologist (a family friend) in clinic in Ashford."
+    interactions: "Most patients had headaches, neuropathy or follow-up after stroke. He found the visits 'more routine than I expected' and is not sure whether that is a good or bad thing."
+    challenges: ""
+  - name: Campus library circulation assistant
+    org_type: "Paid campus employment"
+    dates: "September 2023 – present"
+    hours: 600
+    responsibilities: "Circulation desk, shelving, evening closing shifts; trained new student workers in senior year."
+    interactions: ""
+    challenges: ""
+  - name: Community service days
+    org_type: "Community service"
+    dates: "2023 – 2025 (sporadic)"
+    hours: 40
+    responsibilities: "Five home-repair build days with a housing nonprofit; two campus food-drive shifts."
+    interactions: ""
+    challenges: "No sustained service commitment."
+  - name: Vice President, Neuroscience Club
+    org_type: Leadership
+    dates: "September 2025 – May 2026"
+    hours: 70
+    responsibilities: "Organized a speaker series (four faculty talks) and a brain-awareness outreach afternoon at a local middle school."
+    interactions: ""
+    challenges: ""
+  - name: Barista, coffee shop
+    org_type: "Paid employment"
+    dates: "Summers 2023 and 2024"
+    hours: 500
+    responsibilities: "Morning shifts; opened the store."
+    interactions: ""
+    challenges: ""
+
+personal_experiences:
+  - "Grandfather (maternal) had a stroke when Wesley was 15 and lived with aphasia afterward. Wesley visited him at the inpatient rehabilitation unit in Ashford several times. He remembers the speech-language pathologist, who taught the family to give his grandfather time to find words, much more clearly than any physician. Grandfather died three years later of unrelated causes."
+
+observations: |
+  - In the lab he enjoys the analysis and the precision but sometimes feels the questions are far
+    from people.
+  - At the wayfinding desk he left a patient who asked him to stay; still thinks about it.
+  - In neurology clinic he noticed how much of the visit was listening to the history.
+
+motivations: |
+  Unclear, and he knows it. He says he is "fascinated by the brain" and wants "to work with
+  patients, not just data." He is drawn to neurology but cannot say why physician rather than
+  speech-language pathologist, neuropsychologist or neuroscience researcher. His personal
+  statement draft opens with "The human brain contains roughly 86 billion neurons" and spends
+  two paragraphs on his grandfather's stroke, with the SLP as the most vivid person in it.
+
+reflections: |
+  - "I'd rather fix the MCAT first. Everything else feels vague."
+  - "I don't actually know what a doctor's day looks like outside a fifteen-minute clinic visit."
+  - "The research job is the easy yes. That's partly why I don't trust it."
+
+personality: |
+  Analytical, articulate, a strong student in seminar discussion. Tends toward abstraction and
+  likes having a plan. Avoids situations where he is unsure of the rules (left the patient at the
+  wayfinding desk). Responsible and organized in the lab.
+
+writing_characteristics: |
+  Fluent, grammatically polished, abstract; opens with facts and big ideas; uses "fascinated"
+  and "passionate" often; strong at explaining science, weak at describing people and what he
+  did in a specific moment.
+
+open_questions:
+  - "Would he be more drawn to physician work or rehabilitation professions once he sees both at length? Not known."
+  - "How do the schools he might apply to treat multiple MCAT scores? He has not checked; policies vary."
+  - "Are scribe, research coordinator or service-year positions actually open in Ashford next summer, and at what pay? Not known."
+  - "Would his PI hold the research assistant offer if he declines now? Unknown."
+  - "Loan repayment timing and how much income he needs — not looked up."
+  - "Why 510 — he has no school-specific reason."

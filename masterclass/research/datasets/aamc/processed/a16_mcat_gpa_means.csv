@@ -1,0 +1,205 @@
+group,measure,statistic,academic_year,value
+Applicants,MCAT CPBS,Mean,2020-2021,126.5
+Applicants,MCAT CPBS,Mean,2021-2022,126.3
+Applicants,MCAT CPBS,Mean,2022-2023,126.4
+Applicants,MCAT CPBS,Mean,2023-2024,126.4
+Applicants,MCAT CPBS,Mean,2024-2025,126.3
+Applicants,MCAT CPBS,Mean,2025-2026,126.4
+Applicants,MCAT CPBS,SD,2020-2021,2.8
+Applicants,MCAT CPBS,SD,2021-2022,2.9
+Applicants,MCAT CPBS,SD,2022-2023,2.9
+Applicants,MCAT CPBS,SD,2023-2024,3
+Applicants,MCAT CPBS,SD,2024-2025,3
+Applicants,MCAT CPBS,SD,2025-2026,3
+Applicants,MCAT CARS,Mean,2020-2021,125.9
+Applicants,MCAT CARS,Mean,2021-2022,125.7
+Applicants,MCAT CARS,Mean,2022-2023,125.8
+Applicants,MCAT CARS,Mean,2023-2024,125.8
+Applicants,MCAT CARS,Mean,2024-2025,125.8
+Applicants,MCAT CARS,Mean,2025-2026,125.8
+Applicants,MCAT CARS,SD,2020-2021,2.7
+Applicants,MCAT CARS,SD,2021-2022,2.8
+Applicants,MCAT CARS,SD,2022-2023,2.8
+Applicants,MCAT CARS,SD,2023-2024,2.8
+Applicants,MCAT CARS,SD,2024-2025,2.8
+Applicants,MCAT CARS,SD,2025-2026,2.8
+Applicants,MCAT BBLS,Mean,2020-2021,126.8
+Applicants,MCAT BBLS,Mean,2021-2022,126.7
+Applicants,MCAT BBLS,Mean,2022-2023,126.8
+Applicants,MCAT BBLS,Mean,2023-2024,126.6
+Applicants,MCAT BBLS,Mean,2024-2025,126.6
+Applicants,MCAT BBLS,Mean,2025-2026,126.7
+Applicants,MCAT BBLS,SD,2020-2021,2.7
+Applicants,MCAT BBLS,SD,2021-2022,2.8
+Applicants,MCAT BBLS,SD,2022-2023,2.9
+Applicants,MCAT BBLS,SD,2023-2024,2.9
+Applicants,MCAT BBLS,SD,2024-2025,2.9
+Applicants,MCAT BBLS,SD,2025-2026,2.9
+Applicants,MCAT PSBB,Mean,2020-2021,127.2
+Applicants,MCAT PSBB,Mean,2021-2022,127.3
+Applicants,MCAT PSBB,Mean,2022-2023,127.5
+Applicants,MCAT PSBB,Mean,2023-2024,127.4
+Applicants,MCAT PSBB,Mean,2024-2025,127.4
+Applicants,MCAT PSBB,Mean,2025-2026,127.5
+Applicants,MCAT PSBB,SD,2020-2021,2.7
+Applicants,MCAT PSBB,SD,2021-2022,2.8
+Applicants,MCAT PSBB,SD,2022-2023,2.8
+Applicants,MCAT PSBB,SD,2023-2024,2.8
+Applicants,MCAT PSBB,SD,2024-2025,2.8
+Applicants,MCAT PSBB,SD,2025-2026,2.9
+Applicants,Count,N,2020-2021,506.4
+Applicants,Count,N,2021-2022,505.9
+Applicants,Count,N,2022-2023,506.5
+Applicants,Count,N,2023-2024,506.3
+Applicants,Count,N,2024-2025,506.1
+Applicants,Count,N,2025-2026,506.3
+Applicants,MCAT PSBB,SD,2020-2021,9.2
+Applicants,MCAT PSBB,SD,2021-2022,9.7
+Applicants,MCAT PSBB,SD,2022-2023,9.9
+Applicants,MCAT PSBB,SD,2023-2024,10
+Applicants,MCAT PSBB,SD,2024-2025,10.1
+Applicants,MCAT PSBB,SD,2025-2026,10
+Applicants,GPA Science,Mean,2020-2021,3.49
+Applicants,GPA Science,Mean,2021-2022,3.48
+Applicants,GPA Science,Mean,2022-2023,3.52
+Applicants,GPA Science,Mean,2023-2024,3.54
+Applicants,GPA Science,Mean,2024-2025,3.56
+Applicants,GPA Science,Mean,2025-2026,3.57
+Applicants,GPA Science,SD,2020-2021,0.42
+Applicants,GPA Science,SD,2021-2022,0.44
+Applicants,GPA Science,SD,2022-2023,0.42
+Applicants,GPA Science,SD,2023-2024,0.42
+Applicants,GPA Science,SD,2024-2025,0.42
+Applicants,GPA Science,SD,2025-2026,0.42
+Applicants,GPA Non-Science,Mean,2020-2021,3.74
+Applicants,GPA Non-Science,Mean,2021-2022,3.74
+Applicants,GPA Non-Science,Mean,2022-2023,3.76
+Applicants,GPA Non-Science,Mean,2023-2024,3.78
+Applicants,GPA Non-Science,Mean,2024-2025,3.79
+Applicants,GPA Non-Science,Mean,2025-2026,3.8
+Applicants,GPA Non-Science,SD,2020-2021,0.28
+Applicants,GPA Non-Science,SD,2021-2022,0.28
+Applicants,GPA Non-Science,SD,2022-2023,0.28
+Applicants,GPA Non-Science,SD,2023-2024,0.27
+Applicants,GPA Non-Science,SD,2024-2025,0.27
+Applicants,GPA Non-Science,SD,2025-2026,0.26
+Applicants,GPA Total,Mean,2020-2021,3.6
+Applicants,GPA Total,Mean,2021-2022,3.59
+Applicants,GPA Total,Mean,2022-2023,3.62
+Applicants,GPA Total,Mean,2023-2024,3.64
+Applicants,GPA Total,Mean,2024-2025,3.66
+Applicants,GPA Total,Mean,2025-2026,3.67
+Applicants,GPA Total,SD,2020-2021,0.33
+Applicants,GPA Total,SD,2021-2022,0.34
+Applicants,GPA Total,SD,2022-2023,0.33
+Applicants,GPA Total,SD,2023-2024,0.33
+Applicants,GPA Total,SD,2024-2025,0.33
+Applicants,GPA Total,SD,2025-2026,0.33
+Applicants,Count,N,2020-2021,53030
+Applicants,Count,N,2021-2022,62443
+Applicants,Count,N,2022-2023,55189
+Applicants,Count,N,2023-2024,52577
+Applicants,Count,N,2024-2025,51946
+Applicants,Count,N,2025-2026,54699
+Matriculants,MCAT CPBS,Mean,2020-2021,127.8
+Matriculants,MCAT CPBS,Mean,2021-2022,127.9
+Matriculants,MCAT CPBS,Mean,2022-2023,127.9
+Matriculants,MCAT CPBS,Mean,2023-2024,127.8
+Matriculants,MCAT CPBS,Mean,2024-2025,127.9
+Matriculants,MCAT CPBS,Mean,2025-2026,128
+Matriculants,MCAT CPBS,SD,2020-2021,2.2
+Matriculants,MCAT CPBS,SD,2021-2022,2.2
+Matriculants,MCAT CPBS,SD,2022-2023,2.2
+Matriculants,MCAT CPBS,SD,2023-2024,2.3
+Matriculants,MCAT CPBS,SD,2024-2025,2.3
+Matriculants,MCAT CPBS,SD,2025-2026,2.2
+Matriculants,MCAT CARS,Mean,2020-2021,127
+Matriculants,MCAT CARS,Mean,2021-2022,127
+Matriculants,MCAT CARS,Mean,2022-2023,127
+Matriculants,MCAT CARS,Mean,2023-2024,127
+Matriculants,MCAT CARS,Mean,2024-2025,126.9
+Matriculants,MCAT CARS,Mean,2025-2026,127
+Matriculants,MCAT CARS,SD,2020-2021,2.3
+Matriculants,MCAT CARS,SD,2021-2022,2.3
+Matriculants,MCAT CARS,SD,2022-2023,2.4
+Matriculants,MCAT CARS,SD,2023-2024,2.4
+Matriculants,MCAT CARS,SD,2024-2025,2.3
+Matriculants,MCAT CARS,SD,2025-2026,2.3
+Matriculants,MCAT BBLS,Mean,2020-2021,128.1
+Matriculants,MCAT BBLS,Mean,2021-2022,128.2
+Matriculants,MCAT BBLS,Mean,2022-2023,128.2
+Matriculants,MCAT BBLS,Mean,2023-2024,128.1
+Matriculants,MCAT BBLS,Mean,2024-2025,128.1
+Matriculants,MCAT BBLS,Mean,2025-2026,128.2
+Matriculants,MCAT BBLS,SD,2020-2021,2
+Matriculants,MCAT BBLS,SD,2021-2022,2.1
+Matriculants,MCAT BBLS,SD,2022-2023,2.1
+Matriculants,MCAT BBLS,SD,2023-2024,2.1
+Matriculants,MCAT BBLS,SD,2024-2025,2.1
+Matriculants,MCAT BBLS,SD,2025-2026,2.1
+Matriculants,MCAT PSBB,Mean,2020-2021,128.6
+Matriculants,MCAT PSBB,Mean,2021-2022,128.8
+Matriculants,MCAT PSBB,Mean,2022-2023,128.9
+Matriculants,MCAT PSBB,Mean,2023-2024,128.9
+Matriculants,MCAT PSBB,Mean,2024-2025,128.9
+Matriculants,MCAT PSBB,Mean,2025-2026,129
+Matriculants,MCAT PSBB,SD,2020-2021,2
+Matriculants,MCAT PSBB,SD,2021-2022,2
+Matriculants,MCAT PSBB,SD,2022-2023,2
+Matriculants,MCAT PSBB,SD,2023-2024,2
+Matriculants,MCAT PSBB,SD,2024-2025,2
+Matriculants,MCAT PSBB,SD,2025-2026,2
+Matriculants,Count,N,2020-2021,511.5
+Matriculants,Count,N,2021-2022,511.9
+Matriculants,Count,N,2022-2023,511.9
+Matriculants,Count,N,2023-2024,511.7
+Matriculants,Count,N,2024-2025,511.8
+Matriculants,Count,N,2025-2026,512.1
+Matriculants,MCAT PSBB,SD,2020-2021,6.5
+Matriculants,MCAT PSBB,SD,2021-2022,6.6
+Matriculants,MCAT PSBB,SD,2022-2023,6.7
+Matriculants,MCAT PSBB,SD,2023-2024,6.9
+Matriculants,MCAT PSBB,SD,2024-2025,6.7
+Matriculants,MCAT PSBB,SD,2025-2026,6.5
+Matriculants,GPA Science,Mean,2020-2021,3.66
+Matriculants,GPA Science,Mean,2021-2022,3.67
+Matriculants,GPA Science,Mean,2022-2023,3.68
+Matriculants,GPA Science,Mean,2023-2024,3.71
+Matriculants,GPA Science,Mean,2024-2025,3.73
+Matriculants,GPA Science,Mean,2025-2026,3.75
+Matriculants,GPA Science,SD,2020-2021,0.31
+Matriculants,GPA Science,SD,2021-2022,0.31
+Matriculants,GPA Science,SD,2022-2023,0.31
+Matriculants,GPA Science,SD,2023-2024,0.3
+Matriculants,GPA Science,SD,2024-2025,0.29
+Matriculants,GPA Science,SD,2025-2026,0.27
+Matriculants,GPA Non-Science,Mean,2020-2021,3.82
+Matriculants,GPA Non-Science,Mean,2021-2022,3.83
+Matriculants,GPA Non-Science,Mean,2022-2023,3.84
+Matriculants,GPA Non-Science,Mean,2023-2024,3.85
+Matriculants,GPA Non-Science,Mean,2024-2025,3.87
+Matriculants,GPA Non-Science,Mean,2025-2026,3.88
+Matriculants,GPA Non-Science,SD,2020-2021,0.21
+Matriculants,GPA Non-Science,SD,2021-2022,0.21
+Matriculants,GPA Non-Science,SD,2022-2023,0.21
+Matriculants,GPA Non-Science,SD,2023-2024,0.2
+Matriculants,GPA Non-Science,SD,2024-2025,0.19
+Matriculants,GPA Non-Science,SD,2025-2026,0.18
+Matriculants,GPA Total,Mean,2020-2021,3.73
+Matriculants,GPA Total,Mean,2021-2022,3.74
+Matriculants,GPA Total,Mean,2022-2023,3.75
+Matriculants,GPA Total,Mean,2023-2024,3.77
+Matriculants,GPA Total,Mean,2024-2025,3.79
+Matriculants,GPA Total,Mean,2025-2026,3.81
+Matriculants,GPA Total,SD,2020-2021,0.24
+Matriculants,GPA Total,SD,2021-2022,0.25
+Matriculants,GPA Total,SD,2022-2023,0.24
+Matriculants,GPA Total,SD,2023-2024,0.23
+Matriculants,GPA Total,SD,2024-2025,0.23
+Matriculants,GPA Total,SD,2025-2026,0.21
+Matriculants,Count,N,2020-2021,22239
+Matriculants,Count,N,2021-2022,22666
+Matriculants,Count,N,2022-2023,22710
+Matriculants,Count,N,2023-2024,22980
+Matriculants,Count,N,2024-2025,23156
+Matriculants,Count,N,2025-2026,23440

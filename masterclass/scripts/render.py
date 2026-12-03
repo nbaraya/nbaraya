@@ -455,7 +455,8 @@ def bar(back, extra=""):
 def render_artifact(a):
     secs = "".join(render_section(s, i) for i, s in enumerate(a.get("sections", [])))
     fiction = ""
-    if a.get("fictional"):
+    own = any(x.get("type") == "callout" and x.get("kind") == "fiction" for x in a.get("sections", []))
+    if a.get("fictional") and not own:
         fiction = ('<div class="callout fiction"><span class="lbl">Fictional educational example</span>'
                    'All applicants, essays, patients, letters and outcomes on this page are invented for teaching. '
                    'They are not real people, were not submitted to any school, and must not be copied as anyone’s own experience.</div>')
@@ -524,7 +525,11 @@ def render_notes(a):
 def all_artifacts():
     out = {}
     for p in sorted(ART.rglob("*.yaml")):
-        a = load_yaml(p)
+        try:
+            a = load_yaml(p)
+        except yaml.YAMLError as e:
+            print(f"SKIP {p.name}: YAML error: {str(e).splitlines()[0]}", file=sys.stderr)
+            continue
         a["_path"] = str(p.relative_to(ROOT))
         out[a["id"]] = a
     return out

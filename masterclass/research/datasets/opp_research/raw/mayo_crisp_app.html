@@ -1,0 +1,1251 @@
+<!DOCTYPE html><html lang="en" data-useragent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"><head><style type="text/css">/*sticky layout
+#mayo-privacy-update-preferences {
+  order: 0; 
+}
+#mayo-privacy-opt-in {
+  order: 1; 
+}
+#mayo-privacy-opt-out {
+  order: 2; 
+}
+@media (max-width: 955px) {
+  .mayo-button-container {
+    flex-direction: column;
+    align-items: flex-start; 
+  #mayo-privacy-update-preferences {
+    order: 2; 
+  }
+  #mayo-privacy-opt-in {
+    order: 0; 
+  }
+  #mayo-privacy-opt-out {
+    order: 1; 
+  }
+}*/
+a#privacyManageCookies {
+  /*connect layout specific*/
+  margin-left: 8px;
+}
+#mayo-privacy-update-preferences {
+  /*color: #ffffff !important; sticky setting
+  background-color: #0057b8 !important; */
+  margin-right: 108px !important; /*DIGE-4240 - Feedback*/ /*DIGE-4240 NON-AEM SPECIFIC*/
+  font-weight: normal !important;
+  font-size: larger !important; /*DIGE-4240 NON-AEM SPECIFIC*/
+}
+#mayo-privacy-opt-in,
+#mayo-privacy-opt-out {
+  background-color: #0057b8 !important;
+  border: 2px solid #0057b8 !important;
+margin-top: 8px;
+  /* color: #003da5 !important;*/
+}
+
+@media screen and (max-width: 984px) {
+  span#useSpan {
+    padding-left: 8px;
+  }
+}
+#mayo-pref-sub {
+  font-size: 16px;
+  margin: 0px;
+}
+#mayo-privacy-update-preferences {
+  background-color: #fff;
+  color: #003da5;
+}
+#mayo-privacy-save {
+  margin-right: 20px;
+  /* background-color: #fff;
+  color: #003da5;*/
+}
+#mayo-privacy-opt-in,
+#mayo-privacy-update-preferences {
+  margin: 0px 10px 15px 0px;
+  font-family: "mayo-sans", arial, sans-serif; /*DIGE-4240 - Feedback*/
+}
+.mayo-privacy-popup {
+  border-radius: 16px;
+  background-color: #fff;
+  top: 232px;
+  max-width: 800px;
+  border: 1px solid #000;
+}
+.mayo-privacy-popup .mayo-close-btn {
+  color: #fff;
+}
+@media screen and (max-width: 984px) {
+  .mayo-privacy-popup {
+    /*bottom: 0;*/
+    border-radius: 16px;
+    margin: 24px;
+  }
+  @media screen and (max-width: 984px) {
+    span#useSpan {
+      padding-left: 8px;
+    }
+    #mayo-privacy-update-preferences {
+      margin-right: 0px !important;
+      font-family: "mayo-sans", arial, sans-serif; /*DIGE-4240 - Feedback*/
+    }
+    .mayo-privacy-popup .mayo-primary-button,
+    .mayo-priv-pref .mayo-primary-button {
+      /*new 8-26-26*/
+      margin-top: 15px !important;
+    }
+  }
+}
+.mayo-privacy-popup > p a {
+  color: #0057b8;
+}
+@media screen and (max-width: 984px) {
+  .mayo-privacy-popup > p {
+    font-size: 20px !important;
+  }
+}
+.mayo-priv-pref {
+  /*background-color: #fff;
+  border: 1px solid #000;*/
+  box-shadow: 5px 5px 5px rgba(128, 128, 128, 0.6);
+  top: 3%;
+}
+.mayo-priv-pref .mayo-close-btn {
+  color: #3c3a35;
+}
+
+#mayo-privacy-overlay {
+  display: none;
+  position: fixed;
+  height: 100vh;
+  width: 100vw;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+
+@media screen and (max-width: 984px) {
+  .mayo-priv-pref {
+    bottom: inherit;
+    top: 32px;
+    background: #fff;
+  }
+}
+
+/*new to fix small screen scroll*/
+@media screen and (max-height: 1000px) {
+  /*635*/
+  .mayo-priv-pref,
+  .mayo-privacy-popup {
+    top: 5%; /*DIGE-4240 - Feedback*/
+    max-height: 90vh; /* or any value less than 100vh */
+    overflow-y: auto;
+    background: white;
+  }
+}
+
+.mayo-priv-pref h2 {
+  color: #a9a8a5;
+  font-size: 18px;
+  text-align: left;
+}
+.mayo-priv-pref p {
+  font-size: 13px;
+  padding-bottom: 10px;
+}
+.mayo-priv-pref .mayo-privacy-box {
+  border-top: 1px solid #d6d6d6;
+  margin: 8px 0 8px 0; /*close in spacing */
+  padding: 5px 0;
+  display: flex;
+}
+.mayo-privacy-box:first-of-type {
+  border-top: none;
+}
+.mayo-privacy-box:last-of-type {
+  border-top: none;
+}
+.mayo-priv-pref .mayo-privacy-box > div {
+  margin-top: 18px;
+  margin-right: 4px;
+  margin-left: 16px; /*DIGE-4240 added*/
+}
+.mayo-priv-pref .mayo-privacy-box > div label,
+.mayo-priv-pref .mayo-privacy-box > div .label {
+  font-family: "mayo-sans", arial, sans-serif;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 28px; /* 140% */
+  color: #000;
+  /*margin: 0 0 3px 8px; DIGE-4240 removed*/
+  padding: 0;
+}
+@media screen and (max-width: 984px) {
+  .mayo-priv-pref .mayo-privacy-box > div label,
+  .mayo-priv-pref .mayo-privacy-box > div .label {
+    font-size: 20px !important;
+  }
+}
+.mayo-priv-pref .mayo-privacy-box > div label + p,
+.mayo-priv-pref .mayo-privacy-box > div .label + p {
+  /* margin: 12px 0 0 8px; DIGE-4240 removed*/
+}
+.mayo-priv-pref .mayo-privacy-box h3 {
+  display: inline-block;
+  font-size: 16px;
+  font-weight: bold;
+}
+.mayo-priv-pref .mayo-privacy-box.btns {
+  text-align: right;
+  padding-top: 18px;
+  margin-bottom: 0;
+}
+.mayo-privacy-popup,
+.mayo-priv-pref {
+  border-radius: 16px;
+  box-sizing: border-box;
+  padding: 20px 25px 20px 20px;
+  position: fixed;
+  max-width: 953px;
+  left: calc((100% - 953px) / 2);
+  z-index: 3000000;
+  max-height: 90vh; /*DIGE-4240 - Feedback*/
+  overflow-y: auto; /*DIGE-4240 - Feedback*/
+  background: #fff; /*DIGE-4240 - Feedback*/
+  /* Drop-shadow-medium */
+  box-shadow: 0px 8px 24px 0px rgba(0, 0, 0, 0.16);
+}
+.mayo-privacy-popup .mayo-close-btn,
+.mayo-priv-pref .mayo-close-btn {
+  cursor: pointer;
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  background-color: transparent;
+  border: none;
+  height: 20px;
+  width: 20px;
+}
+.mayo-privacy-popup[aria-hidden="true"],
+.mayo-priv-pref[aria-hidden="true"] {
+  display: none;
+}
+.mayo-privacy-popup h3,
+.mayo-priv-pref h3 {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  margin: 0 0 13px;
+  color: #111;
+  font-weight: bold;
+  line-height: 24px;
+  margin: 0;
+  padding: 0;
+}
+.mayo-privacy-popup h2,
+.mayo-priv-pref h2 {
+  font-family: "mayo-sans", arial, sans-serif;
+  font-size: 24px;
+  margin: 0 0 13px;
+  color: #111;
+  line-height: 32px;
+  margin: 0;
+  padding: 0 0 16px 0;
+  font-weight: 700;
+  font-style: normal;
+}
+.mayo-privacy-popup h2.hide-title,
+.mayo-priv-pref h2.hide-title {
+  border: 0;
+  clip: rect(0 0 0 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+}
+.mayo-privacy-popup p,
+.mayo-priv-pref p {
+  font-family: "mayo-sans", arial, sans-serif;
+  color: black;
+  font-size: 20px;
+  font-weight: 400;
+  font-style: normal;
+  display: block;
+  line-height: 28px;
+  margin: 16px 0 16px 0; /* DIGE-4240 updated*/
+  padding: 0;
+}
+@media screen and (max-width: 984px) {
+  .mayo-privacy-popup p,
+  .mayo-priv-pref p {
+    /* font-size: 16px !important;*/
+  }
+}
+.mayo-privacy-popup a,
+.mayo-priv-pref a {
+  text-decoration: underline;
+  font-family: "mayo-sans", arial, sans-serif !important; /*DIGE-4240 NON-AEM SPECIFIC*/
+}
+.mayo-privacy-popup a:hover,
+.mayo-priv-pref a:hover {
+  color: #0057b8;
+  /*color: #fff;*/
+  text-decoration: underline;
+  font-family: "mayo-sans", arial, sans-serif !important; /*DIGE-4240 NON-AEM SPECIFIC*/
+}
+.mayo-privacy-popup .mayo-primary-button,
+.mayo-priv-pref .mayo-primary-button {
+  border-radius: 24px;
+  padding: 10px 20px;
+  text-align: center;
+  font-family: "mayo-sans", arial, sans-serif;
+  font-size: 20px;
+  line-height: 24px;
+  height: auto;
+  /*width: 180px;*/
+  letter-spacing: initial;
+  font-weight: 400;
+  text-transform: none;
+}
+.mayo-privacy-popup .mayo-primary-button,
+.mayo-priv-pref .mayo-primary-button {
+  background-color: #0057b8;
+  border: 2px solid #0057b8;
+  color: #fff;
+}
+.mayo-privacy-popup .mayo-primary-button:focus,
+.mayo-priv-pref .mayo-primary-button:focus {
+  border: 1px solid #fff;
+}
+.mayo-privacy-popup .mayo-primary-button:hover,
+.mayo-priv-pref .mayo-primary-button:hover {
+  cursor: pointer;
+}
+.mayo-privacy-popup .mayo-button-container,
+.mayo-priv-pref .mayo-button-container {
+  overflow: hidden;
+  text-align: right;
+}
+@media screen and (max-width: 984px) {
+  .mayo-privacy-popup .mayo-button-container,
+  .mayo-priv-pref .mayo-button-container {
+    margin-top: 12px;
+    text-align: left;
+  }
+}
+@media screen and (max-width: 984px) {
+  .mayo-privacy-popup,
+  .mayo-priv-pref {
+    width: 328px;
+    /*width: 100%;
+    max-width: inherit;
+    left: 0;
+    margin-left: 0;*/
+    -webkit-transform: inherit;
+    transform: inherit;
+    left: calc((90% - 328px) / 2);
+  }
+}
+@media screen and (max-width: 984px) {
+  .mayo-priv-pref {
+    margin-left: 0;
+    position: fixed;
+    top: 32px;
+    /*width: 100%;*/
+    width: 351px;
+    max-height: 90vh; /* or any value less than 100vh */
+    overflow-y: auto;
+    background: #fff;
+  }
+}
+html[lang="zh-Hans"] #mayo-privacy-update-preferences {
+  /*DIGE-4383 ZH Lang Specific*/
+  margin-right: 349px !important;
+}
+html[lang="es"] #mayo-privacy-opt-in, html[lang="es"] #mayo-privacy-opt-out /*DIGE-4383 ES Lang Specific*/ {
+  max-width: 220px !important;
+}
+html[lang="es"] #mayo-privacy-update-preferences {
+  /*DIGE-4383 ES Lang Specific*/
+  margin-right: 113px !important;
+}
+
+html[lang="ar"] #mayo-privacy-opt-in, html[lang="ar"] #mayo-privacy-opt-out /*DIGE-4383 AR Lang Specific*/ {
+  max-width: 200px;
+}
+html[lang="ar"] #mayo-privacy-update-preferences {
+  /*DIGE-4383 AR Lang Specific*/
+  margin-right: 0px !important;
+  margin-left: 16px !important;
+}
+html[lang="ar"] .mayo-priv-pref h2 {
+  /*DIGE-4383 AR Lang Specific*/
+  text-align: right;
+}
+
+html[lang="ar"] .mayo-privacy-popup * {
+  font-family: var(--mc-typography-font-family-sans) !important;
+}
+html[lang="ar"] .mayo-priv-pref * {
+  font-family: var(--mc-typography-font-family-sans) !important;
+}
+
+html[lang="ar"] .mayo-priv-pref .mayo-button-container {
+  text-align: right;
+}
+
+html[lang="ar"] .mayo-priv-pref .mayo-close-btn {
+  right: auto;
+  left: 8px;
+}
+
+html[lang="ar"] .mayo-priv-pref .mayo-privacy-box > div .label {
+  margin-left: 0;
+  margin-right: 8px;
+}
+
+@media screen and (max-width: 984px) {
+  html[lang="ar"] .mayo-priv-pref .mayo-button-container {
+    text-align: left;
+  }
+}
+</style><script type="text/javascript" id="www-widgetapi-script" src="https://www.youtube.com/s/player/05692067/www-widgetapi.vflset/www-widgetapi.js" async=""></script><script type="text/javascript" async="" charset="utf-8" id="utag_11" src="https://siteimproveanalytics.com/js/siteanalyze_50207.js"></script><script id="ytIframeAPI" src="https://www.youtube.com/iframe_api"></script><script type="text/javascript" async="" src="https://nexus.ensighten.com/mayo_clinic/collegeprod/code/ffc27d37bfc347a775aafc95df06ca40.js"></script><script type="text/javascript" async="" src="https://nexus.ensighten.com/mayo_clinic/collegeprod/code/6b08f7d50d25885528eb09f3f0a543f7.js?conditionId0=422860"></script><script type="text/javascript" async="" src="https://nexus.ensighten.com/mayo_clinic/collegeprod/code/55505bafbad7ae9959209557567cae59.js?conditionId0=422860"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Application Process - Clinical Research Internship Study Program  - Mayo Clinic College of Medicine &amp; Science</title>
+
+	<link rel="preload" href="/media/mccms/site-assets/css/fonts/MayoClinicSerifDisplay-Bold.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="/media/mccms/site-assets/css/fonts/MayoClinicSans-Regular.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="/media/mccms/site-assets/css/fonts/MayoClinicSans-Bold.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="stylesheet" type="text/css" href="/media/mccms/site-assets/css/styles.css?version=234.0">
+	<link rel="stylesheet" type="text/css" href="/media/mccms/site-assets/css/t4extra.css?version=92.0">
+	
+    			<script src="//tagdelivery.mayoclinic.org/mccollege/prod/utag.js " type="text/javascript" async=""></script><script src="//tagdelivery.mayoclinic.org/mccollege/prod/utag.sync.js"></script>
+      <!--Tag Management System --><script src="//nexus.ensighten.com/mayo_clinic/collegeprod/Bootstrap.js"></script>
+		  
+	<script>
+    // Picture element HTML5 shiv
+    document.createElement( "picture" );
+  </script>
+  <script src="/media/mccms/site-assets/javascript/first.js" defer=""></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/picturefill/3.0.3/picturefill.min.js" async=""></script>  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/svgxuse/1.2.6/svgxuse.min.js" defer=""></script>
+
+ <link href="https://college.mayo.edu/academics/non-clinical-education/clinical-research-internship-study-program-florida/application-process/" rel="canonical">
+  <meta name="author" content="Mayo Clinic College of Medicine and Science">
+  <meta name="description" content="Learn about the application process for the Clinical Research Internship Study Program at Mayo Clinic in Florida and Minnesota.">
+  <meta property="og:title" content="Application Process - Clinical Research Internship Study Program  - Mayo Clinic College of Medicine &amp; Science">
+  
+  
+  
+  <meta property="og:url" content="https://college.mayo.edu/academics/non-clinical-education/clinical-research-internship-study-program-florida/application-process/">
+  <meta property="og:site_name" content="Mayo Clinic College of Medicine and Science">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@mayoclinic">
+  
+  <meta name="LastModified" content="2026-10-29T08:10:48Z">  
+  <meta name="search_description" content="Learn about the application process for the Clinical Research Internship Study Program at Mayo Clinic in Florida and Minnesota.">
+  <meta name="pagetype" content="default">
+
+  
+ 
+  <link rel="apple-touch-icon" sizes="180x180" href="/media/mccms/site-assets/faviconslogo/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="/media/mccms/site-assets/faviconslogo/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="/media/mccms/site-assets/faviconslogo/favicon-16x16.png">
+	<link rel="manifest" href="/media/mccms/site-assets/faviconslogo/site.webmanifest">
+	<link rel="mask-icon" href="/media/mccms/site-assets/faviconslogo/safari-pinned-tab.svg" color="#000000">
+	<meta name="msapplication-TileColor" content="#000000">
+	<meta name="theme-color" content="#ffffff">
+    
+    
+    
+    
+
+<script>(window.BOOMR_mq=window.BOOMR_mq||[]).push(["addVar",{"rua.upush":"false","rua.cpush":"true","rua.upre":"false","rua.cpre":"true","rua.uprl":"false","rua.cprl":"false","rua.cprf":"false","rua.trans":"SJ-e9410285-84e5-4781-9f31-df214da200d6","rua.cook":"false","rua.ims":"false","rua.ufprl":"false","rua.cfprl":"true","rua.isuxp":"false","rua.texp":"norulematch","rua.ceh":"false","rua.ueh":"false","rua.ieh.st":"0"}]);</script>
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="CFHPE-PGDZH-6V2L2-HFF9T-AYCH2",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"CFHPE-PGDZH-6V2L2-HFF9T-AYCH2";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n="true"=="true"?1:0,t="",a="ubhwv2yxb2hde2yrazsq-f-c28325036-clientnsv4-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1224541","ak.ai":parseInt("733944",10),"ak.ol":"0","ak.cr":18,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"306392a","ak.r":51645,"ak.a2":n,"ak.m":"dsca","ak.n":"essl","ak.cport":32768,"ak.gh":"2.17.209.199","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1796277861","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==czn0WR7zu/kUdNcgcR1ad/S8svr9ZxExFLFqhKztCb1oYrWn3R6BiwXCG1oYAP8CpV8fE0Ddp0P3WnQz5N0a9yOvDJ7MXHeI8ajiBylxVQF70/Sd02v0sMzsTDRRhmSkdl5T4SxmJbGOi1xUJ+T+KSJ7jFjR7BO4lOudAENU48bp1LOqf9nr/ZBATYuCmAckUQQ3A7ZEBznwe60MLATQsPdZD0gmVb7dNw20P33obJeyeubjejr0/f9VfSRwsrd+Dap0Xy7ejIxJ1GC78dcJCLwd2LVpTdwaBHt0dMPp/kBAftc3O9yxcr88HuV2K4eSj32bbRJHBy/Kn3B5YXbnFfHqfPTnaQh466KF+l3WT9dtpizGrgeO0ggODenW/XsFn/udVTdnLM2ECEDQgqfPXkWDG/XbzqsS/JS5/8RAwTc=","ak.pv":"9","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script><link href="https://s.go-mpulse.net/boomerang/CFHPE-PGDZH-6V2L2-HFF9T-AYCH2" rel="preload" as="script"><script id="boomr-scr-as" src="https://s.go-mpulse.net/boomerang/CFHPE-PGDZH-6V2L2-HFF9T-AYCH2" async=""></script><link rel="stylesheet" href="https://www.mayoclinic.org/mayofonts/Fonts/mayo/fonts.css"><script type="text/javascript" async="" charset="utf-8" id="utag_mc.mccollege_1" src="https://tagdelivery.mayoclinic.org/mccollege/prod/utag.1.js?utv=ut4.54.202601281657"></script><script type="text/javascript" async="" charset="utf-8" id="utag_mc.mccollege_11" src="https://tagdelivery.mayoclinic.org/mccollege/prod/utag.11.js?utv=ut4.54.202602171758"></script></head>
+<body><div role="presentation" class="mayo-clinic-icons-stack"><!--?xml version="1.0" encoding="UTF-8"?--><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><defs><style>.cls-1{fill:#0057b8;}</style><style>.cls-1{fill:#009cde;}</style><style>.cls-1{fill:#fff;}</style><style>.cls-1{fill:#000;}.cls-2{fill:#fff;}</style><style>.cls-1{fill:#0057b8;}.cls-2{fill:#fff;}</style><style>.cls-1{fill:#0057b8;}.cls-2{fill:#fff;}</style><style>.cls-1{fill:#000;}.cls-2{fill:#fff;}</style><style>.cls-1{fill:#0057b8;}.cls-2{fill:#fff;}</style><style>.cls-1{fill:#000;}.cls-2{fill:#fff;}</style><style>.cls-1{fill:#0057b8;}.cls-2{fill:#fff;}</style><style>.cls-1{fill:#0057b8;}.cls-2{fill:#fff;}</style></defs><symbol id="arrow-down" viewBox="0 0 100 100">
+<g>
+	<path d="M2,31.8c0-1.3,0.5-2.7,1.4-3.8c2.2-2.4,5.9-2.7,8.5-0.6L50,58.8l38.1-31.4c2.5-2.1,6.3-1.8,8.5,0.6
+		c2.2,2.4,1.9,6.1-0.7,8.1L50,74L4.1,36.2C2.7,35,2,33.4,2,31.8z"></path>
+</g>
+</symbol><symbol id="arrow-left" viewBox="0 0 100 100">
+<g>
+	<path class="st0" d="M68.2,2c1.3,0,2.7,0.5,3.8,1.4c2.4,2.2,2.7,5.9,0.6,8.5L41.2,50l31.4,38.1c2.1,2.5,1.8,6.3-0.6,8.5
+		c-2.4,2.2-6.1,1.9-8.1-0.7L26,50L63.8,4.1C65,2.7,66.6,2,68.2,2z"></path>
+</g>
+</symbol><symbol id="arrow-right-primary" viewBox="0 0 28.41 15.42"><title>arrow-left-primary</title><g id="Layer_2" data-name="Layer 2"><g id="Layer_1-2" data-name="Layer 1"><polygon class="cls-1" points="20.71 0 19.29 1.42 24.59 6.71 0 6.71 0 8.71 24.59 8.71 19.29 14 20.71 15.42 28.41 7.71 20.71 0"></polygon></g></g></symbol><symbol id="arrow-right-secondary" viewBox="0 0 28.41 15.42"><title>arrow-left-secondary</title><g id="Layer_2" data-name="Layer 2"><g id="Layer_1-2" data-name="Layer 1"><polygon class="cls-1" points="20.71 0 19.29 1.42 24.59 6.71 0 6.71 0 8.71 24.59 8.71 19.29 14 20.71 15.42 28.41 7.71 20.71 0"></polygon></g></g></symbol><symbol id="arrow-right-white" viewBox="0 0 28.41 15.42"><title>arrow-left-white</title><g id="Layer_2" data-name="Layer 2"><g id="Layer_1-2" data-name="Layer 1"><polygon class="cls-1" points="20.71 0 19.29 1.42 24.59 6.71 0 6.71 0 8.71 24.59 8.71 19.29 14 20.71 15.42 28.41 7.71 20.71 0"></polygon></g></g></symbol><symbol id="arrow-right" viewBox="0 0 100 100">
+<g>
+	<path d="M31.8,98c-1.3,0-2.7-0.5-3.8-1.4c-2.4-2.2-2.7-5.9-0.6-8.5L58.8,50L27.4,11.9
+		c-2.1-2.5-1.8-6.3,0.6-8.5c2.4-2.2,6.1-1.9,8.1,0.7L74,50L36.2,95.9C35,97.3,33.4,98,31.8,98z"></path>
+</g>
+</symbol><symbol id="arrow-up" viewBox="0 0 100 100">
+<g>
+	<path d="M98.1,68.2c0,1.3-0.5,2.7-1.4,3.8c-2.2,2.4-5.9,2.7-8.5,0.6L50.1,41.2L12,72.6
+		c-2.5,2.1-6.3,1.8-8.5-0.6c-2.2-2.4-1.9-6.1,0.7-8.1L50.1,26L96,63.8C97.4,65,98.1,66.6,98.1,68.2z"></path>
+</g>
+</symbol><symbol id="carat-dn" viewBox="0 0 100 100">
+<polygon points="2,26 98,26 50,74 "></polygon>
+</symbol><symbol id="carat-down" viewBox="0 0 100 100">
+<g>
+	<title>background</title>
+	<rect id="canvas_background" x="37" y="18" width="582" height="402"></rect>
+</g>
+<g>
+	<title>Layer 1</title>
+	<g id="Layer_2_1_" transform="rotate(180 12,6) ">
+		<g id="icons_labels">
+			<polygon id="svg_1" points="-73.5,-16.3 22.5,-16.3 -25.5,-64.3 			"></polygon>
+		</g>
+	</g>
+</g>
+</symbol><symbol id="carat-up" viewBox="0 0 100 100">
+<g id="Layer_2_1_">
+	<g id="icons_labels">
+		<polygon points="2,74 98,74 50,26 		"></polygon>
+	</g>
+</g>
+</symbol><symbol id="carat" viewBox="0 0 100 100">
+<polygon points="2,74 98,74 50,26 "></polygon>
+</symbol><symbol id="close-reversed" viewBox="0 0 100 100">
+<g id="Layer_2_1_">
+	<g id="icons_labels">
+		<path d="M50,2C23.6,2,2,23.6,2,50s21.6,48,48,48s48-21.6,48-48S76.4,2,50,2z M66.8,63.4
+			c0,0,1.2,1.2,1.7,1.7c1,1,1,2.4,0,3.4s-2.4,1-3.4,0l0,0c-0.5-0.5-1.7-1.7-1.7-1.7L50,53.4L36.6,66.8c0,0-1.2,1.2-1.7,1.7
+			c-1,1-2.4,1-3.4,0s-1-2.4,0-3.4l1.7-1.7L46.6,50L33.2,36.6c0,0-1.2-1.2-1.7-1.7c-1-1-1-2.4,0-3.4s2.4-1,3.4,0l0,0
+			c0.5,0.5,1.7,1.7,1.7,1.7L50,46.6l13.4-13.4c0,0,1.2-1.2,1.7-1.7c1-1,2.4-1,3.4,0s1,2.4,0,3.4l0,0c-0.5,0.5-1.7,1.7-1.7,1.7
+			L53.4,50L66.8,63.4z"></path>
+	</g>
+</g>
+</symbol><symbol id="close-small" viewBox="0 0 100 100">
+<g id="Layer_2_1_">
+	<g id="icons_labels">
+		<path d="M92,83.6L58.4,50L92,16.4c0,0,3-3,4.2-4.2c2.4-2.4,2.4-6,0-8.4s-6-2.4-8.4,0l0,0
+			C86.6,5,83.6,8,83.6,8L50,41.6L16.4,8c0,0-3-3-4.2-4.2c-2.4-2.4-6-2.4-8.4,0s-2.4,6,0,8.4C5,13.4,8,16.4,8,16.4L41.6,50L8,83.6
+			l-4.2,4.2c-2.4,2.4-2.4,6,0,8.4s6,2.4,8.4,0c1.2-1.2,4.2-4.2,4.2-4.2L50,58.4L83.6,92c0,0,3,3,4.2,4.2c2.4,2.4,6,2.4,8.4,0
+			s2.4-6,0-8.4C95,86.6,92,83.6,92,83.6z"></path>
+	</g>
+</g>
+</symbol><symbol id="close" viewBox="0 0 100 100">
+<g id="Layer_2_1_">
+	<g id="icons_labels">
+		<polygon points="97,91.5 97,97 91.5,97 3,8.5 3,3 8.5,3 		"></polygon>
+		<polygon points="8.5,97 3,97 3,91.5 91.5,3 97,3 97,8.5 		"></polygon>
+	</g>
+</g>
+</symbol><symbol id="eye" viewBox="0 0 100 100">
+<g id="XMLID_147_">
+	<path id="XMLID_908_" d="M96.9,46.8c0,0-19-23.2-46.9-23.2c-27.9,0-46.9,23.2-46.9,23.2c-1.4,1.8-1.4,4.6,0,6.4
+		c0,0,19,23.2,46.9,23.2c27.9,0,46.9-23.2,46.9-23.2C98.4,51.4,98.4,48.6,96.9,46.8z M36,66.1c-14.3-5.1-21.4-13-21.4-13
+		c-1.5-1.7-1.5-4.4,0-6.1c0,0,8.3-9.3,24.1-13.8c-5.9,3.8-9.7,10.2-9.7,17.5C28.9,56.7,31.7,62.2,36,66.1z M45.1,52.7
+		c-3.4,0-6.1-2.7-6.1-6.1c0-3.4,2.7-6.1,6.1-6.1c3.4,0,6.1,2.7,6.1,6.1C51.2,49.9,48.5,52.7,45.1,52.7z M85.4,53.1
+		c0,0-7.1,7.9-21.4,13c4.3-3.9,7.1-9.4,7.1-15.5c0-7.3-3.9-13.7-9.7-17.5c15.8,4.6,24.1,13.8,24.1,13.8C87,48.6,87,51.4,85.4,53.1z"></path>
+</g>
+</symbol><symbol id="facebook-logo-black" viewBox="0 0 72 72"><title>facebook-logo</title><g id="Layer_2" data-name="Layer 2"><g id="Layer_1-2" data-name="Layer 1"><g id="white_circle" data-name="white circle"><path class="cls-1" d="M36,0A36,36,0,1,0,72,36,36,36,0,0,0,36,0Z"></path></g><g id="Layer_2-2" data-name="Layer 2"><g id="Layer_1-2-2" data-name="Layer 1-2"><path class="cls-2" d="M53.79,16H18.21A2.22,2.22,0,0,0,16,18.17V53.75A2.23,2.23,0,0,0,18.21,56H37.37V40.46h-5.2v-6h5.2V30c0-5.17,3.17-8,7.76-8a38.3,38.3,0,0,1,4.66.25v5.42H46.58c-2.5,0-3,1.2-3,2.95v3.84h6l-.79,6H43.58V56H53.79A2.23,2.23,0,0,0,56,53.75V18.17A2.22,2.22,0,0,0,53.79,16"></path></g></g></g></g></symbol><symbol id="facebook-logo" viewBox="0 0 72 72"><title>facebook-logo</title><g id="Layer_2" data-name="Layer 2"><g id="Layer_1-2" data-name="Layer 1"><g id="white_circle" data-name="white circle"><path class="cls-1" d="M36,0A36,36,0,1,0,72,36,36,36,0,0,0,36,0Z"></path></g><g id="Layer_2-2" data-name="Layer 2"><g id="Layer_1-2-2" data-name="Layer 1-2"><path class="cls-2" d="M53.79,16H18.21A2.22,2.22,0,0,0,16,18.17V53.75A2.23,2.23,0,0,0,18.21,56H37.37V40.46h-5.2v-6h5.2V30c0-5.17,3.17-8,7.76-8a38.3,38.3,0,0,1,4.66.25v5.42H46.58c-2.5,0-3,1.2-3,2.95v3.84h6l-.79,6H43.58V56H53.79A2.23,2.23,0,0,0,56,53.75V18.17A2.22,2.22,0,0,0,53.79,16"></path></g></g></g></g></symbol><symbol id="form-error" viewBox="0 0 26 26">
+<path d="M13,1C6.4,1,1,6.4,1,13s5.4,12,12,12s12-5.4,12-12S19.6,1,13,1z M14.2,20.2h-2.4v-2.4h2.4V20.2z
+	 M14.2,15.4h-2.4V5.8h2.4V15.4z"></path>
+</symbol><symbol id="home" viewBox="0 0 100 100">
+<path d="M50,6.8L2,45.2h9.6v43.2c0,2.6,2.2,4.8,4.8,4.8h24V54.8h19.2v38.4h24c2.6,0,4.8-2.2,4.8-4.8V45.2H98
+	L50,6.8z"></path>
+</symbol><symbol id="information" viewBox="0 0 100 100">
+<path d="M50,1C22.9,1,1,22.9,1,50s21.9,49,49,49s49-21.9,49-49S77.1,1,50,1z M54.9,79.4h-9.8v-9.8h9.8V79.4z
+	 M54.9,59.8h-9.8V20.6h9.8V59.8z"></path>
+</symbol><symbol id="instagram-logo" viewBox="0 0 72 72"><title>instagram-logo</title><g id="Layer_2" data-name="Layer 2"><g id="Layer_1-2" data-name="Layer 1"><g id="white_circle" data-name="white circle"><path class="cls-1" d="M36,0A36,36,0,1,0,72,36,36,36,0,0,0,36,0Z"></path></g><g id="Layer_2-2" data-name="Layer 2"><g id="Layer_1-2-2" data-name="Layer 1-2"><path class="cls-2" d="M35.7,16c-5.42,0-6.13,0-8.25.13a14.5,14.5,0,0,0-4.88.91A10,10,0,0,0,19,19.3a9,9,0,0,0-2.29,3.54,14.26,14.26,0,0,0-.92,4.87c-.12,2.13-.12,2.84-.12,8.25s0,6.13.12,8.25a14.27,14.27,0,0,0,.92,4.88A9.87,9.87,0,0,0,19,52.63a9.45,9.45,0,0,0,3.54,2.29,14.27,14.27,0,0,0,4.88.92c2.12.12,2.83.12,8.25.12s6.12,0,8.25-.12a14.75,14.75,0,0,0,4.87-.92,9.87,9.87,0,0,0,3.54-2.29,9.33,9.33,0,0,0,2.29-3.54,14.27,14.27,0,0,0,.92-4.88c.13-2.12.13-2.83.13-8.25s-.05-6.12-.13-8.25a14.26,14.26,0,0,0-.92-4.87,9.87,9.87,0,0,0-2.29-3.54A9.35,9.35,0,0,0,48.82,17,14.49,14.49,0,0,0,44,16.09C41.82,16,41.11,16,35.7,16Zm0,3.59c5.33,0,5.95,0,8.08.12a10.45,10.45,0,0,1,3.71.71,6.7,6.7,0,0,1,3.79,3.79A11.46,11.46,0,0,1,52,27.88c.08,2.12.12,2.75.12,8.08s0,6-.12,8.09a10.4,10.4,0,0,1-.71,3.7,6.74,6.74,0,0,1-3.79,3.8,11.72,11.72,0,0,1-3.71.7c-2.13.09-2.75.13-8.08.13s-6,0-8.09-.13a10.26,10.26,0,0,1-3.71-.7,6.24,6.24,0,0,1-2.29-1.5,6.08,6.08,0,0,1-1.5-2.3,12,12,0,0,1-.71-3.7c-.08-2.09-.08-2.75-.08-8.09s0-6,.08-8.08a10.45,10.45,0,0,1,.71-3.71,5.75,5.75,0,0,1,1.5-2.29,5.64,5.64,0,0,1,2.29-1.5,11.51,11.51,0,0,1,3.71-.71c2.13-.08,2.75-.08,8.09-.08C35.61,19.5,35.7,19.55,35.7,19.55Zm0,6.16A10.25,10.25,0,1,0,46,36h0A10.26,10.26,0,0,0,35.71,25.71Zm0,16.92A6.67,6.67,0,1,1,42.36,36,6.67,6.67,0,0,1,35.7,42.63ZM48.78,25.3a2.42,2.42,0,1,1-2.42-2.42,2.41,2.41,0,0,1,2.42,2.42Z"></path></g></g></g></g></symbol><symbol id="linkedin-logo-black" viewBox="0 0 72 72"><g id="Layer_2" data-name="Layer 2"><g id="Layer_1-2" data-name="Layer 1"><g id="white_circle" data-name="white circle"><path class="cls-1" d="M36,0A36,36,0,1,0,72,36,36,36,0,0,0,36,0Z"></path></g><path class="cls-2" d="M48.5,16h-25A7.5,7.5,0,0,0,16,23.5h0v25A7.5,7.5,0,0,0,23.5,56h25A7.5,7.5,0,0,0,56,48.5v-25A7.5,7.5,0,0,0,48.5,16ZM28.37,50H22.16V31.39H28.3Zm-3.26-21h0a3.11,3.11,0,1,1,.36,0A2.17,2.17,0,0,1,25.11,28.91ZM49.91,50H43.64V39.84c0-2.44-.64-4.11-2.85-4.11a3.2,3.2,0,0,0-3,2.21,4.34,4.34,0,0,0-.2,1.43V49.91H31.3V31.34h6.3V34A5.82,5.82,0,0,1,43,31c4,0,6.95,2.6,6.95,8.17Z"></path></g></g></symbol><symbol id="linkedin-logo" viewBox="0 0 72 72"><g id="Layer_2" data-name="Layer 2"><g id="Layer_1-2" data-name="Layer 1"><g id="white_circle" data-name="white circle"><path class="cls-1" d="M36,0A36,36,0,1,0,72,36,36,36,0,0,0,36,0Z"></path></g><path class="cls-2" d="M48.5,16h-25A7.5,7.5,0,0,0,16,23.5h0v25A7.5,7.5,0,0,0,23.5,56h25A7.5,7.5,0,0,0,56,48.5v-25A7.5,7.5,0,0,0,48.5,16ZM28.37,50H22.16V31.39H28.3Zm-3.26-21h0a3.11,3.11,0,1,1,.36,0A2.17,2.17,0,0,1,25.11,28.91ZM49.91,50H43.64V39.84c0-2.44-.64-4.11-2.85-4.11a3.2,3.2,0,0,0-3,2.21,4.34,4.34,0,0,0-.2,1.43V49.91H31.3V31.34h6.3V34A5.82,5.82,0,0,1,43,31c4,0,6.95,2.6,6.95,8.17Z"></path></g></g></symbol><symbol id="mail-black" viewBox="0 0 1024 1024"><path d="M512 16C238.064 16 16 238.064 16 512s222.064 496 496 496 496-222.064 496-496S785.936 16 512 16zM307.488 346.672l409.008 0c5.184 0 10.064 1.232 14.464 3.296l-196.688 138.064c-17.104 17.12-27.696 17.12-44.8 0l-196.608-137.984C297.328 347.936 302.24 346.672 307.488 346.672zM750.816 652.192c0 18.96-15.36 34.336-34.304 34.336L307.488 686.528c-18.944 0-34.304-15.376-34.304-34.336L273.184 391.296c0-1.728 0.256-3.376 0.512-5.024l201.92 143.312c20.096 20.112 52.688 20.112 72.784 0l201.92-143.312c0.24 1.648 0.512 3.296 0.512 5.024L750.832 652.192z"></path></symbol><symbol id="menu-dots" viewBox="0 0 100 100.3">
+<g id="Layer_2_1_">
+	<g id="icons_labels">
+		<rect x="2" y="22.2" width="8" height="8"></rect>
+		<rect x="2" y="46.2" width="8" height="8"></rect>
+		<rect x="2" y="70.2" width="8" height="8"></rect>
+		<rect x="18" y="22.2" width="80" height="8"></rect>
+		<rect x="18" y="46.2" width="80" height="8"></rect>
+		<rect x="18" y="70.2" width="80" height="8"></rect>
+	</g>
+</g>
+</symbol><symbol id="menu" viewBox="0 0 100 100">
+<g id="Layer_2_1_">
+	<g id="icons_labels">
+		<path d="M6.8,26L6.8,26h86.4l0,0c2.9,0,4.8-1.9,4.8-4.8s-1.9-4.8-4.8-4.8l0,0H6.8l0,0
+			c-2.9,0-4.8,1.9-4.8,4.8S3.9,26,6.8,26z"></path>
+		<path d="M93.2,45.2H6.8C3.9,45.2,2,47.1,2,50s1.9,4.8,4.8,4.8l0,0h86.4l0,0c2.9,0,4.8-1.9,4.8-4.8
+			S96.1,45.2,93.2,45.2z"></path>
+		<path d="M93.2,74H6.8C3.9,74,2,75.9,2,78.8s1.9,4.8,4.8,4.8l0,0h86.4l0,0c2.9,0,4.8-1.9,4.8-4.8
+			C98,75.9,96.1,74,93.2,74z"></path>
+	</g>
+</g>
+</symbol><symbol id="minus-icon" viewBox="0 0 100 100">
+<g transform="translate(0,-952.36218)">
+	<path d="M12.7,999.4c-1.7,0.1-2.9,1.5-2.8,3.2s1.5,2.9,3.2,2.8h74c1.7,0,3-1.3,3-3s-1.3-3-3-3H87H13
+		C12.9,999.4,12.8,999.4,12.7,999.4z"></path>
+</g>
+<text transform="matrix(1 0 0 1 0 115)">Created by Icons Bazaar</text>
+<text transform="matrix(1 0 0 1 0 120)">from the Noun Project</text>
+</symbol><symbol id="person-invert-white" viewBox="0 0 100 100"><path d="m50 2c-26.5 0-48 21.5-48 48s21.5 48 48 48 48-21.5 48-48-21.5-48-48-48zm-28.8 67.2c0-10.6 12.9-19.2 28.8-19.2-8 0-14.4-6.4-14.4-14.4s6.4-14.4 14.4-14.4 14.4 6.4 14.4 14.4-6.4 14.4-14.4 14.4c15.9 0 28.8 8.6 28.8 19.2z" fill="#ffffff"></path></symbol><symbol id="person-invert" viewBox="0 0 100 100"><path d="m50 2c-26.5 0-48 21.5-48 48s21.5 48 48 48 48-21.5 48-48-21.5-48-48-48zm-28.8 67.2c0-10.6 12.9-19.2 28.8-19.2-8 0-14.4-6.4-14.4-14.4s6.4-14.4 14.4-14.4 14.4 6.4 14.4 14.4-6.4 14.4-14.4 14.4c15.9 0 28.8 8.6 28.8 19.2z" fill="#27251f"></path></symbol><symbol id="play-circle" viewBox="0 0 100 100">
+<g transform="translate(0,-952.36218)">
+	<path d="M50,954.4c-26.5,0-48,21.5-48,48c0,26.5,21.5,48,48,48s48-21.5,48-48C98,975.9,76.5,954.4,50,954.4z M50,957.2
+		c25,0,45.2,20.2,45.2,45.2c0,25-20.2,45.2-45.2,45.2s-45.2-20.2-45.2-45.2C4.8,977.4,25,957.2,50,957.2z M34.5,979.8v45.2
+		l39.5-22.6C74,1002.4,34.5,979.8,34.5,979.8z"></path>
+</g>
+</symbol><symbol id="plus-icon" viewBox="0 0 100 100">
+<polygon points="98,54 98,46 54,46 54,2 46,2 46,46 2,46 2,54 46,54 46,98 54,98 54,54 "></polygon>
+</symbol><symbol id="quote-square" viewBox="0 0 100 100">
+<g>
+	<path d="M38.4,55.4v36.3H4.9V63c0-15.5,1.9-26.8,5.6-33.7C15.2,20,22.9,13,33.4,8.3
+		L41,20.5c-6.4,2.7-11.1,6.6-14.1,11.9s-4.7,12.9-5,23H38.4z M92.1,55.4v36.3H58.6V63c0-15.5,1.9-26.8,5.6-33.7
+		C69,20,76.7,13,87.2,8.3L95,20.5c-6.5,2.6-11.1,6.6-14.1,11.9s-4.7,12.9-5,23H92.1z"></path>
+</g>
+</symbol><symbol id="search" viewBox="0 0 100 100">
+<g id="Layer_2_1_">
+	<g id="icons_labels">
+		<path d="M41.4,10.6L41.4,10.6c8.1-0.4,15.8,2.7,21.9,8.5c5.8,5.4,8.8,13.1,8.8,21.1
+			C72.2,57.1,58.3,71,41.4,71S10.7,57.5,10.7,40.6l0,0c0-16.5,13.1-30,29.6-30C40.7,10.6,41.1,10.6,41.4,10.6 M41.4,2.9L41.4,2.9
+			C20.3,2.6,3.4,19.5,3,40.6s16.5,38,37.7,38.4c0.4,0,0.4,0,0.8,0c21.1,0.4,38-16.5,38.4-37.7S63.3,3.3,42.2,2.9
+			C41.8,2.9,41.8,2.9,41.4,2.9z"></path>
+		
+			<rect x="75.5" y="58.3" transform="matrix(0.7071 -0.7071 0.7071 0.7071 -32.9111 79.3951)" width="7.7" height="42.3"></rect>
+	</g>
+</g>
+</symbol><symbol id="snapchat-logo" viewBox="0 0 100 100">
+<title id="simpleicons-snapchat-icon">Snapchat icon</title>
+<path d="M50.8,5.2c4,0,17.4,1.1,23.7,15.3c2.1,4.8,1.6,12.9,1.2,19.4v0.2c0,0.7-0.1,1.4-0.1,2
+	c0.3,0.2,0.8,0.4,1.6,0.4c1.2-0.1,2.6-0.5,4.1-1.2c0.7-0.4,1.4-0.4,1.9-0.4c0.7,0,1.4,0.1,2,0.4c1.8,0.6,2.9,1.9,2.9,3.4
+	c0.1,1.8-1.6,3.4-4.9,4.7c-0.4,0.1-0.8,0.3-1.4,0.5c-1.8,0.5-4.6,1.4-5.3,3.2c-0.4,0.9-0.2,2.1,0.5,3.5l0.1,0.1
+	c0.2,0.5,6.1,13.9,19.2,16.1c1,0.2,1.7,1.1,1.7,2c0,0.3-0.1,0.6-0.2,0.9c-1,2.3-5.1,4-12.6,5.1c-0.2,0.4-0.5,1.5-0.7,2.3
+	c-0.1,0.7-0.3,1.4-0.5,2.2c-0.3,1.1-1.1,1.6-2.2,1.6h-0.1c-0.5,0-1.3-0.1-2.2-0.3c-1.4-0.3-3.1-0.5-5.1-0.5c-1.2,0-2.4,0.1-3.7,0.3
+	c-2.4,0.4-4.5,1.9-6.9,3.5c-3.4,2.4-7.3,5.2-13.2,5.2c-0.2,0-0.5-0.1-0.7-0.1h-0.6c-5.9,0-9.7-2.7-13.1-5.2
+	c-2.4-1.7-4.4-3.1-6.8-3.5c-1.3-0.2-2.5-0.3-3.7-0.3c-2.2,0-3.8,0.4-5.1,0.6c-0.8,0.2-1.6,0.3-2.2,0.3c-1.5,0-2.1-0.9-2.3-1.7
+	c-0.2-0.8-0.4-1.6-0.5-2.3c-0.2-0.7-0.4-2-0.7-2.3C7.2,79.7,3.1,78,2.1,75.7c0-0.4-0.1-0.8-0.1-1.1c-0.1-1,0.7-1.9,1.7-2
+	c13.1-2.2,18.9-15.5,19.2-16.1l0.1-0.1c0.7-1.4,0.9-2.6,0.5-3.5c-0.8-1.7-3.5-2.6-5.3-3.2c-0.5-0.1-1-0.3-1.4-0.5
+	c-4.4-1.7-5-3.7-4.8-5.1c0.4-1.9,2.7-3.2,4.7-3.2c0.6,0,1.1,0.1,1.5,0.3c1.7,0.8,3.2,1.2,4.4,1.2c0.9,0,1.5-0.2,1.9-0.4l-0.2-2.3
+	c-0.4-6.5-0.9-14.6,1.2-19.3C31.6,6.3,45,5.2,48.9,5.2l1.7-0.1L50.8,5.2L50.8,5.2z"></path>
+</symbol><symbol id="twitter-logo-black" viewBox="0 0 72 72"><title>twitter-logo</title><g id="Layer_2" data-name="Layer 2"><g id="Layer_1-2" data-name="Layer 1"><g id="white_circle" data-name="white circle"><path class="cls-1" d="M36,0A36,36,0,1,0,72,36,36,36,0,0,0,36,0Z"></path></g><path class="cls-2" d="M56,23.7A17.64,17.64,0,0,1,51.26,25a8.17,8.17,0,0,0,3.58-4.5,17.19,17.19,0,0,1-5.2,2,7.91,7.91,0,0,0-6-2.66,8.22,8.22,0,0,0-8.2,8.2,9.56,9.56,0,0,0,.21,1.87,23.35,23.35,0,0,1-16.9-8.53,8,8,0,0,0-1.12,4.12,8.23,8.23,0,0,0,3.62,6.82,7.9,7.9,0,0,1-3.71-1v.13a8.22,8.22,0,0,0,6.54,8,7.34,7.34,0,0,1-2.17.29,6.16,6.16,0,0,1-1.5-.16,8.17,8.17,0,0,0,7.66,5.66A16.38,16.38,0,0,1,18,48.68a16.67,16.67,0,0,1-2-.13,23.17,23.17,0,0,0,12.57,3.66c15.11,0,23.36-12.44,23.36-23.27a7.31,7.31,0,0,0,0-1A16.78,16.78,0,0,0,56,23.7Z"></path></g></g></symbol><symbol id="twitter-logo" viewBox="0 0 72 72"><title>twitter-logo</title><g id="Layer_2" data-name="Layer 2"><g id="Layer_1-2" data-name="Layer 1"><g id="white_circle" data-name="white circle"><path class="cls-1" d="M36,0A36,36,0,1,0,72,36,36,36,0,0,0,36,0Z"></path></g><path class="cls-2" d="M56,23.7A17.64,17.64,0,0,1,51.26,25a8.17,8.17,0,0,0,3.58-4.5,17.19,17.19,0,0,1-5.2,2,7.91,7.91,0,0,0-6-2.66,8.22,8.22,0,0,0-8.2,8.2,9.56,9.56,0,0,0,.21,1.87,23.35,23.35,0,0,1-16.9-8.53,8,8,0,0,0-1.12,4.12,8.23,8.23,0,0,0,3.62,6.82,7.9,7.9,0,0,1-3.71-1v.13a8.22,8.22,0,0,0,6.54,8,7.34,7.34,0,0,1-2.17.29,6.16,6.16,0,0,1-1.5-.16,8.17,8.17,0,0,0,7.66,5.66A16.38,16.38,0,0,1,18,48.68a16.67,16.67,0,0,1-2-.13,23.17,23.17,0,0,0,12.57,3.66c15.11,0,23.36-12.44,23.36-23.27a7.31,7.31,0,0,0,0-1A16.78,16.78,0,0,0,56,23.7Z"></path></g></g></symbol><symbol id="video-play" viewBox="0 0 100 100">
+<polygon points="31.9,71.1 31.9,28.9 74.1,50 "></polygon>
+<circle cx="50" cy="50" r="48"></circle>
+</symbol><symbol id="white-lock">
+<path fill="#fff" d="m3,9h1V6a5,5 0 0,1 12,0V9h1v11H3M14,9V6a4,4 0 1,0-8,0v3"></path>
+</symbol><symbol id="youtube-logo" viewBox="0 0 72 72"><title>youtube-logo</title><g id="Layer_2" data-name="Layer 2"><g id="Layer_1-2" data-name="Layer 1"><g id="white_circle" data-name="white circle"><path class="cls-1" d="M36,0A36,36,0,1,0,72,36,36,36,0,0,0,36,0Z"></path></g><path class="cls-2" d="M56.3,26.37a5,5,0,0,0-3.54-3.56C49.64,22,37.14,22,37.14,22s-12.51,0-15.63.84A5,5,0,0,0,18,26.37c-.83,3.14-.83,9.69-.83,9.69s0,6.55.83,9.69a5,5,0,0,0,3.54,3.5c3.12.84,15.63.84,15.63.84s12.5,0,15.62-.84a4.94,4.94,0,0,0,3.54-3.5c.84-3.14.84-9.69.84-9.69S57.14,29.51,56.3,26.37ZM33.05,42V30.11l10.45,6L33.05,42Z"></path></g></g></symbol></svg></div> 
+  <!-- Sitewide Banner Container -->
+  <div id="sitewide-banner" style="display:none;"></div>
+  <!--Common Header Start-->
+  <section class="site-header" role="banner">
+    <div class="inner-header">
+        <a class="skip-nav" href="#page-top">Skip to main content</a>
+        <a class="logo" href="/" title="Home" rel="home" id="headerLogo">
+            <img src="/media/mccms/site-assets/faviconslogo/MCCMS_Logo_Black_New.svg" alt="Mayo Clinic College of Medicine and Science logo" title="Link to Home" width="300" height="42">
+        </a>
+        <!-- secondary-navigation--desktop -->
+        <div class="secondary-navigation--desktop">
+            <div class="secondary-navigation__triggers">
+                <a id="mega_search" href="javascript:void(0)" class="secondary-navgiation menu-trigger menu-trigger--search" role="button" aria-label="Open or close site search">
+                    <span class="svg-icon">
+                        <svg>
+                            <use xlink:href="#search"></use>
+                        </svg>
+                    </span>
+                    <span class="svg-icon close-menu">
+                        <svg>
+                            <use xlink:href="#close"></use>
+                        </svg>
+                    </span>
+                    <span class="search__text">Search</span>
+                </a>
+                <!-- .sitewide-search -->
+        <div class="sitewide-search" role="search">
+           <form action="/search/" method="get" id="sitewide-search-form" class="header-form">
+            <label for="site-wide-search-text" class="sr">Search College of Medicine and Science</label>
+            <input type="text" placeholder="Search Site" id="site-wide-search-text" name="searchStudioQuery">
+            <button type="submit" class="button--small">
+                  <span class="sr-text">Search</span>
+                  <span class="search-icon svg-icon">
+                    <svg aria-hidden="true" focusable="false">
+                      <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#search"></use>
+                    </svg>
+                  </span>
+            </button>
+           </form>
+        </div><!-- // .sitewide-search -->
+                <a id="universal_contact" href="/admissions-and-tuition/contact/" class="secondary-navgiation">Contact</a>
+                <a id="universal_visit" href="/admissions-and-tuition/visit/" class="secondary-navgiation" aria-label="Visit Mayo Clinic">Visit</a>
+                <a id="mobile_menu" href="javascript:void(0)" class="secondary-navgiation menu-trigger menu-trigger--main-nav" role="button" aria-label="Open or close site navigation">
+                    <span class="svg-icon" aria-label="Open">
+                        <svg>
+                            <use xlink:href="#menu"></use>
+                        </svg>
+                    </span>
+                    <span class="svg-icon close-menu" aria-label="Close">
+                        <svg>
+                            <use xlink:href="#close"></use>
+                        </svg>
+                    </span>
+                </a>
+                <a id="mega_log_in" href="javascript:void(0)" class="secondary-navgiation menu-trigger menu-trigger--login" aria-expanded="false" aria-controls="user-login-desktop">
+                    Log&nbsp;In
+                    <span class="svg-icon" aria-hidden="true">
+                         <svg>
+                              <use xlink:href="#arrow-down"></use>
+                         </svg>
+                    </span>
+                </a>
+
+                <!-- .user-login desktop -->
+                <div id="user-login-desktop" class="user-login-desktop" hidden="">
+                    <ul>
+                       <li><a href="https://mccms.elluciancrmrecruit.com/Apply/Account/Login" class="external-link">Application for Admission<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li><li><a href="https://edlinkplus.mayo.edu/" class="external-link">Student/Faculty Portal<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li><li><a href="https://mayo.medhub.com/index.mh" class="external-link">MedHub<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li><li><a href="https://learninghub.mayo.edu/" class="external-link">Learning Hub (Brightspace)<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li><li><a href="https://ce.mayo.edu/" class="external-link">Continuous Professional Development<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li>
+                    </ul>
+                </div>
+                <!-- // .user-login desktop -->
+            </div>
+        </div><!-- // secondary-navigation--desktop -->
+    </div>
+</section>
+<!-- header-navigation -->
+<!-- header-navigation -->
+<section class="header-navigation">
+  <nav class="main-nav" aria-labelledby="primarynavlabel">
+    <span class="sr" id="primarynavlabel">Main site navigation</span>
+
+    <ul>
+      <!-- Home -->
+      <li>
+        <a id="mega_home" title="Mayo Clinic Education homepage" href="/" class="main-link">
+          Home
+        </a>
+      </li>
+
+      <!-- Academics -->
+      <li data-path="/academics/" class="active has-mega-menu">
+        <a id="mega_academics" href="/academics/" class="main-link has-dropdown" aria-controls="mega-menu-academics" aria-expanded="false">
+          Academics
+          <span class="svg-icon accordion-more" aria-hidden="true">
+            <svg><use xlink:href="#arrow-down"></use></svg>
+          </span>
+        </a>
+
+        <div class="mega-menu" id="mega-menu-academics" hidden="">
+          <div class="mega-menu-inner">
+            <p class="mega-section-link__mobile">
+              <a href="/academics/">
+                Academics
+                Section Overview
+              </a>
+            </p>
+            <section class="mega-links">
+ <div class="mega-head top" role="heading" aria-level="4">Academic programs</div>
+ <ul>
+<li><a id="mega_residencies_fellowships" href="/academics/residencies-and-fellowships/">Residencies and fellowships</a>
+<p class="small">350+ GME programs in all medical and surgical specialties</p>
+</li>
+<li><a id="mega_health_sciences" href="/academics/health-sciences-education/">Health sciences education</a>
+<p class="small">200+ programs, internships, and rotations in 50+ health sciences fields</p>
+</li>
+<li><a id="mega_school_of_medicine" href="/academics/mayo-clinic-alix-school-of-medicine/">Mayo Clinic Alix School of Medicine</a>
+<p class="small">M.D. and M.D.-Ph.D. degrees</p>
+</li>
+<li><a id="mega_biomedical_research" href="/academics/biomedical-research-training/">Biomedical research training</a>
+<p class="small">Ph.D. and master's degrees in biomedical sciences</p>
+</li>
+<li><a id="mega_continuous_professional_development" title="Mayo Clinic School of Continuous Professional Development" href="https://ce.mayo.edu/" target="_blank" rel="noopener noreferrer" class="external-link">Continuous professional development<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a>
+<p class="small">Continuing education courses for medical professionals</p>
+</li>
+<li><a id="mega_visiting_medical_students" href="/academics/visiting-medical-student-clerkships/">Visiting medical student clerkships</a>
+<p class="small">Elective clinical rotations for visiting medical students</p>
+</li>
+<li><a id="mega_nonclinical" href="/academics/non-clinical-education/">Non-clinical education programs</a>
+<p class="small">Internships, experiences, and opportunities for learners</p>
+</li>
+</ul>
+</section>
+<section class="mega-links">
+ <div class="mega-head top" role="heading" aria-level="4">Learner services and support</div>
+ <ul>
+<li><a id="mega_academic_support_wellness" href="/academics/academic-support-and-wellness/">Academic support and well-being</a></li>
+<li><a title="Mayo Clinic Harper Family Foundation Artificial Intelligence Education in Medicine Program" href="https://education.mayo.edu/mayo-clinic-harper-family-foundation-artificial-intelligence-education-in-medicine-program/" target="_blank" rel="noopener" class="external-link">Artificial intelligence training<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li>
+<li><a href="/academics/office-of-education-engagement-and-outreach/">Office of Education Engagement and Outreach</a></li>
+<li><a id="mega_libraries" href="/academics/libraries/">Libraries</a></li>
+<li><a href="/academics/microsurgery-training-center/">Microsurgery Training Center</a></li>
+<li><a id="mega_simulation_centers" href="/academics/simulation-centers/">Simulation centers</a></li>
+</ul>
+<div class="mega-head" role="heading" aria-level="4">What sets us apart</div>
+<ul>
+<li><a id="mega_choosing_mayo_clinic" href="/about/choosing-mayo-clinic/">Choosing Mayo Clinic</a>
+<p class="small">Learning environment, research and patient care, rankings, faculty</p>
+</li>
+</ul>
+</section>
+<section class="mega-card-small">
+<a id="mega_academics_browse_programs" href="/academics/" class="card">
+  <figure>
+    <img loading="lazy" src="https://pxl-mayoedu.terminalfour.net/filters:quality(75)/prod01/channel_2/media/mccms/content-assets/mega-menu/find-program-3675660_0001-menu.jpg" alt="Mayo Clinic physician drawing on whiteboard">
+  </figure>
+  <div class="card-inner">
+    <div class="mega-head">See all programs</div>
+    <p>Search and filter our more than 400 programs.</p>
+    <span class="button">Browse programs</span>
+  </div>
+</a>
+</section>
+          </div>
+        </div>
+      </li>
+
+      <!-- Admissions -->
+      <li data-path="/admissions-and-tuition/" class="has-mega-menu">
+        <a id="mega_admissions" href="/admissions-and-tuition/" class="main-link has-dropdown" aria-controls="mega-menu-admissions" aria-expanded="false">
+          Admissions and Tuition
+          <span class="svg-icon accordion-more" aria-hidden="true">
+            <svg><use xlink:href="#arrow-down"></use></svg>
+          </span>
+        </a>
+
+        <div class="mega-menu" id="mega-menu-admissions" hidden="">
+          <div class="mega-menu-inner">
+            <p class="mega-section-link__mobile">
+              <a href="/admissions-and-tuition/">
+                Admissions and Tuition
+                Section Overview
+              </a>
+            </p>
+            <section class="mega-links">
+ <div class="mega-head top" role="heading" aria-level="4">Residencies and fellowships</div>
+ <ul>
+<li><a style="display: inline;" id="mega_mcsgme_admissions" href="/academics/residencies-and-fellowships/admissions-and-benefits/">Admissions</a> • <a style="display: inline;" id="mega_mcsgme_stipend" href="/academics/residencies-and-fellowships/admissions-and-benefits/stipend-and-benefits/">Stipend and benefits</a></li>
+</ul>
+<div class="mega-head" role="heading" aria-level="4">Health sciences education</div>
+<ul>
+<li><a id="mega_mcshs_admissions" href="/academics/health-sciences-education/admissions/">Admissions and tuition</a></li>
+</ul>
+<div class="mega-head" role="heading" aria-level="4">Mayo Clinic Alix School of Medicine</div>
+<ul>
+<li><a style="display: inline;" id="mega_mcsom_admissions" href="/academics/mayo-clinic-alix-school-of-medicine/md-program/how-to-apply/">Admissions</a> • <a style="display: inline;" id="mega_mcsom_tuition" href="/academics/mayo-clinic-alix-school-of-medicine/md-program/tuition-and-aid/">Tuition and aid</a></li>
+</ul>
+<div class="mega-head" role="heading" aria-level="4">Biomedical research training</div>
+<ul>
+<li><a id="mega_mcgsbs_admissions" href="/academics/biomedical-research-training/admissions-and-benefits/">Admissions and benefits</a></li>
+</ul>
+<div class="mega-head" role="heading" aria-level="4">Visiting medical student clerkships</div>
+<ul>
+<li><a href="/academics/visiting-medical-student-clerkships/application-process/">Admissions</a></li>
+</ul>
+</section>
+<section class="mega-links">
+ <div class="mega-head top" role="heading" aria-level="4">Admissions and financial aid support</div>
+ <ul>
+<li><a href="/admissions-and-tuition/financial-aid/">Financial aid</a>
+<p class="small">How to apply for aid, services we provide, grants, scholarships, and loans</p>
+</li>
+<li><a id="mega_registrar" href="/admissions-and-tuition/registrar/">Registrar</a>
+<p class="small">Academic records, education verifications, and transcript requests</p>
+</li>
+<li><a id="mega_immigrationvisas" href="/admissions-and-tuition/immigration-and-visas/">Immigration and visas</a>
+<p class="small">Visa classifications, requirements, and forms for international applicants</p>
+</li>
+</ul>
+<div class="mega-head" role="heading" aria-level="4">Get in touch</div>
+<ul>
+<li><a href="/admissions-and-tuition/contact/">Contact</a>
+<p class="small">Contact our admissions and recruitment staff</p>
+</li>
+<li><a href="/admissions-and-tuition/visit/">Visit</a>
+<p class="small">Experience our campus environment through a virtual visit</p>
+</li>
+</ul>
+</section>
+<section class="mega-card-small">
+<a id="mega_admissions_browse_programs" href="/academics/" class="card">
+  <figure>
+    <img loading="lazy" src="https://pxl-mayoedu.terminalfour.net/filters:quality(75)/prod01/channel_2/media/mccms/content-assets/mega-menu/choosing-mayo-clinic-3660130-0025R-menu.jpg" alt="A Mayo Clinic researcher engages with learners in the laboratory">
+  </figure>
+  <div class="card-inner">
+    <div class="mega-head"></div>
+    <p>Our programs have a wide range of admissions requirements, application processes, costs, benefits and financial aid options. Find your program to see the most relevant information.</p>
+    <span class="button">Browse programs</span>
+  </div>
+</a>
+</section>
+          </div>
+        </div>
+      </li>
+
+      <!-- Campus and Community -->
+      <li data-path="/campus-and-community/" class="has-mega-menu">
+        <a id="mega_campus" href="/campus-and-community/" class="main-link has-dropdown" aria-controls="mega-menu-campus" aria-expanded="false">
+          Campus and Community
+          <span class="svg-icon accordion-more" aria-hidden="true">
+            <svg><use xlink:href="#arrow-down"></use></svg>
+          </span>
+        </a>
+
+        <div class="mega-menu" id="mega-menu-campus" hidden="">
+          <div class="mega-menu-inner">
+            <p class="mega-section-link__mobile">
+              <a href="/campus-and-community/">
+                Campus and Community
+                Section Overview
+              </a>
+            </p>
+            <section class="mega-card-small">
+<a id="mega_campus_arizona" href="/campus-and-community/arizona/" class="card">
+  <figure>
+    <img loading="lazy" src="https://pxl-mayoedu.terminalfour.net/filters:quality(75)/prod01/channel_2/media/mccms/content-assets/mega-menu/mayo-clinic-arizona-3180811-0001-menu.jpg" alt="Mayo Clinic campus in Arizona exterior facilities photo">
+  </figure>
+  <div class="card-inner">
+    <div class="mega-head">Phoenix/Scottsdale, Arizona</div>
+    <p>Our growing campus in the sun-drenched desert southwest.</p>
+    <span class="button">Explore</span>
+  </div>
+</a>
+</section><section class="mega-card-small">
+<a id="mega_campus_florida" href="/campus-and-community/florida/" class="card">
+  <figure>
+    <img loading="lazy" src="https://pxl-mayoedu.terminalfour.net/filters:quality(75)/prod01/channel_2/media/mccms/content-assets/mega-menu/mayo-clinic-florida-jax-davis-bldg-menu.jpg" alt="Mayo Clinic campus in Florida exterior facilities photo">
+  </figure>
+  <div class="card-inner">
+    <div class="mega-head">Jacksonville, Florida</div>
+    <p>Team medicine and science in the state's largest city.</p>
+    <span class="button">Explore</span>
+  </div>
+</a>
+</section><section class="mega-card-small">
+<a id="mega_campus_minnesota" href="/campus-and-community/minnesota/" class="card">
+  <figure>
+    <img loading="lazy" src="https://pxl-mayoedu.terminalfour.net/filters:quality(75)/prod01/channel_2/media/mccms/content-assets/mega-menu/mayo-clinic-minnesota-MEYR6203R-menu.jpg" alt="Mayo Clinic campus in Rochester exterior facilities photo">
+  </figure>
+  <div class="card-inner">
+    <div class="mega-head">Rochester, Minnesota</div>
+    <p>Where it all began more than 150 years ago.</p>
+    <span class="button">Explore</span>
+  </div>
+</a>
+</section><section class="mega-card-small">
+<a id="mega_campus_healthsystem" href="/campus-and-community/mayo-clinic-health-system/" class="card">
+  <figure>
+    <img loading="lazy" src="https://pxl-mayoedu.terminalfour.net/filters:quality(75)/prod01/channel_2/media/mccms/content-assets/mega-menu/mayo-clinic-health-system-3632732-0026-menu.jpg" alt="Mayo Clinic Health System exterior facilities photo">
+  </figure>
+  <div class="card-inner">
+    <div class="mega-head">Mayo Clinic Health System</div>
+    <p>Serving more than 60 communities in Minnesota, Wisconsin and Iowa.</p>
+    <span class="button">Explore</span>
+  </div>
+</a>
+</section>
+          </div>
+        </div>
+      </li>
+
+      <!-- About -->
+      <li data-path="/about/" class="has-mega-menu">
+        <a id="mega_about" href="/about/" class="main-link has-dropdown" aria-controls="mega-menu-about" aria-expanded="false">
+          About
+          <span class="svg-icon accordion-more" aria-hidden="true">
+            <svg><use xlink:href="#arrow-down"></use></svg>
+          </span>
+        </a>
+
+        <div class="mega-menu" id="mega-menu-about" hidden="">
+          <div class="mega-menu-inner">
+            <p class="mega-section-link__mobile">
+              <a href="/about/">
+                About
+                Section Overview
+              </a>
+            </p>
+            <section class="mega-links">
+ <div class="mega-head top" role="heading" aria-level="4">College profile</div>
+ <ul>
+<li><a id="mega_history" href="/about/college-profile/history/">History</a></li>
+<li><a id="mega_hlc_accreditation" href="/about/college-profile/higher-learning-commission-accreditation/">Higher Learning Commission accreditation</a></li>
+<li><a id="mega_consumer_information_disclosures" href="/about/college-profile/consumer-information-and-disclosures/">Consumer information and disclosures</a></li>
+</ul>
+<div class="mega-head" role="heading" aria-level="4">Headlines and highlights</div>
+<ul>
+<li><a id="mega_news" href="/about/news/">News center</a></li>
+<li><a href="/about/news/commencement/">Commencement</a></li>
+</ul>
+</section>
+<section class="mega-links">
+ <div class="mega-head top" role="heading" aria-level="4">Centers and services</div>
+ <ul>
+<li><a id="mega_alumni" href="/about/alumni-center/">Alumni center</a>
+<p class="small">Alumni associations for our graduates</p>
+</li>
+<li><a href="https://executiveeducation.mayo.edu/" class="external-link">Executive Education<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a>
+<p class="small">Healthcare administration courses for leaders and medical education consulting for organizations</p>
+</li>
+<li><a id="mega_academy" href="/academy/">Academy of Educational Excellence</a>
+<p class="small">Resources, recognition, and support for Mayo Clinic faculty and educators</p>
+</li>
+</ul>
+</section>
+<section class="mega-card-small">
+<a id="mega_about_choosing" href="/about/choosing-mayo-clinic/" class="card last-link">
+  
+  <div class="card-inner">
+    <div class="mega-head">Choosing Mayo Clinic</div>
+    <p>Learning environment, research and patient care, rankings, faculty, and vision and values</p>
+    <span class="button">Learn more</span>
+  </div>
+</a>
+</section>
+          </div>
+        </div>
+      </li>
+    </ul>
+
+    <!-- Mobile login -->
+    <ul class="mobile-nav-links">
+      <li class="mobile-nav-link has-mega-menu">
+        <a id="mega_log_in" href="javascript:void(0)" class="has-dropdown has-icon" aria-controls="mega-menu-login" aria-expanded="false">
+          <span class="svg-icon pre-icon" aria-hidden="true">
+            <svg><use xlink:href="#person-invert-white"></use></svg>
+          </span>
+          Log In
+          <span class="svg-icon accordion-more" aria-hidden="true">
+            <svg><use xlink:href="#arrow-down"></use></svg>
+          </span>
+        </a>
+
+        <div class="mega-menu" id="mega-menu-login" hidden="">
+          <div class="mega-menu-inner">
+            <div class="mega-links">
+              <ul>
+                <li><a href="https://mccms.elluciancrmrecruit.com/Apply/Account/Login" class="external-link">Application for Admission<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li><li><a href="https://edlinkplus.mayo.edu/" class="external-link">Student/Faculty Portal<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li><li><a href="https://mayo.medhub.com/index.mh" class="external-link">MedHub<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li><li><a href="https://learninghub.mayo.edu/" class="external-link">Learning Hub (Brightspace)<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li><li><a href="https://ce.mayo.edu/" class="external-link">Continuous Professional Development<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </nav>
+</section>
+<!-- // .header-navigation -->
+  <!--Common Header End-->
+  <nav class="program-nav" aria-labelledby="sectiontitleid"><div class="program-nav__title"><span class="sr">Browse up a level:</span><a href="/academics/non-clinical-education/"><span class="svg-icon"><svg class=""><use xlink:href="#arrow-down"></use></svg></span>Non-Clinical Education</a><span class="sr">Navigation menu for the following sub-section:</span><h1 id="sectiontitleid">Clinical Research Internship Study Program  <span class="sr">Application Process</span></h1></div></nav><div class="program-nav__wrapper"><div class="program-nav__nav" role="navigation" aria-labelledby="secondary-nav-label"> 
+<span id="secondary-nav-label" class="sr">
+  Secondary Navigation
+</span>
+    <ul><li><a href="/academics/non-clinical-education/clinical-research-internship-study-program-florida/">Overview</a></li><li><span class="currentbranch0"><a href="/academics/non-clinical-education/clinical-research-internship-study-program-florida/application-process/" aria-current="page">Application Process</a></span></li><li><a href="/academics/non-clinical-education/clinical-research-internship-study-program-florida/frequently-asked-questions/">Frequently Asked Questions</a></li><li><a href="/academics/non-clinical-education/clinical-research-internship-study-program-florida/stipend-and-housing/">Stipend and Housing</a></li>    </ul>
+</div></div><!--Section Heading-->
+  <!--Hero Image/Video-->
+  <main class="main-content main-content--sidebar-right" role="main">
+    <section class="main-content-body" aria-label="Page main content"><section id="page-top" tabindex="-1"><div class="sr">Page Content</div></section>
+     <div class="main-content-body__inner">
+       <!--Search text crawl start--><section class="gen-content-column-wrapper">
+  <div class="gen-content-column general-content">
+    <span id="d.en.132548"></span>
+    <!--
+    
+    <h2 class="gen-content-heading">Application Process</h2>
+    
+    -->
+    <h2 class="gen-content-heading">Application Process</h2>
+  <div><p>Applications open November 1 and close January 15 at 11:59 p.m. EST. Please review the below information for eligibility requirements and application instructions before applying.</p>
+<h3>Prerequisites</h3>
+<p>To be eligible for the internship, you must:</p>
+<ul>
+<li>Must be 18 years old by start of the program</li>
+<li>Have a GPA of at least 3.5 on a 4.0 scale</li>
+<li>Have completed your freshman year of college prior to the start of the program</li>
+<li>Be currently enrolled in, or a recent graduate of, an accredited U.S. college or university.&nbsp;
+<ul>
+<li>Recent graduates must have graduated within 13 months of the CRISP start date. While CRISP primarily serves undergraduate students and recent graduates, a limited number of positions may be awarded to exceptional applicants enrolled in graduate degree programs (e.g., MPH, MHA, MBA).</li>
+<li>Applicants who have already matriculated into a professional degree program (e.g. MD, DO, DDS, PharmD, PhD) are not eligible for CRISP.</li>
+</ul>
+</li>
+<li>U.S. citizen, U.S. Legal Permanent Resident, Refugee, or Asylee and any foreign nationals who do not require visa sponsorship now or in the future. <span data-teams="true">Mayo Clinic does not provide visa sponsorship for CRISP participants.</span>
+<ul>
+<li>If you are an F-1 student, we strongly recommend speaking with your international student office or&nbsp;&nbsp; Designated School Official (DSO) before applying for a particular program to determine whether the program meets your institution’s requirements for CPT/OPT authorization. Acceptance into the program does not guarantee that you will be able to obtain the authorization required to participate.</li>
+</ul>
+</li>
+<li>Individuals who have already completed two summers in the CRISP program are not eligible to apply.&nbsp;</li>
+</ul>
+<p>&nbsp;</p>
+<h3>Application instructions</h3>
+<p>Complete the following steps to apply:</p>
+<ol>
+<li>Create an account to begin the online <a href="https://mccms.elluciancrmrecruit.com/Apply/Account/Login" target="_blank" rel="noopener" class="external-link">Application for Admission<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a>. Select the following when creating an account:
+<ul>
+<li>School of Study - Office of Non-Clinical Education Programs</li>
+<li>Area of Interest - Clinical Research Internship Study Program (CRISP)</li>
+</ul>
+</li>
+<li>Once logged on, select <strong>Create a New Application</strong></li>
+<li>Select <strong>Start a Mayo Clinic College of Medicine and Science Experience Application</strong></li>
+<li>Complete each section of the application and submit</li>
+<li>After submission:
+<ul>
+<li>Select the <strong>View</strong>&nbsp;button next to your application</li>
+<li>Select the <strong>Supplemental Items and Documents</strong>&nbsp;tab
+<ul>
+<li>Upload your supplemental items. Listed Below.</li>
+<li>Complete the <strong>Recommendation Request</strong> section</li>
+</ul>
+</li>
+</ul>
+</li>
+</ol>
+<h4>Additional required items</h4>
+<ul>
+<li><strong>Essay: </strong>Include the following and then upload it in the Supplemental Items section:
+<ul>
+<li><span data-teams="true">In 500 words or less, write about how your personal and educational experiences have shaped your interest in exploring healthcare and research careers.</span></li>
+</ul>
+</li>
+<li><strong>Unofficial college transcripts:</strong> They must include the current GPA and may be uploaded in the Supplemental Items area.</li>
+<li><strong>Recent CV/resume.</strong></li>
+<li><strong>Letter of Recommendation: </strong>This is required and must be completed in the Recommendation Request section. The recommender will receive an email with a link to upload a letter.
+<ul>
+<li>Professional: References should be individuals who are/were an authority figure in your current/previous schooling or place of employment.</li>
+<li>Generally, the longer the relationship with the letter writer the stronger the letter of recommendation. For example: High school sports coach for three years versus professor of one semester.</li>
+</ul>
+</li>
+<li aria-setsize="-1" data-leveltext="%1." data-font="" data-listid="5" data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559685&quot;:360,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;singleLevel&quot;}" data-aria-posinset="6" data-aria-level="1"><strong><span data-contrast="auto">Video submission: </span></strong><span data-contrast="auto">Submit a video response to the prompt using these <span><a href="/media/mccms/content-assets/academics/office-of-nonclinical-education/Video-Submission-Guidelines.pdf" class="document-link">video submission guidelines (PDF)<svg aria-hidden="true" class="document-link__icon" data-name="32x32-Guides" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><path d="M21.41406,2H5V30H27V7.58594ZM25,28H7V4H20.58594L25,8.41406Z"></path><path d="M17 21.586L17 8 15 8 15 21.586 11.707 18.293 10.293 19.707 16 25.414 21.707 19.707 20.293 18.293 17 21.586z"></path></svg></a></span>. The video must be no longer than two minutes. Include an accessible URL or shareable link in the<strong> </strong></span>Supplemental Items<span data-contrast="auto"><strong> </strong>section.</span></li>
+<li aria-setsize="-1" data-leveltext="%1." data-font="" data-listid="5" data-list-defn-props="{&quot;335552541&quot;:0,&quot;335559685&quot;:360,&quot;335559991&quot;:360,&quot;469769242&quot;:[65533,0],&quot;469777803&quot;:&quot;left&quot;,&quot;469777804&quot;:&quot;%1.&quot;,&quot;469777815&quot;:&quot;singleLevel&quot;}" data-aria-posinset="6" data-aria-level="1"><strong>ORC ID (Open Researcher and Contributor ID):</strong> The ORCID allows you to create a unique author identifier for yourself to specifically identify your publications.
+<ul>
+<li><a href="https://orcid.org/register" target="_blank" rel="noopener" class="external-link">Register at ORCID<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a>. After the registration, you will be given a 16-digit ORCID identifier and will need to include in your submission.</li>
+</ul>
+</li>
+</ul></div>
+  </div>
+</section><!--Search text crawl end-->
+<nav aria-label="breadcrumb" style="padding: 0px 20px; margin-bottom: 10px;" class="footer-breadcrumbs"><a href="/academics/">Academics</a>&nbsp;▸&nbsp;<a href="/academics/non-clinical-education/">Non-Clinical Education</a>&nbsp;▸&nbsp;<a href="/academics/non-clinical-education/clinical-research-internship-study-program-florida/">Clinical Research Internship Study Program </a>&nbsp;▸&nbsp;Application Process</nav>
+      </div>
+    </section>
+    <div class="main-content-sidebar" role="complementary"> 
+      <div class="sidebar-content">
+
+  <h3>Contact</h3>
+                                                                                          
+  <p>Mayo Clinic Office of Non-Clinical Education Programs<br>Email: <a href="mailto:crisp@mayo.edu">crisp@mayo.edu</a></p>
+
+
+
+                                                                                         
+
+
+</div>
+    </div><!-- // .main-content-sidebar-right -->
+<section class="mayo-lightbox" aria-label="Media viewer for images and video">
+  <div class="mayo-lightbox-column"> 
+    <a role="button" href="javascript:void(0)" class="mayo-lightbox__close">
+      <span class="svg-icon close-menu">
+        <svg>
+          <use xlink:href="#close"></use> 
+        </svg>
+      </span>
+      <span class="icon-text">Close</span> 
+    </a>
+    <div class="mayo-lightbox__player">
+
+    </div>
+</div><!-- // .mayo-lightbox-gallery -->
+</section>
+    
+</main><!-- // .main-content -->
+	
+    <footer class="site-footer" role="contentinfo">
+<div class="to-top"> 
+    <div class="to-top-inner">
+        <a class="to-top__link page-top-link" id="page-top-link6656" title="Back to top of page" href="#page-top"> 
+            <span class="top-text">Back to top</span>   
+            <span class="svg-icon">
+            <svg class="">
+                <use xlink:href="#arrow-up"></use>  
+            </svg>
+            </span>
+        </a>
+    </div>
+</div>
+
+<a class="sticky-to-top__link page-top-link" id="page-top-link6656" title="Back to top of page" href="#page-top" tabindex="-1" aria-hidden="true"> 
+    <span class="sr">Back to top</span>   
+    <span class="svg-icon">
+    <svg class="">
+        <use xlink:href="#arrow-up"></use>  
+    </svg>
+    </span>
+</a>
+  <div class="inner-footer">
+    <section class="footer-link-list">
+  
+  <img src="https://pxl-mayoedu.terminalfour.net/prod01/channel_2/media/mccms/site-assets/faviconslogo/MCCMS_Logo_White_New.svg" alt="Mayo Clinic Logo">
+  <h2>College of Medicine &amp; Science</h2>
+<p>200 First St. SW<br>Rochester, MN 55905<br><a id="footer_contact" href="/admissions-and-tuition/contact/" class="button">Contact us</a>&nbsp;&nbsp;<a id="footer_visit" href="/admissions-and-tuition/visit/" class="button">Visit</a></p>
+<div><a class="social-icon" title="College of Medicine and Science Facebook" href="https://www.facebook.com/mayocliniccollege" aria-label="College of Medicine and Science Facebook"><img loading="lazy" class=" " src="/media/mccms/content-assets/icons/icon-facebook-logo-white-circle.svg" alt="College of Medicine and Science Facebook"></a><a class="social-icon" title="College of Medicine and Science Instagram" href="https://www.instagram.com/mayocliniccollege/" aria-label="College of Medicine and Science Instagram"><img loading="lazy" class=" " src="/media/mccms/content-assets/icons/instagram-logo-white.svg" alt="College of Medicine and Science Instagram"></a></div>
+</section><section class="footer-link-list">
+  <h3>Campus locations</h3>
+  
+  <ul id="footer-campus-list">
+<li><a id="footer_minnesota" href="/campus-and-community/minnesota/">Rochester, Minnesota</a></li>
+<li><a id="footer_florida" href="/campus-and-community/florida/">Jacksonville, Florida</a></li>
+<li><a id="footer_arizona" href="/campus-and-community/arizona/">Phoenix/Scottsdale, Arizona</a></li>
+</ul>
+<p><img loading="lazy" class=" " src="/media/mccms/content-assets/mega-menu/mayo-clinic-3-locations-map.png" alt="Mayo Clinic has destination medical centers in Minnesota, Arizona, and Florida"></p>
+</section><section class="footer-link-list">
+  <h3>Schools</h3>
+  
+  <ul>
+<li><a id="footer_mcsom" href="/academics/mayo-clinic-alix-school-of-medicine/">Mayo Clinic Alix School of Medicine</a></li>
+<li><a id="footer_mcsgme" href="/academics/residencies-and-fellowships/">Mayo Clinic School of Graduate Medical Education</a></li>
+<li><a id="footer_mcshs" href="/academics/health-sciences-education/">Mayo Clinic School of Health Sciences</a></li>
+<li><a id="footer_mcgsbs" href="/academics/biomedical-research-training/">Mayo Clinic Graduate School of Biomedical Sciences</a></li>
+<li><a id="footer_mcscpd" href="https://ce.mayo.edu/" target="_blank" rel="noreferrer" class="external-link">Mayo Clinic School of Continuous Professional Development<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li>
+</ul>
+</section><section class="footer-link-list">
+  <h3>More from Mayo Clinic</h3>
+  
+  <ul>
+<li><a id="footer_patient_care" href="https://www.mayoclinic.org/" target="_blank" rel="noreferrer" class="external-link">Patient care and health information<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li>
+<li><a id="footer_research" href="https://www.mayo.edu/research" target="_blank" rel="noreferrer" class="external-link">Research labs and clinical trials<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li>
+<li><a id="footer_giving" href="https://www.mayoclinic.org/giving-to-mayo-clinic" target="_blank" rel="noreferrer" class="external-link">Giving and philanthropy<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li>
+<li><a id="footer_medical_professionals" href="https://www.mayoclinic.org/medical-professionals" target="_blank" rel="noreferrer" class="external-link">For medical professionals<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li>
+<li><a id="footer_jobs" href="https://jobs.mayoclinic.org/" target="_blank" rel="noreferrer" class="external-link">Job openings<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li>
+</ul>
+</section>
+<p class="footer-copyright">Any use of this site constitutes your agreement to the Terms and Conditions and Privacy Policies linked below.</p>
+    <ul class="footer-links">
+<li><a href="https://www.mayoclinic.org/about-this-site/terms-conditions-use-policy" target="_blank" rel="noreferrer" class="external-link">Terms and Conditions<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li><li><a href="https://www.mayoclinic.org/about-this-site/privacy-policy" target="_blank" rel="noreferrer" class="external-link">Privacy Policy<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li><li><a href="https://www.mayoclinic.org/documents/notice-of-nondiscrimination/doc-20425440" target="_blank" rel="noreferrer" class="external-link">Notice of Nondiscrimination<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a></li>
+    <li><a aria-haspopup="true" aria-controls="mayo-privacy-consent-banner" href="javascript:void(0);" onclick="Bootstrapper.gateway.openBannerCustom();">Manage Cookies</a></li></ul>
+<p class="footer-copyright">A single copy of these materials may be reprinted for noncommercial personal use only. "Mayo," "Mayo Clinic," "MayoClinic.org," "Mayo Clinic Healthy Living," and the triple-shield Mayo Clinic logo are trademarks of Mayo Foundation for Medical Education and Research.</p>
+	
+    			<script>
+    (function(a,b,c,d) {
+        a='//tagdelivery.mayoclinic.org/mccollege/prod/utag.js ';
+        b=document;c='script';d=b.createElement(c);d.src=a;
+        d.type='text/java'+c;d.async=true;
+        a=b.getElementsByTagName(c)[0];a.parentNode.insertBefore(d,a)})();
+  </script>
+
+		
+    <p class="footer-copyright"><a class="t4Edit-page external-link" href="https://cms.college.mayo.edu/terminalfour/page/directEdit#edit/2/en/21090">©<span class="sr">Opens in new tab</span> <svg aria-hidden="true" class="external-link__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19,12v10H2V5H12v2H4v13h13V12h2ZM14,2v2h4.585938l-7.292969,7.292969,1.414062,1.414062,7.292969-7.292969v4.585938h2V2H14Z"></path></svg></a>   1998-<script>document.write(new Date().getFullYear())</script>2026 Mayo Foundation for Medical Education and Research. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- <script src="/media/mccms/site-assets/javascript/scripts.min.11-2-26.js"></script> -->
+<script src="/media/mccms/site-assets/javascript/scripts.min.11-2-26.js?version=171.0"></script>
+<script>
+function vidDefer() {
+var vidDefer = document.getElementsByTagName('iframe');
+    for (var i=0; i<vidDefer.length; i++) {
+    if(vidDefer[i].getAttribute('data-src') && vidDefer[i].closest("div").className != 'hidden-embed') {
+    vidDefer[i].setAttribute('src',vidDefer[i].getAttribute('data-src'));
+    } }
+}
+window.onload = vidDefer;</script>
+      
+      
+      
+  
+  <script src="/media/mccms/site-assets/javascript/t4extra.js?version=66.0"></script><!--t4extra.js-->
+         
+ 
+  
+  
+  <!-- Configurable Script Include -->
+<script id="sitewide-config" data-domain="https://college.mayo.edu" data-feed="https://college.mayo.edu/sitewide-banner/emergency.json"></script>
+<script src="/media/mccms/site-assets/javascript/sitewide-banner.js?version=4.0"></script>
+
+
+<div id="mayo-privacy-consent-banner" class="mayo-privacy-popup" role="dialog" aria-modal="true" aria-labelledby="mayo-privacy-title" aria-describedby="mayo-privacy-descrip" aria-hidden="true" data-nosnippet="true">   <h2 class="hide-title-no" id="mayo-privacy-title">     Cookies on mayoclinic.org   </h2>   <p id="mayo-privacy-descrip">     Cookies help us give you the best experience. Necessary cookies are required     for the site to work. Optional cookies help us improve the site and show you     personalized ads. YouTube and Kaltura videos on our site may also use     cookies.   </p>   <!--  <p>        </p> -->   <div id="privacy-popup-controls-div">     <div class="mayo-button-container">       <a href="#" id="mayo-privacy-update-preferences" class="un-link" aria-haspopup="true" aria-controls="mayo-pref-popup" onclick="Bootstrapper.gateway.closeBannerCustom();Bootstrapper.gateway.openModalCustom()">Customize cookie preferences</a>       <button type="button" id="mayo-privacy-opt-out" class="mayo-primary-button" onclick="Bootstrapper.gateway.closeBannerCustom();Bootstrapper.gateway.closeBannerOptOutCustom()">         Reject additional cookies       </button>       <button type="button" id="mayo-privacy-opt-in" class="mayo-primary-button" onclick="Bootstrapper.gateway.closeBannerCustom();Bootstrapper.gateway.closeBannerOptInCustom()">         Accept additional cookies       </button>     </div>   </div> </div><div class="mayo-priv-pref" role="dialog" aria-modal="true" aria-labelledby="mayo-pref-title" aria-describedby="mayo-privacy-pref" aria-hidden="true" id="mayo-pref-popup" data-nosnippet="true">   <!--   <button     id="mayo-privacy-close"     class="mayo-close-btn"     type="button"     onclick="Bootstrapper.gateway.closePreferenceCookieValues()"   >     x   </button>-->    <h2 class="" id="mayo-pref-title">Manage cookie preferences</h2>   <p class="" id="mayo-pref-sub">     We use 4 types of cookies. Read our     <a href="https://www.mayoclinic.org/about-this-site/privacy-policy">privacy policy</a>     to see how we collect, use, share, and protect your information.   </p>    <div class="mayo-privacy-box">     <div>       <svg id="caution" width="18" height="18" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">         <path d="M11 0.5C13.0767 0.5 15.1068 1.11581 16.8335 2.26957C18.5602 3.42332 19.906 5.0632 20.7007 6.98182C21.4955 8.90045 21.7034 11.0116 21.2982 13.0484C20.8931 15.0852 19.8931 16.9562 18.4246 18.4246C16.9562 19.8931 15.0852 20.8931 13.0484 21.2982C11.0116 21.7034 8.90045 21.4955 6.98182 20.7007C5.0632 19.906 3.42332 18.5602 2.26957 16.8335C1.11581 15.1068 0.5 13.0767 0.5 11C0.503121 8.21618 1.61037 5.54728 3.57883 3.57883C5.54728 1.61037 8.21618 0.503121 11 0.5ZM11 20C12.78 20 14.5201 19.4722 16.0001 18.4832C17.4802 17.4943 18.6337 16.0887 19.3149 14.4442C19.9961 12.7996 20.1743 10.99 19.8271 9.24419C19.4798 7.49836 18.6226 5.89471 17.364 4.63604C16.1053 3.37737 14.5016 2.5202 12.7558 2.17293C11.01 1.82567 9.20038 2.0039 7.55585 2.68508C5.91131 3.36627 4.50571 4.51983 3.51677 5.99987C2.52784 7.47991 2 9.21997 2 11C2.00273 13.3861 2.95182 15.6737 4.63905 17.3609C6.32629 19.0482 8.61389 19.9973 11 20ZM10.25 5.75H11.75V13.25H10.25V5.75ZM10.25 17H11.75V15.5H10.25V17Z" fill="#002443"></path>       </svg>     </div>     <div>       <span class="label">Strictly necessary cookies</span>       <p>         These cookies are required for the site to work and can’t be switched         off. They manage things like site security, legal compliance, and         remembering your progress in forms.       </p>     </div>   </div>   <div class="mayo-privacy-box">     <div>       <input class="" type="checkbox" id="mayo-analytics" name="mayo-preferences">     </div>     <div>       <label for="mayo-analytics">Functional and Analytical Cookies</label>       <p>         Checking this box allows us to enhance your experience by remembering         your preferences and collecting information about how you interact with         our site. This helps us improve usability, content, and overall         performance for all users.       </p>     </div>   </div>    <div class="mayo-privacy-box">     <div>       <input class="" type="checkbox" id="mayo-advertising" name="mayo-preferences">     </div>     <div>       <label for="mayo-advertising">Advertising Cookies</label>       <p>         Checking this box allows us to show you more relevant ads based on your         interests. These cookies help limit repeat ads and make sure ads display         properly. Advertising is limited to Mayo Clinic and our third party         partners and affiliates. Mayo Clinic will never sell any data that we collect through advertising cookies.       </p>     </div>   </div>    <div class="mayo-privacy-box">     <div>       <input class="" type="checkbox" id="mayo-video" name="mayo-preferences">     </div>     <div>       <label for="mayo-video">Video player cookies</label>       <p>         Some pages of our site include videos hosted on Kaltura and YouTube.         Checking this box will allow you to view their videos on this website,         and enable those platforms and Mayo Clinic to collect information about         your viewing behavior for analytics and advertising purposes. If you         choose not to enable this setting, Mayo Clinic will not collect your         information and videos will be replaced with external links to the         hosting sites.       </p>     </div>   </div>    <div class="mayo-privacy-box btns">     <button type="button" id="mayo-privacy-save" class="mayo-primary-button" onclick="Bootstrapper.gateway.saveNewCookieValues()">       Save preferences     </button>   </div> </div><div id="mayo-privacy-overlay" aria-hidden="true" data-nosnippet="true" style="display: none;"></div></body></html>

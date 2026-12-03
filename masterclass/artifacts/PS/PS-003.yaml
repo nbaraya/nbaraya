@@ -1,0 +1,619 @@
+id: PS-003
+series: Personal Statement Masterclass
+subseries: Complete before-and-after rewrites
+title: |
+  Complete personal statement reconstruction: the pharmacy technician who buried her best story
+format: rewrite
+stage:
+- primary
+status: in_review
+fictional: true
+applicants:
+- APL-010
+sources:
+- SRC-AMCAS-GUIDE
+summary: |
+  A polished but generic personal statement from a fictional pharmacy technician is taken apart and rebuilt. You will see the editor's questions, the answers that were hiding in her fact sheet, every change aligned with its factual basis, and the things we chose not to do.
+metadata:
+  alt_titles:
+  - |
+    I rebuilt a personal statement from scratch (without inventing anything)
+  - Her best story was one sentence in paragraph five
+  thumbnail: |
+    Split screen: left, the original essay with "lifelong dream" circled in red; right, a pharmacy refill screen showing "30-day supply / 50 days." Text: "The story was in the refills."
+  youtube_description: |
+    A complete personal statement reconstruction, from first draft to final version. The applicant (fictional) has worked thousands of hours as a pharmacy technician, but her draft opens with her grandfather's heart attack and spends more words on 24 hours of cardiology shadowing than on her actual job.
+
+    In this video we:
+    - read the original and find the problems an inexperienced reader would miss (including an observation she couldn't have made)
+    - go through the questions an editor asks BEFORE rewriting, and the answers that change everything
+    - rebuild the essay paragraph by paragraph, with every revised claim traced back to the applicant's facts
+    - list what we deliberately did NOT do: no added drama, no fancier vocabulary, no invented outcomes
+
+    All applicants, essays and patients are fictional and for teaching only. Do not copy any part of these essays. This is educational material, not a prediction of any admissions outcome.
+  duration_min: 28
+  audience: |
+    Applicants with a complete draft, especially those with substantial work experience (gap-year, nontraditional, clinical employment) who aren't sure what to cut.
+  objective: |
+    Students will be able to interview themselves about their own draft, rebuild the essay around their most significant evidence, and revise without inventing facts or losing their voice.
+  related:
+  - PS-001
+  - PS-002
+  - PS-004
+  - PS-005
+presenter_notes:
+  hook: |
+    This essay has no grammar problems, a clear structure, and a family story in line one. It also leaves out the best thing she's ever done. Can you find where it's hiding?
+  objective: |
+    Show that full reconstruction starts with questions, not sentences, and that a much stronger essay can come entirely from facts the applicant already had.
+  discussion_points:
+  - |
+    Read the original once without annotations and give an honest first impression; most viewers will think it's decent.
+  - |
+    Point to the applicant summary: thousands of pharmacy hours vs. one paragraph in fifth position.
+  - |
+    The waiting-room detail: an observation she couldn't have made. Ask viewers to check their own openings the same way.
+  - |
+    Interview table: pause on the med sync and "why not pharmacy" rows; these are the turning points.
+  - |
+    Rewrite: walk through pairs 3–8 (the new material) more slowly than the deletions.
+  - |
+    Voice: read one original sentence and one revised sentence aloud; ask which sounds like a person.
+  - |
+    Changes table: point out that every row has a fact-sheet basis, including the deletions.
+  - |
+    What we did NOT do: spend time here; it's what separates editing from ghostwriting.
+  highlight:
+  - |
+    Original ¶1: "watching the doctors and nurses work tirelessly to save his life"
+  - 'Original ¶5: "Helping with our medication synchronization program"'
+  - |
+    Revision ¶2: "a 30-day supply, and she was refilling it about every 50 days"
+  - 'Revision ¶3: "not every gap is a story" and the two script questions'
+  - 'Revision ¶5: Gail''s remark'
+  - 'Revision ¶8: "46 hours of shadowing is not enough to be sure"'
+  reveal_sequence:
+  - The original essay (annotations off), then the viewer questions
+  - 'Reveal Step 1: the editor interview'
+  - 'Reveal Step 2: four structural problems'
+  - 'Reveal: Original and revision, aligned (turn on revision notes)'
+  - 'Reveal: The revision, read straight through'
+  - 'Reveal: What we deliberately did NOT do'
+  - 'Reveal: Trade-offs and reasonable disagreements'
+  - Principles
+  caveats:
+  - |
+    Everything is fictional; say so at the start and when showing the revision.
+  - |
+    Character limits come from a fact still pending verification; refer to "the AMCAS limit" rather than quoting a number as settled.
+  - |
+    Don't present the revision as the one correct version, and don't suggest it guarantees anything.
+  - |
+    Do not encourage viewers to borrow the pharmacy story or the structure; the lesson is the process.
+  key_lessons:
+  - Interview before you edit; the best material is often in the answers.
+  - Allocate space by significance, not prestige.
+  - One changed behavior beats a list of claimed qualities.
+  - Answer the obvious alternative path your record raises.
+  - Edit toward the applicant's own voice, and don't invent anything.
+sections:
+- type: callout
+  kind: fiction
+  body: |
+    Nadia Haddad, Linden Street Pharmacy, Carver Falls, Western Plains State University and every person and patient here are fictional. Her essay was never submitted anywhere. Study the process, not the story.
+- type: text
+  step: present
+  heading: How to use this page
+  body: |
+    Read the original essay first, with the annotations off, and decide what you think of it. Then look at the applicant summary and answer the questions. The editor interview, the analysis and the revision are hidden in Recording mode so you can predict before you see them.
+- type: dossier
+  step: present
+  heading: Applicant summary (fictional)
+  metrics:
+  - label: Degree
+    value: B.S. Biology, 2024
+  - label: GPA
+    value: 3.58 (science 3.49)
+  - label: MCAT
+    value: '512'
+  - label: Pharmacy technician
+    value: ~7,300 hrs, 2021–present
+  - label: Shadowing
+    value: Cardiology 24 hrs; family medicine 46 hrs
+  - label: Other
+    value: Hospital volunteer ~90 hrs; zebrafish lab ~350 hrs
+  body: |
+    Nadia is 24, applying after two years working full-time at an independent community pharmacy in her small hometown, where she worked part-time throughout college. She asked for help because her draft "sounds like everyone else's" but she couldn't say why.
+- type: essay
+  step: present
+  heading: The original essay (annotated)
+  label: Personal statement — Nadia's original draft (fictional)
+  char_limit_fact: amcas_personal_statement_chars
+  paragraphs:
+  - text: |
+      I was twelve years old when my grandfather had a heart attack. I remember sitting in the hospital waiting room, watching the doctors and nurses work tirelessly to save his life. When the doctor finally came out to tell us he was going to be okay, I saw the relief on my father's face and realized the incredible power physicians have to change people's lives. From that day on, becoming a doctor has been my lifelong dream.
+    annotations:
+    - kind: question
+      highlight: "watching the doctors and nurses work tirelessly to save his life"
+      title: Where was she sitting?
+      body: |
+        She places herself in the waiting room, then reports watching the care team work. Those two things rarely happen together: families in a waiting room usually cannot see treatment. A reader may not consciously catch this, but it is the kind of detail that makes an opening sound reconstructed from other essays rather than remembered. **Editor's question for the applicant:** what do you actually remember from that night?
+    - kind: weakness
+      highlight: "becoming a doctor has been my lifelong dream"
+      title: Stock motivation, stated as a conclusion
+      body: |
+        A twelve-year-old's resolution is offered as the reason for a career. The essay never returns to anything she learned about medicine from that event, so the motive rests on the phrase alone. Phrases like "lifelong dream" are common enough in personal statements that many readers skim past them. **Principle:** a motive needs evidence from adult experience, not a date of origin.
+    - kind: note
+      highlight: "I was twelve years old when my grandfather had a heart attack."
+      title: Why this draft looks fine at first
+      body: |
+        Clean sentences, chronological order, no errors, a family stake in the first line. An inexperienced reader might call this a solid draft. The problems are not in the grammar; they are in what was chosen and what was left out.
+  - text: |
+      In the summer of 2022, I had the opportunity to shadow an interventional cardiologist at Mercer Valley Medical Center, the same hospital that had treated my grandfather. Watching him perform cardiac catheterizations, I witnessed firsthand the transformative power of medicine. In a matter of minutes, a blocked artery was opened and a patient's life was changed forever. I was amazed by his skill and his calm under pressure, and I knew I wanted to be able to make that kind of difference for my own patients one day.
+    annotations:
+    - kind: weakness
+      highlight: "I witnessed firsthand the transformative power of medicine"
+      title: Spectator language
+      body: |
+        This sentence (one of the stock phrases our standards flag) describes watching, and the next sentence describes an outcome she could not have followed. Twenty-four hours of observation receive a full paragraph, the same weight as the essay's only mention of years of work.
+    - kind: question
+      highlight: "a patient's life was changed forever"
+      title: What did she see of this patient?
+      body: |
+        "Changed forever" is a claim about a long-term outcome. Did she meet the patient, see them after the procedure, learn anything about their life? If not, the sentence is an assumption about cardiology in general. **Editor's question:** tell me about one patient you saw there.
+    - kind: note
+      highlight: "the same hospital that had treated my grandfather"
+      title: Connective tissue doing the work of meaning
+      body: |
+        This link makes the essay feel unified, but the coincidence of location does not show anything about the applicant. Tidy links can hide the absence of a real throughline.
+  - text: |
+      To gain more patient exposure, I volunteered at St. Brendan Regional Hospital, where I transported patients and assisted with discharges. Through these interactions, I learned that every patient is unique and has their own story. Even something as simple as a conversation during a wheelchair ride could brighten a patient's day. This experience taught me the importance of compassion and showed me that healing involves more than just medicine.
+    annotations:
+    - kind: weakness
+      highlight: "I learned that every patient is unique and has their own story."
+      title: Generic insight
+      body: |
+        Nearly every applicant could write this sentence, and nothing in the paragraph shows which patient or what story. A reader cannot tell whether her understanding or behavior changed. **Alternative:** one specific interaction, or a sentence cut to make room for something that did change her thinking.
+    - kind: note
+      highlight: "could brighten a patient's day"
+      title: Hypothetical, not an event
+      body: |
+        "Could" signals a general possibility. Did it happen? With whom? Watch for conditional verbs in your own drafts: they often stand in for a memory you don't have.
+  - text: |
+      I also wanted to understand the science behind medicine, so I joined a developmental biology lab studying fin regeneration in zebrafish. Research was challenging, and many of my experiments did not work the first time. However, I learned to persevere and to think critically when troubleshooting problems. Presenting my poster at our undergraduate research symposium taught me how to communicate complex ideas clearly. Research showed me that medicine is constantly evolving, and I want to be a physician who contributes to that progress.
+    annotations:
+    - kind: weakness
+      highlight: "Research showed me that medicine is constantly evolving"
+      title: A leap the paragraph doesn't earn
+      body: |
+        A zebrafish fin-regeneration project is linked to a claim about medicine in general, and then to a wish to "contribute to that progress." The reader has no evidence of the applicant's scientific thinking: no question, no troubleshooting decision. This paragraph is probably better told in the Work/Activities entry, where the details fit.
+    - kind: weakness
+      highlight: "I learned to persevere and to think critically"
+      title: Two competencies named, neither shown
+      body: |
+        Naming a quality is not evidence of it. A single example of a failed PCR and what she changed would do more than both adjectives.
+  - text: |
+      Throughout college and since graduating, I have worked as a pharmacy technician at Linden Street Pharmacy. This job has taught me attention to detail, time management, and how to work as part of a team in a fast-paced environment. I have also learned how important medication adherence is for patient outcomes. Helping with our medication synchronization program has shown me how small changes can make a big difference in patients' lives. Working closely with pharmacists and communicating with doctors' offices has given me a deeper understanding of the healthcare system.
+    annotations:
+    - kind: strength
+      highlight: "Throughout college and since graduating"
+      title: The biggest commitment in the file
+      body: |
+        This phrase covers years of work and thousands of hours (see the applicant summary), yet it shows up in paragraph five. A reader skimming would not realize this is the applicant's main experience.
+    - kind: weakness
+      highlight: "attention to detail, time management, and how to work as part of a team in a fast-paced environment"
+      title: Résumé skills list
+      body: |
+        These are job-posting phrases. They tell the reader the job was demanding but nothing about how this applicant thinks. Note how the list replaces the more interesting question: what does a pharmacy technician notice that others don't?
+    - kind: question
+      highlight: "Helping with our medication synchronization program"
+      title: The most promising phrase in the essay
+      body: |
+        What is the program, what does "helping" mean, and was there a moment it mattered? "Helping with" may understate her role. **Editor's questions:** who runs the list? Was there a time a call or a refill history changed something?
+    - kind: question
+      highlight: "how small changes can make a big difference in patients' lives"
+      title: Which change? Which patient?
+      body: |
+        A generalization that signals an experience without telling it. When you see this kind of sentence in your own draft, it usually means a story is hiding behind it.
+  - text: |
+      Balancing work and school was not always easy, and there were semesters when my grades did not reflect my potential. However, these challenges taught me resilience and time management, and I am proud of the upward trend in my academic performance.
+    annotations:
+    - kind: weakness
+      highlight: "there were semesters when my grades did not reflect my potential"
+      title: Vague about a weakness, which invites the reader to imagine worse
+      body: |
+        The transcript will show the grades anyway. A vague sentence makes readers guess; a brief factual clause (what happened, what changed) or nothing at all is usually better. "Resilience" is then claimed rather than shown.
+  - text: |
+      All of these experiences have solidified my desire to become a physician. I want to combine my passion for helping others with my love of science to care for patients the way my grandfather's doctors cared for him. I know the path ahead will be demanding, but I am ready to dedicate my life to medicine and to making a meaningful difference in the lives of my patients.
+    annotations:
+    - kind: weakness
+      highlight: "my passion for helping others with my love of science"
+      title: Interchangeable conclusion
+      body: |
+        Two stock phrases joined. This sentence would fit any applicant in any year. Because the essay never established what kind of helping or which science, the conclusion has nothing specific to gather up.
+    - kind: note
+      highlight: "the way my grandfather's doctors cared for him"
+      title: A callback to an opening she can't support
+      body: |
+        Returning to the opening creates a sense of closure, but she does not know how those doctors cared for him; she was in the waiting room. Frame endings are not wrong, but they need something real in the frame.
+    - kind: weakness
+      highlight: "making a meaningful difference"
+      title: Stock phrase
+      body: Flagged in our standards. It promises impact without saying what kind.
+- type: questions
+  step: reason
+  heading: Before you look at the analysis
+  items:
+  - |
+    What is your honest first impression of this draft? Would an inexperienced reader call it good?
+  - |
+    Compare the applicant summary with the essay. Which experience gets the most words, and which has the most hours?
+  - |
+    Is there any sentence in paragraph 1 you would want to check with the applicant? Why?
+  - Which sentences could appear unchanged in another applicant's essay?
+  - |
+    Write five questions you would ask Nadia before changing a single sentence.
+  - |
+    What question will a reader almost certainly have about someone with her work history that the essay never answers?
+- type: table
+  step: analysis
+  reveal: true
+  heading: 'Step 1: the editor interview (before any rewriting)'
+  caption: |
+    Every answer below comes from the locked fact sheet (applicants/APL-010.yaml). Where the sheet has no answer, the revision makes no claim.
+  columns:
+  - Question asked
+  - Why the editor asked
+  - Answer (fact sheet)
+  - What the revision does
+  rows:
+  - - |
+      What do you actually remember from the night of your grandfather's heart attack? Is it why you want to be a doctor?
+    - ¶1 reports observations a waiting-room visitor couldn't make.
+    - |
+      The waiting room, the vending machine, her father being quiet. A doctor came out; she doesn't remember what was said. "I put it first because every essay I read online starts with a family member in the hospital. It's not really why I want to do this."
+    - Cut.
+  - - Tell me about one patient you saw in cardiology.
+    - ¶2 claims a patient's life "changed forever."
+    - |
+      "I mostly watched screens. I couldn't tell you much about any of the patients." Included because it "sounded like real medicine."
+    - Cut to one clause.
+  - - What does "helping with" the med sync program mean? Who runs it?
+    - ¶5's most promising phrase is also its vaguest.
+    - |
+      Gail started it in October 2024. Nadia built the spreadsheet and has owned the monthly calls since; the list went from 22 to about 70 patients.
+    - Opens the essay; role stated accurately, Gail credited.
+  - - Was there ever a time a call or a refill history changed something?
+    - '"Small changes can make a big difference" usually hides a story.'
+    - |
+      The blood pressure refills: a 30-day supply refilled every ~50 days; half pills on days she felt fine; lightheaded on standing; dose lowered after Gail called the prescriber.
+    - Becomes ¶2.
+  - - What did you assume before you knew the reason?
+    - A change in understanding needs a before.
+    - |
+      She assumed the patient was forgetting. She used to say "noncompliant" the way people at the counter do.
+    - 'Included, with her own limit: "not every gap is a story."'
+  - - Did you do anything differently afterward?
+    - Changed behavior is stronger evidence than a stated lesson.
+    - She rewrote the script's opening question, with Gail's approval.
+    - Included.
+  - - Has the new question caught other problems? How many?
+    - To avoid overstating impact.
+    - 'No count. Her estimate: "a few people a month."'
+    - Included with "I haven't counted."
+  - - Do you know whether her blood pressure improved?
+    - To avoid implying a rescue.
+    - No. Only that her refills have been on time since.
+    - Stated as unknown.
+  - - Have you ever made a mistake at work?
+    - Tests honesty and shows how she relates to safety checks.
+    - |
+      2022: wrong quantity at data entry, caught by Gail at verification; she now reads quantities aloud.
+    - Included in ¶4.
+  - - |
+      You've spent years in a pharmacy alongside a pharmacist you admire. Why not pharmacy school?
+    - The obvious question a reader will have, unanswered in the original.
+    - |
+      She seriously considered it. Gail's remark: "You always want to know why the doctor picked it. I just want to know if it's safe."
+    - Becomes ¶5.
+  - - Did you shadow anyone you left out?
+    - Drafts often omit experiences that seem less impressive.
+    - |
+      46 hours with Dr. Reyes in family medicine: the night-shift visit and the grocery bag of pill bottles.
+    - Replaces cardiology in ¶6.
+  - - Anything readers should know about the C+ in organic chemistry?
+    - ¶6 is vague about grades.
+    - |
+      She was working 20–25 hrs/week; she moved to evening/weekend shifts to keep afternoons for a study group; B+, then A-, then a 3.78 for junior and senior year.
+    - One factual sentence.
+  - - What kind of medicine, and where?
+    - The original's conclusion has no direction.
+    - |
+      Family or internal medicine, undecided; drawn to a small town like Carver Falls, not certain.
+    - Hedged in ¶8.
+  - - Did you train other technicians on the calls?
+    - Would show leadership if true.
+    - Unknown; the sheet has nothing.
+    - Not claimed.
+- type: critique
+  step: analysis
+  reveal: true
+  heading: 'Step 2: four structural problems that line editing would not fix'
+  items:
+  - passage: |
+      "I remember sitting in the hospital waiting room, watching the doctors and nurses work tirelessly to save his life."
+    problem: |
+      The opening is borrowed (she told the editor she copied the pattern from online essays), and it contains an observation she couldn't have made. The conclusion then circles back to it.
+    why: |
+      The first paragraph sets how much a reader trusts what follows. Readers may not catch the impossibility, but they will recognize the template. A reader who does catch it may wonder what else is embellished. It also gives the wrong answer to "why medicine?": a childhood event instead of the adult experience that actually drives her.
+    alternative: Cut it. Open on the work she knows best, in plain language.
+    principle: |
+      Check every observation in your essay: could you have physically seen or heard this? If you can't place yourself there, cut it or say what you actually remember.
+  - passage: |
+      Space allocation: 24 hours of cardiology get a full paragraph; years of pharmacy work get one paragraph in fifth position, mostly a skills list.
+    problem: |
+      Space was allocated by how impressive something sounds, not by how much it mattered. The essay's best story is reduced to "small changes can make a big difference."
+    why: |
+      Readers infer what matters to you from where you spend your words. Here the essay implies that procedures she watched once matter more than work she has done for years. It also wastes the one experience where she shows judgment.
+    alternative: |
+      Interview first ("was there a time a call changed something?"), then rebuild around the answer.
+    principle: |
+      Allocate space by significance to you and evidence you can provide, not by prestige.
+  - passage: |
+      "every patient is unique" / "the importance of compassion" / "I learned to persevere" / "attention to detail, time management"
+    problem: |
+      Every paragraph follows the same template: activity, then a quality claimed. None of the qualities is shown.
+    why: |
+      A reader cannot tell this applicant apart from anyone else who volunteered, did research, or held a job. Competency claims without evidence read as a checklist.
+    alternative: |
+      Replace the lesson sentences with one changed behavior: she rewrote the script question. That single action is evidence of noticing, reflection and responsibility, and it doesn't need to name any of them.
+    principle: |
+      Show something you now do differently. The reader will name the quality.
+  - passage: 'Missing: any answer to "why a physician rather than a pharmacist?"'
+    problem: |
+      Her record raises an obvious alternative path that the essay never addresses.
+    why: |
+      Someone with thousands of pharmacy hours and a pharmacist mentor will be asked this, in writing or in an interview. Silence can read as not having thought about it. She has thought about it, and her answer is one of the strongest things in the fact sheet.
+    alternative: |
+      Gail's remark plus the Dr. Reyes visits: she wants to be in the room where the plan is made and can be changed.
+    principle: |
+      Find the obvious question your record raises and answer it before the reader asks.
+- type: rewrite
+  step: improve
+  reveal: true
+  heading: Original and revision, aligned
+  char_limit_fact: amcas_personal_statement_chars
+  original_label: Original (paragraphs reordered to align)
+  revised_label: Revision
+  pairs:
+  - original: |
+      I was twelve years old when my grandfather had a heart attack. I remember sitting in the hospital waiting room, watching the doctors and nurses work tirelessly to save his life. When the doctor finally came out to tell us he was going to be okay, I saw the relief on my father's face and realized the incredible power physicians have to change people's lives. From that day on, becoming a doctor has been my lifelong dream.
+    revised: ''
+    note: |
+      Removed. In the editor interview she said she remembers the waiting room and the vending machine, not the care, and that the event is "not really why I want to do this."
+  - original: |
+      In the summer of 2022, I had the opportunity to shadow an interventional cardiologist at Mercer Valley Medical Center, the same hospital that had treated my grandfather. Watching him perform cardiac catheterizations, I witnessed firsthand the transformative power of medicine. In a matter of minutes, a blocked artery was opened and a patient's life was changed forever. I was amazed by his skill and his calm under pressure, and I knew I wanted to be able to make that kind of difference for my own patients one day.
+    revised: ''
+    note: |
+      Removed (24 hours, mostly watching monitors). It survives as one clause in ¶7 and belongs in Work/Activities.
+  - original: |
+      Throughout college and since graduating, I have worked as a pharmacy technician at Linden Street Pharmacy. This job has taught me attention to detail, time management, and how to work as part of a team in a fast-paced environment. I have also learned how important medication adherence is for patient outcomes. Helping with our medication synchronization program has shown me how small changes can make a big difference in patients' lives. Working closely with pharmacists and communicating with doctors' offices has given me a deeper understanding of the healthcare system.
+    revised: |
+      Part of my job at Linden Street Pharmacy is a spreadsheet. Since October 2024 I have run our medication synchronization list, which lines up each patient's refills so they can pick everything up on one day a month. Five to seven days before that day, I call. I ask about new medications, dose changes, hospital stays, anything that might affect the order. Mostly people tell me their grandson is visiting. Every so often it's something.
+    note: |
+      The pharmacy paragraph moves from fifth to first. "Helping with" becomes "I have run," which is what the fact sheet says she does; Gail is credited for starting the program in ¶2 and ¶3.
+  - original: ''
+    revised: |
+      In spring 2025 I was adding a woman in her seventies to the list and lined up her fill history. Her blood pressure pill was a 30-day supply, and she was refilling it about every 50 days. My first thought was that she was forgetting doses. I flagged it for Gail, our pharmacist and the owner, and she asked me to bring it up on the sync call. When I asked whether she was taking it every day, the patient told me she took half a pill on days she felt fine, because the full pill made her lightheaded when she stood up in the morning. She hadn't told her doctor because she didn't want to bother him. I passed that to Gail, Gail called the prescriber's office, and the dose was lowered. On the next month's call she said the new ones were fine.
+    note: |
+      New: the refill story the original compressed into "small changes can make a big difference." Every step comes from the fact sheet, including her wrong first assumption.
+  - original: ''
+    revised: |
+      I had read that 50-day gap as a memory problem. It turned out to be the only place her side effect was written down. Before that, I used the word "noncompliant" the way people at the counter usually do, as if it meant the patient didn't care. I don't assume that anymore. Sometimes people really do just forget; not every gap is a story. But the call script had opened with "Are you taking everything as prescribed?" and almost everyone said yes. With Gail's approval, I changed it to "Are there any pills you skip or cut, even sometimes?" I haven't counted, but a few people a month now tell me something they hadn't mentioned before, and I pass it to Gail. I don't know whether that patient's blood pressure is better. I know her refills have come in on time since.
+    note: |
+      New reflection: an assumption, how it changed, the limit on the change, and the behavior that changed (the script). The outcome she does not know is stated as unknown.
+  - original: ''
+    revised: |
+      I'm a technician, so I don't counsel patients or decide anything about their medications. My part is to notice and hand it to someone who can. I take that part seriously, partly because of a mistake I made in 2022, when I entered the wrong quantity on a prescription. Gail caught it at verification and it never reached the patient. Since then I read every quantity out loud before I pass a prescription on, which my coworkers think is very funny. It taught me why the checks exist.
+    note: |
+      New: the limits of her role and the 2022 error. This paragraph shows judgment and honesty without claiming either by name.
+  - original: ''
+    revised: |
+      For a while I seriously considered pharmacy school. Gail is the person I most admire at work. Then, in the summer of 2025, after I asked her, again, why a prescriber had picked one drug over another, she laughed and said, "You always want to know why the doctor picked it. I just want to know if it's safe." She wasn't giving me advice, but she was right.
+    note: |
+      New: the answer to the question her record raises, why medicine rather than pharmacy.
+  - original: ''
+    revised: |
+      I had seen what she meant that winter, during 46 hours shadowing Dr. Hollis Reyes, a family physician at Hollow Creek Family Health. A man with diabetes admitted he wasn't checking his sugar and was missing doses. Dr. Reyes didn't lecture him. She asked what a normal day looked like, found out he worked nights at a warehouse, and moved his medication to fit when he actually slept. Another afternoon a patient brought every pill bottle she owned in a grocery bag, and Dr. Reyes went through them one at a time and found two duplicates. I recognized both conversations. They were the ones I try to have over the phone, except Dr. Reyes was in the room, and she could change the plan.
+    note: |
+      Family medicine shadowing replaces cardiology. The original left these 46 hours out entirely; they connect directly to her pharmacy work.
+  - original: |
+      To gain more patient exposure, I volunteered at St. Brendan Regional Hospital, where I transported patients and assisted with discharges. Through these interactions, I learned that every patient is unique and has their own story. Even something as simple as a conversation during a wheelchair ride could brighten a patient's day. This experience taught me the importance of compassion and showed me that healing involves more than just medicine.
+    revised: ''
+    note: |
+      Folded into one clause in ¶7. No patient interaction from this role changed her thinking (fact sheet: "not formative").
+  - original: |
+      I also wanted to understand the science behind medicine, so I joined a developmental biology lab studying fin regeneration in zebrafish. Research was challenging, and many of my experiments did not work the first time. However, I learned to persevere and to think critically when troubleshooting problems. Presenting my poster at our undergraduate research symposium taught me how to communicate complex ideas clearly. Research showed me that medicine is constantly evolving, and I want to be a physician who contributes to that progress.
+    revised: ''
+    note: Folded into one clause in ¶7, in her own words about what she liked.
+  - original: |
+      Balancing work and school was not always easy, and there were semesters when my grades did not reflect my potential. However, these challenges taught me resilience and time management, and I am proud of the upward trend in my academic performance.
+    revised: |
+      I worked 20 to 25 hours a week at the pharmacy through college, and my C+ in the first semester of organic chemistry shows how I handled that at first. I moved to evening and weekend shifts so I could keep afternoons for a study group, and my grades went up from there. I have also shadowed in cardiology, volunteered in hospital transport, and spent three semesters in a zebrafish lab, where I found out I liked troubleshooting PCR more than I liked the research questions.
+    note: |
+      Vague "semesters" replaced with one factual sentence about the C+ and what she changed. The other experiences get one sentence so the reader knows they exist.
+  - original: |
+      All of these experiences have solidified my desire to become a physician. I want to combine my passion for helping others with my love of science to care for patients the way my grandfather's doctors cared for him. I know the path ahead will be demanding, but I am ready to dedicate my life to medicine and to making a meaningful difference in the lives of my patients.
+    revised: |
+      I think I want to practice family or internal medicine, probably somewhere like Carver Falls, though 46 hours of shadowing is not enough to be sure. What I am sure about is the part of the work I want: asking the question that makes the true answer easy to say, and then being the person who can do something with it.
+    note: |
+      Stock conclusion replaced with a hedged career direction and a closing line that repeats the essay's real idea in her words.
+  changes:
+  - change: Cut the grandfather opening and the callback in the conclusion
+    why: |
+      The observations were ones she could not have made, and she does not consider the event her motivation. Keeping it would make the essay's foundation inaccurate.
+    fact_basis: |
+      Fact sheet `background.grandfather_event`: in the waiting room; doesn't remember what the doctor said; "not really why."
+  - change: Cut the cardiology paragraph (one clause left in ¶7)
+    why: |
+      24 hours of watching monitors; she cannot describe a patient. Space goes to experiences she can actually discuss.
+    fact_basis: |
+      `experiences` › Cardiology shadowing: 24 hrs; "I mostly watched screens."
+  - change: Opened on the med sync list; "helping with" became "I have run"
+    why: |
+      The opening now carries the applicant's biggest commitment, and her real role.
+    fact_basis: |
+      `med_sync`: Gail started it Oct 2024; Nadia built the spreadsheet and owns the monthly calls; 5–7 days before sync date.
+  - change: |
+      "Mostly people tell me their grandson is visiting. Every so often it's something."
+    why: |
+      Sets an honest baseline (most calls are routine) in her own deadpan voice.
+    fact_basis: '`writing_characteristics` voice sample from the editor conversation.'
+  - change: Added the 30-day supply / 50-day refill story
+    why: The original's best experience, previously buried in a generalization.
+    fact_basis: |
+      `interactions.blood-pressure-refills`: spring 2025; woman in her seventies; half pills on days she felt fine; lightheaded on standing; dose lowered.
+  - change: Stated her first assumption ("she was forgetting doses")
+    why: |
+      Showing the wrong assumption is what makes the change in understanding visible.
+    fact_basis: |
+      Same interaction: "Nadia's first assumption: the patient was forgetting doses."
+  - change: Added the "noncompliant" reflection with its limit
+    why: |
+      Specific insight with a counterweight, so it doesn't overcorrect into a slogan.
+    fact_basis: |
+      `what_she_thinks`: used to say "noncompliant"; "Not every gap is a story."
+  - change: |
+      Added the script change and "a few people a month" with "I haven't counted"
+    why: |
+      A changed behavior is stronger evidence than a claimed lesson; the hedge matches what she actually knows.
+    fact_basis: |
+      `what_she_changed` (both script questions); `accomplishments`: her estimate, uncounted.
+  - change: |
+      Said she doesn't know the blood pressure outcome; refills on time since
+    why: Prevents an implied rescue story.
+    fact_basis: |
+      Interaction: "Her refills have been on schedule since"; `open_questions`: outcome unknown.
+  - change: Added role limits and the 2022 quantity error
+    why: |
+      Shows judgment and honesty; explains why she treats noticing as a responsibility.
+    fact_basis: |
+      `responsibilities`: techs don't counsel; `interactions.quantity-error`: caught at verification, reads quantities aloud, coworkers tease her.
+  - change: Answered "why not pharmacy?" with Gail's remark
+    why: Her record raises this question, and the original left it unanswered.
+    fact_basis: |
+      `interactions.gail-remark`: summer 2025, quoted line, said laughing, after she asked again; seriously considered PharmD.
+  - change: Replaced cardiology with two family medicine scenes
+    why: |
+      Shows the physician role she wants, connected to what she already does.
+    fact_basis: |
+      Family medicine shadowing: 46 hrs Jan–Mar 2025, Dr. Reyes; night-shift visit; grocery bag of bottles, two duplicates.
+  - change: One factual sentence on the C+ and the shift change
+    why: Context without apology; the transcript shows the grades anyway.
+    fact_basis: |
+      `academics.trend` and `work_during_school`: 20–25 hrs/week; C+ Orgo I; moved to evening/weekend shifts.
+  - change: Compressed hospital volunteering and research into one sentence
+    why: |
+      They belong in Work/Activities; she does not describe either as formative.
+    fact_basis: |
+      Hospital volunteer: "not formative"; research: "liked troubleshooting the PCR more than the questions."
+  - change: Hedged conclusion about specialty and setting
+    why: Matches what she actually knows about her direction.
+    fact_basis: |
+      `motivations`: family or internal medicine, undecided; "46 hours is not enough"; drawn to a small town like Carver Falls, not certain.
+  - change: |
+      Deleted every "taught me" sentence (compassion, perseverance, resilience, skills list)
+    why: |
+      Each claimed a quality without evidence. The revision shows behavior instead.
+    fact_basis: Deletion only; no new claim.
+- type: essay
+  step: improve
+  reveal: true
+  heading: The revision, read straight through
+  label: Personal statement — revision (fictional)
+  char_limit_fact: amcas_personal_statement_chars
+  paragraphs:
+  - text: |
+      Part of my job at Linden Street Pharmacy is a spreadsheet. Since October 2024 I have run our medication synchronization list, which lines up each patient's refills so they can pick everything up on one day a month. Five to seven days before that day, I call. I ask about new medications, dose changes, hospital stays, anything that might affect the order. Mostly people tell me their grandson is visiting. Every so often it's something.
+    annotations:
+    - kind: note
+      highlight: "Part of my job at Linden Street Pharmacy is a spreadsheet."
+      title: An unglamorous first line, on purpose
+      body: |
+        This is how Nadia talks about her work. It promises nothing dramatic, which makes the reader trust what follows.
+  - text: |
+      In spring 2025 I was adding a woman in her seventies to the list and lined up her fill history. Her blood pressure pill was a 30-day supply, and she was refilling it about every 50 days. My first thought was that she was forgetting doses. I flagged it for Gail, our pharmacist and the owner, and she asked me to bring it up on the sync call. When I asked whether she was taking it every day, the patient told me she took half a pill on days she felt fine, because the full pill made her lightheaded when she stood up in the morning. She hadn't told her doctor because she didn't want to bother him. I passed that to Gail, Gail called the prescriber's office, and the dose was lowered. On the next month's call she said the new ones were fine.
+  - text: |
+      I had read that 50-day gap as a memory problem. It turned out to be the only place her side effect was written down. Before that, I used the word "noncompliant" the way people at the counter usually do, as if it meant the patient didn't care. I don't assume that anymore. Sometimes people really do just forget; not every gap is a story. But the call script had opened with "Are you taking everything as prescribed?" and almost everyone said yes. With Gail's approval, I changed it to "Are there any pills you skip or cut, even sometimes?" I haven't counted, but a few people a month now tell me something they hadn't mentioned before, and I pass it to Gail. I don't know whether that patient's blood pressure is better. I know her refills have come in on time since.
+    annotations:
+    - kind: strength
+      highlight: "Sometimes people really do just forget; not every gap is a story."
+      title: The hedge that makes the insight credible
+      body: |
+        She revises her assumption without swinging to the opposite one. This is what nuanced reflection looks like in practice.
+  - text: |
+      I'm a technician, so I don't counsel patients or decide anything about their medications. My part is to notice and hand it to someone who can. I take that part seriously, partly because of a mistake I made in 2022, when I entered the wrong quantity on a prescription. Gail caught it at verification and it never reached the patient. Since then I read every quantity out loud before I pass a prescription on, which my coworkers think is very funny. It taught me why the checks exist.
+  - text: |
+      For a while I seriously considered pharmacy school. Gail is the person I most admire at work. Then, in the summer of 2025, after I asked her, again, why a prescriber had picked one drug over another, she laughed and said, "You always want to know why the doctor picked it. I just want to know if it's safe." She wasn't giving me advice, but she was right.
+    annotations:
+    - kind: note
+      highlight: "She wasn't giving me advice, but she was right."
+      title: Not an epiphany
+      body: |
+        The fact sheet records this as an offhand remark. The revision keeps it offhand rather than turning it into a turning point.
+  - text: |
+      I had seen what she meant that winter, during 46 hours shadowing Dr. Hollis Reyes, a family physician at Hollow Creek Family Health. A man with diabetes admitted he wasn't checking his sugar and was missing doses. Dr. Reyes didn't lecture him. She asked what a normal day looked like, found out he worked nights at a warehouse, and moved his medication to fit when he actually slept. Another afternoon a patient brought every pill bottle she owned in a grocery bag, and Dr. Reyes went through them one at a time and found two duplicates. I recognized both conversations. They were the ones I try to have over the phone, except Dr. Reyes was in the room, and she could change the plan.
+  - text: |
+      I worked 20 to 25 hours a week at the pharmacy through college, and my C+ in the first semester of organic chemistry shows how I handled that at first. I moved to evening and weekend shifts so I could keep afternoons for a study group, and my grades went up from there. I have also shadowed in cardiology, volunteered in hospital transport, and spent three semesters in a zebrafish lab, where I found out I liked troubleshooting PCR more than I liked the research questions.
+  - text: |
+      I think I want to practice family or internal medicine, probably somewhere like Carver Falls, though 46 hours of shadowing is not enough to be sure. What I am sure about is the part of the work I want: asking the question that makes the true answer easy to say, and then being the person who can do something with it.
+    annotations:
+    - kind: strength
+      highlight: "though 46 hours of shadowing is not enough to be sure"
+      title: Honest about the limits of her evidence
+      body: |
+        A reader who knows how little 46 hours can show will trust this more than a confident specialty declaration.
+- type: text
+  step: improve
+  reveal: true
+  heading: What we deliberately did NOT do
+  body: |
+    - **We didn't add drama.** The blood pressure story stays a refill gap and a phone call. There is no fall, no ER visit, no "she could have died." The fact sheet contains none of that, and the story works without it.
+    - **We didn't claim an outcome.** The revision says she doesn't know whether the patient's blood pressure improved, because she doesn't.
+    - **We didn't make her the hero.** Gail started the program, called the prescriber, and approved the script change. Nadia noticed, asked, and passed things on, and the essay says exactly that. Getting the credit right is part of what makes the reader believe her.
+    - **We didn't upgrade her vocabulary.** We kept "spreadsheet," "fill history," "flagged," and "which my coworkers think is very funny." We did not write "discerned," "adherence barriers," "patient-centered," or "health literacy." A consultant's vocabulary would make her sound like everyone else who hired one.
+    - **We didn't remove her hedges.** "I think," "probably," "I haven't counted," "not enough to be sure." An editor focused on sounding confident might cut them. Here they show she knows the limits of what she knows.
+    - **We didn't invent dialogue or detail.** The only quotations are ones in the fact sheet (Gail's remark and the two script questions). The patient's words are paraphrased, and she has no name or other identifying details.
+    - **We didn't keep a frame ending.** No return to the grandfather, no "full circle."
+    - **We didn't name competencies.** The words empathy, teamwork, resilience and compassion don't appear in the revision.
+    - **We didn't add heritage or hardship she didn't connect to her motivation.** The fact sheet mentions her family's Lebanese background; she doesn't use Arabic at work or link it to medicine, so it stays out.
+    - **We didn't write a grade apology.** One factual sentence, no "resilience."
+    - **We didn't fill the space.** The revision is about 4,260 characters. The limit is a ceiling, not a goal, and padding would have to come from somewhere the fact sheet doesn't support.
+- type: text
+  step: analysis
+  reveal: true
+  heading: Trade-offs and reasonable disagreements
+  body: |
+    This revision is stronger, but it is not the only defensible version, and it does not make any outcome more certain.
+
+    - **One story carries the essay.** A reader might want a second pharmacy interaction. The fact sheet has only one developed example, so the right move is another interview question ("was there another call like that?"), not invention.
+    - **Less science on the page.** Some editors would keep a sentence about her research to show scientific engagement. We judged that the lab is better told in Work/Activities, where she can describe the PCR troubleshooting she actually enjoyed. A reasonable editor could disagree.
+    - **The C+ sentence.** Some advisors would cut it so the essay doesn't draw attention to a grade. We kept it because 20–25 hours a week of work is important context and the sentence is short and factual. Either choice is defensible.
+    - **Humor.** "Which my coworkers think is very funny" is her voice. A few readers may find it too casual; we think it shows she doesn't take herself too seriously, but this is a judgment call.
+    - **Small-town interest is hedged.** If she applies to schools with a rural mission, her secondary essays will need more evidence than one hedged clause. The personal statement can't carry that alone.
+    - **What a rewrite can't fix:** her family medicine exposure is 46 hours. The revision is honest about that rather than hiding it.
+- type: text
+  step: generalize
+  heading: Principles you can use on your own draft
+  body: |
+    1. **Interview before you edit.** The best material in this case was in the answers to questions, not in the draft. Before rewriting a sentence, list the questions a stranger would ask about every claim.
+    2. **Allocate space by significance, not prestige.** If your biggest commitment shows up in paragraph five, ask why.
+    3. **Check every observation.** Could you have seen or heard it from where you were? Borrowed openings often fail this test.
+    4. **Replace lesson sentences with one changed behavior.** "I changed the question I ask" is evidence. "I learned the importance of compassion" is a claim.
+    5. **Answer the obvious alternative path.** Pharmacy, nursing, PA, research, psychology: if your record suggests one, say why medicine instead.
+    6. **Revise toward how you actually talk.** The applicant's interview answers sounded more credible than her formal draft. Good editing keeps the voice and removes the imitation.
+    7. **Say what you don't know.** An unknown outcome stated honestly is more persuasive than an implied rescue.
+- type: callout
+  kind: principle
+  body: |
+    A reconstruction is not a rewrite of sentences. It is a new decision about which evidence matters, made after asking the applicant questions, and carried out in the applicant's own voice using only facts they can stand behind.

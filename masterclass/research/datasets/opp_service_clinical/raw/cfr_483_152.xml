@@ -1,0 +1,98 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="cfr.xsl"?>
+<CFRGRANULE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="CFRMergedXML.xsd">
+    <FDSYS>
+        <CFRTITLE>42</CFRTITLE>
+        <CFRTITLETEXT>Public Health</CFRTITLETEXT>
+        <VOL>5</VOL>
+        <DATE>2024-10-01</DATE>
+        <COVERONLY>false</COVERONLY>
+        <ORIGINALDATE>2024-10-01</ORIGINALDATE>
+        <ANCESTORS>
+            <PARENT HEADING="Title 42" SEQ="4">Public Health</PARENT>
+            <PARENT HEADING="CHAPTER IV" SEQ="3">CENTERS FOR MEDICARE &amp; MEDICAID SERVICES, DEPARTMENT OF HEALTH AND HUMAN SERVICES (CONTINUED)</PARENT>
+            <PARENT HEADING="SUBCHAPTER G" SEQ="2">STANDARDS AND CERTIFICATION</PARENT>
+            <PARENT HEADING="PART 483" SEQ="1">REQUIREMENTS FOR STATES AND LONG TERM CARE FACILITIES</PARENT>
+            <PARENT HEADING="Subpart D" SEQ="0">Requirements That Must Be Met by States and State Agencies: Nurse Aide Training and Competency Evaluation, and Paid Feeding Assistants</PARENT>
+        </ANCESTORS>
+    </FDSYS>
+    <SECTION>
+        <SECTNO>§ 483.152</SECTNO>
+        <SUBJECT>Requirements for approval of a nurse aide training and competency evaluation program.</SUBJECT>
+        <P>(a) For a nurse aide training and competency evaluation program to be approved by the State, it must, at a minimum—</P>
+        <P>(1) Consist of no less than 75 clock hours of training;</P>
+        <P>(2) Include at least the subjects specified in paragraph (b) of this section;</P>
+        <P>
+            (3) Include at least 16 hours of supervised practical training. 
+            <E T="03">Supervised practical training</E>
+             means training in a laboratory or other setting in which the trainee demonstrates knowledge while performing tasks on an individual under the direct supervision of a registered nurse or a licensed practical nurse;
+        </P>
+        <P>(4) Ensure that—</P>
+        <P>(i) Students do not perform any services for which they have not trained and been found proficient by the instructor; and</P>
+        <P>(ii) Students who are providing services to residents are under the general supervision of a licensed nurse or a registered nurse;</P>
+        <P>(5) Meet the following requirements for instructors who train nurse aides;</P>
+        <P>(i) The training of nurse aides must be performed by or under the general supervision of a registered nurse who possesses a minimum of 2 years of nursing experience, at least 1 year of which must be in the provision of long term care facility services;</P>
+        <P>(ii) Instructors must have completed a course in teaching adults or have experience in teaching adults or supervising nurse aides;</P>
+        <P>(iii) In a facility-based program, the training of nurse aides may be performed under the general supervision of the director of nursing for the facility who is prohibited from performing the actual training; and</P>
+        <P>(iv) Other personnel from the health professions may supplement the instructor, including, but not limited to, registered nurses, licensed practical/vocational nurses, pharmacists, dietitians, social workers, sanitarians, fire safety experts, nursing home administrators, gerontologists, psychologists, physical and occupational therapists, activities specialists, speech/language/hearing therapists, and resident rights experts. Supplemental personnel must have at least 1 year of experience in their fields;</P>
+        <P>(6) Contain competency evaluation procedures specified in § 483.154.</P>
+        <P>
+            (b) The curriculum of the nurse aide training program must include—
+            <PRTPAGE P="129"/>
+        </P>
+        <P>(1) At least a total of 16 hours of training in the following areas prior to any direct contact with a resident:</P>
+        <P>(i) Communication and interpersonal skills;</P>
+        <P>(ii) Infection control;</P>
+        <P>(iii) Safety/emergency procedures, including the Heimlich maneuver;</P>
+        <P>(iv) Promoting residents' independence; and</P>
+        <P>(v) Respecting residents' rights.</P>
+        <P>(2) Basic nursing skills;</P>
+        <P>(i) Taking and recording vital signs;</P>
+        <P>(ii) Measuring and recording height and weight;</P>
+        <P>(iii) Caring for the residents' environment;</P>
+        <P>(iv) Recognizing abnormal changes in body functioning and the importance of reporting such changes to a supervisor; and</P>
+        <P>(v) Caring for residents when death is imminent.</P>
+        <P>(3) Personal care skills, including, but not limited to—</P>
+        <P>(i) Bathing;</P>
+        <P>(ii) Grooming, including mouth care;</P>
+        <P>(iii) Dressing;</P>
+        <P>(iv) Toileting;</P>
+        <P>(v) Assisting with eating and hydration;</P>
+        <P>(vi) Proper feeding techniques;</P>
+        <P>(vii) Skin care; and</P>
+        <P>(viii) Transfers, positioning, and turning.</P>
+        <P>(4) Mental health and social service needs:</P>
+        <P>(i) Modifying aide's behavior in response to residents' behavior;</P>
+        <P>(ii) Awareness of developmental tasks associated with the aging process;</P>
+        <P>(iii) How to respond to resident behavior;</P>
+        <P>(iv) Allowing the resident to make personal choices, providing and reinforcing other behavior consistent with the resident's dignity; and</P>
+        <P>(v) Using the resident's family as a source of emotional support.</P>
+        <P>(5) Care of cognitively impaired residents:</P>
+        <P>(i) Techniques for addressing the unique needs and behaviors of individual with dementia (Alzheimer's and others);</P>
+        <P>(ii) Communicating with cognitively impaired residents;</P>
+        <P>(iii) Understanding the behavior of cognitively impaired residents;</P>
+        <P>(iv) Appropriate responses to the behavior of cognitively impaired residents; and</P>
+        <P>(v) Methods of reducing the effects of cognitive impairments.</P>
+        <P>(6) Basic restorative services:</P>
+        <P>(i) Training the resident in self care according to the resident's abilities;</P>
+        <P>(ii) Use of assistive devices in transferring, ambulation, eating, and dressing;</P>
+        <P>(iii) Maintenance of range of motion;</P>
+        <P>(iv) Proper turning and positioning in bed and chair;</P>
+        <P>(v) Bowel and bladder training; and</P>
+        <P>(vi) Care and use of prosthetic and orthotic devices.</P>
+        <P>(7) Residents' Rights.</P>
+        <P>(i) Providing privacy and maintenance of confidentiality;</P>
+        <P>(ii) Promoting the residents' right to make personal choices to accommodate their needs;</P>
+        <P>(iii) Giving assistance in resolving grievances and disputes;</P>
+        <P>(iv) Providing needed assistance in getting to and participating in resident and family groups and other activities;</P>
+        <P>(v) Maintaining care and security of residents' personal possessions;</P>
+        <P>(vi) Promoting the resident's right to be free from abuse, mistreatment, and neglect and the need to report any instances of such treatment to appropriate facility staff;</P>
+        <P>(vii) Avoiding the need for restraints in accordance with current professional standards.</P>
+        <P>(c) Prohibition of charges. (1) No nurse aide who is employed by, or who has received an offer of employment from, a facility on the date on which the aide begins a nurse aide training and competency evaluation program may be charged for any portion of the program (including any fees for textbooks or other required course materials).</P>
+        <P>
+            (2) If an individual who is not employed, or does not have an offer to be employed, as a nurse aide becomes employed by, or receives an offer of employment from, a facility not later than 12 months after completing a nurse aide training and competency evaluation program, the State must provide for the reimbursement of costs 
+            <PRTPAGE P="130"/>
+            incurred in completing the program on a pro rata basis during the period in which the individual is employed as a nurse aide.
+        </P>
+    </SECTION>
+</CFRGRANULE>

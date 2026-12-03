@@ -1,0 +1,231 @@
+id: APL-041
+label: "Applicant APL-041 (fictional) — unsuccessful first cycle, planning to reapply"
+fictional: true
+used_in: [APP-004]
+locked: true
+
+background:
+  age_at_review: 25
+  pronouns: he/him
+  hometown: |
+    A suburb of a large city in a populous Southern state (state deliberately unnamed).
+    Legal resident of that state his whole life.
+  family: |
+    Father is a regional sales manager for an HVAC supply company; mother is an
+    elementary-school librarian. One older sister, a physical therapist. Grandfather
+    (mother's father) had an ischemic stroke when the applicant was 15 and lived with
+    the family for two years afterward with partial right-sided weakness; he died in
+    2021 of unrelated causes.
+  undergraduate: |
+    His state's large public flagship-type university (fictional, unnamed). B.S. Public
+    Health (with all premedical prerequisites). Graduated May 2024.
+  current_status_dec_2026: |
+    Working full time as an emergency department scribe (lead scribe since October 2026).
+    Not currently enrolled in school. Planning to reapply in the cycle that opens in
+    late spring/summer 2027 (for matriculation 2028). He chose not to reapply in the
+    cycle that opened in summer 2026 because his final outcome came late in spring 2026
+    and he "didn't want to throw the same application back out."
+
+academics:
+  cumulative_gpa: 3.68
+  science_gpa: 3.58
+  by_year:
+    - {year: "Freshman (2020-21)", gpa: 3.52, science_gpa: 3.40}
+    - {year: "Sophomore (2021-22)", gpa: 3.61, science_gpa: 3.50}
+    - {year: "Junior (2022-23)", gpa: 3.74, science_gpa: 3.66}
+    - {year: "Senior (2023-24)", gpa: 3.85, science_gpa: 3.76}
+  notable_grades: |
+    General Chemistry I: B; Organic Chemistry I: B; Organic Chemistry II: B+; Physics I: B+;
+    Biochemistry: A-; Epidemiology: A; Biostatistics: A; Physiology: A-; Health Policy: A.
+  notes: "No withdrawals or repeats. 15-16 credits per term."
+
+mcat:
+  attempts: 1
+  date: "Late June 2025"
+  total: 514
+  sections: {chem_phys: 128, cars: 128, bio_biochem: 129, psych_soc: 129}
+  practice: "Last four practice exams: 512, 515, 513, 516."
+  score_received: "Late July 2025 (his account)."
+
+prior_cycle:
+  cycle: "Cycle that opened in 2025 (for matriculation in 2026)"
+  primary_submitted: "August 19, 2025 — he waited for his MCAT score and kept revising his personal statement."
+  verified: "Mid-September 2025 (his recollection)."
+  secondaries: |
+    Received September-October 2025. He returned them a median of about five weeks after
+    receipt; the last few were submitted in mid-November 2025. He wrote one "core" set of
+    answers and adapted them. After the cycle he found that his "why us" essay for one
+    out-of-state school referred to "your rural health track," which, as far as he can
+    tell, that school does not have; the sentence came from another school's essay.
+  school_list: |
+    18 MD programs, 0 DO.
+    - 3 in-state public MD programs (S1, S2, S3)
+    - 1 in-state private MD program
+    - 10 out-of-state private MD programs he describes as "research-heavy, highly ranked"
+    - 4 out-of-state public MD programs; he did not check whether they interview many
+      out-of-state applicants
+    Chosen mostly from rankings and from where friends had applied.
+  results: |
+    - 1 interview: in-state public S1, virtual, January 2026. Placed on the waitlist in
+      March 2026. Notified in late spring 2026 that the waitlist had closed without an offer.
+    - 10 rejections without interview (received between December 2025 and April 2026).
+    - 7 schools: no decision communicated after he submitted the secondary (as of the end
+      of the cycle; he never followed up).
+  feedback_received: |
+    S1 offered unsuccessful applicants a short feedback call (this is a fictional school's
+    policy, not a general fact). In July 2026, a 15-minute call with an admissions staff
+    member. His notes from the call: "app had many strengths"; "interview was in range"
+    (no detail given); "encourage continued clinical engagement"; "make sure the
+    application clearly says why medicine." He underlined the clinical-engagement line.
+  what_is_unknown: |
+    - The actual reasons any committee did not interview or admit him.
+    - The contents of his letters (he waived his right to see them).
+    - Whether his applications were reviewed before or after most interview slots were filled.
+    - How his interview at S1 was scored or discussed; "in range" is all he was told.
+    - Whether the "rural track" error was noticed by anyone.
+    - Why 7 schools never communicated a decision (and whether they reviewed his file).
+
+experiences_prior_cycle:
+  - name: Emergency Department Scribe
+    org_type: "Busy community hospital emergency department (fictional, unnamed)"
+    dates: "August 2024 - present"
+    hours: "~1,050 at prior submission; ~2,350 as of December 2026"
+    responsibilities: |
+      Real-time documentation of history, exam, orders and medical decision-making for
+      emergency physicians and PAs; 8- and 10-hour shifts, about 32 hours/week. Tracks
+      pending labs/imaging and prompts the physician when results return.
+    accomplishments: |
+      Promoted to lead scribe October 2026 (after the prior cycle): builds the scribe
+      schedule for his site (14 scribes), does chart-quality audits for new scribes, and
+      runs the two-shift orientation for new hires.
+    interactions: |
+      (1) An attending, Dr. (unnamed, composite), routinely talks through her differential
+      out loud for the scribe; he started anticipating what she would order and asked her
+      afterward when she was wrong — "that's when I learned the most." (2) A middle-aged
+      man with chest pain who turned out to have a panic attack; the attending spent extra
+      minutes explaining the normal results and asking about stressors, and the applicant
+      noticed the patient's relief was about being believed. (3) An older woman with
+      stroke symptoms whose daughter asked the applicant (in his scribe vest) whether
+      "the clot medicine" would be given; he did not answer (outside his role), found the
+      nurse, and thought about his grandfather's evening in the ED.
+      (4) Frequent ED returns by patients who couldn't fill prescriptions or get primary
+      care follow-up; he started noticing the same names return and connected it to his
+      public health coursework (social determinants), but never wrote about this.
+    challenges: |
+      Scribes cannot intervene; he describes discomfort watching patients wait for hours
+      during boarding and not being able to do anything.
+
+  - name: Undergraduate Research Assistant, community health research group
+    org_type: "Public health department at his university"
+    dates: "January 2023 - May 2024"
+    hours: "~400"
+    responsibilities: |
+      Cleaned and coded survey data from a county community health survey (food
+      insecurity, blood pressure, clinic access); ran descriptive statistics and
+      regressions in R under a postdoc's supervision; drafted figures.
+    accomplishments: "Second author on a departmental research-day poster (April 2024) on the association between food insecurity and uncontrolled blood pressure in the survey sample. No publication."
+    interactions: "Supervised day-to-day by a postdoctoral fellow; met the PI about once a month in group meetings."
+    challenges: "Missing data; he learned to report limitations. He says this is where he learned 'association isn't causation.'"
+
+  - name: Hospital Volunteer, Surgical Waiting Room Liaison
+    org_type: "Academic medical center volunteer services"
+    dates: "September 2021 - December 2023"
+    hours: "~180"
+    responsibilities: "Updated families on surgical case status via the tracking board; relayed messages from OR staff."
+    accomplishments: ""
+    interactions: "Families often wanted information he couldn't give; he learned to say what he did and didn't know."
+    challenges: ""
+
+  - name: Free Clinic Volunteer (intake and vitals)
+    org_type: "Free clinic run by a coalition of local congregations (Saturday mornings)"
+    dates: "January 2023 - May 2024"
+    hours: "~90"
+    responsibilities: "Patient intake forms, vitals, helped Spanish-speaking patients with forms using his intermediate Spanish (not certified as interpreter; used phone interpreter line for clinical conversations)."
+    accomplishments: ""
+    interactions: "Noticed many patients came for blood pressure checks and medication refills; overlaps with his research topic. Never connected the two in writing."
+    challenges: ""
+
+  - name: Physician Shadowing
+    org_type: "Orthopedic surgery (family friend, regionally well-known surgeon)"
+    dates: "Summer 2022"
+    hours: "16"
+    responsibilities: "Observation in clinic and two operating-room days."
+    interactions: "Limited; he describes it as 'cool, but I didn't really talk to him much.'"
+
+  - name: Chemistry Tutor (paid)
+    org_type: "Private tutoring company"
+    dates: "September 2022 - May 2024"
+    hours: "~250"
+    responsibilities: "Tutored high-school students in chemistry, mostly one-on-one, weekly."
+
+  - name: Intramural Soccer Captain
+    dates: "2021 - 2024"
+    hours: "~200"
+    responsibilities: "Organized team, scheduling."
+
+  - name: Public Health Student Association Treasurer
+    dates: "August 2022 - May 2023"
+    hours: "~60"
+    responsibilities: "Budget, reimbursements for a ~40-member club."
+
+experiences_since_cycle:
+  - name: Hospice Volunteer (companion visits)
+    dates: "September 2026 - present"
+    hours: "~40"
+    responsibilities: "Weekly companion visits to two patients in their homes/facility after the hospice's volunteer training."
+    interactions: "One patient, a retired bus driver, mostly wants to watch baseball and not talk about being sick. He has learned to follow that lead."
+  - name: Lead Scribe promotion (see scribe entry), October 2026
+  - name: EMT course
+    dates: "Enrolled for a course starting January 2027 (not yet begun)"
+
+mme_prior_cycle: |
+  Most meaningful: ED scribe, research assistant, hospital volunteer. His scribe MME
+  remark spent most of its length describing an ED shift (a trauma activation and a
+  STEMI) and ended: "Scribing showed me the fast-paced, team-based world of emergency
+  medicine and confirmed that I want to be a physician."
+
+letters_prior_cycle:
+  - writer: Orthopedic surgeon (family friend; 16 hours shadowing, summer 2022)
+    known: "He asked because the surgeon is well known. Contents unknown (waived)."
+  - writer: Organic chemistry professor (lecture of ~200; earned B+)
+    known: "She agreed and asked for his resume; they had spoken twice. Contents unknown."
+  - writer: Research PI (public health)
+    known: "The PI agreed and told him she would 'get input from' the postdoc who supervised him day to day. Contents unknown."
+  - not_asked: "The ED attending who talks through her differentials; he felt it would be awkward to ask while working for her."
+
+personal_statement_prior: |
+  Opened with grandfather's stroke (ED, tPA explanation by the neurologist); then
+  "fascination" with neuroscience/biology; public health major mentioned in one sentence;
+  a paragraph listing ED cases from scribing (trauma, STEMI, pediatric asthma); conclusion
+  about combining "love of science" with "desire to help people." Did not explain why
+  clinical medicine over public health, or what he does with the ED observations.
+
+proposed_plan_own_words: |
+  (Email to his former pre-health advisor, November 2026.) Get to ~3,500 scribe hours;
+  finish EMT certification and pick up some EMT shifts; keep hospice; find a research
+  position if possible. Retake MCAT in March 2027 and aim for 518+. Apply to the same
+  18 schools plus about 6 higher-ranked ones "because my hours will be way stronger."
+  Keep the personal statement mostly the same ("my advisor liked it") and update hours.
+  Submit as soon as the new MCAT score comes back.
+
+personality: |
+  Earnest, hardworking, conscientious, competitive; measures progress in numbers; a
+  little defensive about the personal statement; good at systems (schedules, audits);
+  warm one-on-one but reticent about emotion in writing.
+
+writing_characteristics: |
+  Fluent and polished; favors big words ("fascination," "fast-paced"); lists cases rather
+  than reflecting on one; ends paragraphs on conclusions he hasn't earned; rarely uses
+  his own analytical (public health) voice in essays even though he uses it in
+  conversation.
+
+open_questions:
+  - "What exactly did he say at the S1 interview about why medicine and why not public health? He doesn't remember well."
+  - "Does he actually want emergency medicine, primary care, or something else? He says EM 'probably' but has only seen ED and ortho."
+  - "Why public health major -> medicine? In conversation he says he wants to treat the people the data describe, but this is not in any document."
+  - "Would the ED attending agree to write a letter? Not asked."
+  - "Would the postdoc be willing to write directly or co-sign? Unknown."
+  - "Is he geographically flexible? Says yes, but prefers to stay in-state for cost and family."
+  - "Has he looked at DO programs at all? No."
+  - "Budget for reapplication? He says 'fine' but hasn't estimated."
+  - "Did any of the 7 silent schools review his file? Unknown."

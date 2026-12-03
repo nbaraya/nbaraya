@@ -1,0 +1,160 @@
+id: APL-011
+label: "Theo Marchetti (fictional) — hospital delirium-prevention volunteer"
+fictional: true
+used_in: [PS-005]
+locked: true
+note: |
+  Fictional composite created for teaching. "Ashby College", "Mercy Ridge Hospital", the
+  "Daybreak Companion Program" and all staff and patients are invented. The patient
+  ("Mr. D" in this sheet; never named in essays) is a composite with no identifying details.
+  This one fact sheet is the ONLY source for all three essays in PS-005.
+
+background:
+  age_at_application: 22
+  hometown: A suburb of a mid-sized city (unnamed); attends college about two hours away.
+  family: |
+    Mother is a dental hygienist; father teaches high school history. One older sister
+    (accountant). No physicians in the family.
+  application_cycle: "Applying in the 2027 cycle as a senior (graduating May 2027)."
+
+academics:
+  school: Ashby College (fictional small liberal arts college)
+  major: Biology, minor in psychology
+  gpa_overall: 3.71
+  relevant_course: |
+    "Neurobiology of Aging" (fall 2025 elective). A lecture on hospital delirium in older
+    adults is the reason he looked up volunteer programs and found Daybreak.
+mcat:
+  total: 514
+  date: May 2026
+
+experiences:
+  - name: Daybreak Companion Program volunteer
+    org_type: Volunteer program on a 28-bed general medicine unit, Mercy Ridge Hospital (community hospital near campus)
+    dates: "October 2025 – present"
+    hours: "About 240 through December 2026 (two 4-hour afternoon shifts per week during semesters)"
+    training: |
+      10 hours of program training: what delirium is and why older inpatients are at
+      risk; orientation techniques; "don't argue, redirect"; when to get the nurse; how to
+      walk with a patient only if nursing has cleared them on the daily list (volunteers
+      walk alongside; they do not lift or transfer).
+    responsibilities: |
+      Daily visits to enrolled patients (usually 70+). Each visit follows a one-page
+      checklist: update the whiteboard orientation board (date, day, nurse's name, plan
+      for the day); "sensory aids in place?" (glasses, hearing aids); offer water;
+      conversation or a cognitive activity (cards, crosswords, newspaper); a hallway walk
+      if cleared; note anything unusual for the nurse. Volunteers chart nothing in the
+      medical record; they fill out the program's paper log.
+    the_patient_mr_d:
+      summary: |
+        Composite patient, man in his early eighties, retired machinist, admitted in
+        March 2026 with pneumonia. Stayed 11 days. Theo saw him on four visits (two per
+        week across two weeks). Increasingly confused in the late afternoons. Discharged
+        to a rehabilitation facility. Theo does not know how he did afterward.
+      moment_1_first_visits: |
+        First visit: Mr. D was gruff. When Theo asked the orientation questions from
+        training ("Do you know what day it is? Do you know where you are?"), Mr. D said
+        "I know what day it is" and turned toward the window. He answered most questions
+        with one word or not at all. Theo left after 15 minutes feeling like he had
+        failed a test of his own. At the time Theo assumed Mr. D simply didn't want
+        company.
+      moment_2_hearing_aids: |
+        Second visit: Theo noticed a small plastic cup in the bedside drawer holding two
+        hearing aids. He had checked "sensory aids in place?" on his log at the first
+        visit without actually looking — he admits he had been treating that line as a
+        formality on every patient: he thought of the conversation as the real job and
+        the checklist as paperwork. He told the nurse, Renata (RN, fictional). She checked:
+        the batteries were dead; she called the daughter, who brought batteries the next
+        day. Renata said to Theo: "Half of what we call confused is can't hear, can't see,
+        or didn't sleep." With hearing aids in, Mr. D answered more and asked Theo to repeat
+        himself less. He was still confused on some afternoons; the hearing aids did not
+        fix that. Since then Theo physically checks glasses and hearing aids at the start
+        of every visit, for every patient, before he ticks the box.
+      moment_3_crane: |
+        Mr. D was cleared to walk. On the third visit he agreed to walk only after Theo
+        asked where he wanted to go; he said the window at the end of the hall. From there
+        you could see a construction crane on a new parking garage. Mr. D explained what the
+        crane operator was doing, how the counterweight worked, and when the concrete trucks
+        would come. Theo knew nothing about cranes and asked a lot of questions. Theo
+        noticed that while explaining the crane Mr. D volunteered time references on his
+        own ("they poured that floor Tuesday, so today's Thursday, they'll strip the forms").
+        Theo started using the crane as the orientation conversation instead of the
+        quiz-style questions, and asking Mr. D to tell him what had changed since last time.
+        Theo's thought then: the questions from training felt like a test Mr. D could fail;
+        the crane was something he could be right about. Walks went from the minimum to
+        "two laps and the window."
+      moment_4_bad_afternoon: |
+        Fourth visit (late afternoon, day 9): Mr. D was agitated, trying to get out of bed,
+        called Theo by his daughter's husband's name ("Mike"), and said he had to get to the
+        shop. Theo tried the crane; it did not work. He did not argue, and he called the
+        nurse, following training. Renata came in, sat down so she was at eye level, told
+        Mr. D slowly where he was and that it was evening, and then asked him what job was
+        waiting at the shop. He talked about it for a few minutes and settled. Theo stood
+        at the door. He felt useless and slightly embarrassed that the technique he'd been
+        proud of hadn't worked. Afterward Renata told him he did the right thing by getting
+        her and not arguing.
+      discharge: |
+        Theo's last scheduled visit was day 11; Mr. D had been discharged to rehab that
+        morning. The orientation board still had Theo's handwriting from the previous visit.
+        Theo does not know his outcome.
+    other_patients: |
+      Theo has visited roughly 60 patients total. Most visits are uneventful: cards, water,
+      a walk, the weather.
+    challenges: |
+      Feeling awkward with the orientation questions; the limits of what a volunteer can do;
+      the bad afternoon.
+
+  - name: Hospitalist shadowing
+    org_type: Same hospital (Mercy Ridge), internal medicine hospitalist service
+    dates: Summer 2026 (June – July)
+    hours: 32
+    physician: Dr. Anand Mehra, MD (fictional), hospitalist
+    observations: |
+      Joined morning rounds on the same unit. On one round Dr. Mehra stopped a resident from
+      ordering a sedating medication for a confused older patient and asked first about
+      sleep, pain, constipation, glasses and hearing aids; he said, "The best delirium
+      treatment is the boring stuff, and it's usually not a drug." He also reviewed a
+      patient's medication list for drugs that could worsen confusion. Theo recognized
+      the volunteer checklist in what Dr. Mehra did, plus decisions only a physician could
+      make (stopping or not starting medications, ordering tests to look for a cause).
+
+  - name: Campus library circulation desk
+    org_type: Employment
+    dates: "September 2023 – present"
+    hours: "10 hours per week during semesters"
+    notes: Minor; not relevant to the essays.
+
+observations:
+  - "The orientation questions can feel like a quiz; patients who are proud may refuse."
+  - "Hearing loss can look like confusion (Renata's line)."
+  - "Some afternoons nothing a volunteer does works; the nurse's skill mattered."
+  - "Dr. Mehra's approach treated the 'boring stuff' as medicine."
+
+motivations: |
+  Interested in medicine because he likes the problem of figuring out what is going on
+  with a person who cannot tell you clearly, and the hospitalist shadowing showed him the
+  physician is the one who looks for causes and adjusts medications. Leaning toward
+  internal medicine, possibly geriatrics or hospital medicine; undecided. Considered
+  clinical psychology briefly in sophomore year; chose medicine partly because he wanted
+  the biological side of cognition (from the neurobiology course) and direct patient care.
+
+reflections:
+  - "He had been checking a box without looking; now he checks before ticking it."
+  - "Orientation worked better inside a conversation where Mr. D was the expert than as a quiz — on good days."
+  - "On bad afternoons, what helped was the nurse's skill and getting help early, not his technique."
+  - "Get help sooner than your pride wants to (his phrasing in conversation)."
+  - "He does not know whether anything he did changed Mr. D's course; he is careful not to claim it did."
+
+personality: |
+  Curious, earnest, a bit self-conscious; asks a lot of questions; can be hard on himself.
+writing_characteristics: |
+  Writes clean, grammatical prose. Tends toward abstraction when nervous and toward lists of
+  events when trying to be "concrete." In speech he is self-deprecating ("I was very proud
+  of my crane trick for about three days").
+
+open_questions:
+  - "Mr. D's outcome after rehab. Unknown."
+  - "Whether the hearing aids or walks affected his delirium. Unknown; no data."
+  - "Mr. D's own words beyond those recorded here. Do not invent dialogue."
+  - "Program outcome data. None available to Theo."
+  - "Whether Theo has shared the checklist lesson with other volunteers. Unknown."

@@ -1,0 +1,41 @@
+id: APL-078
+label: "Kofi Brandt-Asante (fictional interviewee; used in INT-002)"
+fictional: true
+background: |
+  Age 23. Graduated May 2025, B.S. in Biomedical Engineering. Currently a research
+  technician in an orthopedic biomechanics lab. Debate team member in college. Has read
+  bioethics material in preparation for interviews.
+academics: "Cumulative GPA 3.77; science GPA 3.74."
+mcat: "515 (128/129/129/129)"
+experiences:
+  - name: Research technician
+    org_type: Orthopedic biomechanics lab, academic medical center
+    dates: "Jul 2025 - present"
+    hours: "full-time"
+    responsibilities: Cadaver-specimen testing, data processing.
+    accomplishments: ""
+    interactions: ""
+    challenges: ""
+  - name: Emergency department volunteer
+    org_type: Community hospital
+    dates: "Sep 2022 - May 2025"
+    hours: "about 200"
+    responsibilities: Stocking rooms, transport, sitting with patients waiting for family.
+    accomplishments: ""
+    interactions: ""
+    challenges: ""
+  - name: Collegiate debate
+    org_type: University
+    dates: "2021 - 2025"
+    hours: "about 600"
+    responsibilities: Parliamentary debate; team captain senior year.
+    accomplishments: ""
+    interactions: ""
+    challenges: ""
+observations: "Believes ethics questions reward structured reasoning."
+motivations: Interested in orthopedics or sports medicine.
+reflections: Comfortable with argument; less comfortable with emotional ambiguity.
+personality: Confident, articulate, organized.
+writing_characteristics: "(speaking) Signposts heavily: 'first,' 'second,' names principles."
+open_questions:
+  - Has he been in a situation involving patient confidentiality? (Only HIPAA training as a volunteer.)

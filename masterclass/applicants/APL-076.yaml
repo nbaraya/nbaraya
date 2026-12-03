@@ -1,0 +1,68 @@
+id: APL-076
+label: "Marcus Delacroix-Hart (fictional applicant; used in SEC-003)"
+fictional: true
+background: |
+  Age 21, junior Biochemistry major at a liberal arts college. Parents: mother is a
+  physician (internist), father is a high school principal.
+academics: "Cumulative GPA 3.93; science GPA 3.95."
+mcat: "Not yet taken (planned spring 2026)"
+experiences:
+  - name: President, pre-health society
+    org_type: Student organization (about 80 members, 6 officers)
+    dates: "Apr 2024 - Apr 2025"
+    hours: "about 300"
+    responsibilities: |
+      Organized meetings and speakers; led planning of the society's first community health
+      fair (October 2024) with a local free clinic and a pharmacy school, held in a church
+      parking lot.
+    accomplishments: |
+      About 400 attendees by the society's count; 11 community partner tables;
+      flu vaccines given by pharmacy students; blood pressure screenings by trained student
+      volunteers under a nurse's oversight.
+    interactions: |
+      WHAT ACTUALLY HAPPENED:
+      - Marcus took over the volunteer schedule from the outreach chair, Priya (fictional),
+        two weeks before the fair because he thought she was "behind." He did not ask her
+        first; he told her afterward.
+      - He also redid the events chair's flyer without telling him.
+      - Both officers stepped back from the society within a month; Priya told him she felt
+        "managed, not trusted."
+      - On the day of the fair, the blood pressure station had no trained volunteer for about
+        an hour in the morning because Marcus's rebuilt schedule had a gap; the supervising
+        nurse closed the station until a volunteer arrived. Some attendees left without
+        screening; the number is unknown.
+      - He was very tired in October and got an A- in biochemistry (his only grade below A
+        that year).
+      - Afterward he set up a shared officer task tracker. He has not held another
+        leadership role since, so there is limited evidence of whether his delegation
+        behavior changed.
+    challenges: |
+      Believes he "cares too much" and "holds himself to high standards"; has not
+      apologized directly to Priya (he says he "meant to").
+  - name: Research assistant, biochemistry lab
+    org_type: College lab
+    dates: "Jan 2024 - present"
+    hours: "about 450"
+    responsibilities: Protein purification.
+    accomplishments: ""
+    interactions: ""
+    challenges: ""
+  - name: Clinical volunteer, free clinic intake
+    org_type: Free clinic
+    dates: "Sep 2023 - present"
+    hours: "about 160"
+    responsibilities: Intake paperwork, vitals with training.
+    accomplishments: ""
+    interactions: ""
+    challenges: ""
+observations: |
+  - He experiences the fair as a success marred by his exhaustion; others experienced it differently.
+motivations: Wants to be a physician like his mother; interested in cardiology.
+reflections: |
+  Thinks his main flaw is perfectionism. Has not reflected much on how the officers felt.
+personality: Energetic, confident, charismatic, impatient.
+writing_characteristics: |
+  Upbeat, polished, quick rhythm; lots of numbers about outcomes; reflection framed as virtues.
+open_questions:
+  - How many attendees missed screening? (Unknown.)
+  - Has he since delegated successfully anywhere? (No evidence yet.)

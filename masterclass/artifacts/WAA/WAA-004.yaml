@@ -1,0 +1,495 @@
+id: WAA-004
+series: Work and Activities Workshop
+subseries: Most meaningful experiences
+title: Choosing most meaningful experiences
+format: variants
+stage: [primary]
+status: in_review
+fictional: true
+applicants: [APL-060]
+sources: [SRC-AMCAS-GUIDE]
+summary: |
+  One fictional applicant, thirteen experiences, up to three "most meaningful" slots. We compare
+  four plausible selections, test each against coverage, depth of story, overlap with the
+  personal statement and what it leaves the reader not knowing, then argue for one choice,
+  say what would change it, and draft one MME remark.
+
+metadata:
+  alt_titles:
+    - "Which 3 Activities Should Be Your Most Meaningful? Four Answers, One Applicant"
+    - "Most Meaningful Experiences: Why 'Highest Hours' and 'One of Each' Both Fail"
+  thumbnail: "A grid of 13 activity cards with three glowing slots above them; four different hands each pulling a different set of three. Text: 'Which 3?'"
+  youtube_description: |
+    You can mark up to three Work/Activities entries as "most meaningful" and write extra
+    remarks for each. Most applicants choose by hours or by checking boxes (one clinical, one
+    research, one service). In this case study we take one fictional applicant with thirteen
+    real-feeling experiences and compare four different selections: what each covers, how much
+    story each actually has, how each interacts with the personal statement, and what each
+    leaves an admissions reader not knowing. There is no single correct answer, but there is a
+    better way to reason about it. We finish with a full draft MME remark and an annotated
+    explanation of every choice in it.
+
+    All applicants and essays are fictional. Character limits referenced are from the AMCAS
+    applicant guide and are being verified for the current cycle; always check the current
+    guide yourself.
+  duration_min: 24
+  audience: "Applicants finishing their Work/Activities section, typically the winter or spring before submitting"
+  objective: "Students can choose and defend their own most meaningful experiences by reasoning about story depth, distinctness from the personal statement, and what the full application communicates, rather than by hours or category."
+  related: [WAA-001, WAA-002, WAA-003, WAA-005, PS-001]
+
+presenter_notes:
+  hook: "Nadia has thirteen experiences and three slots. Her two highest-hour activities are not the two she thinks matter most. Which should win: the hours column, a balanced checklist, or her own sense of meaning?"
+  objective: "Show that MME selection is an allocation problem across the whole application (PS + descriptions + MMEs), not a ranking of activities."
+  discussion_points:
+    - "Hours are already visible in every entry; the MME designation adds space and signals, it doesn't add hours."
+    - "Topic overlap vs content overlap: the PS and the caregiving MME share a grandmother but not a story."
+    - "Coverage-by-category can produce a thin remark (hospice: 90 hours, one interaction)."
+    - "The language thread is attractive because it is coherent; coherence becomes redundancy at four repetitions."
+    - "Every selection leaves something unsaid; the question is whether the unsaid part is visible elsewhere."
+  highlight:
+    - "Table: E5 bakery 1,300 hours vs E3 research 1,100 hours vs E8 hospice 90 hours."
+    - "PS summary: the PS does NOT discuss the falls, the move, or research."
+    - "Nadia's own words: 'caregiving is already the whole personal statement.'"
+    - "In the draft remark: 'I was the one who said out loud that we could not do nights safely.'"
+    - "In the draft remark: the interpreting story is deliberately absent."
+  reveal_sequence:
+    - "Show the dossier, experience table and PS summary; read Nadia's own dilemma aloud."
+    - "Pause on the questions; ask viewers to commit to a selection before revealing."
+    - "Reveal selections A to D one at a time, verdict last."
+    - "Reveal the comparison table and point at the 'left not knowing' column."
+    - "Reveal three tempting rules and why each fails here."
+    - "Reveal the recommendation and the 'what would change it' list."
+    - "Show the draft remark; toggle annotations; count characters on screen."
+    - "Close with the generalizable method."
+  caveats:
+    - "No admissions committee publishes a rule for choosing MMEs; this is reasoning, not a known scoring method."
+    - "Character limits and the three-MME maximum are pending verification for the current cycle; tell viewers to check the current AMCAS guide."
+    - "Reasonable advisors could pick A, B or C for this applicant; say so on camera."
+    - "Do not imply that caregiving is an 'advantage' story; it is evidence only because of what she did and learned."
+  key_lessons:
+    - "Choose MMEs by asking where each story is told best across the whole application, not by ranking activities."
+    - "Overlap with the PS is a problem only when the content repeats; the same person or setting can carry a different story."
+    - "An MME needs enough material for two different reflections (the description and the remark); thin experiences produce padded remarks."
+    - "Write down what each candidate selection leaves the reader not knowing, and check whether that gap is filled anywhere else."
+    - "Your own sense of meaning is evidence, because you will be asked to talk about these at length."
+
+sections:
+  - type: callout
+    kind: fiction
+    body: |
+      Nadia Ferreira, her family, her experiences, her essays and all named people and
+      organizations are fictional composites created for teaching. Do not copy these
+      experiences or this writing.
+
+  - type: text
+    heading: The problem
+    step: present
+    body: |
+      In the AMCAS Work/Activities section, an applicant may designate up to
+      **three** entries as "most meaningful" (fact key `amcas_max_mme`; pending verification for
+      the current cycle). Each designated entry gets an additional remarks box of up to
+      **1,325 characters** (`amcas_mme_additional_chars`) on top of the regular description
+      (`amcas_activity_description_chars`, 700). Check the current AMCAS applicant guide before
+      relying on any of these numbers.
+
+      So the choice is not "which activities are best." It is: **where in my application does
+      each of my stories get told, and which three deserve roughly twice the space?**
+
+  - type: dossier
+    heading: Applicant APL-060 — Nadia Ferreira (fictional)
+    step: present
+    metrics:
+      - {label: Status, value: "Gap year; applying next cycle"}
+      - {label: Degree, value: "B.S. Biology, minor Portuguese (May 2026)"}
+      - {label: GPA, value: "3.71 overall / 3.62 science"}
+      - {label: MCAT, value: "511 (127/128/128/128)"}
+      - {label: Experiences, value: "13 entries"}
+    body: |
+      Large public university (fictional Lakeshore State), commuted from home all four years.
+      Portuguese-speaking family; parents work on the docks (father) and as a home health aide
+      (mother). Her grandmother, Avó, who has Parkinson's disease, lived with the family until
+      February 2024 and now lives in a skilled nursing facility ten minutes away. No physicians
+      in the family. Currently working full time as an emergency department scribe.
+
+  - type: table
+    heading: Nadia's thirteen experiences
+    step: present
+    caption: "Hours are approximate totals as Nadia would enter them. Dates run through her planned application. All fictional."
+    columns: ["#", Experience, Type, Dates, Hours, One-line description]
+    rows:
+      - [E1, "ED scribe, community hospital", "Paid clinical", "Jun 2024 – present", "1,450", "Real-time documentation for ED attendings and PAs; trains new scribes since Aug 2025."]
+      - [E2, "Language assistance volunteer, free clinic", "Clinical volunteer", "Sep 2023 – present", "260", "Helps Portuguese-speaking patients with intake, paperwork and navigation; not a certified interpreter, does not interpret clinical content."]
+      - [E3, "Undergraduate research, microbiology lab", Research, "Jan 2023 – May 2026", "1,100", "Honors project on iron limitation and biofilm in clinical isolates; rebuilt the lab's strain inventory after finding mislabeled stocks."]
+      - [E4, "Caregiving for grandmother with Parkinson's", "Family responsibility", "Aug 2022 – present", "1,600", "Daily morning care and appointment translation until Feb 2024; weekly visits and care meetings since her move to a nursing facility."]
+      - [E5, "Prep cook / counter, bakery-restaurant", "Paid employment", "Jun 2022 – Aug 2024", "1,300", "Opened the shop alone at 5 a.m. from summer 2023; trained summer hires."]
+      - [E6, "General Chemistry lab TA", "Paid teaching", "Sep 2024 – May 2026", "380", "Ran two lab sections a semester; safety briefings, grading, office hours."]
+      - [E7, "Adult ESL conversation tutor", "Community service", "Sep 2022 – May 2024", "150", "Weekly conversation practice with adult English learners at the public library."]
+      - [E8, "Hospice companion volunteer", "Community service", "Oct 2024 – present", "90", "Every-other-week companion visits; no hands-on care."]
+      - [E9, "Shadowing, family medicine", Shadowing, "May – Aug 2025", "48", "Half-day weekly with two physicians at a community health center."]
+      - [E10, "Biology Dept. Undergraduate Research Award", "Honor/award", "Apr 2026", "—", "Departmental award for honors thesis."]
+      - [E11, "Club rowing", Athletics, "Sep 2022 – May 2024", "400", "5:30 a.m. practices; quit to take scribe shifts."]
+      - [E12, "Food pantry shift lead", "Community service", "Jan 2023 – Jun 2025", "180", "Monthly distributions; led shifts and bilingual intake from 2024."]
+      - [E13, "Treasurer, Lusophone Student Association", Leadership, "Sep 2023 – May 2025", "120", "Managed a ~$3,000 annual budget and festival vendor payments."]
+
+  - type: text
+    heading: What her personal statement already covers
+    step: present
+    body: |
+      Nadia's personal statement (current draft, not shown in full) **opens on a spring 2023
+      neurology appointment** where she was translating for Avó. The neurologist said the disease
+      would keep progressing and falls would become more frequent; Nadia translated it as
+      "things will change slowly." On the bus home, Avó asked, "What did he really say?"
+
+      The middle section covers years of translating at appointments and her realization that
+      she had been deciding what her grandmother was allowed to hear, with one sentence on the
+      free clinic's rule against volunteers interpreting clinical content. The final third moves
+      to the ED: an attending, Dr. Okafor, uses the phone interpreter line even when a bilingual
+      family member is present, telling families, "I want you to be her daughter today, not her
+      interpreter." Nadia connects this to wanting to be the person responsible for what a
+      patient understands.
+
+      **Not in the PS:** the falls, the family decision to move Avó, the nursing facility,
+      research, the bakery, hospice, or anything about how she learned clinical reasoning.
+
+  - type: text
+    heading: What Nadia herself thinks
+    step: present
+    body: |
+      > "The scribe job and the thesis are the two things I could talk about for an hour. For
+      > the third — honestly, caregiving is the most meaningful thing I've done. But it's already
+      > the whole personal statement. Maybe the free clinic? Or hospice, so I have service?"
+
+      Her experiences supply several stories with real material. A few, in brief:
+
+      - **Scribe:** learning to write medical decision-making that reflects *why* a clinician did
+        not order a test; the kidney-stone discharge where she heard a patient ask his wife if
+        "the stone is gone," and went back to tell the PA instead of explaining it herself.
+      - **Research:** three months of data discarded after she found swapped freezer stocks and
+        told her PI the same day; rebuilding and verifying the 40-isolate collection; defending a
+        thesis on a hypothesis that was not supported.
+      - **Caregiving:** two falls; the January 2024 family meeting where she was the one who said
+        the family could not do nights safely; touring facilities; discovering at the facility
+        that she had been doing transfers unsafely for over a year.
+      - **Free clinic:** declining a busy physician's request to "just quickly tell her" a
+        medication instruction and dialing the interpreter line instead.
+      - **Hospice:** a quiet patient who started talking about engines once she stopped filling
+        silences.
+      - **Bakery:** opening the shop alone at 5 a.m.; the owner telling her she was the first
+        employee he never had to check on.
+
+  - type: questions
+    heading: Before we compare options
+    step: reason
+    items:
+      - "Commit to your own three before reading further. Which did you pick, and what was your first reason?"
+      - "Which of Nadia's stories appear in the personal statement? Which appear nowhere except a 700-character description?"
+      - "Does choosing caregiving as an MME 'repeat' the personal statement? What exactly would repeat?"
+      - "Which experience has the most hours but the least distinct story? Which has the fewest hours but a real story?"
+      - "For each selection you consider, what would a reader finish the application not knowing about Nadia?"
+
+  - type: variants
+    heading: Four plausible selections
+    step: analysis
+    items:
+      - label: "Selection A — Let the hours decide: Caregiving (E4), Scribe (E1), Bakery (E5)"
+        text: |
+          Her three longest commitments: 1,600, 1,450 and 1,300 hours. Research (1,100 hours, a
+          thesis and an award) gets only its 700-character description.
+        verdict: "Defensible, but the hours column is choosing"
+        evaluation: |
+          **Advantages.** Every slot is a long, sustained commitment. The bakery MME tells a
+          reader something no other part of her application says: she worked a 5 a.m. job through
+          college and was trusted to open alone. That is real evidence of reliability and of the
+          context she worked in (commuting, paying her way, family duties).
+
+          **Tradeoffs.** Hours are already printed on every entry; designating the three biggest
+          numbers adds space but no new information about what she values. The selection drops
+          the research MME, which holds her best evidence of scientific inquiry *and* integrity
+          under pressure (reporting the mislabeled stocks the same day, writing honestly about a
+          null result). The bakery remark would also be her thinnest of the three on reflection:
+          the fact sheet has one strong line from the owner and a clear account of
+          responsibilities, but little about what she learned that she could not show elsewhere.
+
+          **PS overlap.** Caregiving shares a person with the PS; manageable if the remark tells a
+          different story (see Selection D).
+
+          **Left not knowing.** How she thinks as a scientist; how she handles a failed hypothesis
+          or her own error; that she can sustain independent intellectual work for three years.
+      - label: "Selection B — One of each: Scribe (E1), Research (E3), Hospice (E8)"
+        text: |
+          Clinical, research, service. No MME touches the grandmother, so nothing obviously
+          "repeats" the personal statement.
+        verdict: "Balanced on paper, thin in practice"
+        evaluation: |
+          **Advantages.** Clean competency coverage: clinical exposure and reasoning, scientific
+          inquiry, service to people outside her family. Avoids any appearance of reusing the PS.
+
+          **Tradeoffs.** Hospice is 90 hours over two years with one developed interaction. That
+          story is genuinely good (she learned she talks when *she* is uncomfortable, not when the
+          patient needs it), but it supports one reflection, not two. The 700-character
+          description and the 1,325-character remark would have to say the same thing twice or pad.
+          Nadia herself worries hospice "looks like a checkbox"; designating it most meaningful
+          makes that impression more likely, not less, and invites an interviewer to ask why 90
+          hours outranked 1,600.
+
+          The bigger cost: **the caregiving decision story is told nowhere.** The PS covers
+          interpreting, not the falls, the family meeting, or the move. Under B, a reader sees
+          "Caregiving, 1,600 hours" with a 700-character description and never learns that she
+          made the hardest call in her family and then discovered her own technique was unsafe.
+
+          **Left not knowing.** What she did when care at home stopped being safe; how she weighs
+          a decision with no good option; what sustained responsibility for a sick person looked
+          like day to day.
+      - label: "Selection C — The language thread: Free clinic (E2), Scribe (E1), Caregiving (E4)"
+        text: |
+          Every MME reinforces the PS theme: who should translate, and who is responsible for what
+          a patient understands. The free clinic and kidney-stone stories both show her declining
+          to interpret and escalating.
+        verdict: "Most coherent, most redundant"
+        evaluation: |
+          **Advantages.** A reader finishes with a crisp, memorable picture. The free clinic
+          story is a strong judgment story: she said no to a physician, under time pressure, for
+          a sound reason. Coherence helps readers remember applicants.
+
+          **Tradeoffs.** Count the repetitions: the PS (softening the neurologist's words), the
+          free clinic MME (declining to interpret a medication instruction), the scribe MME if it
+          uses the kidney-stone discharge (declining to explain, escalating to the PA), and the
+          caregiving MME if it returns to appointments. That is the same lesson — *being
+          bilingual doesn't make me the right interpreter* — four times. By the third, a reader
+          learns nothing new, and may start to wonder whether her interest is in medicine or in
+          language access specifically. No MME shows science.
+
+          There is also a precision risk: the more space she spends on language, the more likely
+          a sentence slips into implying she interpreted clinically. The fact sheet is clear she
+          did not.
+
+          **Left not knowing.** Scientific inquiry; how she handles her own errors; any side of
+          her not organized around translation.
+      - label: "Selection D — Scribe (E1), Research (E3), Caregiving (E4), with planned content"
+        text: |
+          Each MME is assigned a story the PS does not tell:
+          scribe → learning clinical reasoning through writing medical decision-making, and
+          training new scribes; research → the mislabeled stocks and the null result;
+          caregiving → the falls, the family decision and the transfer lesson. No interpreting
+          story appears in any MME.
+        verdict: "Recommended, with conditions"
+        evaluation: |
+          **Advantages.** Three *different kinds* of evidence: responsibility for a person under
+          constraint (caregiving), clinical reasoning observed closely over 1,450 hours (scribe),
+          and scientific integrity when results and her own process failed (research). Each has
+          enough material for a description and a separate remark without padding. It matches
+          what Nadia actually considers most meaningful, which matters because she will be asked
+          to talk about these, and she can talk about these for an hour.
+
+          **Tradeoffs.** Service to people outside her family (free clinic, hospice, food pantry,
+          ESL) is visible only in regular descriptions; a quick reader could under-weight it.
+          The bakery's evidence of reliability and context also stays at 700 characters.
+          A skimming reader might see "grandmother" in the PS and an MME and assume repetition,
+          so the caregiving remark has to signal a different story in its first sentence.
+
+          **PS overlap.** Topic overlap (same grandmother), not content overlap. This only works
+          if the remark contains no interpreting. If Nadia cannot write it that way, this
+          selection loses its main advantage.
+
+          **Left not knowing.** The depth of her community service beyond family; the bakery's
+          role in her life. Both are partly answered by the descriptions themselves.
+
+  - type: table
+    heading: The four selections side by side
+    step: analysis
+    reveal: true
+    caption: "Competency lenses are examples from the AAMC premed competencies used as evidence lenses, not a checklist."
+    columns: [Selection, "Evidence lenses it can support", "Story depth available", "Overlap with the PS", "What the reader is left not knowing"]
+    rows:
+      - ["A: Caregiving, Scribe, Bakery", "Reliability, service orientation, resilience, teamwork", "Deep, deep, moderate (bakery thin on reflection)", "Topic overlap via caregiving; avoidable", "Scientific inquiry; how she handles error and failure"]
+      - ["B: Scribe, Research, Hospice", "Critical thinking, scientific inquiry, empathy, service", "Deep, deep, thin (one interaction, 90 h)", "None by topic", "The caregiving decision; sustained responsibility for a sick person"]
+      - ["C: Free clinic, Scribe, Caregiving", "Ethical responsibility, interpersonal skills, cultural awareness", "Deep, but stories are structurally identical", "Heavy: same lesson as PS repeated", "Science; any side of her not about translation"]
+      - ["D: Scribe, Research, Caregiving", "Critical thinking, scientific inquiry, ethical responsibility, resilience, reliability", "Deep, deep, deep", "Topic overlap only, if planned", "Community service depth; work context (bakery)"]
+
+  - type: critique
+    heading: Three tempting rules, and why each fails for Nadia
+    step: analysis
+    reveal: true
+    items:
+      - passage: "Rule 1: \"Pick your three highest-hour activities.\""
+        problem: |
+          For Nadia this picks the bakery over research. Hours measure commitment, but the
+          number is already shown on every entry.
+        why: |
+          The MME designation is the one place in the section where the applicant says what
+          *she* values and gets extra space to explain it. Spending it to restate the hours
+          column wastes the signal, and here it buries her strongest evidence of scientific
+          integrity.
+        alternative: |
+          Use hours as a floor check (is there enough sustained experience to reflect on?) rather
+          than as the ranking.
+        principle: "Hours tell the reader how long. The MME should tell them why it mattered and what changed."
+      - passage: "Rule 2: \"Never repeat anything from your personal statement.\""
+        problem: |
+          Applied literally, this removes caregiving, her most meaningful experience, because the
+          PS mentions her grandmother. But the PS tells the interpreting story; the decision to
+          move Avó appears nowhere.
+        why: |
+          Excluding by topic rather than by content can leave the strongest story untold. What
+          actually wastes a reader's time is repeated *content*: the same scene, the same lesson.
+        alternative: |
+          List each story in your application and where it is told. Exclude a story from an MME
+          only if it is already told; keep the experience if it holds a different story.
+        principle: "Redundancy is about repeated insight, not repeated nouns."
+      - passage: "Rule 3: \"Cover clinical, research and service — one each.\""
+        problem: |
+          Category balance forces hospice (90 hours, one interaction) into a slot that needs two
+          distinct reflections.
+        why: |
+          A padded remark is weaker evidence than a strong regular description. Service is
+          already visible in four entries (E2, E7, E8, E12); designating one does not create
+          service orientation, it only adds characters to the thinnest story.
+        alternative: |
+          Check what each selection leaves unknown, then check whether the rest of the
+          application fills the gap. Nadia's service entries collectively show sustained
+          community involvement even without an MME.
+        principle: "Coverage is a property of the whole application, not of the three MMEs."
+
+  - type: text
+    heading: The recommendation, and what would change it
+    step: analysis
+    reveal: true
+    body: |
+      **Recommendation: Selection D — Scribe, Research, Caregiving**, with the content plan above.
+      Reasonable advisors could choose A or C; B is the weakest because it trades her strongest
+      untold story for category balance. D wins for this applicant because it is the only
+      selection in which every MME carries a different kind of evidence, every remark has enough
+      material, and every story is one the PS does not already tell.
+
+      **This recommendation would change if:**
+
+      1. **Nadia cannot write the caregiving remark without the interpreting story.** Then the
+         overlap becomes real, and the free clinic (E2) is the better third slot: it is a
+         different setting with a strong judgment story, though it repeats the PS lesson.
+      2. **The PS is rewritten** (for example, because readers find the interpreting opening
+         familiar) **to center the family decision.** Then caregiving is fully told in the PS,
+         and the third slot should go to the free clinic or the bakery.
+      3. **She does not want to discuss the falls and the move in interviews.** An MME tells
+         readers she considers the experience important; interviewers may ask about anything in
+         the application, but an MME makes it more likely. If she would rather not, choose E2.
+         (The fact sheet does not record her answer; ask her.)
+      4. **The hospice work deepens substantially during the gap year** (more patients, more
+         developed interactions). Then B's third slot gets stronger, although it would still
+         displace the caregiving story.
+      5. **The scribe MME drifts back to the kidney-stone story.** That story is good but
+         language-themed; with the PS's Dr. Okafor scene it would make the scribe MME a second
+         interpreting story. Keep it for the regular description or a secondary essay, and give
+         the MME to clinical reasoning and training.
+
+  - type: essay
+    heading: Draft MME remark — Caregiving (E4)
+    step: improve
+    reveal: true
+    label: "Most meaningful experience remark — draft (fictional)"
+    char_limit_fact: amcas_mme_additional_chars
+    paragraphs:
+      - text: |
+          In January 2024 my family met to decide whether my grandmother could keep living with us. Avó has Parkinson's disease. For a year and a half I had given her morning medications on schedule, helped her out of bed, and kept a notebook of her falls for her neurologist. That fall she fell twice. After the second, I found her on the bathroom floor at night.
+        annotations:
+          - kind: note
+            highlight: "In January 2024 my family met to decide whether my grandmother could keep living with us."
+            title: First sentence signals a new story
+            body: |
+              The PS opens on a neurology appointment. This remark opens on a family decision, so
+              a reader who just finished the PS knows immediately this is not a retelling.
+              Principle: when an MME shares a person or setting with the PS, use the first
+              sentence to mark the different story.
+          - kind: note
+            highlight: "After the second, I found her on the bathroom floor at night."
+            title: Stated once, not dramatized
+            body: |
+              This is the most emotional fact available and it gets one plain sentence. Expanding
+              it would shift the remark toward the event and away from what Nadia did next, which
+              is the actual evidence.
+      - text: |
+          My uncle wanted to hire an aide for a few hours a day. I was the one who said out loud that we could not do nights safely. I toured three nursing facilities with my father and argued for the one ten minutes away, so we could visit often. She moved in February. She was angry for weeks.
+        annotations:
+          - kind: strength
+            highlight: "I was the one who said out loud that we could not do nights safely."
+            title: Agency in a decision with no good option
+            body: |
+              This shows judgment and responsibility without claiming either word. It also names
+              the cost (it was hers to say). Readers evaluating maturity look for exactly this:
+              an applicant who acted on a hard conclusion rather than describing feelings about it.
+          - kind: note
+            highlight: "She was angry for weeks."
+            title: Consequences included
+            body: |
+              Keeping her grandmother's anger in the remark prevents it from reading as a tidy
+              success. It is in the fact sheet; do not soften it.
+      - text: |
+          The first time I watched an aide there move her out of bed with a gait belt and a second aide, I understood that I had been transferring her unsafely for over a year. I asked the aide to teach me.
+        annotations:
+          - kind: strength
+            highlight: "I understood that I had been transferring her unsafely for over a year."
+            title: Admitting her own error
+            body: |
+              This is the paragraph a weaker draft would leave out because it is unflattering. It
+              shows that she recognizes professional skill, revises her assumptions, and asks to
+              learn. It also echoes, without stating, the research story (reporting her own error),
+              which helps the three MMEs cohere without repeating each other.
+      - text: |
+          Months later my mother, who does home health work for other families all day, told me she had been relieved and had not felt allowed to say so. I still feel that I said it first, and I still don't know what Avó thinks of the decision now. But I no longer think caring for someone means doing everything yourself, or that admitting what a family cannot do is the opposite of care. I visit most Sundays, and I translate at her care meetings.
+        annotations:
+          - kind: strength
+            highlight: "I still don't know what Avó thinks of the decision now."
+            title: Honest uncertainty
+            body: |
+              Nadia genuinely does not know (listed as an open question in her fact sheet). Saying
+              so is more credible than a reconciliation the facts do not support.
+          - kind: question
+            highlight: "But I no longer think caring for someone means doing everything yourself, or that admitting what a family cannot do is the opposite of care."
+            title: The one abstract sentence — keep or cut?
+            body: |
+              It is the only general statement in the remark, and it is earned by the paragraphs
+              above. An editor could still ask Nadia whether she would rather end on the concrete
+              Sunday visits. Either is defensible; the sentence should not grow longer.
+          - kind: note
+            highlight: "I translate at her care meetings"
+            title: The only mention of translation
+            body: |
+              One clause, factual, no lesson attached. The interpreting insight belongs to the PS;
+              repeating it here would recreate the redundancy Selection D was chosen to avoid.
+
+  - type: text
+    heading: What the other two remarks should do
+    step: improve
+    reveal: true
+    body: |
+      - **Scribe (E1):** build on learning how emergency clinicians reason by writing their
+        medical decision-making (why a test was *not* ordered), and on training five new scribes.
+        Include the night she fell asleep in the parking garage and cut her shifts, which shows
+        she recognizes her own limits. Leave the kidney-stone discharge to the regular
+        description.
+      - **Research (E3):** the mislabeled stocks (told her PI the same day; three months
+        discarded; rebuilt and verified the 40-isolate collection) and the decision, with her
+        PI, to write the thesis around variability rather than rescue the hypothesis.
+      - **Questions to ask Nadia before drafting**, since the fact sheet cannot answer them:
+        exact chart-audit results; whether anything followed from her thesis in the lab; and
+        whether she is comfortable being asked about the falls in interviews.
+
+  - type: text
+    heading: A method you can use on your own list
+    step: generalize
+    body: |
+      1. **List every story, not every activity.** One experience can hold several stories.
+      2. **Map where each story is told:** PS, description, MME, secondary, or nowhere.
+      3. **Draft three or four candidate selections** and, for each, write one sentence: *what
+         does the reader finish the application not knowing?*
+      4. **Check depth:** can each candidate support two different reflections (description +
+         remark) without padding?
+      5. **Check overlap by content, not topic.** Same person or setting is fine; same lesson is not.
+      6. **Ask what you actually consider meaningful.** You will be asked about these.
+      7. **Write down what would change your choice.** If one of those conditions is true, change it.
+
+  - type: callout
+    kind: principle
+    body: |
+      Most meaningful experiences are an allocation decision across your whole application. The
+      right three are the ones whose stories are told best with more space and are told nowhere
+      else, not the ones with the most hours or the neatest categories.

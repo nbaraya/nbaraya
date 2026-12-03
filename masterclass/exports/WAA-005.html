@@ -1,0 +1,485 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WAA-005 · Leadership without inflated titles</title><style>/* Masterclass presentation styles — one visual identity for every artifact. */
+:root {
+  --fs: 18px;
+  --bg: #f7f6f3;
+  --paper: #ffffff;
+  --ink: #1d1d1f;
+  --ink-2: #55555a;
+  --ink-3: #85858b;
+  --rule: #e3e1dc;
+  --accent: #1f4e79;
+  --accent-soft: #e8eef5;
+  --good: #1f6f43;
+  --good-soft: #e6f2ea;
+  --bad: #9a3412;
+  --bad-soft: #fbece4;
+  --note: #6b5b00;
+  --note-soft: #fbf6dc;
+  --q: #5b3f8c;
+  --q-soft: #efe9f7;
+  --serif: "Iowan Old Style", "Charter", "Georgia", "Cambria", serif;
+  --sans: -apple-system, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono: "SF Mono", "Menlo", "Consolas", monospace;
+}
+* { box-sizing: border-box; }
+html { font-size: var(--fs); }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans);
+  line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 2rem 6rem; }
+.narrow { max-width: 820px; }
+
+/* top bar */
+.bar { position: sticky; top: 0; z-index: 20; background: rgba(247,246,243,.96);
+  border-bottom: 1px solid var(--rule); backdrop-filter: blur(6px); }
+.bar .wrap { display: flex; align-items: center; gap: .6rem; padding-top: .5rem;
+  padding-bottom: .5rem; flex-wrap: wrap; font-size: .72rem; }
+.bar .crumb { color: var(--ink-3); margin-right: auto; text-decoration: none; }
+.bar button, .btn { font: inherit; font-size: .72rem; border: 1px solid var(--rule);
+  background: var(--paper); color: var(--ink); padding: .3rem .7rem; border-radius: 6px;
+  cursor: pointer; }
+.bar button:hover, .btn:hover { border-color: var(--accent); }
+.bar button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.seg { display: inline-flex; }
+.seg button { border-radius: 0; margin-left: -1px; }
+.seg button:first-child { border-radius: 6px 0 0 6px; }
+.seg button:last-child { border-radius: 0 6px 6px 0; }
+
+/* header */
+header.art { padding: 2.6rem 0 1.2rem; }
+.kicker { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--accent); font-weight: 600; }
+h1 { font-family: var(--serif); font-weight: 600; font-size: 2.1rem; line-height: 1.2;
+  margin: .4rem 0 .6rem; letter-spacing: -.01em; }
+.summary { font-size: 1.02rem; color: var(--ink-2); max-width: 760px; margin: 0; }
+h2 { font-family: var(--serif); font-weight: 600; font-size: 1.45rem; margin: 0 0 .9rem;
+  line-height: 1.25; }
+h3 { font-size: 1rem; margin: 1.2rem 0 .4rem; }
+section.sec { background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+  padding: 1.8rem 2rem; margin: 1.4rem 0; }
+.step-tag { float: right; font-size: .62rem; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; padding: .1rem .55rem; }
+.md p { margin: 0 0 .9rem; }
+.md p:last-child { margin-bottom: 0; }
+.md ul, .md ol { margin: 0 0 .9rem; padding-left: 1.3rem; }
+.md li { margin: .25rem 0; }
+mark { background: #fff1a8; padding: 0 .1em; }
+.md table, table.data { border-collapse: collapse; width: 100%; font-size: .82rem; margin: .4rem 0 1rem; }
+.md th, .md td, table.data th, table.data td { border-bottom: 1px solid var(--rule);
+  padding: .5rem .6rem; text-align: left; vertical-align: top; }
+.md th, table.data th { font-weight: 600; color: var(--ink-2); background: #faf9f6; }
+.caption { font-size: .74rem; color: var(--ink-3); margin-top: .4rem; }
+
+/* reveal mechanics */
+.reveal-gate { display: none; }
+body.recording .sec.revealable:not(.shown) > .sec-body { display: none; }
+body.recording .sec.revealable:not(.shown) > .reveal-gate { display: block; }
+.reveal-gate button { font: inherit; font-size: .8rem; padding: .55rem 1rem;
+  border: 1px dashed var(--accent); color: var(--accent); background: var(--accent-soft);
+  border-radius: 8px; cursor: pointer; }
+
+/* callouts */
+.callout { border-left: 4px solid var(--accent); background: var(--accent-soft);
+  padding: .9rem 1.2rem; border-radius: 0 8px 8px 0; margin: 1.2rem 0; font-size: .9rem; }
+.callout.fiction { border-color: #8a6d1c; background: #fbf6e6; }
+.callout.caution { border-color: var(--bad); background: var(--bad-soft); }
+.callout.principle { border-color: var(--good); background: var(--good-soft); }
+.callout.data { border-color: var(--accent); }
+.callout .lbl { font-weight: 700; font-size: .68rem; text-transform: uppercase;
+  letter-spacing: .07em; display: block; margin-bottom: .2rem; color: var(--ink-2); }
+
+/* questions */
+ol.questions { counter-reset: q; list-style: none; padding: 0; margin: 0; }
+ol.questions li { counter-increment: q; position: relative; padding: .6rem 0 .6rem 2.6rem;
+  border-bottom: 1px solid var(--rule); font-size: 1.02rem; }
+ol.questions li:last-child { border-bottom: 0; }
+ol.questions li::before { content: counter(q); position: absolute; left: 0; top: .55rem;
+  width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--q-soft); color: var(--q);
+  font-weight: 700; font-size: .8rem; display: flex; align-items: center; justify-content: center; }
+
+/* essay */
+.essay-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em;
+  color: var(--ink-3); margin-bottom: .8rem; display: flex; justify-content: space-between; gap: 1rem; }
+.essay-tools { margin: 0 0 1rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+.para-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; position: relative; }
+.essay.annotating .para-row { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.para-text { font-family: var(--serif); font-size: 1.08rem; line-height: 1.75; }
+.para-text p { margin: 0 0 1.1rem; }
+.pnum { position: absolute; left: -1.9rem; top: .25rem; font: 600 .62rem var(--sans);
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; width: 1.35rem;
+  height: 1.35rem; display: flex; align-items: center; justify-content: center; cursor: pointer;
+  background: var(--paper); }
+.pnum.has { color: var(--accent); border-color: var(--accent); }
+.para-notes { display: none; }
+.essay.annotating .para-notes { display: block; }
+.essay.annotating .para-row:not(.open) .para-notes .anno { display: none; }
+.essay.annotating .para-row:not(.open) .para-notes .anno-closed { display: block; }
+.anno-closed { display: none; font-size: .72rem; color: var(--ink-3); padding-top: .3rem; cursor: pointer; }
+.anno { font-size: .8rem; border-left: 3px solid var(--ink-3); padding: .45rem .8rem;
+  margin: 0 0 .8rem; background: #faf9f6; border-radius: 0 6px 6px 0; }
+.anno.strength { border-color: var(--good); background: var(--good-soft); }
+.anno.weakness { border-color: var(--bad); background: var(--bad-soft); }
+.anno.note { border-color: var(--note); background: var(--note-soft); }
+.anno.question { border-color: var(--q); background: var(--q-soft); }
+.anno .t { font-weight: 700; display: block; margin-bottom: .15rem; }
+.anno p { margin: 0 0 .4rem; } .anno p:last-child { margin: 0; }
+mark.hl { background: transparent; }
+.essay.annotating .para-row.open mark.hl.strength { background: #cfe9d8; }
+.essay.annotating .para-row.open mark.hl.weakness { background: #f6d5c3; }
+.essay.annotating .para-row.open mark.hl.note { background: #f4e9a8; }
+.essay.annotating .para-row.open mark.hl.question { background: #e2d7f2; }
+.count { font: .72rem var(--sans); color: var(--ink-3); }
+.count.over { color: var(--bad); font-weight: 700; }
+
+/* rewrite */
+.rw-tools { margin-bottom: 1rem; }
+table.rw { width: 100%; border-collapse: collapse; table-layout: fixed; }
+table.rw th { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3);
+  text-align: left; padding: 0 1rem .6rem 0; }
+table.rw td { vertical-align: top; padding: .9rem 1.2rem .9rem 0; border-top: 1px solid var(--rule);
+  font-family: var(--serif); font-size: 1rem; line-height: 1.7; }
+table.rw td.empty { color: var(--ink-3); font-style: italic; font-family: var(--sans); font-size: .8rem; }
+table.rw tr.note td { border-top: 0; padding-top: 0; font-family: var(--sans); font-size: .78rem;
+  color: var(--ink-2); }
+table.rw tr.note td div { background: var(--note-soft); border-left: 3px solid var(--note);
+  padding: .4rem .7rem; border-radius: 0 6px 6px 0; }
+.rw.hide-notes tr.note { display: none; }
+.rw.only-original .col-rev, .rw.only-revised .col-orig { display: none; }
+.rw.only-original td, .rw.only-revised td { font-size: 1.08rem; }
+
+/* variants */
+.variant { border: 1px solid var(--rule); border-radius: 8px; padding: 1.1rem 1.3rem; margin: 0 0 1rem; }
+.variant .vh { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  margin-bottom: .5rem; }
+.variant .vl { font-weight: 700; font-size: .85rem; }
+.variant .vt { font-family: var(--serif); font-size: 1.03rem; line-height: 1.7; }
+.variant .vt p { margin: 0 0 .8rem; }
+.verdict { display: inline-block; font-size: .68rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .06em; padding: .15rem .55rem; border-radius: 99px; background: var(--accent-soft);
+  color: var(--accent); }
+.v-eval { margin-top: .8rem; padding-top: .8rem; border-top: 1px dashed var(--rule); font-size: .88rem; }
+body.recording .variant:not(.shown) .v-eval, body.recording .variant:not(.shown) .verdict { display: none; }
+.v-btn { display: none; }
+body.recording .variant:not(.shown) .v-btn { display: inline-block; }
+
+/* critique */
+.crit { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.crit:first-child { border-top: 0; padding-top: 0; }
+.crit .passage { font-family: var(--serif); font-style: italic; background: #faf9f6;
+  border-left: 3px solid var(--ink-3); padding: .5rem .9rem; margin-bottom: .6rem; }
+.crit dl { display: grid; grid-template-columns: 9rem 1fr; gap: .35rem 1rem; margin: 0; font-size: .88rem; }
+.crit dt { font-weight: 700; color: var(--ink-2); font-size: .72rem; text-transform: uppercase;
+  letter-spacing: .05em; padding-top: .2rem; }
+.crit dd { margin: 0; }
+body.recording .crit:not(.shown) dl { display: none; }
+.c-btn { display: none; }
+body.recording .crit:not(.shown) .c-btn { display: inline-block; }
+
+/* dossier */
+.metrics { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: .8rem;
+  margin-bottom: 1.2rem; }
+.metric { border: 1px solid var(--rule); border-radius: 8px; padding: .7rem .9rem; }
+.metric .ml { font-size: .66rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); }
+.metric .mv { font-size: 1.05rem; font-weight: 600; margin-top: .1rem; }
+
+/* timeline */
+.tl { border-left: 2px solid var(--rule); margin-left: .5rem; padding-left: 1.4rem; }
+.tl-item { position: relative; margin-bottom: 1.2rem; }
+.tl-item::before { content: ""; position: absolute; left: -1.85rem; top: .45rem; width: .7rem;
+  height: .7rem; border-radius: 50%; background: var(--accent); }
+.tl-when { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--accent);
+  font-weight: 700; }
+.tl-title { font-weight: 600; }
+
+/* decision tree */
+.dt-node { border: 1px solid var(--rule); border-radius: 8px; padding: .8rem 1rem; margin: .5rem 0; }
+.dt-q { font-weight: 600; }
+.dt-opt { margin: .5rem 0 0 1.2rem; }
+.dt-opt > summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.dt-leaf { background: var(--good-soft); border-radius: 6px; padding: .5rem .8rem; margin-top: .4rem; font-size: .9rem; }
+
+/* directory */
+.dir-tools { display: flex; gap: .6rem; flex-wrap: wrap; margin-bottom: .8rem; }
+.dir-tools input, .dir-tools select { font: inherit; font-size: .78rem; padding: .35rem .6rem;
+  border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); }
+.dir-tools input { min-width: 260px; }
+.dir-entry { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.dir-entry h3 { margin: 0 0 .1rem; font-size: 1rem; }
+.dir-entry .org { color: var(--ink-2); font-size: .82rem; }
+.dir-entry dl { display: grid; grid-template-columns: 10rem 1fr; gap: .25rem 1rem; font-size: .82rem;
+  margin: .6rem 0 0; }
+.dir-entry dt { color: var(--ink-3); }
+.dir-entry dd { margin: 0; }
+.dir-count { font-size: .74rem; color: var(--ink-3); align-self: center; }
+
+/* chart */
+.chart-q { font-weight: 600; margin-bottom: .6rem; }
+.chart svg { max-width: 100%; height: auto; font-family: var(--sans); }
+.chart .tip { position: fixed; pointer-events: none; background: #1d1d1f; color: #fff; font-size: .72rem;
+  padding: .35rem .55rem; border-radius: 5px; opacity: 0; transition: opacity .1s; z-index: 50; }
+.chart-anno { font-size: .85rem; margin: .8rem 0 0; padding-left: 1.2rem; }
+details.tableview { margin-top: .8rem; font-size: .78rem; }
+details.tableview summary { cursor: pointer; color: var(--accent); }
+
+/* notes page */
+.notes h2 { margin-top: 2rem; }
+.notes ul { padding-left: 1.2rem; }
+.meta-grid { display: grid; grid-template-columns: 12rem 1fr; gap: .4rem 1rem; font-size: .86rem; }
+.meta-grid dt { color: var(--ink-3); }
+.meta-grid dd { margin: 0; }
+.score { display: inline-block; min-width: 1.6rem; text-align: center; font-weight: 700;
+  border-radius: 5px; padding: 0 .3rem; background: var(--good-soft); color: var(--good); }
+.score.low { background: var(--bad-soft); color: var(--bad); }
+
+footer.art { font-size: .72rem; color: var(--ink-3); margin-top: 3rem; border-top: 1px solid var(--rule);
+  padding-top: 1rem; }
+@media print { .bar, .reveal-gate, .v-btn, .c-btn, .essay-tools, .rw-tools { display: none !important; }
+  body.recording .sec.revealable > .sec-body { display: block !important; } }
+</style></head><body class=""><div class="bar"><div class="wrap"><a class="crumb" href="../dashboard/index.html">← Library</a><a class="btn" href="notes/WAA-005.html">Presenter notes</a><span class="seg"><button data-mode="recording">Recording mode</button><button data-mode="study">Study mode</button></span><button id="reveal-all">Reveal all</button><button id="reset-reveals">Reset</button><button data-fs="-1">A−</button><button data-fs="1">A+</button></div></div><div class="wrap"><header class="art"><div class="kicker">Work and Activities Workshop · WAA-005</div><h1>Leadership without inflated titles</h1><p class="summary">Five fictional leadership entries for the AMCAS Work/Activities section: an impressive
+title with little underneath, a crew member with no title who runs the closing shift, a
+founder, a club treasurer, and a team co-captain. We read each entry the way a reader
+would (with no access to the truth), then reveal what actually happened, list the
+questions to ask before rewriting, and rebuild each entry from real facts only.</p></header><div class="callout fiction"><span class="lbl">Fictional educational example</span>All applicants, essays, patients, letters and outcomes on this page are invented for teaching. They are not real people, were not submitted to any school, and must not be copied as anyone’s own experience.</div><div class="callout fiction"><span class="lbl">Fictional educational example</span><div class="md"><p><strong>All applicants, organizations and entries here are fictional</strong> (fact sheets
+APL-021 to APL-025). The restaurant, library program, clubs and church partner are
+invented or unnamed. Do not copy these entries. Character counts use the AMCAS
+Work/Activities description limit recorded in our facts file
+(<code>amcas_activity_description_chars</code>, pending verification against the current
+applicant guide).</p></div></div><section class="sec" id="s1"><span class="step-tag">present</span><h2>Titles are claims, not evidence</h2><div class="sec-body"><div class="md"><p>A leadership entry is read by someone who has never met you and cannot check what
+you did. All they have is the text. That puts a specific burden on the writer: the
+entry has to show <strong>what you were responsible for</strong>, <strong>what you noticed and
+decided</strong>, <strong>how you worked with others</strong>, and <strong>what actually happened</strong> — in
+700 characters.</p>
+<p>Two opposite habits defeat this. Some applicants <strong>inflate</strong>: big title, mission
+language, impact they never measured. Others <strong>undersell</strong>: a flat list of duties
+that hides the one thing they did that nobody else would have. Both habits replace
+the experience with a category.</p>
+<p>Below are five entries as the applicants first wrote them. Read them as a reader
+would — without any other information.</p></div></div></section><section class="sec" id="s2"><span class="step-tag">present</span><h2>Five entries as submitted</h2><div class="sec-body"><div class="variant"><div class="vh"><span class="vl">1 — Executive Director, Global Health Outreach Initiative</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">690 / 700 characters</span> <span class="verdict">Impressive title, thin substance</span> </span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">Jordan, junior, neuroscience. Student organization.</div><div class="vt"><p>As Executive Director of the Global Health Outreach Initiative, I spearheaded efforts to address global health disparities by mobilizing students to support underserved communities abroad. I oversaw all organizational operations, led a team of dedicated volunteers, and served as the primary liaison with community partners. Under my leadership, GHOI organized multiple large-scale supply drives that delivered essential resources to children in need internationally. I also developed innovative systems to streamline volunteer engagement. This role strengthened my leadership, communication, and cultural competency skills and deepened my commitment to health equity as a future physician.</p></div></div><div class="variant"><div class="vh"><span class="vl">2 — Crew member, fast-casual restaurant</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">381 / 700 characters</span> <span class="verdict">No title, real leadership — hidden</span> </span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">Marcus, senior, biology. Paid employment since 2021.</div><div class="vt"><p>Crew member at a fast-casual restaurant. Responsibilities include food preparation, operating the grill and register, providing customer service, maintaining cleanliness and food safety standards, and closing the restaurant. Trained new employees. Worked in a fast-paced environment while balancing a full course load. Developed time management, teamwork, and communication skills.</p></div></div><div class="variant"><div class="vh"><span class="vl">3 — Founder, Homework Help Hour</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">644 / 700 characters</span> <span class="verdict">Real founding, written as a pitch deck</span> </span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">Leah, senior, chemistry. Volunteer tutoring at a public library.</div><div class="vt"><p>Founded Homework Help Hour, a community-based educational initiative dedicated to empowering underserved youth through free academic support. As Founder, I identified a critical gap in educational resources, partnered with the public library, and built the program from the ground up, recruiting and training a team of volunteer tutors. Homework Help Hour grew rapidly, serving dozens of students and making a lasting difference in their academic success and confidence. I ensured the program's sustainability by developing a leadership succession plan. This experience taught me that one person can create meaningful change in their community.</p></div></div><div class="variant"><div class="vh"><span class="vl">4 — Treasurer, Outdoors Club</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">281 / 700 characters</span> <span class="verdict">Officer duty list hiding a rescue</span> </span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">Isabel, senior, biomedical engineering. Club officer, two terms.</div><div class="vt"><p>Treasurer of the Outdoors Club. Managed club budget and member dues. Processed reimbursements and submitted expense reports to student government. Maintained gear rental inventory. Attended weekly officer meetings and assisted with trip planning. Elected for two consecutive terms.</p></div></div><div class="variant"><div class="vh"><span class="vl">5 — Co-captain, Women&#x27;s Club Rugby</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">443 / 700 characters</span> <span class="verdict">Captaincy credited with the team&#x27;s results</span> </span></div><div class="md" style="font-size:.8rem;color:var(--ink-2);margin-bottom:.5rem">Danielle, senior, exercise science. Club sport, captain since 2024.</div><div class="vt"><p>As co-captain of the Women's Club Rugby team, I led the team to a winning 6-3 season. I motivated my teammates at every practice and match, set the tone for a culture of hard work and commitment, and served as a role model for younger players. I ran practices, mentored rookies, and resolved team conflicts. Being captain taught me how to lead under pressure and bring out the best in others, skills I will carry into my career as a physician.</p></div></div></div></section><section class="sec" id="s3"><span class="step-tag">reason</span><h2>Read like a reader</h2><div class="sec-body"><ol class="questions"><li>Using only the text, rank the five applicants by how much leadership responsibility you think they had. What is your evidence for each ranking?</li><li>Which entry sounds most impressive? Which sentence in it could you actually verify if you were in the room?</li><li>Find every claim of impact or outcome. For each, how could the applicant know it is true?</li><li>Entry 2 never uses the word 'lead.' Is there any hint of leadership in it?</li><li>If you could ask each applicant one question before rewriting, what would it be?</li></ol></div></section><section class="sec revealable" id="s4"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: Reveal: what actually happened (from the locked fact sheets)</button></div><div class="sec-body"><h2>Reveal: what actually happened (from the locked fact sheets)</h2><div class="md"><p><strong>1 — Jordan (APL-021).</strong> The title passed to him when the previous director
+graduated; no one else wanted it. The club has about nine active members. Over
+the year he ran nine monthly meetings and organized two supply drives of donated
+hygiene items and school supplies; a local church shipped them through its existing
+mission program. He does not know what happened to the items and never had contact
+with recipients. Two concrete contributions: he replaced an email sign-up chain with
+a shift spreadsheet (two shifts went unstaffed in October, none in March), and he
+asked the church coordinator what was useful and changed the collection list. A
+planned spring service trip was cancelled after fundraising fell short; he says he
+started too late.</p>
+<p><strong>2 — Marcus (APL-022).</strong> Crew member since June 2021, about 3,100 hours. Never
+promoted, but since spring 2023 the general manager schedules him as the only
+experienced employee on Tuesday and Thursday closes with two or three newer crew.
+The manager asks him to shadow most new hires; he estimates about 15. After a close
+when the walk-in cooler was left ajar and food was discarded, he wrote a closing
+checklist the manager adopted for every close. He noticed new hires on grill caused
+most rush backlogs and, with approval, starts them on register. He helped a new
+employee who froze mid-rush; she is still employed there.</p>
+<p><strong>3 — Leah (APL-023).</strong> The library's youth librarian mentioned the need; Leah
+proposed a drop-in session and the librarian reserved the room (Tue/Thu 4–6 p.m.).
+Four students the first day; 10–15 per session by fall 2024, per her own sign-in
+sheets. Six regular volunteer tutors over two years. A two-page tutor guide. After
+two sessions with one tutor for nine kids, a two-tutor minimum. She spent her last
+semester handing off coordination; the program was still running in March 2025.
+Not a registered nonprofit. No grades or outcomes were collected; student
+demographics were not recorded.</p>
+<p><strong>4 — Isabel (APL-024).</strong> When she took office, the club had lost student-government
+funding eligibility for a semester because the previous year's expense reports were
+late and receipts were missing. She rebuilt the report from bank statements and
+emailed receipts, met twice with the finance officer, and eligibility was restored.
+She replaced an ad-hoc receipt process with a form and a one-week rule and has filed
+every report on time since; moved gear checkout to a spreadsheet; added pre-trip
+gear checks after a tent went out missing poles.</p>
+<p><strong>5 — Danielle (APL-025).</strong> Elected co-captain in her fourth season; had never
+played before college. Runs new-player sessions each fall; built a pads-before-contact
+progression the coach adopted as standard. Brought back a rookie who quit after a
+hard first contact practice. Runs practice with her co-captain from the coach's
+plan when the volunteer coach is absent. Took a playing-time conflict to the coach
+with both players. The 6–3 record is a team result; she has no retention counts.</p></div></div></section><section class="sec revealable" id="s5"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: What each original gets wrong</button></div><div class="sec-body"><h2>What each original gets wrong</h2><div class="crit"><div class="passage">Jordan: 'Under my leadership, GHOI organized multiple large-scale supply drives that delivered essential resources to children in need internationally.'</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>Two drives become "multiple large-scale" drives, and items handed to a church
+become resources "delivered ... to children in need." Jordan does not know where
+the items went. "Led a team of dedicated volunteers" describes nine club members;
+"cultural competency skills" are claimed from an experience with no contact with
+the communities involved.</p></dd><dt>Why it matters</dt><dd class='md'><p>Readers who see many entries learn to discount mission language, and claims the
+applicant can't support can surface in an interview ("Tell me about the
+children you served"). The entry also buries his two genuine contributions —
+the spreadsheet and the item list — under the phrase "innovative systems."</p></dd><dt>Alternative</dt><dd class='md'><p>State the real scale, credit the church for shipping, and describe the two
+things he changed with the one honest outcome he has (shift coverage). Mentioning
+the cancelled trip and his own late start is optional but shows maturity.</p></dd><dt>Principle</dt><dd class='md'><p>Claim only the outcomes you observed. Scale stated honestly reads as integrity; scale inflated reads as risk.</p></dd></dl></div><div class="crit"><div class="passage">Marcus: 'Trained new employees.' and 'Developed time management, teamwork, and communication skills.'</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>The two most important facts — that his manager trusts him as the only
+experienced person on two closes a week, and that he wrote the checklist every
+close now uses — are absent. "Trained new employees" compresses about 15 people
+and a real method into three words. The skills sentence names categories
+instead of showing them, and the passive duty-list style removes him from his
+own entry.</p></dd><dt>Why it matters</dt><dd class='md'><p>A reader cannot infer responsibility from a job description. This entry reads
+as a typical part-time job, when the experience shows sustained trust, initiative
+(checklist, register-first) and care for coworkers — strong evidence of
+reliability and teamwork, competencies an admissions reader is looking for.</p></dd><dt>Alternative</dt><dd class='md'><p>Lead with the trust (scheduled as the only experienced closer), then the
+initiative (checklist after a specific failure; register-first after noticing a
+pattern), then one human moment (the new hire who froze).</p></dd><dt>Principle</dt><dd class='md'><p>Leadership is what you are trusted with, not what you are called. If there is no title, name the responsibility.</p></dd></dl></div><div class="crit"><div class="passage">Leah: 'empowering underserved youth' ... 'serving dozens of students and making a lasting difference in their academic success and confidence.'</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>"Underserved" characterizes students whose circumstances she never recorded.
+"Dozens" is vague where she has real numbers (4 at the start, 10–15 per session
+later). "Lasting difference in their academic success" is an outcome she never
+measured. "Identified a critical gap" and "partnered with the public library"
+reverse the real sequence: the librarian named the need and offered the room.</p></dd><dt>Why it matters</dt><dd class='md'><p>Founder entries are read with some skepticism because they are easy to inflate.
+The pitch-deck tone triggers that skepticism, while her real specifics (sign-in
+sheets, tutor guide, two-tutor minimum, handoff) would dispel it. Taking credit
+for the librarian's idea also obscures her actual strength: acting on someone
+else's observation and building something that outlasted her.</p></dd><dt>Alternative</dt><dd class='md'><p>Tell the real origin, give her own numbers with their source, show one
+operational decision (two-tutor minimum), and end with the handoff and the fact
+that the program continued.</p></dd><dt>Principle</dt><dd class='md'><p>For founder entries, sustainability and honesty about origins persuade more than mission statements.</p></dd></dl></div><div class="crit"><div class="passage">Isabel: 'Managed club budget and member dues. Processed reimbursements and submitted expense reports to student government.'</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>Accurate, but it describes the role any treasurer holds. It omits that she took
+office during a funding suspension, rebuilt the overdue report, negotiated with
+the finance officer, restored eligibility, and fixed the process so it hasn't
+recurred. "Attended weekly officer meetings" spends characters on attendance.</p></dd><dt>Why it matters</dt><dd class='md'><p>Club officer entries are common, and readers can't distinguish one treasurer
+from another without context. Hers contains a problem, a fix, a result she can
+document, and a prevention step — exactly the evidence of responsibility and
+judgment a reader can't otherwise see.</p></dd><dt>Alternative</dt><dd class='md'><p>Open with the problem she inherited, then what she did, the documented result,
+and the system changes. Keep re-election as a brief closing fact.</p></dd><dt>Principle</dt><dd class='md'><p>For officer roles, the context you walked into is the story. A duty list describes the position, not you.</p></dd></dl></div><div class="crit"><div class="passage">Danielle: 'I led the team to a winning 6-3 season. I motivated my teammates at every practice and match, set the tone for a culture of hard work...'</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>A team's record is credited to one co-captain. "Motivated," "set the tone,"
+"role model," and "bring out the best in others" are self-assessments with no
+examples. "Resolved team conflicts" overstates what she did (she brought a
+conflict to the coach). Her best material — the rookie progression the coach
+adopted, the rookie she brought back — is reduced to "mentored rookies."</p></dd><dt>Why it matters</dt><dd class='md'><p>Readers know a record has many causes. Claiming it suggests either inflation or a
+misunderstanding of teamwork, which is the competency the entry is meant to show.
+Specific actions let a reader judge leadership for themselves.</p></dd><dt>Alternative</dt><dd class='md'><p>Drop the record or mention it neutrally; show the progression, the rookie, and
+the practices she runs, with the coach credited.</p></dd><dt>Principle</dt><dd class='md'><p>Credit the team for team results; claim the specific things you built or did.</p></dd></dl></div></div></section><section class="sec revealable" id="s6"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Questions to ask before rewriting</button></div><div class="sec-body"><h2>Questions to ask before rewriting</h2><div class="md"><p>A good editor asks before writing. Where the answer is "I don't know," the fact
+stays out of the entry.</p>
+<p><strong>Jordan:</strong> How many members were active? How did you get the title? What happened
+to the items after the church took them — do you know? What did <em>you</em> change that
+wouldn't have happened otherwise? Is there any record of how much was collected?
+<em>(Answers: about nine; it passed to him; no; the spreadsheet and item list; no
+records — so no quantity appears.)</em></p>
+<p><strong>Marcus:</strong> Who decides who closes? Why you? How many people have you trained, and
+how do you do it? Was there a moment you fixed something that was going wrong? Has
+anything you introduced become standard? <em>(Answers: the manager; tenure and
+trust; about 15, by shadowing; the cooler incident; the checklist. Any change in
+waste since the checklist: no data — so no claim.)</em></p>
+<p><strong>Leah:</strong> Whose idea was it originally? How many students came at the start and
+later, and how do you know? What went wrong and what did you change? What happened
+when you left? Did you collect grades? <em>(Answers: the librarian's observation, her
+proposal; 4, then 10–15, from sign-in sheets; one tutor for nine kids; handoff,
+still running in March 2025; no grades — so no academic-impact claim.)</em></p>
+<p><strong>Isabel:</strong> What was the club's situation when you took office? What exactly did
+you do? Can you document the result? What's different now? Is there a budget figure
+you're comfortable sharing? <em>(Answers: funding suspended; rebuilt report, met
+finance officer; eligibility restored; form and one-week rule; she prefers not to
+give the figure — so none appears.)</em></p>
+<p><strong>Danielle:</strong> How did you become captain? What do you do that the other captain or
+the coach doesn't? Is there one teammate whose experience changed because of you?
+Do you have retention numbers? <em>(Answers: elected; new-player sessions and the
+progression; the rookie who returned; no numbers — so retention is not claimed.)</em></p></div></div></section><section class="sec revealable" id="s7"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Entry 1 rebuilt — Jordan</button></div><div class="sec-body"><h2>Entry 1 rebuilt — Jordan</h2><div class="rw-wrap"><div class="rw-tools"><span class="seg"><button class="btn on" data-view="both">Side by side</button><button class="btn" data-view="original">Original only</button><button class="btn" data-view="revised">Revised only</button></span> <button class="btn" data-act="notes">Revision notes</button></div><table class="rw hide-notes"><tr><th class="col-orig">Original · <span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">690 / 700 characters</span></th><th class="col-rev">Revised · <span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">684 / 700 characters</span></th></tr><tr><td class="col-orig"><p>As Executive Director of the Global Health Outreach Initiative, I spearheaded efforts to address global health disparities by mobilizing students to support underserved communities abroad. I oversaw all organizational operations, led a team of dedicated volunteers, and served as the primary liaison with community partners. Under my leadership, GHOI organized multiple large-scale supply drives that delivered essential resources to children in need internationally. I also developed innovative systems to streamline volunteer engagement. This role strengthened my leadership, communication, and cultural competency skills and deepened my commitment to health equity as a future physician.</p></td><td class="col-rev"><p>The director title passed to me when the previous director of this 9-member club graduated. I ran our monthly meetings and organized two drives for donated hygiene items and school supplies, which a local church shipped through its existing mission program. Before the second drive, I asked the church's coordinator what was actually useful; she said no used clothing, yes to new toothbrushes and pencils, so I rewrote our collection list. I also replaced our email sign-up chain with a shared shift spreadsheet: two collection shifts went unstaffed in October, none in March. Our planned spring service trip was cancelled after we fell short on fundraising, which I started too late.</p></td></tr><tr class="note"><td colspan="2"><div>Smaller and more credible. The title appears only in the entry's title field; the description explains how he got it and what he actually did.</div></td></tr></table></div><h3>Revision decisions</h3><table class="data"><tr><th>Change</th><th>Why</th><th>Fact-sheet basis</th></tr><tr><td>Stated real scale and how the title was acquired</td><td>Pre-empts a reader's skepticism and removes interview risk.</td><td>APL-021: about 9 active members; title passed when previous director graduated</td></tr><tr><td>Credited the church with shipping; removed 'delivered to children in need'</td><td>He does not know the items' destination or use.</td><td>APL-021: shipped via church mission program; no knowledge of recipients</td></tr><tr><td>Replaced 'innovative systems' with the spreadsheet and its observed effect</td><td>The only outcome he can document.</td><td>APL-021: October two unstaffed shifts, March none</td></tr><tr><td>Added the item-list change after asking the coordinator</td><td>Shows listening to a partner before acting, a more meaningful lesson than 'cultural competency.'</td><td>APL-021: interactions (coordinator's guidance; list changed)</td></tr><tr><td>Included the cancelled trip and his late start</td><td>Optional, but honest ownership of a shortfall reads as maturity. Jordan should decide whether to keep it.</td><td>APL-021: challenges</td></tr></table></div></section><section class="sec revealable" id="s8"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Entry 2 rebuilt — Marcus</button></div><div class="sec-body"><h2>Entry 2 rebuilt — Marcus</h2><div class="rw-wrap"><div class="rw-tools"><span class="seg"><button class="btn on" data-view="both">Side by side</button><button class="btn" data-view="original">Original only</button><button class="btn" data-view="revised">Revised only</button></span> <button class="btn" data-act="notes">Revision notes</button></div><table class="rw hide-notes"><tr><th class="col-orig">Original · <span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">381 / 700 characters</span></th><th class="col-rev">Revised · <span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">655 / 700 characters</span></th></tr><tr><td class="col-orig"><p>Crew member at a fast-casual restaurant. Responsibilities include food preparation, operating the grill and register, providing customer service, maintaining cleanliness and food safety standards, and closing the restaurant. Trained new employees. Worked in a fast-paced environment while balancing a full course load. Developed time management, teamwork, and communication skills.</p></td><td class="col-rev"><p>My title has always been crew member, but since 2023 my manager has scheduled me as the only experienced employee on Tuesday and Thursday closes, with two or three newer crew. He asks me to shadow most new hires for their first shifts; I have trained about 15. After a close when the walk-in cooler was left ajar and the morning crew had to discard food, I wrote a one-page closing checklist now used on every close. New hires on grill caused most rush backlogs, so with my manager's approval I start them on register. When one froze mid-rush, I covered the line, talked with her after close, and moved her to prep for two shifts. She still works with us.</p></td></tr><tr class="note"><td colspan="2"><div>Nearly twice as long, and every added sentence is a responsibility or decision. The duties list is gone; readers can assume a crew member works the grill.</div></td></tr></table></div><h3>Revision decisions</h3><table class="data"><tr><th>Change</th><th>Why</th><th>Fact-sheet basis</th></tr><tr><td>Opened by naming the absent title and the actual responsibility</td><td>Turns 'no title' into a point in his favor: trust without promotion.</td><td>APL-022: official title crew member; scheduled as only experienced closer since spring 2023</td></tr><tr><td>'Trained new employees' became shadowing about 15 new hires</td><td>Gives scale and method; 'about' keeps it honest because it is an estimate.</td><td>APL-022: estimates about 15; no exact count</td></tr><tr><td>Added the checklist and the cooler incident that prompted it</td><td>Initiative in response to a real failure, adopted store-wide.</td><td>APL-022: accomplishments (checklist adopted for all closes)</td></tr><tr><td>Added register-first and credited manager approval</td><td>Shows pattern recognition and appropriate deference to authority.</td><td>APL-022: accomplishments</td></tr><tr><td>Removed 'balancing a full course load' and the skills list</td><td>Workload belongs in hours fields and elsewhere in the application; skills are now shown, not named. No waste reduction is claimed because there is no data.</td><td>APL-022: open_questions</td></tr></table></div></section><section class="sec revealable" id="s9"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Entry 3 rebuilt — Leah</button></div><div class="sec-body"><h2>Entry 3 rebuilt — Leah</h2><div class="rw-wrap"><div class="rw-tools"><span class="seg"><button class="btn on" data-view="both">Side by side</button><button class="btn" data-view="original">Original only</button><button class="btn" data-view="revised">Revised only</button></span> <button class="btn" data-act="notes">Revision notes</button></div><table class="rw hide-notes"><tr><th class="col-orig">Original · <span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">644 / 700 characters</span></th><th class="col-rev">Revised · <span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">661 / 700 characters</span></th></tr><tr><td class="col-orig"><p>Founded Homework Help Hour, a community-based educational initiative dedicated to empowering underserved youth through free academic support. As Founder, I identified a critical gap in educational resources, partnered with the public library, and built the program from the ground up, recruiting and training a team of volunteer tutors. Homework Help Hour grew rapidly, serving dozens of students and making a lasting difference in their academic success and confidence. I ensured the program's sustainability by developing a leadership succession plan. This experience taught me that one person can create meaningful change in their community.</p></td><td class="col-rev"><p>Our branch library's youth librarian told me middle schoolers came in after school with homework and no one to help. I proposed a drop-in session, and she reserved the community room Tuesdays and Thursdays, 4-6 p.m. Four students came the first day; by fall 2024 my sign-in sheets showed 10-15 per session. I recruited six regular volunteer tutors, paired students by subject, and wrote a short tutor guide (ask the student to explain the problem before helping). After two sessions with one tutor for nine kids, I set a two-tutor minimum. I spent my last semester handing coordination to a sophomore; the program was still running when I checked in March 2025.</p></td></tr><tr class="note"><td colspan="2"><div>The founding is still clearly hers — she proposed and built it — but the librarian gets credit for spotting the need. Growth is shown with numbers and their source.</div></td></tr></table></div><h3>Revision decisions</h3><table class="data"><tr><th>Change</th><th>Why</th><th>Fact-sheet basis</th></tr><tr><td>Told the real origin, crediting the librarian</td><td>Accurate; also shows she listens and acts on others' observations.</td><td>APL-023: librarian mentioned the need; Leah proposed the session</td></tr><tr><td>Replaced 'dozens' and 'grew rapidly' with 4 and 10-15 per session, citing sign-in sheets</td><td>Precise numbers with a source are more persuasive and verifiable.</td><td>APL-023: accomplishments (sign-in sheets kept)</td></tr><tr><td>Removed 'underserved youth' and 'lasting difference in their academic success'</td><td>Demographics were not recorded and outcomes were not measured.</td><td>APL-023: open_questions</td></tr><tr><td>Added the two-tutor minimum after an understaffed session</td><td>Evidence of operational judgment when something went wrong.</td><td>APL-023: challenges</td></tr><tr><td>'Succession plan' became the actual handoff and its result</td><td>Concrete and checkable; sustainability is shown, not asserted.</td><td>APL-023: handed off Jan 2025; still running March 2025</td></tr></table></div></section><section class="sec revealable" id="s10"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Entry 4 rebuilt — Isabel</button></div><div class="sec-body"><h2>Entry 4 rebuilt — Isabel</h2><div class="rw-wrap"><div class="rw-tools"><span class="seg"><button class="btn on" data-view="both">Side by side</button><button class="btn" data-view="original">Original only</button><button class="btn" data-view="revised">Revised only</button></span> <button class="btn" data-act="notes">Revision notes</button></div><table class="rw hide-notes"><tr><th class="col-orig">Original · <span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">281 / 700 characters</span></th><th class="col-rev">Revised · <span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">652 / 700 characters</span></th></tr><tr><td class="col-orig"><p>Treasurer of the Outdoors Club. Managed club budget and member dues. Processed reimbursements and submitted expense reports to student government. Maintained gear rental inventory. Attended weekly officer meetings and assisted with trip planning. Elected for two consecutive terms.</p></td><td class="col-rev"><p>When I was elected, our club had lost student-government funding for a semester because the prior year's expense reports were late and receipts were missing. I rebuilt the overdue report from bank statements and members' emailed receipts and met twice with the student government finance officer; our eligibility was restored the next semester. I replaced handing receipts to whoever was at the meeting with a shared form and a one-week upload rule, and have filed every report on time since. I moved gear checkout to a spreadsheet with return dates and added a pre-trip gear check after a tent went out missing its poles. Re-elected for a second term.</p></td></tr><tr class="note"><td colspan="2"><div>Same role, same facts; the revision adds context and sequence (problem, action, result, prevention). No dollar figure, because she chose not to share one.</div></td></tr></table></div><h3>Revision decisions</h3><table class="data"><tr><th>Change</th><th>Why</th><th>Fact-sheet basis</th></tr><tr><td>Opened with the funding suspension she inherited</td><td>Context makes ordinary duties meaningful.</td><td>APL-024: club had lost eligibility for one semester</td></tr><tr><td>Described the reconstruction and meetings, and the documented result</td><td>Shows persistence and a verifiable outcome.</td><td>APL-024: rebuilt from bank statements and receipts; met finance officer twice; eligibility restored</td></tr><tr><td>Replaced 'processed reimbursements' with the system change and its track record</td><td>Prevention is stronger evidence of judgment than repair.</td><td>APL-024: shared form, one-week rule; every report on time since</td></tr><tr><td>Cut 'attended weekly officer meetings'</td><td>Attendance is not contribution; characters went to the story.</td><td>Deletion.</td></tr><tr><td>Kept re-election as a closing fact</td><td>Peer confirmation of trust; brief.</td><td>APL-024: two terms</td></tr></table></div></section><section class="sec revealable" id="s11"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Entry 5 rebuilt — Danielle</button></div><div class="sec-body"><h2>Entry 5 rebuilt — Danielle</h2><div class="rw-wrap"><div class="rw-tools"><span class="seg"><button class="btn on" data-view="both">Side by side</button><button class="btn" data-view="original">Original only</button><button class="btn" data-view="revised">Revised only</button></span> <button class="btn" data-act="notes">Revision notes</button></div><table class="rw hide-notes"><tr><th class="col-orig">Original · <span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">443 / 700 characters</span></th><th class="col-rev">Revised · <span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">637 / 700 characters</span></th></tr><tr><td class="col-orig"><p>As co-captain of the Women's Club Rugby team, I led the team to a winning 6-3 season. I motivated my teammates at every practice and match, set the tone for a culture of hard work and commitment, and served as a role model for younger players. I ran practices, mentored rookies, and resolved team conflicts. Being captain taught me how to lead under pressure and bring out the best in others, skills I will carry into my career as a physician.</p></td><td class="col-rev"><p>My teammates elected me co-captain in my fourth season; I had never played rugby before college, and most of our recruits haven't either. I run the new-player sessions each fall and built a progression where rookies learn tackling technique on pads before any live contact; our coach adopted it as the standard. When a rookie stopped coming after a hard first contact practice, I texted her, learned she was afraid of tackling, and worked with her on pads one-on-one for two sessions. She rejoined drills and played our last two matches. When our volunteer coach misses weekday practice, my co-captain and I run it from the coach's plan.</p></td></tr><tr class="note"><td colspan="2"><div>The record is gone; what she built and one teammate's experience replace it. The playing-time mediation was cut for space and could replace the last sentence if she prefers.</div></td></tr></table></div><h3>Revision decisions</h3><table class="data"><tr><th>Change</th><th>Why</th><th>Fact-sheet basis</th></tr><tr><td>Removed 'led the team to a winning 6-3 season'</td><td>A team result, not hers to claim. She could mention the record neutrally elsewhere if space allows.</td><td>APL-025: record is a team result; she does not claim credit</td></tr><tr><td>Connected her own novice start to the recruits she teaches</td><td>Explains why she cares about new players without saying so.</td><td>APL-025: had never played before college; most recruits have not</td></tr><tr><td>Added the pads-first progression and coach adoption</td><td>Concrete initiative with an observed outcome (adoption).</td><td>APL-025: accomplishments</td></tr><tr><td>Replaced 'mentored rookies' with one rookie's return</td><td>One specific person is stronger evidence than a category.</td><td>APL-025: interactions</td></tr><tr><td>Credited co-captain and coach for practices</td><td>Accurate role description; shows teamwork. No injury or retention claims (unknown).</td><td>APL-025: responsibilities; open_questions</td></tr></table></div></section><section class="sec revealable" id="s12"><span class="step-tag">generalize</span><div class="reveal-gate"><button>Reveal: Before and after at a glance</button></div><div class="sec-body"><h2>Before and after at a glance</h2><div style="overflow-x:auto"><table class="data"><tr><th>Entry</th><th>Original chars</th><th>Revised chars</th><th>Original&#x27;s main problem</th><th>What carries the revision</th></tr><tr><td>1 Jordan (title, thin)</td><td>690</td><td>684</td><td>Inflated scale and unknowable impact</td><td>Honest scale; two real changes; one observed outcome</td></tr><tr><td>2 Marcus (no title)</td><td>381</td><td>655</td><td>Duty list hides trust and initiative</td><td>Sole closer; checklist; register-first; one coworker</td></tr><tr><td>3 Leah (founder)</td><td>644</td><td>661</td><td>Pitch-deck language; unmeasured outcomes</td><td>Real origin; sourced numbers; handoff</td></tr><tr><td>4 Isabel (officer)</td><td>281</td><td>652</td><td>Generic officer duties</td><td>Problem inherited, fixed, prevented</td></tr><tr><td>5 Danielle (captain)</td><td>443</td><td>637</td><td>Team record claimed as personal</td><td>Progression adopted; rookie who returned</td></tr></table></div><div class="caption">Character counts include spaces (limit from amcas_activity_description_chars, pending verification). Longer is not the goal; Marcus and Isabel grew because their originals omitted the story.</div></div></section><section class="sec revealable" id="s13"><span class="step-tag">generalize</span><div class="reveal-gate"><button>Reveal: Transferable lessons</button></div><div class="sec-body"><h2>Transferable lessons</h2><div class="md"><ol>
+<li><strong>Replace the title with what you were trusted to do.</strong> "Scheduled as the only
+   experienced employee on closes" says more than most titles. If you have an
+   impressive title, explain how you got it and what it involved.</li>
+<li><strong>Never claim outcomes you cannot observe.</strong> "Delivered to children in need,"
+   "lasting difference in academic success," "led the team to a winning season."
+   If you didn't measure it, describe what you did and what you saw instead.</li>
+<li><strong>Small, sourced numbers beat large, vague ones.</strong> "Four students the first day;
+   10-15 per session by fall 2024 (sign-in sheets)" is believable. "Dozens" is not
+   more impressive; it is less trustworthy. Use "about" for estimates.</li>
+<li><strong>Look for the problem you walked into.</strong> Officer roles and jobs often contain
+   a rescue (Isabel) or a fix after a failure (Marcus's checklist). Context turns a
+   duty into a decision.</li>
+<li><strong>Credit others precisely.</strong> The librarian reserved the room; the coach adopted
+   the progression; the manager approved the change. Precise credit shows teamwork
+   and makes your own role clearer, not smaller.</li>
+<li><strong>One person beats a category.</strong> "Mentored rookies" is a category; the rookie
+   who came back is evidence.</li>
+<li><strong>Drop the skills sentence.</strong> "Developed leadership and communication skills"
+   adds nothing a reader will credit. Use those characters for an action.</li>
+<li><strong>When the answer is unknown, leave it out.</strong> Ask yourself the editor's
+   questions first. Missing numbers are fine; invented ones are not.</li>
+</ol></div></div></section><div class="callout principle"><span class="lbl">Principle</span><div class="md"><p>A title tells the reader what you were called. Responsibility, actions, honest
+outcomes and accurate credit tell them who you are. Write the second kind.</p></div></div><footer class="art"><h3>Sources</h3><ul></ul><p>The Free Medical School Admissions Masterclass. Educational material only; not an official admissions rubric and not a prediction of any individual outcome.</p></footer></div><script>// Masterclass artifact page behaviour: recording/study modes, reveals, font size,
+// essay annotations, rewrite views, directory filters, chart tooltips.
+(function () {
+  const body = document.body;
+  const LS = window.localStorage;
+  const fsKey = "mc_fontsize";
+  const modeKey = "mc_mode";
+  function setFs(px) { document.documentElement.style.setProperty("--fs", px + "px"); LS.setItem(fsKey, px); }
+  setFs(parseInt(LS.getItem(fsKey) || "18", 10));
+  document.querySelectorAll("[data-fs]").forEach(b => b.addEventListener("click", () => {
+    const cur = parseInt(LS.getItem(fsKey) || "18", 10);
+    setFs(Math.max(13, Math.min(28, cur + parseInt(b.dataset.fs, 10))));
+  }));
+
+  function setMode(m) {
+    body.classList.toggle("recording", m === "recording");
+    document.querySelectorAll("[data-mode]").forEach(b => b.classList.toggle("on", b.dataset.mode === m));
+    LS.setItem(modeKey, m);
+  }
+  const urlMode = new URLSearchParams(location.search).get("mode");
+  setMode(urlMode || LS.getItem(modeKey) || "recording");
+  document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
+
+  // section reveals
+  document.querySelectorAll(".reveal-gate button").forEach(b => b.addEventListener("click", () => {
+    b.closest(".sec").classList.add("shown");
+  }));
+  // per-item reveals (variants, critiques)
+  document.querySelectorAll(".v-btn, .c-btn").forEach(b => b.addEventListener("click", () => {
+    b.closest(".variant, .crit").classList.add("shown");
+  }));
+  const resetBtn = document.getElementById("reset-reveals");
+  if (resetBtn) resetBtn.addEventListener("click", () => {
+    document.querySelectorAll(".shown").forEach(e => e.classList.remove("shown"));
+    document.querySelectorAll(".essay").forEach(e => e.classList.remove("annotating"));
+    document.querySelectorAll(".para-row.open").forEach(e => e.classList.remove("open"));
+    window.scrollTo({ top: 0 });
+  });
+  const allBtn = document.getElementById("reveal-all");
+  if (allBtn) allBtn.addEventListener("click", () => {
+    document.querySelectorAll(".sec.revealable, .variant, .crit").forEach(e => e.classList.add("shown"));
+  });
+
+  // essay annotations
+  document.querySelectorAll(".essay").forEach(es => {
+    const t = es.querySelector("[data-act=annotate]");
+    const all = es.querySelector("[data-act=openall]");
+    if (t) t.addEventListener("click", () => { es.classList.toggle("annotating"); t.classList.toggle("on"); });
+    if (all) all.addEventListener("click", () => {
+      es.classList.add("annotating"); if (t) t.classList.add("on");
+      es.querySelectorAll(".para-row").forEach(r => r.classList.add("open"));
+    });
+    es.querySelectorAll(".para-row").forEach(r => {
+      const open = () => { es.classList.add("annotating"); if (t) t.classList.add("on"); r.classList.toggle("open"); };
+      const n = r.querySelector(".pnum.has"); if (n) n.addEventListener("click", open);
+      const c = r.querySelector(".anno-closed"); if (c) c.addEventListener("click", open);
+    });
+  });
+
+  // rewrite views
+  document.querySelectorAll(".rw-wrap").forEach(w => {
+    const tbl = w.querySelector("table.rw");
+    w.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => {
+      tbl.classList.remove("only-original", "only-revised");
+      if (b.dataset.view !== "both") tbl.classList.add("only-" + b.dataset.view);
+      w.querySelectorAll("[data-view]").forEach(x => x.classList.toggle("on", x === b));
+    }));
+    const nb = w.querySelector("[data-act=notes]");
+    if (nb) nb.addEventListener("click", () => { tbl.classList.toggle("hide-notes"); nb.classList.toggle("on"); });
+  });
+
+  // directories
+  document.querySelectorAll(".directory").forEach(d => {
+    const q = d.querySelector("input.dq");
+    const sels = d.querySelectorAll("select.df");
+    const entries = d.querySelectorAll(".dir-entry");
+    const cnt = d.querySelector(".dir-count");
+    function apply() {
+      const term = (q.value || "").toLowerCase();
+      let shown = 0;
+      entries.forEach(e => {
+        let ok = !term || e.textContent.toLowerCase().includes(term);
+        sels.forEach(s => { if (s.value && e.dataset[s.dataset.field] !== s.value) ok = false; });
+        e.style.display = ok ? "" : "none"; if (ok) shown++;
+      });
+      cnt.textContent = shown + " of " + entries.length + " shown";
+    }
+    q.addEventListener("input", apply); sels.forEach(s => s.addEventListener("change", apply)); apply();
+  });
+
+  // chart tooltips
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  tip.parentElement.classList.add("chart");
+  document.querySelectorAll("[data-tip]").forEach(el => {
+    el.addEventListener("mousemove", ev => { tip.textContent = el.dataset.tip; tip.style.opacity = 1;
+      tip.style.left = (ev.clientX + 12) + "px"; tip.style.top = (ev.clientY + 12) + "px"; });
+    el.addEventListener("mouseleave", () => { tip.style.opacity = 0; });
+  });
+})();
+</script></body></html>
