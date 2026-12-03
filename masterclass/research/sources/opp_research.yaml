@@ -1,0 +1,549 @@
+# Source registry: research opportunities, summer research programs, scholarships,
+# fellowships and presentation venues (OPP-001, OPP-004). Owned by the opp_research
+# research agent. All pages loaded 2026-12-03 unless noted. Raw captures (HTML + extracted
+# text) are in research/datasets/opp_research/raw/<raw>.html|.txt.
+# "cycle" records the program year the page describes at access time.
+
+# ---------------------------------------------------------------- OPP-001: summer research
+- id: SRC-OPP-NIH-SIP
+  organization: National Institutes of Health, Office of Intramural Training & Education
+  title: Summer Internship Program (SIP)
+  url: https://www.training.nih.gov/research-training/pb/sip/
+  accessed: 2026-12-03
+  cycle: "Summer 2027"
+  raw: nih_sip2
+  supports: [opp_nih_sip_citizenship, opp_nih_sip_2027_deadline]
+  notes: >-
+    2027 SIP between May 10 and Aug 31, 2027; full-time, in person; US citizen or permanent
+    resident; application closes Jan 26, 2027 noon ET, references due Feb 2, 2027. No
+    centralized selection: PIs select; applicants are told to contact PIs. Stipends "adjusted
+    annually and based on educational level" (no amount stated). NIH does not provide housing;
+    proof of health insurance required.
+- id: SRC-OPP-NCI-SIP
+  organization: National Cancer Institute
+  title: Cancer Training – Summer Internship Program
+  url: https://www.cancer.gov/grants-training/training/at-nci/undergrad-postbac-programs/sip
+  accessed: 2026-12-03
+  cycle: "Page text refers to 2026 subprograms"
+  raw: nci_sip
+  notes: >-
+    NCI SIP is part of NIH SIP; paid based on academic level; at least eight weeks between May
+    and September in Bethesda, Shady Grove or Frederick, MD. Page still says application open
+    "early-December to February 18th", which conflicts with the OITE 2027 date (Jan 26, 2027);
+    the OITE page is treated as authoritative.
+- id: SRC-OPP-AMGEN-US
+  organization: Amgen Foundation (program direction by Harvard University)
+  title: Amgen Scholars – United States
+  url: https://amgenscholars.com/us-program/
+  accessed: 2026-12-03
+  cycle: "Summer 2027"
+  raw: amgen_us
+  notes: >-
+    14 U.S. host institutions, each with its own application; deadline Feb 1, 2027 at all U.S.
+    hosts. Eligibility: US citizen or permanent resident; enrolled at accredited four-year
+    college in US/PR/territories; sophomores (with four quarters or three semesters), juniors
+    or non-graduating seniors; cumulative GPA 3.2+; interest in Ph.D. or M.D.-Ph.D. Howard
+    University row shows 2026 dates (likely not yet updated). Stipend amount not stated on
+    this page.
+- id: SRC-OPP-AMGEN-HOME
+  organization: Amgen Foundation
+  title: Amgen Scholars home page
+  url: https://amgenscholars.com/
+  accessed: 2026-12-03
+  cycle: "Summer 2027"
+  raw: amgen
+  notes: "States Summer 2027 applications for Asia, Europe and North America open; deadline Feb 1, 2027."
+- id: SRC-OPP-NSF-REU
+  organization: U.S. National Science Foundation
+  title: NSF Research Experiences for Undergraduates (REU) — program page and Information for Students
+  url: https://www.nsf.gov/funding/initiatives/reu/students
+  accessed: 2026-12-03
+  cycle: "Ongoing program"
+  raw: nsf_reu_stud
+  supports: [opp_nsf_reu_citizenship]
+  notes: >-
+    Sites typically ~10 students; students apply directly to each Site, NSF does not select.
+    Eligible: undergraduates (associate or bachelor's) who are US citizens, permanent residents
+    or US nationals; individual sites may add criteria. Directory of REU Sites searchable by
+    research area, location and keyword; many (not all) sites use NSF ETAP. Most summer sites
+    have deadlines in January–March. Stipends plus, in many cases, housing/meals/travel
+    assistance (no amounts).
+- id: SRC-OPP-NSF-REU-SOLIC
+  organization: U.S. National Science Foundation
+  title: Research Experiences for Undergraduates (REU) funding opportunity, NSF 23-601
+  url: https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates
+  accessed: 2026-12-03
+  cycle: "NSF 23-601 (page updated Oct 7, 2026)"
+  raw: nsf_reu_solic
+  notes: >-
+    Confirms students apply to Sites, not NSF; participants must be US citizens, US nationals
+    or permanent residents. The Aug 18, 2027 date on this page is the institutional proposal
+    deadline, NOT a student deadline.
+- id: SRC-OPP-NSF-REU-SEARCH
+  organization: U.S. National Science Foundation
+  title: Directory of REU Sites (search)
+  url: https://www.nsf.gov/funding/initiatives/reu/search
+  accessed: 2026-12-03
+  cycle: "Live directory"
+  raw: nsf_reu_old
+  notes: >-
+    Page served a "confirm you are human" challenge to automated browsers; the search interface
+    itself could not be inspected. Search capabilities described from the NSF Information for
+    Students page (SRC-OPP-NSF-REU).
+- id: SRC-OPP-REU-PURDUE-BIOCHEM
+  organization: Purdue University, Department of Biochemistry
+  title: REU – Genetic and Biochemical Analysis of Proteins
+  url: https://ag.purdue.edu/department/biochem/research/reu-program-information.html
+  accessed: 2026-12-03
+  cycle: "Summer 2027"
+  raw: purdue_reu
+  notes: >-
+    May 24–July 30, 2027; applications Nov 15, 2026–Feb 15, 2027; $7000 stipend plus meal
+    allowance, round-trip transportation; GPA 3.0; at least 4 semesters completed; one semester
+    remaining; NSF citizenship requirements; Purdue West Lafayette students unlikely to be selected.
+- id: SRC-OPP-REU-MBL
+  organization: Marine Biological Laboratory
+  title: NSF REU Biological Discovery in Woods Hole — program details
+  url: https://www.mbl.edu/education/internships/nsf-reu-biological-discovery-woods-hole/nsf-reu-program-details
+  accessed: 2026-12-03
+  cycle: "Page describes the 2026 program; 2027 details not posted at access"
+  raw: mbl_reu
+  notes: >-
+    2026: ~$7000 stipend, room and board, travel allowance; priority deadline Feb 15, 2026,
+    final Mar 10, 2026; 9–10 weeks mid-June to mid-August; NSF citizenship rule. Used as an
+    example of a page that has not yet been updated for the next cycle.
+- id: SRC-OPP-HHMI-CECH
+  organization: Howard Hughes Medical Institute
+  title: Cech Fellows Program (Summer Undergraduate Research Experience)
+  url: https://www.hhmi.org/programs/cech-fellows
+  accessed: 2026-12-03
+  cycle: "2027 competition"
+  raw: hhmi_cech
+  notes: >-
+    Paid 9-week program June 14–Aug 12, 2027 in HHMI labs (universities, institutes, Janelia);
+    rising juniors or seniors enrolled full-time at accredited US institution or territory; no
+    prior research experience required; applications close Dec 17, 2026, 5 PM ET. Stipend
+    covers housing, travel, meals, incidentals (amount not stated on page).
+- id: SRC-OPP-HHMI-PROGRAMS
+  organization: Howard Hughes Medical Institute
+  title: Becoming an HHMI Scientist (program list)
+  url: https://www.hhmi.org/programs
+  accessed: 2026-12-03
+  cycle: "Current"
+  raw: hhmi_programs
+  notes: >-
+    The former EXROP URL (hhmi.org/programs/exceptional-research-opportunities-program)
+    redirected to this list page, which does not list EXROP. Undergraduate programs listed:
+    Cech Fellows (four-year college) and Undergraduate Science Scholars (two-year college).
+    EXROP treated as not currently offered.
+- id: SRC-OPP-CDC-LEWIS
+  organization: Centers for Disease Control and Prevention, Office of Minority Health
+  title: CDC John R. Lewis Undergraduate Public Health Scholars Program
+  url: https://www.cdc.gov/minority-health/student-programs/internships-fellowships.html
+  accessed: 2026-12-03
+  cycle: "Page dated Sept 21, 2026"
+  raw: cdc_lewis
+  notes: >-
+    Seven partner programs (Columbia SPHSP, Kennedy Krieger MCHC/RISE-UP, Morehouse Project
+    Imhotep, Southern Plains Tribal Health Board THESIS, Michigan FPHLP, Pitt Public Health
+    Undergraduate Scholars, UCLA Public Health Scholars); apply through each program's page;
+    applications open each fall, dates vary. Page states ~1,600 accepted from >35,000
+    applicants since 2011 (5%). Compensation not stated on CDC page.
+- id: SRC-OPP-STJUDE-POE
+  organization: St. Jude Children's Research Hospital
+  title: Pediatric Oncology Education (POE) program
+  url: https://www.stjude.org/education-training/research-training/undergraduate/poe.html
+  accessed: 2026-12-03
+  cycle: "POE 2027"
+  raw: stjude_poe
+  notes: >-
+    US citizen, non-citizen national or permanent resident (student visa not sufficient);
+    full-time students at a US school; GPA 3.4 science/math and overall; prior research
+    experience outside class required; at least 18 and finished sophomore year; 11 weeks for
+    non-medical students; $600/week subsistence; free group housing for non-local students;
+    travel not covered; deadline Feb 1, 2027; start dates May 10/17/24 or June 1, 2027.
+    Clinical research matches reserved for medical students.
+- id: SRC-OPP-JAX-SSP
+  organization: The Jackson Laboratory
+  title: JAX Summer Student Program and Admission page
+  url: https://www.jax.org/education-and-learning/high-school-students-and-undergraduates/learn-earn-and-explore/admission
+  accessed: 2026-12-03
+  cycle: "2027"
+  raw: jax_admission
+  notes: >-
+    $7,500 stipend for 10 weeks plus room, board and round-trip travel; 40 h/week in person; no
+    other job, internship or summer classes; apply via NSF ETAP then JAX application; due
+    Jan 25, 2027 5 p.m. ET; Bar Harbor ME (Jun 5–Aug 13, residential) and Farmington CT
+    (May 31–Aug 8, non-residential); notifications by March 31. Citizenship rule not stated on
+    pages loaded.
+- id: SRC-OPP-MDA-CURE
+  organization: University of Texas MD Anderson Cancer Center
+  title: CPRIT CURE Summer Undergraduate Program
+  url: https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/cprit-cure.html
+  accessed: 2026-12-03
+  cycle: "2027"
+  raw: mda_cure
+  notes: >-
+    Applications Nov 16–Jan 13 (11:59 pm CST); completed freshman/sophomore/junior year by June
+    2027 (fifth-year seniors returning fall 2027 may apply); international students with a visa
+    valid through the program may apply; all majors; up to $7,200 for 10 weeks including
+    housing/travel allowances; no course credit.
+- id: SRC-OPP-MDA-SPCR
+  organization: University of Texas MD Anderson Cancer Center
+  title: Summer Program in Cancer Research (SPCR)
+  url: https://www.mdanderson.org/education-training/research-training/early-career-pathway-programs/summer-research-programs/programs/summer-program-in-cancer-research.html
+  accessed: 2026-12-03
+  cycle: "2027"
+  raw: mda_spcr
+  notes: >-
+    NIH/NCI R25-supported 10-week program; applications 11/16/2026–1/13/2027; June 7–Aug 13,
+    2027; freshman/sophomore/junior in spring of program year enrolled in US degree program;
+    graduating seniors and gap-year students not eligible; up to $7,200 pre-tax, housing not
+    provided; "over 100 applications for a limited number of positions". Citizenship rule not
+    stated in text loaded.
+- id: SRC-OPP-CSHL-URP
+  organization: Cold Spring Harbor Laboratory
+  title: Undergraduate Research Program (URP)
+  url: https://www.cshl.edu/education/undergraduate-research-program/
+  accessed: 2026-12-03
+  cycle: "2027 (June 7–Aug 7)"
+  raw: cshl_urp
+  notes: >-
+    ~20 students; $7,000 stipend, room and board covered; current sophomores and juniors
+    (first-years only exceptionally); students of any nationality (foreign students if enrolled
+    full-time at US institution on student visa, or limited partner universities); NSF-supported
+    REU participants (bioinformatics/computational neuroscience) must be US citizens/PRs; no
+    minimum GPA (successful applicants generally ~3.5+ science/math); deadline Jan 15, 11:59 pm PST.
+- id: SRC-OPP-FREDHUTCH-SURP
+  organization: Fred Hutch Cancer Center
+  title: Summer Undergraduate Research Program (SURP)
+  url: https://www.fredhutch.org/en/education-training/undergraduate-students/summer-undergraduate-research-program.html
+  accessed: 2026-12-03
+  cycle: "2027"
+  raw: fredhutch
+  notes: >-
+    Nine weeks; for students entering the summer before their final year/semester/quarter; US
+    citizen or PR; $7,304 (minus taxes); travel up to $450; housing not covered (UW/Seattle U
+    housing ~ $3,400); deadline Jan 8, 2027 midnight PST, letters Jan 15, 2027.
+- id: SRC-OPP-MAYO-SURF
+  organization: Mayo Clinic Graduate School of Biomedical Sciences
+  title: Summer Undergraduate Research Fellowship (SURF) — overview, application process, stipend and housing
+  url: https://college.mayo.edu/academics/biomedical-research-training/summer-undergraduate-research-fellowship-surf/application-process/
+  accessed: 2026-12-03
+  cycle: "2027"
+  raw: mayo_apply
+  notes: >-
+    Application Nov 1, 2026–Feb 3, 2027; June 1–Aug 6, 2027 at Jacksonville, Scottsdale or
+    Rochester; ~180 students/yr; completed sophomore year, enrolled at accredited US school, GPA
+    3.0; "seriously considering a biomedical research career as a Ph.D. or M.D.-Ph.D. (as
+    opposed to a fulltime practicing physician)"; MD-oriented applicants pointed to CRISP;
+    international full-time students at US schools may apply (no visa sponsorship); stipend
+    $7,000 for 10 weeks (stipend-and-housing page, raw mayo_stipend).
+- id: SRC-OPP-MAYO-CRISP
+  organization: Mayo Clinic Office of Non-Clinical Education Programs
+  title: Clinical Research Internship Study Program (CRISP) and Application Process
+  url: https://college.mayo.edu/academics/non-clinical-education/clinical-research-internship-study-program-florida/
+  accessed: 2026-12-03
+  cycle: "Summer 2027"
+  raw: mayo_crisp
+  notes: >-
+    Clinical/translational research; June 1–Aug 6, 2027; applications Nov 1–Jan 15 11:59 pm EST;
+    $3,500 stipend; housing/transport not provided; 18+, GPA 3.5, finished freshman year,
+    enrolled at or graduated within 13 months from accredited US school; US citizen, LPR,
+    refugee, asylee, or foreign nationals not requiring sponsorship; not for those already
+    matriculated in MD/DO/PhD etc.; 500-word essay, one letter, 2-minute video, ORCID
+    (application page, raw mayo_crisp_app). Hours per week not stated on pages loaded.
+- id: SRC-OPP-ROCKEFELLER-SURF
+  organization: The Rockefeller University
+  title: Chemers Neustein Summer Undergraduate Research Fellowship (SURF) — overview and application information
+  url: https://www.rockefeller.edu/education-and-training/surf/application-information/
+  accessed: 2026-12-03
+  cycle: "Summer 2027"
+  raw: rock_surf_app
+  notes: >-
+    25 students; $6,500 stipend for June 7–Aug 13, 2027; free housing for those who cannot
+    commute; sophomores and juniors; international students eligible; deadline Feb 1, 2027;
+    overview page states >700 apply and ~25 accepted annually.
+- id: SRC-OPP-MSK-MBSP
+  organization: Memorial Sloan Kettering Cancer Center / Gerstner Sloan Kettering
+  title: Mechanistic Biology Summer Program (MBSP)
+  url: https://www.mskcc.org/education-training/summer-scientific-undergraduate-programs/mechanistic-biology-summer-program
+  accessed: 2026-12-03
+  cycle: "2027"
+  raw: msk_mbsp
+  notes: >-
+    Portal opens Nov 2, 2026; closes Feb 1, 2027 8:00 a.m. ET; June 1–Aug 6, 2027; $6,500
+    stipend and housing; COVID-19 vaccination and booster required. Eligibility details on a
+    separate FAQ not loaded. MSK lists sibling programs (ChBSP, CBSP, EISP, IRSP, QSURE, B2BSP).
+- id: SRC-OPP-LA-SREIP
+  organization: The Leadership Alliance
+  title: Summer Research Early Identification Program (SR-EIP)
+  url: https://theleadershipalliance.org/summer-research-early-identification-program
+  accessed: 2026-12-03
+  cycle: "2027"
+  raw: la_sreip
+  notes: >-
+    8–10 weeks at member institutions; stipend, travel, housing (amount not stated); US citizen,
+    non-citizen national or PR (F-1 not eligible; asylum seekers/refugees not eligible);
+    full-time at accredited US school; GPA 3.0; committed interest in PhD or MD-PhD; at least
+    two semesters completed and one remaining; "not designed for students pursuing professional
+    training for careers in ... clinical medicine"; opened Nov 1, 2026; deadline Feb 3, 2027;
+    one application to up to three sites.
+- id: SRC-OPP-MIT-MSRPBIO
+  organization: MIT Department of Biology
+  title: Bernard S. and Sophie G. Gould MIT Summer Research Program in Biology (BSG-MSRP-Bio)
+  url: https://biology.mit.edu/outreach/msrpbio/
+  accessed: 2026-12-03
+  cycle: "2027 (May 30–Aug 7)"
+  raw: mit_msrpbio
+  notes: >-
+    STEM majors full-time at US college; current sophomores, juniors or non-graduating seniors;
+    3.5 STEM GPA; interest in basic research career; MIT undergraduates not eligible; housing,
+    travel allowance, bi-weekly stipend (amount not stated). Deadline not on page loaded.
+- id: SRC-OPP-BCM-SMART
+  organization: Baylor College of Medicine Graduate School of Biomedical Sciences
+  title: Summer Undergraduate Research Training (SMART) Program and Admissions
+  url: https://www.bcm.edu/education/graduate-school-of-biomedical-sciences/degree-programs-and-certificates/smart-program
+  accessed: 2026-12-03
+  cycle: "Summer 2027"
+  raw: bcm_smart
+  notes: >-
+    June 7–Aug 6, 2027; nine paid weeks; approx. $6,000 compensation (salary or salary plus
+    housing/travel allocation); designated housing; deadline Jan 22, 2027 8 a.m. CT (admissions
+    page, raw bcm_smart_adm); only students attending college in the US; non-citizens need work
+    authorization/CPT; prior research required only for first-year students; notified by April 30.
+    Admissions page also contains stale text "application for the 2026 cohort is now closed".
+- id: SRC-OPP-UTSW-SURF
+  organization: UT Southwestern Graduate School of Biomedical Sciences
+  title: Summer Undergraduate Research Fellowship (SURF)
+  url: https://gsbs.utsouthwestern.edu/research-opportunities/surf/
+  accessed: 2026-12-03
+  cycle: "2027"
+  raw: utsw_surf2
+  notes: >-
+    June 1–Aug 6, 2027; ~50 fellows; enrolled in undergraduate science program, completed
+    freshman year; US citizens or F1 visa holders; career goal PhD or MD/PhD; $5,000 taxable
+    stipend; housing covered (local hotel) if needed; travel not covered; opens Nov 1, 2026,
+    deadline Feb 1, 2027.
+- id: SRC-OPP-CCHMC-SURF
+  organization: Cincinnati Children's Hospital Medical Center
+  title: Summer Undergraduate Research Fellowship (SURF) — program details and apply page
+  url: https://www.cincinnatichildrens.org/education/research/surf/program
+  accessed: 2026-12-03
+  cycle: "2027"
+  raw: cchmc_surf
+  notes: >-
+    10 weeks, start May 25 or 27, end July 30, 2027; $13/hour, 40 h/week; housing and health
+    insurance not provided; freshmen–seniors in fall 2027 with 3.0 GPA; US citizens/PRs
+    (limited F-1 exception for Cincinnati-area students); interest in biomedical research or
+    medicine; new 2027 rule: do not contact faculty before/during initial selection; deadline
+    Feb 1, 2027 5 pm EST; one letter required.
+- id: SRC-OPP-NYU-SURP
+  organization: NYU Grossman School of Medicine, Vilcek Institute
+  title: Summer Undergraduate Research Program (SURP)
+  url: https://med.nyu.edu/research/vilcek-institute-graduate-biomedical-sciences/summer-undergraduate-research-program
+  accessed: 2026-12-03
+  cycle: "2027"
+  raw: nyu_surp
+  notes: >-
+    ~30 students; June 1–July 30, 2027; deadline Feb 2, 2027 5 p.m. ET; $5,000, free housing,
+    round-trip travel reimbursement; US citizens and PRs; completed sophomore or junior year;
+    at least one full semester of bench research; commitment to biomedical research career.
+- id: SRC-OPP-BTAA-SROP
+  organization: Big Ten Academic Alliance
+  title: SROP Overview, Campus Profiles and Program Benefits
+  url: https://btaa.org/resources-for/students/srop/program-benefits
+  accessed: 2026-12-03
+  cycle: "2027 campus dates"
+  raw: btaa_benefits
+  notes: >-
+    Gateway to graduate study; shared application to multiple campuses, some campus-specific;
+    2027 dates listed per campus (e.g., Iowa 6/3–7/30/2027; Ohio State 5/24–7/23/2027); stipends
+    listed per campus from $4,000 to $7,200 (Minnesota TBD, Wisconsin varies); housing/meals/travel
+    vary by campus. Eligibility and deadline not on pages loaded (raw btaa_srop, btaa_srop_main).
+- id: SRC-OPP-BROAD-BSRP
+  organization: Broad Institute of MIT and Harvard
+  title: Broad Summer Research Program (BSRP)
+  url: https://www.broadinstitute.org/bsrp/broad-summer-research-program-bsrp
+  accessed: 2026-12-03
+  cycle: "2027"
+  raw: bsrp_webfetch
+  notes: >-
+    Verified via WebFetch extraction only (direct loads returned 403); see raw/bsrp_webfetch.txt.
+    June 7–Aug 6, 2027; due Jan 10, 2027; $5,400 stipend, housing, domestic travel; four-year US
+    institution, graduating Dec 2027 or later; STEM majors; 3.2 GPA; strong interest in PhD or
+    MD/PhD; legally authorized to work in US (no sponsorship).
+- id: SRC-OPP-VSSA
+  organization: Vanderbilt University School of Medicine
+  title: Vanderbilt Summer Science Academy (VSSA) — home and application page
+  url: https://medschool.vanderbilt.edu/vssa/
+  accessed: 2026-12-03
+  cycle: "2027"
+  raw: vssa
+  notes: >-
+    Umbrella for several summer programs (AHA SURE, MSTP summer, UCRIP clinical research
+    internship, Center for Antibody Therapeutics, etc.); 2027 application opened Nov 1, 2026;
+    closes Jan 16–Feb 15, 2027, most Feb 1, 2027; most run June 1–July 30, 2027. Application
+    page (raw vssa_app) still shows some 2026 dates. Stipend/eligibility on individual program
+    pages, not loaded.
+
+# ---------------------------------------------------------------- OPP-004: competitions/fellowships
+- id: SRC-OPP-GOLDWATER
+  organization: Barry Goldwater Scholarship and Excellence in Education Foundation
+  title: Students Overview; Nomination; Fields of Study
+  url: https://goldwaterscholarship.gov/students/overview/
+  accessed: 2026-12-03
+  cycle: "Annual (2027 competition referenced)"
+  raw: gw_overview
+  supports: [opp_goldwater_award_max, opp_goldwater_nomination]
+  notes: >-
+    Up to $7,500 per academic year; sophomores up to two years, juniors up to one; four
+    criteria: matriculated sophomore/junior at accredited 2- or 4-year US institution, research
+    career in natural science/math/engineering (medicine qualifies only if research is
+    central), GPA 3.00+, US citizen/national or PR. Does not support clinical practice careers
+    (translational research supported). Nominated through Campus Representative; up to four
+    nominees per institution (fifth/sixth for transfer/veteran); three letters; three-page
+    research essay; national deadline last Friday in January 5 p.m. CT; scholars announced last
+    Friday in March (raw gw_nom, gw_fields).
+- id: SRC-OPP-TRUMAN
+  organization: Harry S. Truman Scholarship Foundation
+  title: Bulletin of Information; Eligibility; Important Dates
+  url: https://www.truman.gov/apply/applying/bulletin-information
+  accessed: 2026-12-03
+  cycle: "2027 awards"
+  raw: tr_bulletin
+  supports: [opp_truman_award_max]
+  notes: >-
+    Up to $30,000 toward public-service-related graduate degree; junior-level (or third-year
+    graduating) full-time at four-year institution; nominated by Faculty Representative (four
+    nominees plus three transfer nominees); upper quarter of class; US citizen or US national
+    from American Samoa (green card holders not eligible per bulletin; eligibility page also
+    lists those expecting citizenship by award date); deadline Feb 2, 2027; ~200 finalists
+    interviewed; one scholarship per state plus up to 15 at-large; must work in public service
+    3 of 7 years after funded degree or repay; medicine and public health listed among
+    supported fields (raw tr_elig, tr_dates).
+- id: SRC-OPP-UDALL
+  organization: Morris K. Udall and Stewart L. Udall Foundation
+  title: Udall Undergraduate Scholarship (overview, FAQs, Native Health Care, Tribal Policy, Apply)
+  url: https://www.udall.gov/OurPrograms/Scholarship/Scholarship
+  accessed: 2026-12-03
+  cycle: "2027"
+  raw: udall_sch
+  notes: >-
+    Up to 65 scholarships of $7,500 anticipated in 2027; categories: environment, Tribal public
+    policy, Native health care (latter two for enrolled members of federally recognized tribes);
+    sophomore/junior at accredited 2- or 4-year US institution; full-time bachelor's in 2027-28;
+    US citizen, national or PR; faculty representative registers applicants; application opened
+    Oct 9, 2026; deadline Mar 4, 2027; 800-word essay, transcripts, three letters (raw udall_faq,
+    udall_nhc, udall_tp, udall_apply).
+- id: SRC-OPP-FULBRIGHT
+  organization: Fulbright U.S. Student Program (U.S. Department of State; administered by IIE)
+  title: Home, Eligibility, Award Benefits, Competition & Selection, Fulbright-Fogarty
+  url: https://us.fulbrightonline.org/about/eligibility
+  accessed: 2026-12-03
+  cycle: "2027–2028 competition closed Oct 6, 2026; 2028–2029 launching spring 2027"
+  raw: fb_elig
+  notes: >-
+    US citizens or nationals (PRs not eligible); bachelor's by grant start; enrolled students
+    apply through their institution (Fulbright Program Adviser); grants cannot authorize
+    activity requiring a medical/nursing license or proposals involving clinical training,
+    patient care or patient contact; benefits include cost-of-living stipend and health
+    benefits (amounts vary by country); Fulbright-Fogarty requires MD students after 3rd year
+    or post-qualifying PhD candidates (raw fulbright, fb_benefits, fb_comp, fb_fogarty).
+- id: SRC-OPP-AMERICORPS
+  organization: AmeriCorps
+  title: Serve page; AmeriCorps VISTA; Segal AmeriCorps Education Award
+  url: https://www.americorps.gov/members-volunteers/segal-americorps-education-award
+  accessed: 2026-12-03
+  cycle: "Ongoing"
+  raw: americorps_award
+  notes: >-
+    Full-time Segal Education Award equals the maximum Pell Grant for the fiscal year the term is
+    approved; use within seven years; taxable; benefits (living allowance, education award,
+    loan deferment, etc.) vary by program. VISTA: full-time one-year service; Summer Associate
+    8–10 weeks. General eligibility rules not verified (State and National page returned 403).
+- id: SRC-OPP-NCUR
+  organization: Council on Undergraduate Research
+  title: National Conference on Undergraduate Research (NCUR)
+  url: https://www.cur.org/events-services/ncur/
+  accessed: 2026-12-03
+  cycle: "NCUR 2027"
+  raw: ncur
+  notes: >-
+    All disciplines and institutions; NCUR 2027 April 12–14, 2027, Grand Rapids, MI (with GVSU);
+    abstract submission closes Dec 4, 2026; decisions/registration Jan 13, 2027; early-bird
+    Jan 29, 2027; registration closes Mar 5, 2027. Fees not stated on page loaded.
+- id: SRC-OPP-CUR-STR
+  organization: Council on Undergraduate Research
+  title: Scholars Transforming Through Research (STR) Program
+  url: https://www.cur.org/events-services/str-program/
+  accessed: 2026-12-03
+  cycle: "2026–27"
+  raw: poh
+  notes: >-
+    The former Posters on the Hill URL (cur.org/what/events/students/poh/) redirected to this
+    page. Institutional teams (faculty lead + up to four undergraduate researchers); 2026–27
+    application closed Sept 18, 2026; online training Nov 2026–Feb 2027 and congressional
+    meetings March 2027; registration fees $570–$1,675 per team depending on size, membership
+    and online vs online/onsite; DC travel/lodging extra.
+- id: SRC-OPP-ABRCMS
+  organization: American Society for Microbiology
+  title: ABRCMS home, registration and student travel award pages
+  url: https://abrcms.org/present-at-abrcms/apply-for-a-travel-award/
+  accessed: 2026-12-03
+  cycle: "ABRCMS 2026 (Nov 18–21, 2026, Seattle)"
+  raw: abrcms_travel
+  notes: >-
+    Multidisciplinary conference for community college through postbac students and beyond;
+    2026 undergraduate in-person registration $595 (raw abrcms_reg); student travel award for
+    first-time presenters, US citizens/PRs, deadline Sept 11, 2026. 2027 dates not found on
+    pages loaded.
+- id: SRC-OPP-SACNAS
+  organization: SACNAS
+  title: SACNAS Annual Conference; Research Presentations
+  url: https://www.sacnas.org/conference/research-presentations
+  accessed: 2026-12-03
+  cycle: "2026 conference (Oct 29–31, 2026, Long Beach) — applications closed"
+  raw: sacnas_pres
+  notes: >-
+    Presenters must be SACNAS student/postdoc members, 18+, community college through postdoc;
+    250-word abstract with PI approval; acceptance does not include free registration or
+    automatic travel scholarship. 2027 dates not found.
+- id: SRC-OPP-NIH-POSTBAC
+  organization: NIH Office of Intramural Training & Education
+  title: Postbac Program (IRTA)
+  url: https://www.training.nih.gov/research-training/pb/pb/
+  accessed: 2026-12-03
+  cycle: "Rolling"
+  raw: nih_irta
+  supports: [opp_nih_postbac_eligibility]
+  notes: >-
+    One or two years full-time research in NIH IRP; US citizen or PR; bachelor's within three
+    years of starting, or master's within six months; background check; portal open year round
+    (most start June–October; apply ~6 months ahead); PIs select; stipends adjusted annually by
+    post-bachelor's research experience (no amount stated); health insurance supplement; one-time
+    $1500 relocation benefit; no housing.
+- id: SRC-OPP-NIH-UGSP
+  organization: NIH Office of Intramural Training & Education
+  title: Undergraduate Scholarship Program (UGSP)
+  url: https://www.training.nih.gov/research-training/pb/ugsp/
+  accessed: 2026-12-03
+  cycle: "2027 application"
+  raw: nih_ugsp
+  notes: >-
+    Need-based (Exceptional Financial Need certified by financial aid office); up to $20,000 per
+    year, renewable up to two more years; each year of support obligates a 10-week paid NIH
+    summer internship and one year full-time NIH work after graduation (62 weeks per year of
+    support, max 3 years); US citizen or PR; GPA 3.3 or top 5%; application Jan 5–Mar 31, 2027.
+- id: SRC-OPP-NIBIB-DEBUT
+  organization: National Institute of Biomedical Imaging and Bioengineering (with VentureWell)
+  title: Design by Biomedical Undergraduate Teams (DEBUT) Challenge
+  url: https://www.nibib.nih.gov/programs/division-interdisciplinary-training-didt/debut
+  accessed: 2026-12-03
+  cycle: "2026 challenge (completed; 2027 not announced on page)"
+  raw: debut
+  notes: >-
+    Teams of 3–8 full-time undergraduates; at least one BME/bioengineering major if the school has
+    such a department; 2026 submissions Jan 27–June 5, 2026; prizes: $20,000 Krosnick Prize,
+    $15,000 category prizes, $5,000 design excellence, $1,000 honorable mentions; winners offered
+    commercialization training (dC3i).

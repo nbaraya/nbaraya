@@ -1,0 +1,101 @@
+data001_rate:
+  x: &id001 [<486, 486-489, 490-493, 494-497, 498-501, 502-505, 506-509, 510-513, 514-517, '>517']
+  y: &id002 ['>3.79', 3.60-3.79, 3.40-3.59, 3.20-3.39, 3.00-3.19, 2.80-2.99, 2.60-2.79, 2.40-2.59, 2.20-2.39, 2.00-2.19, <2.00]
+  values:
+  - [2.8, 3.4, 8.0, 18.5, 30.6, 44.9, 57.1, 70.5, 77.2, 83.3]
+  - [1.6, 2.8, 4.4, 11.8, 22.3, 34.7, 45.4, 60.0, 66.7, 71.3]
+  - [0.5, 0.8, 4.4, 9.7, 20.0, 30.3, 36.7, 48.7, 56.5, 66.4]
+  - [0.3, 1.7, 2.8, 7.8, 17.5, 24.7, 31.8, 42.3, 45.5, 60.7]
+  - [0.4, 1.7, 2.3, 6.5, 15.4, 23.2, 28.4, 37.4, 43.3, 46.5]
+  - [0.3, 1.3, 1.6, 5.6, 10.8, 23.3, 27.7, 39.0, 36.4, 41.7]
+  - [0.2, 1.7, 1.9, 4.5, 10.4, 17.9, 22.1, 33.8, 32.0, 35.7]
+  - [0.5, 0.0, 1.8, 1.6, 12.5, 17.9, 21.4, 37.5, 53.8, null]
+  - [0.0, 3.4, 1.6, 4.5, 3.7, 5.3, 14.3, 9.1, null, null]
+  - [0.0, 0.0, 0.0, 5.0, 11.8, 21.4, null, null, null, null]
+  - [0.0, null, null, null, null, null, null, null, null, null]
+  tips:
+  - [9 acceptees of 320 applicants, 15 acceptees of 439 applicants, 79 acceptees of 990 applicants, '416 acceptees of 2,247 applicants', '1,264 acceptees of 4,125 applicants', '3,333 acceptees of 7,428
+      applicants', '6,173 acceptees of 10,817 applicants', '9,798 acceptees of 13,906 applicants', '10,355 acceptees of 13,406 applicants', '11,773 acceptees of 14,138 applicants']
+  - [11 acceptees of 687 applicants, 24 acceptees of 860 applicants, '65 acceptees of 1,470 applicants', '322 acceptees of 2,733 applicants', '946 acceptees of 4,250 applicants', '2,037 acceptees of 5,873
+      applicants', '3,212 acceptees of 7,069 applicants', '4,167 acceptees of 6,940 applicants', '3,165 acceptees of 4,744 applicants', '1,842 acceptees of 2,582 applicants']
+  - [5 acceptees of 987 applicants, 7 acceptees of 901 applicants, '67 acceptees of 1,535 applicants', '226 acceptees of 2,325 applicants', '628 acceptees of 3,146 applicants', '1,147 acceptees of 3,780
+      applicants', '1,450 acceptees of 3,947 applicants', '1,510 acceptees of 3,100 applicants', '1,046 acceptees of 1,851 applicants', 574 acceptees of 865 applicants]
+  - ['3 acceptees of 1,120 applicants', 14 acceptees of 844 applicants, '33 acceptees of 1,198 applicants', '119 acceptees of 1,534 applicants', '356 acceptees of 2,037 applicants', '514 acceptees of 2,084
+      applicants', '557 acceptees of 1,752 applicants', '569 acceptees of 1,344 applicants', 316 acceptees of 694 applicants, 215 acceptees of 354 applicants]
+  - [4 acceptees of 949 applicants, 12 acceptees of 708 applicants, 19 acceptees of 814 applicants, 64 acceptees of 989 applicants, '173 acceptees of 1,122 applicants', '251 acceptees of 1,084 applicants',
+    245 acceptees of 863 applicants, 243 acceptees of 649 applicants, 138 acceptees of 319 applicants, 60 acceptees of 129 applicants]
+  - [2 acceptees of 776 applicants, 6 acceptees of 470 applicants, 8 acceptees of 488 applicants, 29 acceptees of 517 applicants, 59 acceptees of 544 applicants, 110 acceptees of 473 applicants, 97 acceptees
+      of 350 applicants, 89 acceptees of 228 applicants, 39 acceptees of 107 applicants, '20 acceptees of 48 applicants (small cell: interpret with caution)']
+  - [1 acceptees of 504 applicants, 4 acceptees of 241 applicants, 5 acceptees of 262 applicants, 11 acceptees of 246 applicants, 25 acceptees of 241 applicants, 40 acceptees of 223 applicants, 36 acceptees
+      of 163 applicants, '27 acceptees of 80 applicants (small cell: interpret with caution)', '16 acceptees of 50 applicants (small cell: interpret with caution)', '5 acceptees of 14 applicants (small
+      cell: interpret with caution)']
+  - [2 acceptees of 368 applicants, 0 acceptees of 151 applicants, 2 acceptees of 113 applicants, 2 acceptees of 126 applicants, '11 acceptees of 88 applicants (small cell: interpret with caution)', '12
+      acceptees of 67 applicants (small cell: interpret with caution)', '12 acceptees of 56 applicants (small cell: interpret with caution)', '12 acceptees of 32 applicants (small cell: interpret with caution)',
+    '7 acceptees of 13 applicants (small cell: interpret with caution)', fewer than 10 applicants; AAMC suppresses this cell]
+  - [0 acceptees of 235 applicants, '3 acceptees of 88 applicants (small cell: interpret with caution)', '1 acceptees of 61 applicants (small cell: interpret with caution)', '2 acceptees of 44 applicants
+      (small cell: interpret with caution)', '1 acceptees of 27 applicants (small cell: interpret with caution)', '2 acceptees of 38 applicants (small cell: interpret with caution)', '2 acceptees of 14
+      applicants (small cell: interpret with caution)', '1 acceptees of 11 applicants (small cell: interpret with caution)', fewer than 10 applicants; AAMC suppresses this cell, fewer than 10 applicants;
+      AAMC suppresses this cell]
+  - [0 acceptees of 117 applicants, '0 acceptees of 25 applicants (small cell: interpret with caution)', '0 acceptees of 19 applicants (small cell: interpret with caution)', '1 acceptees of 20 applicants
+      (small cell: interpret with caution)', '2 acceptees of 17 applicants (small cell: interpret with caution)', '3 acceptees of 14 applicants (small cell: interpret with caution)', fewer than 10 applicants;
+      AAMC suppresses this cell, fewer than 10 applicants; AAMC suppresses this cell, fewer than 10 applicants; AAMC suppresses this cell, no applicants in this cell]
+  - ['0 acceptees of 53 applicants (small cell: interpret with caution)', fewer than 10 applicants; AAMC suppresses this cell, fewer than 10 applicants; AAMC suppresses this cell, fewer than 10 applicants;
+      AAMC suppresses this cell, fewer than 10 applicants; AAMC suppresses this cell, fewer than 10 applicants; AAMC suppresses this cell, fewer than 10 applicants; AAMC suppresses this cell, no applicants
+      in this cell, fewer than 10 applicants; AAMC suppresses this cell, no applicants in this cell]
+data001_apps:
+  x: *id001
+  y: *id002
+  values:
+  - [320, 439, 990, 2247, 4125, 7428, 10817, 13906, 13406, 14138]
+  - [687, 860, 1470, 2733, 4250, 5873, 7069, 6940, 4744, 2582]
+  - [987, 901, 1535, 2325, 3146, 3780, 3947, 3100, 1851, 865]
+  - [1120, 844, 1198, 1534, 2037, 2084, 1752, 1344, 694, 354]
+  - [949, 708, 814, 989, 1122, 1084, 863, 649, 319, 129]
+  - [776, 470, 488, 517, 544, 473, 350, 228, 107, 48]
+  - [504, 241, 262, 246, 241, 223, 163, 80, 50, 14]
+  - [368, 151, 113, 126, 88, 67, 56, 32, 13, null]
+  - [235, 88, 61, 44, 27, 38, 14, 11, null, null]
+  - [117, 25, 19, 20, 17, 14, null, null, null, null]
+  - [53, null, null, null, null, null, null, null, null, null]
+data002_lines:
+  x: *id001
+  series:
+  - name: GPA >3.79
+    values: [2.8, 3.4, 8.0, 18.5, 30.6, 44.9, 57.1, 70.5, 77.2, 83.3]
+  - name: GPA 3.60-3.79
+    values: [1.6, 2.8, 4.4, 11.8, 22.3, 34.7, 45.4, 60.0, 66.7, 71.3]
+  - name: GPA 3.40-3.59
+    values: [0.5, 0.8, 4.4, 9.7, 20.0, 30.3, 36.7, 48.7, 56.5, 66.4]
+  - name: GPA 3.20-3.39
+    values: [0.3, 1.7, 2.8, 7.8, 17.5, 24.7, 31.8, 42.3, 45.5, 60.7]
+  - name: GPA 3.00-3.19
+    values: [0.4, 1.7, 2.3, 6.5, 15.4, 23.2, 28.4, 37.4, 43.3, 46.5]
+  - name: GPA 2.80-2.99
+    values: [0.3, 1.3, 1.6, 5.6, 10.8, 23.3, 27.7, 39.0, 36.4, 41.7]
+data002_pairs:
+  x: ['High MCAT, lower GPA (GPA 3.20-3.39, MCAT 514-517)', 'High GPA, mid MCAT (GPA >3.79, MCAT 502-505)', 'Highest MCAT, lower GPA (GPA 3.00-3.19, MCAT >517)', 'Highest MCAT, mid GPA (GPA 3.40-3.59, MCAT
+      >517)', 'High GPA, upper-mid MCAT (GPA >3.79, MCAT 510-513)', 'Mid GPA, high MCAT (GPA 3.60-3.79, MCAT 514-517)']
+  series:
+  - name: Acceptance rate
+    values: [45.5, 44.9, 46.5, 66.4, 70.5, 66.7]
+  n: [694, 7428, 129, 865, 13906, 4744]
+data002_mix:
+  x: [3.60 or higher, 3.40-3.59, 3.20-3.39, Below 3.20]
+  series:
+  - name: MCAT 506-509
+    values: [71.5, 15.8, 7.0, 5.8]
+  - name: MCAT 514-517
+    values: [85.7, 8.7, 3.3, 2.3]
+  - name: MCAT >517
+    values: [92.2, 4.8, 2.0, 1.1]
+data003_trend:
+  x: [2016-2017, 2017-2018, 2018-2019, 2019-2020, 2020-2021, 2021-2022, 2022-2023, 2023-2024, 2024-2025, 2025-2026]
+  series:
+  - name: Applicants
+    values: [53042, 51680, 52777, 53368, 53030, 62443, 55189, 52577, 51946, 54699]
+  - name: Acceptees
+    values: [22036, 22266, 22483, 22687, 23105, 23711, 23810, 24014, 24172, 24300]
+  - name: Matriculants
+    values: [21030, 21338, 21622, 21869, 22239, 22666, 22710, 22980, 23156, 23440]
+data003_ratios: {applications_per_applicant: 19.5, acceptees_per_100_applicants: 44.4, matriculants_per_100_applicants: 42.9, matriculants_per_100_acceptees: 96.5, matriculants_per_100_applications: 2.2,
+  first_time_share_of_applicants_pct: 76.5}

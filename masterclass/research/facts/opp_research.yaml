@@ -1,0 +1,57 @@
+# Reusable atomic facts: research opportunities and competitions. Owned by the opp_research
+# research agent. Each fact: value, label, source (id in research/sources/opp_research.yaml),
+# cycle, status, note. status: verified | pending_verification | unverifiable
+opp_nih_sip_citizenship:
+  value: "U.S. citizen or permanent resident"
+  label: NIH Summer Internship Program citizenship requirement
+  source: SRC-OPP-NIH-SIP
+  cycle: "Summer 2027"
+  status: verified
+opp_nih_sip_2027_deadline:
+  value: "2027-01-26 12:00 ET (references 2027-02-02)"
+  label: NIH SIP 2027 application close
+  source: SRC-OPP-NIH-SIP
+  cycle: "Summer 2027"
+  status: verified
+opp_nsf_reu_citizenship:
+  value: "U.S. citizens, U.S. nationals, or U.S. permanent residents"
+  label: NSF REU participant eligibility (individual sites may add criteria)
+  source: SRC-OPP-NSF-REU
+  cycle: "NSF 23-601"
+  status: verified
+opp_goldwater_award_max:
+  value: 7500
+  label: Goldwater Scholarship maximum per academic year (USD)
+  source: SRC-OPP-GOLDWATER
+  cycle: "Current competition"
+  status: verified
+opp_goldwater_nomination:
+  value: "Institutional nomination via Campus Representative; up to 4 nominees per institution (5th/6th for transfer or veteran nominees)"
+  label: Goldwater nomination rule
+  source: SRC-OPP-GOLDWATER
+  cycle: "Current competition"
+  status: verified
+opp_truman_award_max:
+  value: 30000
+  label: Truman Scholarship maximum toward public-service graduate degree (USD)
+  source: SRC-OPP-TRUMAN
+  cycle: "2027 awards"
+  status: verified
+opp_udall_award:
+  value: 7500
+  label: Udall Undergraduate Scholarship award (USD); up to 65 anticipated in 2027
+  source: SRC-OPP-UDALL
+  cycle: "2027"
+  status: verified
+opp_nih_postbac_eligibility:
+  value: "U.S. citizen or PR; bachelor's within 3 years of start or master's within 6 months"
+  label: NIH Postbac (IRTA) eligibility
+  source: SRC-OPP-NIH-POSTBAC
+  cycle: "Rolling"
+  status: verified
+opp_fulbright_clinical_exclusion:
+  value: "Cannot authorize proposals involving clinical training, patient care or patient contact"
+  label: Fulbright U.S. Student Program medical-research restriction
+  source: SRC-OPP-FULBRIGHT
+  cycle: "2027-2028 competition"
+  status: verified

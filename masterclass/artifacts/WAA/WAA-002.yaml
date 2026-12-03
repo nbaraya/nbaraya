@@ -1,0 +1,309 @@
+id: WAA-002
+series: Work and Activities Masterclass
+subseries: Clinical activities
+title: Clinical volunteering workshop
+format: variants
+stage: [development, primary]
+status: in_review
+fictional: true
+applicants: [APL-051]
+sources: [SRC-AMCAS-GUIDE]
+summary: |
+  One fictional emergency department volunteer, three descriptions of the same role. One is
+  generic, one is specific and polished but quietly claims clinical responsibility a
+  volunteer does not have, and one is accurate, concrete and briefly reflective. The
+  workshop teaches scope-of-role language: which verbs are accurate for a volunteer, and why
+  getting them right makes an entry stronger, not smaller.
+metadata:
+  alt_titles:
+    - "\"Assessed patients\": the verb that can sink a volunteer description"
+    - "How to describe hospital volunteering without overclaiming"
+  thumbnail: "A volunteer badge next to a red-penned activity description with 'assessed' and 'initiated triage' circled"
+  youtube_description: |
+    Many hospital volunteers worry their role sounds too small, so their descriptions start
+    to borrow the vocabulary of nurses and physicians: "assessed patient needs," "provided
+    comfort care," "initiated triage." We take one fictional ED volunteer, compare three
+    versions of his activity description, and go verb by verb through what a volunteer can
+    accurately say. The accurate version turns out to be the most persuasive.
+
+    The applicant, hospital and all patients are fictional. Character counts refer to the
+    AMCAS Work/Activities description limit as recorded in the course fact file; confirm the
+    current limit in your cycle's applicant guide. Volunteer rules vary by hospital: check
+    your own program's written policies.
+  duration_min: 24
+  audience: "Applicants with hospital, clinic or hospice volunteering; advisors reviewing clinical entries"
+  objective: "Viewers can identify verbs and phrases that overstate a volunteer's clinical role, replace them with accurate language, and still write a specific, compelling entry."
+  related: [WAA-001, WAA-003]
+presenter_notes:
+  hook: "Version B is the best-written of the three. It's also the one I'd worry about most. Why?"
+  objective: "Accurate scope-of-role language is a credibility signal; overclaiming is a risk even when every event really happened."
+  discussion_points:
+    - "Ask viewers to rank A, B, C before any reveal; many will rank B first."
+    - "Overclaiming in B is mostly about verbs and framing, not invented events. Every incident in B really happened."
+    - "Spend time on 'recognized the signs of clinical deterioration and initiated triage' vs what he actually did (told the triage nurse)."
+    - "'Comfort care' has a specific clinical meaning; the applicant probably didn't know that."
+    - "C is not modest; it's precise. It still shows judgment, a changed assumption and a small leadership role."
+    - "Scope verb table: go row by row; emphasize 'depends — check your program's rules'."
+  highlight:
+    - "B: 'assessing patient needs during hourly rounds'"
+    - "B: 'providing comfort care to 15–20 patients per shift'"
+    - "B: 'recognized the signs of clinical deterioration and initiated triage'"
+    - "B: 'Managing dietary restrictions for NPO patients'"
+    - "C: 'getting it to the person allowed to act on it'"
+  reveal_sequence:
+    - "Fiction note and experience notes (present)"
+    - "Three versions, evaluations hidden; viewers rank them (reason)"
+    - "Reveal A, then B evaluation, then the phrase-by-phrase critique of B"
+    - "Reveal C evaluation"
+    - "Scope verb table"
+    - "What separates the three (differences, counts)"
+    - "Questions before rewriting; transferable lessons"
+  caveats:
+    - "Volunteer scope differs by hospital; the table reflects this fictional program's rules, not a universal standard."
+    - "Do not claim that admissions readers check verbs against policies; the point is credibility and interview risk."
+    - "The faint-patient incident outcome is unknown to the applicant and should not be speculated about."
+    - "The 700-character limit is from the course fact file, pending verification."
+  key_lessons:
+    - "Describe what you did, with the verbs your role actually allows."
+    - "Clinical vocabulary borrowed from licensed roles reads as inflation to clinical readers."
+    - "Relaying, noticing and reporting are real contributions; name them accurately."
+    - "Overclaiming usually comes from worry that the role is small; precision is the fix."
+sections:
+  - type: callout
+    kind: fiction
+    body: |
+      Tomás (applicant APL-051), Mercy Valley Hospital, Carver Hill College and every patient
+      and family member on this page are fictional. Volunteer rules described here belong to
+      this fictional program; real programs differ.
+
+  - type: text
+    heading: The role, from the fact sheet
+    step: present
+    body: |
+      **Tomás**, junior kinesiology major. **Emergency department volunteer**, Mercy Valley
+      Hospital (fictional community hospital). September 2024 – present; about 240 hours;
+      Thursday shifts, 6–10 p.m.
+
+      **Training:** six-hour hospital orientation (infection control, privacy, what volunteers
+      may and may not do) and one shadow shift with an experienced volunteer.
+
+      **What he does:**
+      - Restocks exam rooms and supply carts (gloves, gowns, linens, emesis bags).
+      - Keeps the blanket warmer stocked; brings warm blankets, magazines and phone chargers to people in the waiting room.
+      - Takes **discharged** patients by wheelchair to the entrance. Volunteers may not transport admitted patients or patients going to imaging.
+      - Escorts family members between the front desk, rooms and the waiting room.
+      - Removes used linens after discharge so environmental services can clean.
+      - Passes patients' and families' requests and questions (bathroom, pain, "how much longer") to the patient's nurse.
+      - Walks the waiting room about once an hour offering blankets, chargers, directions.
+      - Roughly 12–20 brief interactions per shift (his estimate).
+
+      **Rules volunteers follow:** no food or drink to any patient without checking with
+      the nurse; no medical information, charts, or updates to families; no helping
+      patients out of bed or onto stretchers; report anyone who looks unwell in the waiting
+      room to the triage nurse immediately.
+
+      **Three moments:**
+      1. A man who had waited about nine hours in an ED room for an inpatient bed asked for a
+         sandwich. Tomás checked with the nurse: the man could not eat because he might
+         need a procedure. Tomás brought a warm blanket and told the nurse the man was asking
+         about food; she went in to explain. Tomás had assumed the food rule was red tape.
+      2. A woman asked whether her mother's scan was "bad." Tomás said he could not see medical
+         information and would tell the nurse she had questions. The nurse came out within
+         about ten minutes.
+      3. A woman in the waiting room said she felt faint and looked pale. Tomás told the
+         triage nurse right away, as trained; she was brought back shortly afterward. He
+         does not know what happened next.
+
+      **Also:** in January 2026 the volunteer coordinator asked him to lead the shadow shift
+      for two new ED volunteers.
+
+  - type: questions
+    heading: Before you read the versions
+    step: reason
+    items:
+      - "Read all three descriptions and rank them before revealing anything."
+      - "In Version B, underline every verb. For each one, ask: would a nurse reading this agree it describes a volunteer's job?"
+      - "Version B's events all really happened. Can a description still be inaccurate if every event in it is true?"
+      - "What does Version C give up compared with B? Is anything important lost?"
+
+  - type: variants
+    heading: Three descriptions of the same role
+    step: analysis
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "Version A"
+        text: |
+          Volunteered in the emergency department of a busy community hospital. Assisted nurses and staff, helped patients and families, restocked supplies, and transported patients throughout the department. This experience gave me valuable exposure to emergency medicine and showed me how a healthcare team works together to provide excellent care. I developed my communication skills and compassion by interacting with patients and families from diverse backgrounds during some of the most stressful moments of their lives.
+        verdict: "Generic, and loosely overstated"
+        evaluation: |
+          The familiar problems: no frequency or shift length, no specific task beyond
+          "restocked supplies," and two sentences of claims (exposure, teamwork,
+          communication, compassion) supported by nothing.
+
+          Less obvious: two phrases already stretch his scope. **"Transported patients
+          throughout the department"** is wrong for this program; he takes discharged
+          patients to the exit, and is specifically barred from moving admitted patients or
+          those going to imaging. **"Assisted nurses"** is vague enough to be true, but it
+          invites the reader to imagine hands-on help with patients.
+
+          A reader won't be misled much, because the entry says too little to mislead. It
+          simply leaves no impression.
+      - label: "Version B"
+        text: |
+          Work alongside the ED nursing team on weekly evening shifts, assessing patient needs during hourly rounds and providing comfort care to 15–20 patients per shift. I transport patients, prepare rooms for incoming patients, and serve as a liaison between families and the care team. When a patient in the waiting room became pale and lightheaded, I recognized the signs of clinical deterioration and initiated triage, and she was brought back immediately. Managing dietary restrictions for NPO patients showed me how small details affect patient safety. Selected to train new volunteers. This role has given me hands-on patient care experience in a high-acuity setting.
+        verdict: "Specific, polished, overclaims scope"
+        evaluation: |
+          This is the version that most often gets ranked first. It's concrete, has a number,
+          names an incident, and sounds like someone comfortable in an ED. It is also the one
+          most likely to cost him credibility with a reader who has worked in a hospital,
+          and it hands an interviewer an easy follow-up: "Tell me how you assessed
+          patients."
+
+          Nothing in B is invented outright. Each event happened. The problem is that the
+          **verbs and labels belong to licensed roles**, and together they describe a job
+          Tomás doesn't have. The phrase-by-phrase critique below takes each one in turn.
+
+          A fair counterpoint: Tomás almost certainly isn't trying to deceive anyone. He has
+          absorbed hospital vocabulary and is worried his role sounds minor. That's exactly
+          why this pattern is common, and why it's worth catching before submission.
+      - label: "Version C"
+        text: |
+          Thursday-evening ED volunteer, 4-hour shifts. I restock rooms and supply carts, bring warm blankets and phone chargers to people in the waiting room, take discharged patients by wheelchair to the exit, and pass patients' and families' requests to their nurse. Volunteers can't share medical information or give food or drink without a nurse's OK. When a man who had waited nine hours for a bed asked me for a sandwich, I checked with his nurse: he couldn't eat before a possible procedure. I had thought the rule was red tape. I now see my job as noticing what people need and getting it to the person allowed to act on it. In January 2026 I led the shadow shift for two new volunteers.
+        verdict: "Strong; accurate and specific"
+        evaluation: |
+          Every verb is one a nurse on his unit would sign off on: restock, bring, take
+          (discharged patients, by wheelchair), pass requests, checked. The entry states
+          the boundaries of the role outright, which might look like underselling but works
+          the other way. It shows he understands the boundaries and why they exist.
+
+          The sandwich story does the reflective work. It has an assumption ("red tape"),
+          a moment that challenged it, and a changed understanding stated in his own plain
+          terms. "Getting it to the person allowed to act on it" is a mature description of
+          a volunteer's value. It is also an accurate description of a lot of what
+          happens on any clinical team.
+
+          What C gives up: the faint-patient incident. It's a real moment, but in his role the
+          honest version ("I told the triage nurse, as we're trained to") is a correct
+          action, not a story. The sandwich episode shows more, because it changed how he
+          thinks. He could reasonably choose the other way; both are defensible as long as
+          the verbs stay accurate.
+
+          The volume estimate (12–20 interactions) was dropped because it's a rough estimate
+          and "interactions" is easy to misread as "patients cared for." If he wants a number,
+          he should count a few shifts first.
+
+  - type: critique
+    heading: "Version B, phrase by phrase"
+    step: analysis
+    reveal: true
+    items:
+      - passage: "\"Work alongside the ED nursing team\""
+        problem: "Implies he is part of the nursing team's workflow. He works in the same space and relays requests to nurses; he doesn't share their work."
+        why: "It sets the frame for every claim that follows. A clinical reader starts the entry wondering what a volunteer could be doing alongside nurses."
+        alternative: "\"ED volunteer\" is enough. If he wants to show the relationship, describe it: \"pass patients' and families' requests to their nurse.\""
+        principle: "Describe your relationship to clinicians by what passes between you, not by proximity."
+      - passage: "\"assessing patient needs during hourly rounds\""
+        problem: "\"Assess\" is a clinical verb: nurses and physicians assess patients. Tomás walks the waiting room hourly and asks whether anyone needs a blanket, a charger or directions. \"Rounds\" borrows the clinical term for a different activity."
+        why: "This is the single phrase most likely to read as overclaiming, and the one an interviewer is most likely to probe."
+        alternative: "\"walk the waiting room each hour offering blankets, chargers and directions\" or \"check on people in the waiting room\""
+        principle: "If a verb appears in a nurse's or physician's job description, check whether it describes your task before using it."
+      - passage: "\"providing comfort care to 15–20 patients per shift\""
+        problem: "\"Comfort care\" is a clinical term, often used for care focused on symptom relief, including at the end of life. Here it means blankets and chargers. The number is also his rough estimate of brief interactions with patients *and family members*, now presented as patients cared for."
+        why: "A term with a specific clinical meaning, used loosely, signals unfamiliarity with the field rather than closeness to it. The number inflates scale."
+        alternative: "\"bring warm blankets and phone chargers to people in the waiting room\"; drop the number or count real shifts first."
+        principle: "Don't use a clinical term unless you know its clinical meaning. Don't convert interactions into patients."
+      - passage: "\"I transport patients\""
+        problem: "True only for discharged patients going to the exit. Volunteers are specifically barred from transporting admitted patients or patients going to imaging."
+        why: "Unqualified, the phrase suggests he moves patients through care, which is a staff responsibility."
+        alternative: "\"take discharged patients by wheelchair to the exit\""
+        principle: "One qualifying word (\"discharged\") can be the difference between accurate and inflated."
+      - passage: "\"prepare rooms for incoming patients\" and \"serve as a liaison between families and the care team\""
+        problem: "He restocks and removes used linens; environmental services cleans and staff set up rooms. \"Liaison\" suggests he carries information both ways, but he is forbidden to share any medical information with families. What he actually does is pass families' questions *to* the nurse."
+        why: "\"Liaison\" in particular raises a privacy question a careful reader might notice: what was he telling families?"
+        alternative: "\"restock rooms and clear used linens after discharge\"; \"pass families' questions to their nurse\""
+        principle: "Describe the direction information flows. Volunteers usually relay requests; they don't convey clinical information."
+      - passage: "\"I recognized the signs of clinical deterioration and initiated triage, and she was brought back immediately\""
+        problem: "He noticed a woman who said she felt faint and looked pale, and told the triage nurse, which is exactly what volunteers are trained to do. \"Recognized the signs of clinical deterioration\" claims clinical judgment; \"initiated triage\" claims he started a clinical process. The triage nurse did both. \"Immediately\" overstates \"shortly afterward,\" and the sentence implies a rescue whose outcome he doesn't know."
+        why: "This is the sentence most likely to make a clinical reader doubt the rest of the entry. It turns correct, appropriate behavior (noticing and reporting) into a claim of clinical action."
+        alternative: "\"When a woman in the waiting room said she felt faint, I told the triage nurse right away, as we're trained to do.\" Accurate and still shows attentiveness."
+        principle: "Noticing and reporting are real contributions. Name them as what they are; don't upgrade them into assessment and intervention."
+      - passage: "\"Managing dietary restrictions for NPO patients\""
+        problem: "He asked a nurse once whether a patient could eat and was told no. He doesn't manage anything; the rule (check with the nurse first) manages him. \"NPO\" (nothing by mouth) is correct jargon used to sound clinical."
+        why: "It takes the entry's best reflective material (he learned why the rule exists) and converts it into a claim of responsibility."
+        alternative: "Tell the actual story: he asked, learned the reason, and changed his understanding of the rule."
+        principle: "Your best learning moments often involve not having authority. Don't rewrite them as moments of authority."
+      - passage: "\"Selected to train new volunteers\" and \"hands-on patient care experience in a high-acuity setting\""
+        problem: "He led one shadow shift for two volunteers (accurate version: \"led the shadow shift for two new volunteers\"). \"Hands-on patient care\" is the clearest overclaim in the entry; his program forbids physical help with patients. \"High-acuity\" describes the ED, not his role."
+        why: "The closing sentence summarizes the entry, so it's where readers form their overall impression."
+        alternative: "End on what he understands about his role, not on a category label for it."
+        principle: "Don't characterize your experience with a label (hands-on, high-acuity); describe it and let the reader categorize it."
+
+  - type: table
+    heading: Scope-of-role language for a hospital volunteer
+    step: improve
+    reveal: true
+    caption: "Based on this fictional program's rules. Real programs differ: some volunteers transport non-discharged patients, feed patients under supervision, or work as patient sitters. Always check your program's written policies and use the verb that matches what you were permitted and trained to do."
+    columns: ["Usually accurate for a volunteer", "Usually inaccurate (licensed or staff roles)", "Depends on your program — check before using"]
+    rows:
+      - ["restocked, delivered, brought, cleared (linens)", "assessed, evaluated, examined", "transported (to where? which patients?)"]
+      - ["escorted, guided, directed, oriented (families)", "triaged, initiated triage, monitored", "fed, assisted with meals"]
+      - ["checked with, asked, relayed, passed on (requests)", "provided care, provided comfort care, treated", "sat with (patient sitter / observation roles)"]
+      - ["noticed, reported, alerted (staff)", "managed (patients, diets, symptoms)", "prepared rooms (what exactly?)"]
+      - ["sat with, talked with, read to", "served as liaison (implies conveying information)", "rounded (only if the program calls it that; still say what you did)"]
+      - ["took discharged patients by wheelchair to the exit", "hands-on patient care", "assisted nurses (say with what)"]
+
+  - type: text
+    heading: What separates the three versions
+    step: improve
+    reveal: true
+    body: |
+      | | A | B | C |
+      |---|---|---|---|
+      | Specificity | Low | High | High |
+      | Scope accuracy | Loose ("transported patients throughout the department") | Overclaims repeatedly | Accurate; states the boundaries |
+      | Reflection | Claimed (communication, compassion) | Converted into authority ("managing dietary restrictions") | Earned: assumption → moment → changed understanding |
+      | Characters (limit 700) | 516 | 666 | 686 |
+
+      **The key distinction is between B and C, not A and C.** Both are specific. The
+      difference is that C's specifics are the right size. B shows that specificity alone
+      is not enough: a detailed description with inflated verbs is more persuasive on a
+      first read and more damaging on a careful one.
+
+      **Why accuracy reads as strength.** A volunteer who writes "Volunteers can't share
+      medical information or give food or drink without a nurse's OK" shows he knows
+      where his role ends and why. That is exactly the professional judgment a reader is
+      looking for in someone they might later trust with patients. B shows the opposite
+      habit: stretching to look bigger.
+
+      **The interview test.** For every verb in an entry, imagine the interviewer saying "Tell
+      me more about that." "I assessed patient needs" leads to an awkward retreat. "I passed
+      requests to the nurse" leads to the sandwich story.
+
+      **A competing view.** Some advisors argue that readers expect a little inflation and
+      discount for it, so modest entries get discounted unfairly. Even if that's sometimes
+      true, it's a poor bet here: B's inflation is the kind a clinical reader recognizes
+      instantly, and the payoff of looking slightly bigger is small compared with the risk of
+      seeming unaware of your role.
+
+  - type: questions
+    heading: Questions to ask before rewriting a clinical volunteering entry
+    step: generalize
+    items:
+      - "What does your program's written volunteer policy say you may and may not do? Do your verbs match?"
+      - "For each verb: whose job description is it from? Yours, or a nurse's, tech's or physician's?"
+      - "Which patients could you transport, feed or sit with, and under what conditions?"
+      - "Is any number in your entry an estimate? Is it patients, or interactions with patients and families?"
+      - "When something happened (a patient became unwell, a family was upset), what exactly did *you* do, and who did the rest?"
+      - "Was there a rule you initially didn't understand? What did you learn when you found out why it existed?"
+      - "If an interviewer asked 'tell me more' about each sentence, which sentence would you least want to explain?"
+
+  - type: callout
+    kind: principle
+    step: generalize
+    body: |
+      **Transferable lessons.** (1) Overclaiming usually isn't invention; it's the wrong verb
+      attached to a real event. (2) Clinical terms (assess, triage, comfort care, NPO,
+      rounds) carry specific meanings; use them only when they describe what you did. (3)
+      Noticing, relaying and reporting are genuine contributions in a clinical setting. (4)
+      Stating the limits of your role shows understanding of it. (5) Your best reflective
+      material often comes from moments when you *lacked* authority. Keep it that way.

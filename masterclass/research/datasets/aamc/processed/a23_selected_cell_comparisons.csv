@@ -1,0 +1,7 @@
+label,gpa_band,mcat_band,applicants,acceptees,acceptance_rate_pct
+"High MCAT, lower GPA",3.20-3.39,514-517,694,316,45.5
+"High GPA, mid MCAT",>3.79,502-505,7428,3333,44.9
+"Highest MCAT, lower GPA",3.00-3.19,>517,129,60,46.5
+"Highest MCAT, mid GPA",3.40-3.59,>517,865,574,66.4
+"High GPA, upper-mid MCAT",>3.79,510-513,13906,9798,70.5
+"Mid GPA, high MCAT",3.60-3.79,514-517,4744,3165,66.7
