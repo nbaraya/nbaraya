@@ -1,0 +1,733 @@
+id: APP-003
+series: Application Clinic
+subseries: Research-heavy, service-heavy and clinical-heavy applicants
+title: "Research-heavy applicant: a first-author paper, a borrowed discovery, and a hospice patient who measures the walk to the dining room"
+format: applicant_dossier
+stage: [development, primary, secondary, decision]
+status: in_review
+fictional: true
+applicants: [APL-031]
+sources: [SRC-AMCAS-GUIDE]
+summary: |
+  A pre-submission review of a fictional post-baccalaureate research technician (3.56, 511 on a
+  second attempt, about 4,000 research hours, three publications) whose drafts explain his
+  science far better than his reasons for clinical medicine. The case covers how to describe
+  middle authorship honestly, why his own first-author work is undersold, and which specific
+  clinical experiences would change the evidence, not just the hour count.
+
+metadata:
+  alt_titles:
+    - "Three publications, 92 clinical hours: how to fix a research-heavy application before you submit"
+    - "'I helped discover': how to describe middle authorship without overclaiming"
+  thumbnail: "A journal page with the author list highlighted: '3rd of 8' circled in red next to the phrase 'I helped discover' crossed out"
+  youtube_description: |
+    We review a complete (fictional) application draft from a research technician with a
+    first-author methods paper, two middle authorships, an upward GPA trend and a 511 on his
+    second MCAT. His drafts describe zebrafish heart regeneration beautifully. They say very
+    little about why he wants to take care of people.
+
+    We work through the full 10-step diagnostic method, show how to describe a middle
+    authorship accurately, rewrite his research activity and one personal statement paragraph
+    using only his real facts, and talk through which clinical experiences would actually
+    change what his application can prove, and why. Finally: should he apply this cycle or
+    take a third research year?
+
+    Everything in this case is fictional: the applicant, essays, schools, journals, letters and
+    the decision. Nothing here predicts any real admissions decision.
+  duration_min: 30
+  audience: "Research technicians, gap-year applicants with publications, and premeds unsure how to describe co-authored work"
+  objective: "Describe research contributions accurately and plan clinical development that produces new kinds of evidence, not just more hours."
+  related: [APP-001, APP-002]
+
+presenter_notes:
+  hook: "He has three publications. One of them is in a journal he is proud to name. Which of the three is actually the strongest evidence about him? (It is not the one he leads with.)"
+  objective: "Teach accurate authorship description and evidence-driven clinical planning for a research-heavy, non-high-stat applicant."
+  discussion_points:
+    - "Contrast with APP-001: different metrics, different stage (pre-submission), and the problem includes accuracy, not only emphasis."
+    - "Walk through the author list: 3rd of 8; ask viewers what 'I helped discover' implies to a reader."
+    - "Point out the paradox: he overclaims the big paper and undersells his first-author work because he thinks methods papers 'don't count'."
+    - "The hospice paragraph is one sentence in the PS; the fact sheet holds his best clinical thinking. Show both."
+    - "Experiential development: discuss what each candidate experience would prove, and what it would cost him."
+    - "Apply now vs wait: no verdict without criteria; show the criteria."
+  highlight:
+    - "PS ¶2: 'Most importantly, I contributed to a larger study ... in which I helped discover'"
+    - "Research activity: 'I co-led the histological analysis'"
+    - "PS ¶6: 'medicine is not only about curing disease but about caring for the whole person'"
+    - "PI letter: 'I have less basis to comment on his clinical aptitude.'"
+    - "Bellmere secondary (exclusion criteria) as the best writing in the file"
+  reveal_sequence:
+    - "Present dossier, academics, MCAT, experience table, descriptions, MMEs"
+    - "Present PS with annotations closed, secondaries, list, letters, decision problem"
+    - "Pause on questions"
+    - "Reveal steps 1-3"
+    - "Reveal the authorship-accuracy section, then steps 4-6 (open PS annotations during 6)"
+    - "Reveal step 7, then 8 (communication + experiential development), then the before/after"
+    - "Reveal 9, 10, decision criteria, principles"
+  caveats:
+    - "Fictional case and fictional journals. Do not imply any real journal or authorship convention beyond the general principle of accurate description."
+    - "Authorship order conventions vary by field; we do not state a universal rule."
+    - "Do not say 92 clinical hours is too few by any standard; no hour minimum is verified."
+    - "Whether specific programs (cardiac rehab volunteering, EMT recertification) exist for him is Unknown in the fact sheet; present them as options to check."
+  key_lessons:
+    - "Describe what you did, in which figures, with your author position; never let a reader infer you did what a co-author did."
+    - "Lead with the work that is most yours, even if the venue is modest."
+    - "Plan clinical experiences by the evidence they will produce: responsibility, continuity, and contact with the people your research is theoretically for."
+    - "A research applicant's best clinical paragraph often comes from contrasting the lab's measurement with the patient's."
+    - "Apply-now-or-wait is decided by what can change by submission, not by how many more research months are available."
+
+sections:
+  - type: callout
+    kind: fiction
+    body: |
+      Applicant APL-031, his essays, journals, schools, letters and the decision problem are
+      **fictional**. Journal and school names are invented. No real school statistics or
+      publication conventions are asserted as fact. Character limits reference AMCAS limits
+      recorded in our facts file as pending verification.
+
+  - type: text
+    heading: How to use this case
+    step: present
+    body: |
+      This is a **pre-submission** review: nothing has been sent. Read the packet as an
+      editor would, and as a skeptical application reader would. Before revealing the
+      analysis, write down (1) what he contributed to each publication, based only on the
+      table, (2) where in the file you first learn why he wants to treat patients, and
+      (3) whether you would advise him to apply this cycle.
+
+  - type: dossier
+    heading: Applicant APL-031 (fictional)
+    step: present
+    metrics:
+      - {label: "Cumulative GPA", value: "3.56 (upward trend)"}
+      - {label: "Science (BCPM) GPA", value: "3.47"}
+      - {label: "MCAT", value: "504 → 511"}
+      - {label: "Research", value: "~3,700 h (tech) + 450 h (undergrad)"}
+      - {label: "Clinical", value: "92 h (+40 h shadowing)"}
+      - {label: "Publications", value: "1 first-author, 2 middle-author"}
+      - {label: "Employment in college", value: "~1,300 h (15 h/week)"}
+    body: |
+      **Background.** 24. Grew up in a small town in a largely agricultural region of his
+      home state. Mother is a dental hygienist; father leads a county road-maintenance crew.
+      Worked 15 hours a week at the campus library all four years of college.
+
+      **Education.** Regional public university (unnamed), B.S. Biology, Chemistry minor;
+      graduated two years ago. No post-baccalaureate coursework.
+
+      **Current.** Full-time Research Technician II in a zebrafish heart-regeneration lab at
+      an academic medical center, about two years by planned submission.
+
+      **Stage.** Drafts complete, not submitted. Planning to submit early in the upcoming
+      cycle, MD only, 18 schools.
+
+  - type: table
+    heading: Academic record by year
+    step: present
+    caption: "Strong upward trend while working 15 h/week. He attributes Year 1 to not knowing how to study and working more than he should have."
+    columns: [Year, GPA, BCPM, Notes]
+    rows:
+      - ["Year 1", "3.12", "2.95", "C+ General Chemistry II"]
+      - ["Year 2", "3.48", "3.38", "B Organic I; B+ Organic II"]
+      - ["Year 3", "3.79", "3.72", "Joined Drosophila lab; A Genetics; A- Biochemistry"]
+      - ["Year 4", "3.86", "3.84", "A Cell Biology; A Developmental Biology"]
+      - ["Cumulative", "3.56", "3.47", ""]
+
+  - type: table
+    heading: MCAT history
+    step: present
+    columns: [Attempt, Total, "Chem/Phys", CARS, "Bio/Biochem", "Psych/Soc"]
+    rows:
+      - ["Summer after graduation", 504, 126, 125, 127, 126]
+      - ["Spring of first technician year (studied while working full-time)", 511, 128, 127, 128, 128]
+
+  - type: table
+    heading: Experiences (draft entries)
+    step: present
+    caption: "MME = planned most-meaningful designation in his draft."
+    columns: [Experience, Type, Dates, Hours, MME]
+    rows:
+      - ["Research Technician II, zebrafish cardiac-regeneration lab", "Research / paid", "Post-grad – present", "3,700", "Yes"]
+      - ["Undergraduate researcher, Drosophila sleep genetics lab", "Research", "Y3 fall – Y4 spring", "450", "Yes"]
+      - ["EMT, campus emergency medical service", "Clinical volunteer", "Y4 fall", "60", "Yes"]
+      - ["Hospice companion volunteer (two patients, nursing facility)", "Clinical volunteer", "Last 4 months – present", "32", ""]
+      - ["Shadowing, cardiology (clinic, echo reading, one catheterization)", "Shadowing", "First technician year", "40", ""]
+      - ["Circulation desk assistant, campus library", "Paid employment", "Y1 – Y4", "1,300", ""]
+      - ["Science outreach, 'Fish Heart Saturdays' (public library)", "Community service", "Technician years, quarterly", "30", ""]
+      - ["Food pantry volunteer", "Community service", "Y2 – Y4", "40", ""]
+      - ["Publication: 1st of 3 authors, technical note, Journal of Developmental Methods (fictional)", "Publication", "—", "—", ""]
+      - ["Publication: 3rd of 8 authors, research article, Cardiac Regeneration Research (fictional)", "Publication", "—", "—", ""]
+      - ["Publication: 4th of 6 authors, undergraduate Drosophila paper, mid-tier genetics journal", "Publication", "—", "—", ""]
+      - ["Poster, national zebrafish research conference (methods work)", "Presentation", "First technician year", "—", ""]
+
+  - type: table
+    heading: "What he actually did on each publication (from the fact sheet)"
+    step: present
+    caption: "Compare this table with how the draft materials describe the same work."
+    columns: [Paper, Position, His contribution, Not his contribution]
+    rows:
+      - ["Technical note: modified cryoinjury recovery protocol + Fiji scar-quantification macro", "1st of 3", "All experiments; wrote first draft; designed the protocol change and the macro", "Senior-author supervision (PI); co-author postdoc"]
+      - ["Research article: macrophage subset promotes scar resolution", "3rd of 8", "Cryoinjuries, AFOG histology and scar quantification for Figures 3 and 4 (96 fish); proposed pre-specified exclusion criteria", "Study design, transgenic macrophage lines, flow cytometry, macrophage-depletion experiments (postdoc first author, graduate student)"]
+      - ["Drosophila sleep paper", "4th of 6", "Sleep data for one supplementary figure", "Everything else"]
+
+  - type: variants
+    heading: Selected activity descriptions (draft)
+    step: present
+    char_limit_fact: amcas_activity_description_chars
+    items:
+      - label: "Research Technician II, zebrafish cardiac-regeneration lab"
+        text: |
+          Research Technician II in a zebrafish cardiac regeneration laboratory. I co-led the histological analysis for our lab's recent study published in Cardiac Regeneration Research, which identified a macrophage population that drives scar resolution after cardiac injury, a discovery with implications for treating human heart failure. I perform ventricular cryoinjuries (600+), AFOG histology, and confocal imaging; manage husbandry schedules for 14 transgenic lines; and train rotating students. I also developed a Fiji macro for scar quantification and optimized our cryoinjury protocol (first-author methods paper). Presented at a national zebrafish research conference.
+      - label: "EMT, campus emergency medical service"
+        text: |
+          Served as a certified EMT-B on my university's volunteer emergency medical service. Responded to medical emergencies on campus, including intoxication, injuries, and seizures. Obtained vital signs, assisted the crew chief with patient assessments, and completed documentation. Developed the ability to remain calm under pressure and communicate effectively with patients and team members in high-stress situations.
+      - label: "Hospice companion volunteer"
+        text: |
+          Hospice companion volunteer providing weekly visits to patients at the end of life. Offer companionship and conversation to patients and support to families. Completed volunteer training in end-of-life care and communication.
+      - label: "Circulation desk assistant, campus library"
+        text: |
+          Worked 15 hours per week throughout college at the campus library circulation desk to support my living expenses. Checked out materials, shelved, and opened and closed the library. In my final year I trained new student workers. Balancing this job with coursework and research taught me time management.
+      - label: "Science outreach, 'Fish Heart Saturdays'"
+        text: |
+          With a graduate student, I co-organized six Saturday sessions at a public library where children watched the beating hearts of live zebrafish larvae under a dissecting microscope. I brought the fish, set up the microscopes, and answered questions, the most common of which was whether the fish were okay. (They were.)
+
+  - type: variants
+    heading: Most meaningful experiences — additional remarks (draft)
+    step: present
+    char_limit_fact: amcas_mme_additional_chars
+    items:
+      - label: "MME 1 — Research technician"
+        text: |
+          Working as a full-time research technician has been the most formative experience of my scientific development. Over two years I have performed more than six hundred cryoinjuries and processed hundreds of hearts for histological analysis, and I have learned that reproducibility depends on discipline in the smallest steps of a protocol. My most significant contribution was to our lab's study of macrophages in cardiac regeneration, recently published in Cardiac Regeneration Research. By generating the histological data for two key figures, I helped show that a specific macrophage population is required for scar resolution, a finding that could eventually inform therapies for patients after myocardial infarction. Seeing this work published taught me how individual experiments become part of a larger scientific story. I also developed a scar-quantification macro and improved post-injury survival, which I published as a methods paper. These experiences have prepared me to approach medicine with scientific rigor and to contribute to research that translates laboratory discoveries into clinical care.
+      - label: "MME 2 — Undergraduate Drosophila research"
+        text: |
+          My first research experience taught me how to work in a lab. Under the mentorship of a graduate student, I learned to maintain fly stocks, run sleep assays, and above all to keep a real lab notebook, one that someone else could follow. My data contributed to a publication on the genetics of sleep regulation. Research also changed me as a student. After a difficult first year, having a reason to understand genetics and cell biology deeply helped my grades rise every year.
+      - label: "MME 3 — Campus EMS"
+        text: |
+          As an EMT, I learned to function in unpredictable situations. Most of our calls involved intoxicated students, but some were more serious. On one call, a student had a seizure in a dormitory stairwell. While the crew chief completed the assessment, I obtained vital signs and helped keep the patient calm. Experiences like this taught me the importance of remaining composed in emergencies and of clear communication within a team. Although I was only able to serve for one semester because of my job and research commitments, EMS showed me that I enjoy direct patient care and confirmed my interest in medicine.
+
+  - type: essay
+    heading: Personal statement (draft)
+    step: present
+    label: "Personal statement — APL-031 draft (fictional). Annotations are closed; form your own view first."
+    char_limit_fact: amcas_personal_statement_chars
+    paragraphs:
+      - text: |
+          A zebrafish heart can be frozen, scarred, and rebuilt. In my first month as a research technician, I performed my first ventricular cryoinjury: a probe cooled in liquid nitrogen, held against the ventricle of an anesthetized fish for twenty-three seconds. Thirty days later I sectioned that heart and stained it with AFOG, which colors fibrin red, collagen blue, and muscle orange-brown. The blue scar was already shrinking, and orange muscle was growing back into the wound. A human heart does not do this. After a heart attack, damaged human heart muscle is replaced by scar that remains for life.
+        annotations:
+          - kind: strength
+            highlight: "held against the ventricle of an anesthetized fish for twenty-three seconds"
+            title: Precise, earned detail
+            body: |
+              "Twenty-three seconds" and the stain colors are details only someone who did the
+              work would know. The opening is clear and confident. The question is whether the
+              essay ever leaves the fish.
+      - text: |
+          Understanding why zebrafish can regenerate heart tissue while humans cannot has been the focus of my work for the past two years. I have performed more than six hundred cryoinjuries and processed the hearts for histological analysis. Most importantly, I contributed to a larger study in our lab, recently published in Cardiac Regeneration Research, in which I helped discover that a specific population of macrophages drives scar resolution after injury, a finding that may eventually inform therapies for human heart failure. Along the way I also developed a semi-automated method for quantifying scar area and modified our injury protocol to improve survival, work that was published as a short methods paper.
+        annotations:
+          - kind: weakness
+            highlight: "in which I helped discover that a specific population of macrophages drives scar resolution"
+            title: Authorship drift
+            body: |
+              **Passage:** "I helped discover that a specific population of macrophages drives
+              scar resolution." **Problem:** He was 3rd of 8 authors and did not design the
+              study or perform any macrophage experiment. "Helped discover" is not false in a
+              loose sense, but it invites the reader to credit him with the discovery's
+              intellectual content. **Why it matters:** Interviewers often ask research
+              applicants to explain their projects; a question about how the macrophage
+              population was identified will reach the edge of his contribution in one
+              follow-up, and the mismatch costs credibility he otherwise has in abundance.
+              **Alternative:** "For a lab study of macrophages in scar resolution, I performed
+              the injuries and scar histology for two figures." **Principle:** Describe the
+              work you did, not the finding the team reached.
+          - kind: weakness
+            highlight: "Along the way I also developed a semi-automated method"
+            title: His own work is demoted to an afterthought
+            body: |
+              "Most importantly" goes to the borrowed finding; "Along the way I also" goes to
+              the first-author work that is entirely his: a protocol change associated with
+              7-day survival rising from 81% to 94% in the lab, and a macro that agreed with
+              blinded raters better than they agreed with each other. The ranking is backward
+              for what an application is trying to show: his judgment, initiative and rigor.
+      - text: |
+          My path to research was not straightforward. During my first year of college I worked fifteen hours a week at the campus library and struggled academically. Joining a Drosophila sleep genetics lab in my third year gave me a reason to understand biology deeply, and my grades rose each year. I co-authored a paper on the genetics of sleep regulation and learned, from a patient graduate student mentor, to keep a lab notebook that someone else could follow.
+        annotations:
+          - kind: strength
+            highlight: "my grades rose each year"
+            title: Trend explained without excuse or drama
+            body: |
+              This is a good, proportionate treatment of the Year 1 record: a reason (work,
+              study habits), a turning point, and a result readers can verify in the
+              transcript. It does not need more space.
+          - kind: note
+            highlight: "I co-authored a paper on the genetics of sleep regulation"
+            title: Technically accurate, but vague in the same direction
+            body: |
+              He was 4th of 6 and produced one supplementary figure. "Co-authored" is
+              accurate; paired with "helped discover" one paragraph earlier, it continues a
+              pattern of describing papers rather than contributions.
+      - text: |
+          Research showed me how a heart heals in a fish. Shadowing a cardiologist who collaborates with our lab showed me what happens when it does not heal in a person. In her heart-failure clinic I met patients whose ejection fractions had fallen after heart attacks, sat in on echocardiogram reading sessions, and observed a cardiac catheterization. I saw how the questions I studied in the laboratory become decisions about medications, procedures, and prognosis.
+        annotations:
+          - kind: weakness
+            highlight: "I met patients whose ejection fractions had fallen after heart attacks"
+            title: Patients defined by a number
+            body: |
+              **Passage:** "patients whose ejection fractions had fallen." **Problem:** The
+              patients are characterized only by a measurement; this is an itinerary of
+              exposures (clinic, echo, cath). **Why it matters:** This is exposure, not
+              motivation. The fact sheet says he remembers ejection fractions more clearly than
+              faces, and says so himself, which is an honest and interesting admission. It also
+              holds one human detail he left out: the cardiologist adjusting a patient's
+              diuretic plan around his fishing trips. **Alternative:** If this paragraph stays,
+              use that detail; it shows medicine fitting treatment to a life. **Principle:**
+              List-of-exposures paragraphs prove you were present. One observed decision about
+              a person proves you were paying attention.
+      - text: |
+          As an EMT with my university's campus emergency medical service, I responded to calls ranging from intoxication to seizures, took vital signs, and assisted the crew chief with patient assessments. This experience taught me to stay calm under pressure and to communicate clearly in stressful situations, skills I also rely on in the laboratory.
+        annotations:
+          - kind: weakness
+            highlight: "skills I also rely on in the laboratory"
+            title: The clinical paragraph returns to the lab
+            body: |
+              The one paragraph in which he had direct responsibility for patients ends by
+              converting the experience into lab skills. Meanwhile, the seizure call contains
+              a real moment of patient care (telling an embarrassed student she did not need to
+              apologize, asking about her classes) that appears nowhere in the essay and only
+              partly in the MME.
+      - text: |
+          More recently, I began volunteering with a hospice program, where I visit patients weekly. Spending time with patients at the end of life has reminded me that medicine is not only about curing disease but about caring for the whole person.
+        annotations:
+          - kind: weakness
+            highlight: "medicine is not only about curing disease but about caring for the whole person"
+            title: His best clinical material, compressed into a stock sentence
+            body: |
+              **Passage:** "medicine is not only about curing disease but about caring for the
+              whole person." **Problem:** A sentence any applicant could write, standing in for
+              the most original clinical thinking in his history: a heart-failure patient whose
+              goal is to walk to the dining room, the man's joke that "the fish get a better
+              deal," and his own reflection that he measures scar area in square microns while
+              the patient measures the walk. **Why it matters:** For a research-heavy applicant,
+              this is exactly the evidence that would show his scientific frame meeting a
+              patient's reality. It is also the only experience in which he chose a role with
+              no fixing at all, which he expected to dislike. **Alternative:** See the
+              before/after demonstration. **Principle:** When an experience is recent and
+              short, specificity is the way to make it count; a summary sentence makes it
+              look like box-checking.
+      - text: |
+          I want to become a physician-scientist who brings discoveries in regenerative biology from the laboratory to the bedside. The patients I met in cardiology clinic live with hearts that cannot repair themselves. I want to care for them as a physician, and I want to help develop the therapies that might one day allow their hearts to heal. My research has prepared me to ask rigorous questions; medical school will prepare me to answer them for patients.
+        annotations:
+          - kind: weakness
+            highlight: "brings discoveries in regenerative biology from the laboratory to the bedside"
+            title: A conclusion about therapies, not about caring for people
+            body: |
+              The motivation offered is to develop regenerative therapies, which is a research
+              aim. "I want to care for them as a physician" is asserted once without evidence
+              from the essay. A reader may also notice the tension with the hospice paragraph:
+              most of his patients, real and hypothetical, will not be regenerated. The fact
+              sheet suggests he has started to think about that tension; the essay does not.
+          - kind: question
+            highlight: "physician-scientist"
+            title: A term that invites a question
+            body: |
+              He applies MD-only and, per the fact sheet, has not considered what proportion of
+              his career he wants in research. Using "physician-scientist" as his stated goal is
+              fine, but he should be ready to say what he means by it.
+
+  - type: variants
+    heading: Two representative secondary essays (fictional schools and prompts)
+    step: present
+    items:
+      - label: "Bellmere University School of Medicine (fictional) — 'Describe a time you disagreed with a colleague or supervisor. How did you handle it?' (fictional limit: 2,000 characters)"
+        text: |
+          During our lab's study of macrophages in heart regeneration, I processed and measured the scars for two of the paper's figures. When the histology came back, the postdoc leading the project wanted to exclude several fish whose injuries looked too small. Her instinct was reasonable; a small injury might not test regeneration at all. But we had already seen which fish belonged to which group, and I worried that deciding exclusions after seeing the results could bias the comparison, even without anyone intending it.
+
+          I did not want to accuse her of anything, and I was the most junior person on the project. I asked if we could define a rule first: any injury smaller than a set fraction of the ventricle, measured with the quantification macro I had written, would be excluded, and we would apply the rule before unblinding. We discussed it at lab meeting. My PI agreed. The rule excluded two of the fish she had flagged and kept three.
+
+          She was annoyed for about a week. Then she started using the rule in her other projects, and I wrote it into the lab's protocol so that future students would not have to have the same argument. What I took from it is that a disagreement about data is easier when it is turned into a procedure everyone can see, and that being junior is not a reason to stay quiet about a problem, only a reason to bring a solution with it.
+      - label: "Westbrook College of Medicine (fictional, research-intensive) — 'What do you hope to gain from medical training at Westbrook, and what will you contribute?' (fictional limit: 1,500 characters)"
+        text: |
+          I hope to gain the clinical knowledge and research training to become a physician-scientist in cardiovascular regeneration. Westbrook's strength in cardiovascular research and its research-intensive curriculum would allow me to continue studying how the heart repairs itself while learning to care for patients with heart disease. I am especially interested in opportunities for longitudinal research during medical school, which would let me build on my two years of experience in zebrafish cardiac regeneration.
+
+          I will contribute rigorous laboratory skills, including cryoinjury, histology, and image analysis, and experience publishing research. As a first-generation member of my family in research, I will also bring the perspective of someone who worked throughout college and understands the value of persistence. I hope to mentor students interested in research, as I have mentored rotating students in my lab.
+
+  - type: table
+    heading: Draft school list (all fictional or generically described)
+    step: present
+    caption: "No real school data are used. Groupings describe the applicant's own categorization."
+    columns: [Group, Count, Examples (fictional), Notes]
+    rows:
+      - ["Among the most selective research-intensive schools", 9, "Westbrook College of Medicine; Bellmere University SOM", "Chosen mainly for cardiovascular research"]
+      - ["Mid-sized schools with research emphasis", 5, "—", ""]
+      - ["In-state public schools", 3, "Prairie State College of Medicine (mission: physicians for small towns)", "He grew up in a small town in this state"]
+      - ["Out-of-state public", 1, "—", ""]
+
+  - type: table
+    heading: Recommendation letters (summaries)
+    step: present
+    columns: [Writer, Summary]
+    rows:
+      - ["PI, zebrafish lab", "Strong. Describes the survival improvement and the macro; 'the most careful technician I have hired'; the exclusion-criteria episode as evidence of integrity. States: 'I have less basis to comment on his clinical aptitude.'"]
+      - ["Postdoctoral fellow (first author, macrophage paper)", "Positive; technical reliability and teaching rotating students; says the exclusion criteria 'improved our paper.'"]
+      - ["Undergraduate Drosophila PI", "Solid; notes upward trend and that he worked throughout college."]
+      - ["Cardiologist (shadowing)", "Brief and generic; based on several half-days."]
+      - ["Clinical supervisor", "None. The hospice volunteer coordinator has met him at training and check-ins."]
+
+  - type: callout
+    kind: caution
+    heading: "Hypothetical decision problem (FICTIONAL)"
+    body: |
+      His PI has offered a **third year** with promotion to Research Technician III and the
+      possibility ("possibly," in the PI's word) of a first-author research paper. He is
+      deciding whether to **submit this cycle with revised materials** or **wait a year**.
+      He has also asked: *How should I list and describe the macrophage paper?*
+
+  - type: questions
+    heading: Before we look closer
+    step: reason
+    items:
+      - "Using only the 'what he actually did' table, write one accurate sentence about his role in the macrophage paper. Then compare it with his activity description."
+      - "Which publication is the strongest evidence about *him*, and why?"
+      - "Where in the personal statement do you first learn something he noticed about a patient as a person?"
+      - "Which document in the file is the best writing, and what does it reveal that the PS does not?"
+      - "Name one clinical experience that would produce a different *kind* of evidence than what he already has. What would it prove?"
+      - "What would have to be true by submission for applying this cycle to be reasonable?"
+
+  - type: text
+    heading: "1. Strongest evidence"
+    step: analysis
+    reveal: true
+    body: |
+      - **Scientific rigor and judgment, documented three ways.** The protocol change (7-day
+        survival 81% → 94%), the validated macro (agreement with each blinded rater higher than
+        the raters' agreement with each other), and the pre-specified exclusion criteria. All
+        three are corroborated by the PI and postdoc letters.
+      - **Integrity under social cost.** The Bellmere essay shows the most junior person on a
+        project raising a bias concern without accusation, proposing a procedure, and accepting
+        the outcome (the rule kept three of the fish the postdoc had flagged, so it did not
+        simply vindicate him). Two letter writers independently mention it.
+      - **Academic trajectory.** 3.12 → 3.48 → 3.79 → 3.86 while working 15 hours a week, and a
+        seven-point MCAT improvement while working full-time. The trend and context are more
+        informative than the cumulative numbers.
+      - **Sustained responsibility.** Two years of full-time technical work, 14 transgenic lines,
+        training rotating students; four years of a library job.
+
+  - type: critique
+    heading: "2. Potential weaknesses (none of which guarantees any outcome)"
+    step: analysis
+    reveal: true
+    items:
+      - passage: "Activity: 'I co-led the histological analysis for our lab's recent study ... which identified a macrophage population'; PS: 'I helped discover'; MME 1: 'I helped show that a specific macrophage population is required'"
+        problem: "Three documents describe his role in a 3rd-of-8 paper in terms that imply intellectual ownership of the finding. 'Co-led' is not supported by the fact sheet: he performed the injuries and histology for two figures."
+        why: "Accuracy is the issue, not modesty. Reviewers and interviewers can compare claims to author lists and letters, and the postdoc's letter describes his role as technical. A small overstatement can make a reader discount accurate claims elsewhere."
+        alternative: "Author position + exact contribution + (where ambiguity is likely) what others did. See the dedicated section below."
+        principle: "The finding belongs to the team; the contribution belongs to you. Describe the contribution."
+      - passage: "PS ¶4–¶6: 'patients whose ejection fractions had fallen'; EMS 'skills I also rely on in the laboratory'; hospice 'caring for the whole person'"
+        problem: "Each clinical paragraph is either a list of exposures, a conversion back to lab skills, or a stock sentence. No patient speaks, and his own behavior toward a patient is never shown."
+        why: "For a research-heavy applicant, the PS is where a reader looks for why medicine rather than research. The draft answers 'why regenerative therapy' and leaves 'why patient care' to assertion."
+        alternative: "Give hospice a full paragraph built from his own reflection; use the seizure-call moment in one or two sentences; cut the exposure list to one observed decision."
+        principle: "Motivation is shown by what you noticed about people and what you did about it."
+      - passage: "Experience table: clinical = 60 h EMS (ended Year 4 fall) + 32 h hospice (last four months)."
+        problem: "Clinical experience is brief, with a gap of roughly two years between EMS and hospice, and only the hospice is current."
+        why: "The issue is less the total than the kind of evidence: he has no sustained role with responsibility to the same patients, and no one who has watched him with patients can write a letter. The PI letter explicitly declines to comment on clinical aptitude."
+        alternative: "See experiential development in step 8: chosen for what each role would prove."
+        principle: "Plan clinical experience by the evidence it creates (continuity, responsibility, a letter writer), not by an hour target."
+      - passage: "Westbrook secondary: 'Westbrook's strength in cardiovascular research ... I will contribute rigorous laboratory skills'"
+        problem: "Both halves of the answer are about research. He also writes 'first-generation member of my family in research,' an unusual phrase that is accurate but may be read as trying to borrow a category."
+        why: "'Why us' answers are partly a test of whether the applicant has thought about being a medical student, not only a researcher at the school."
+        alternative: "Pair one research reason with one clinical-training reason drawn from his experience (e.g., interest in heart-failure care grounded in hospice and clinic). Describe his background plainly: he worked 15 hours a week throughout college."
+        principle: "Describe your background in its own words, not in a borrowed category."
+      - passage: "MME choices: research technician, undergraduate Drosophila research, campus EMS"
+        problem: "Two of three MMEs are research; the Drosophila MME largely repeats the PS paragraph on his academic turnaround."
+        why: "MMEs signal what matters most. Two research MMEs reinforce the same dimension; the repetition spends space twice."
+        alternative: "Keep the technician MME (rewritten accurately). Replace the Drosophila MME with hospice, if he keeps visiting through submission, or keep EMS and make it about the seizure-call moment."
+        principle: "Choose MMEs to show different dimensions, not your two biggest hour counts."
+
+  - type: text
+    heading: "3. Important versus minor"
+    step: analysis
+    reveal: true
+    body: |
+      **Most important:**
+      - **Authorship accuracy.** It is fixable in an afternoon and is a credibility risk if left.
+      - **Communication of clinical motivation** (the PS's clinical paragraphs and the hospice
+        description), because his best material already exists.
+      - **Brevity and recency of clinical experience**, because it determines what he can write
+        and who can vouch for him.
+
+      **Moderately important:**
+      - School list shape relative to his metrics and his small-town background (step 7).
+      - MME selection and repetition.
+
+      **Minor:**
+      - The Year 1 GPA and first MCAT: the trend and retake already tell a coherent story. A
+        retake or post-bac coursework is not where his time is best spent.
+      - The library-job entry's generic last sentence ("taught me time management"). It could
+        be cut; 1,300 hours speak for themselves.
+      - Unexplained jargon (AFOG, cryoinjury) in activity entries. Slightly reduces readability
+        for non-scientist readers; worth a light edit, not a rewrite.
+      - Community service hours as a number. The outreach entry is charming and specific; the
+        service picture is modest but honest.
+
+  - type: text
+    heading: "The authorship-accuracy issue, in detail"
+    step: analysis
+    reveal: true
+    body: |
+      His question was, "How should I list and describe the macrophage paper?" A workable
+      approach for any co-authored work:
+
+      1. **List it accurately in the publications section**: full author list in published
+         order, title, journal, year, and status. Never reorder authors or move his name.
+         (General principle; how a given application form wants citations formatted should be
+         checked against that form's current instructions.)
+      2. **In descriptions, state your position and your contribution in the same sentence.**
+         "3rd of 8 authors; I performed the cryoinjuries and scar histology for Figures 3–4
+         (96 fish)."
+      3. **Use verbs for what you did, not for what the paper found.** *Performed, measured,
+         quantified, wrote, proposed* — not *discovered, identified, showed* when the finding
+         came from experiments you did not design.
+      4. **When a reader might infer more, say what others did.** "The macrophage experiments
+         were a postdoc's." This sounds like a concession; in practice it reads as confidence
+         and makes every other claim more believable.
+      5. **"We" is acceptable for lab findings if your role is specified nearby.** "We found
+         that..." followed by "my part was..." is honest. "We found" alone, in a personal
+         statement, will usually be read as "I found."
+      6. **Lead with what is most yours.** His 1st-of-3 methods note, in a modest journal, is
+         stronger evidence of initiative and judgment than a 3rd-of-8 position in a widely read
+         journal. Venue prestige is information about the paper, not about him.
+      7. **Status words must be exact.** Published, accepted, under review, submitted, in
+         preparation mean different things. (All three of his papers are published, so this is
+         not an issue here, but it would be for the "possible" third-year paper.)
+
+      **Interview check:** for every paper, he should be able to answer "What did you do?",
+      "What did you not do?", and "What would you do next?" in under a minute each. If a
+      description cannot survive those three questions, it overclaims.
+
+  - type: text
+    heading: "4. Missing information"
+    step: analysis
+    reveal: true
+    body: |
+      **In his history but not in the drafts:**
+      - Hospice: the machinist's goal of walking to the dining room on his own; "The fish get a
+        better deal"; his reflection about scar area versus the walk; his discomfort with the
+        patient who rarely speaks ("I am still learning what my job is in that room"); that he
+        expected to dislike hospice because "nothing gets fixed."
+      - EMS: telling the embarrassed student she did not need to apologize and asking about her
+        classes; that he "liked being the calm one."
+      - Shadowing: the cardiologist adjusting a diuretic plan around a patient's fishing trips.
+      - The exact numbers behind his first-author work (81% → 94%; ICC values).
+
+      **Unknown (open questions):**
+      - Whether his EMT certification is current or renewable.
+      - Whether his medical center has an outpatient cardiac rehabilitation program that
+        accepts volunteers.
+      - Whether the hospice coordinator would write a letter, and when.
+      - How much of his career he wants in research; he has not considered it.
+      - Whether a third year would actually produce a first-author research paper ("possibly").
+
+  - type: text
+    heading: "5. Competing interpretations"
+    step: analysis
+    reveal: true
+    body: |
+      **A: A careful scientist whose clinical motivation is real but under-tested.** He wanted
+      medicine before the lab; research made him worry he would "only be useful to fish";
+      hospice surprised him. The drafts just have not caught up with him.
+
+      **B: A researcher drifting toward medicine as the respectable next step after a tech job.**
+      The PS's only stated goal is developing therapies; clinical experience is brief and
+      mostly old; the most fluent writing is about fish. Under this reading, a reader should
+      wonder whether research careers without an MD were considered.
+
+      **C: A strong-character applicant whose integrity and steadiness are his central assets,
+      undersold by a research frame.** The exclusion-criteria episode, the library job, the
+      seizure-call moment and the hospice visits all show the same person: calm, procedural,
+      fair, willing to sit with discomfort. Under this reading, the research is evidence of
+      character as much as of science.
+
+      The drafts as written support B more than the fact sheet does. The fact sheet supports
+      A and C. That gap is the editorial opportunity, and it is also a caution: the revision
+      must not overcorrect into a clinical identity his experience cannot yet support. Four
+      months of hospice is a beginning, and should be written as one.
+
+  - type: text
+    heading: "6. Does the application communicate his actual strengths?"
+    step: analysis
+    reveal: true
+    body: |
+      - **Science: yes, but with the wrong emphasis.** The borrowed finding is foregrounded and
+        his own first-author work is an afterthought. The materials make him look more like a
+        participant in someone else's discovery and less like the person who fixed the lab's
+        survival problem and its measurement problem.
+      - **Integrity: yes, in one place.** The Bellmere essay is the best writing in the file,
+        plain, specific, fair to the other person. It is a secondary, so some schools will never
+        see it.
+      - **Calm, steadiness, care with people: mostly no.** The EMS and hospice moments that show
+        this are summarized away.
+      - **His most interesting idea: no.** "In the lab I measure scar area in square microns.
+        He measures the walk to the dining room." That contrast is the most persuasive thing he
+        could say about why a scientist would choose patient care, and it is absent.
+
+      Notice a mechanism shared with APP-001 but expressed differently: the applicant's writing
+      register follows his comfort. When he writes about methods he writes like a methods
+      section; when he writes about a person (the Bellmere essay), he becomes plain and
+      persuasive. The fix is to give him more people to write about, not more vocabulary.
+
+  - type: text
+    heading: "7. Institutional alignment and strategy"
+    step: analysis
+    reveal: true
+    body: |
+      - **List shape.** Nine of eighteen schools are among the most selective research-intensive
+        schools, chosen for cardiovascular research. With a 3.56/511 and an upward trend, a list
+        weighted this heavily toward the most selective schools concentrates risk. We do not cite
+        school-specific data here because none is verified in our facts file; he should compare
+        his metrics with each school's current, school-reported figures before finalizing.
+      - **Unused alignment.** He grew up in a small town in his home state and applies to an
+        in-state school whose stated mission is training physicians for small towns. Nothing in
+        his drafts mentions his hometown beyond the dossier. Whether he wants to practice in a
+        small town is **unknown**; he should not claim it unless true. But if it is true, it is
+        real alignment, and if it is not, he should know why he is applying there.
+      - **Research-intensive schools** are reasonable targets for his research record. His
+        'why us' answers should still include one clinical reason grounded in his experience.
+      - **No school list change substitutes for fixing the materials.**
+
+  - type: text
+    heading: "8. Highest-value next steps (specific to APL-031)"
+    step: improve
+    reveal: true
+    body: |
+      **A. Communication (before submission, either cycle)**
+      1. **Rewrite every description of the macrophage paper** with position + contribution
+         (see before/after). Remove "co-led," "helped discover," "helped show."
+      2. **Reorder emphasis:** lead the research entry and PS ¶2 with the first-author work and
+         its numbers.
+      3. **Rebuild the PS's second half:** cut the exposure list in ¶4 to one observed decision
+         (the diuretic plan and the fishing trips); replace the EMS skills sentence with the
+         seizure-call moment; give hospice a full paragraph using his own reflection; end on
+         what he wants to do for patients like the machinist, with research as a part of it.
+      4. **Re-pick MMEs:** technician (accurate), plus EMS or hospice rewritten around specific
+         moments; drop the Drosophila MME, which repeats the PS.
+      5. **Prepare to explain "physician-scientist"** or drop the term; he has not yet thought
+         about how much research he wants.
+
+      **B. Experiential development (chosen for the evidence each would produce)**
+
+      | Option | What it would prove | Why it fits him | Cost / unknowns |
+      |---|---|---|---|
+      | **Continue hospice weekly with the same two patients through the whole cycle** | Continuity; that he stays when nothing gets fixed; growth with the patient he finds uncomfortable | It already contains his best material; the discomfort with the second patient is exactly where reflection could deepen | Low cost. Whether the coordinator will write a letter, and when, is unknown; ask early |
+      | **Outpatient cardiac rehabilitation volunteering at his medical center** (if a program exists and accepts volunteers: unknown) | Repeated contact with people recovering from the injury he models in fish; seeing recovery measured in function, not scar area | Directly extends his scar-versus-walk insight; conversations recur weekly with the same patients | Must fit around a full-time job; availability unknown |
+      | **Part-time EMT shifts** (if his certification is current or renewable: unknown) | Responsibility for patient care, not observation; a supervisor who can describe him with patients | He "liked being the calm one"; it is his only role with hands-on responsibility | Highest time cost; recertification requirements not verified here |
+
+      **Recommendation logic:** do the first without exception; add **one** of the others, not
+      both, and choose by availability. Two sustained roles described with specific moments
+      will change the application more than three thin ones. More shadowing would add exposure
+      of a kind he already has.
+
+      **How this changes the application's evidence:** from "observed cardiology patients and
+      visited hospice recently" to "sustained relationships with patients at different points
+      of heart disease, a clinical letter writer, and a coherent reason — grounded in contact,
+      not theory — for a scientist to choose patient care."
+
+      **C. The apply-now-or-wait decision (criteria, not a verdict)**
+
+      Applying this cycle is reasonable **if, by submission,** (a) all authorship descriptions
+      are accurate, (b) the PS has been rebuilt around his real clinical moments, (c) hospice is
+      ongoing and he can describe it in specifics, and (d) the school list has been checked
+      against current school-reported data. Waiting a year is reasonable **if** the year is used
+      mainly for sustained patient-facing work (one of the options above) and a clinical letter,
+      while keeping his job. A third year spent primarily to chase a *possible* first-author
+      research paper is the weakest reason to wait: it adds evidence in the dimension that is
+      already strongest. Neither choice guarantees any outcome; the question is which version
+      of his application better represents who he is.
+
+  - type: rewrite
+    heading: "Before and after: research activity and PS hospice paragraph"
+    step: improve
+    reveal: true
+    original_label: "Draft"
+    revised_label: "Revised (fact-sheet facts only)"
+    pairs:
+      - original: |
+          Research Technician II in a zebrafish cardiac regeneration laboratory. I co-led the histological analysis for our lab's recent study published in Cardiac Regeneration Research, which identified a macrophage population that drives scar resolution after cardiac injury, a discovery with implications for treating human heart failure. I perform ventricular cryoinjuries (600+), AFOG histology, and confocal imaging; manage husbandry schedules for 14 transgenic lines; and train rotating students. I also developed a Fiji macro for scar quantification and optimized our cryoinjury protocol (first-author methods paper). Presented at a national zebrafish research conference.
+        revised: |
+          Full-time technician in a zebrafish heart-regeneration lab; I have performed 600+ heart injuries. I changed our post-injury recovery protocol, and 7-day survival rose from 81% to 94%. I wrote a macro that cut scar measurement from ~15 to ~2 min per section; on 120 sections it agreed with two blinded raters more closely than they agreed with each other. I published both as first author in a methods journal. For a lab study of macrophages in scar resolution (3rd of 8 authors), I performed the injuries and scar histology for Figures 3-4 (96 fish); the macrophage experiments were a postdoc's. I manage breeding for 14 transgenic lines and train rotating students.
+        note: "Activity description (limit 700). Leads with his own work and numbers; states author position and contribution in one sentence; names what he did not do; removes 'co-led' and 'discovery'; replaces jargon (AFOG, cryoinjury) with plain words."
+      - original: |
+          More recently, I began volunteering with a hospice program, where I visit patients weekly. Spending time with patients at the end of life has reminded me that medicine is not only about curing disease but about caring for the whole person.
+        revised: |
+          Four months ago I began visiting two hospice patients each week at a nursing facility. One is a retired machinist in his eighties with heart failure. We talk mostly about lathes. When I explained my fish to him, he laughed and said the fish get a better deal. His goal is to walk to the dining room on his own. Some weeks he makes it, with an aide beside us, and some weeks he does not. In the lab I measure scar area in square microns. He measures the walk to the dining room. I have started to think a physician has to hold both measurements, and that the second is the one the patient lives in. I expected to dislike hospice because nothing gets fixed. My other patient, a woman with dementia, rarely speaks; I read to her, and I do not know whether she knows I am there. I am still learning what my job is in that room.
+        note: "PS ¶6 (paragraph within the 5,300-character statement; the revised full PS would need cuts elsewhere, e.g., the ¶4 exposure list and ¶5 skills sentence). Replaces a stock sentence with his own observations and reflection, and keeps his uncertainty rather than resolving it."
+    changes:
+      - change: "Removed 'co-led' and 'identified ... a discovery'; added '3rd of 8 authors' and 'the macrophage experiments were a postdoc's'"
+        why: "Accuracy. The fact sheet shows he performed injuries and histology for two figures and did not design the study."
+        fact_basis: "Fact sheet: accomplishments, middle-author paper contribution and non-contribution."
+      - change: "Moved the first-author work to the front, with its numbers"
+        why: "It is the work most attributable to his judgment and initiative."
+        fact_basis: "Fact sheet: 81% → 94% survival; ~15 → ~2 min; ICC 0.93/0.91 vs 0.84 (summarized in words)."
+      - change: "Dropped the conference poster from the research entry"
+        why: "Space; the poster can be listed as its own presentation entry."
+        fact_basis: "Fact sheet: poster at a national zebrafish research conference."
+      - change: "Replaced the hospice stock sentence with the machinist, the dining-room walk, and his own measurement contrast"
+        why: "His most original clinical thinking was missing; specificity makes a four-month experience count without exaggerating it."
+        fact_basis: "Fact sheet: hospice interactions and reflections, including 'nothing gets fixed' and 'I am still learning what my job is in that room.'"
+      - change: "Did NOT add a conclusion that hospice confirmed his calling, any feelings not in the sheet, or any detail about the second patient beyond reading and uncertainty"
+        why: "None are documented; an editor should ask him before adding anything."
+        fact_basis: "Fact sheet open_questions."
+
+  - type: text
+    heading: "9. Low-value or unnecessary changes"
+    step: improve
+    reveal: true
+    body: |
+      - **A third research year mainly to pursue a possible first-author research paper.**
+        Strengthens his strongest dimension; does not address the open question.
+      - **Retaking the MCAT or adding post-bac coursework.** The trend and the retake already
+        tell a coherent academic story.
+      - **More shadowing hours.** He has exposure; he lacks responsibility and continuity.
+      - **Adding more clinical roles at once.** Three thin commitments around a full-time job
+        would produce three thin descriptions.
+      - **Making the PS more emotional,** or adding a family health story he has not lived. His
+        sister is a nurse; nothing in the fact sheet suggests she belongs in his essay.
+      - **Inflating the outreach or library entries.** They are honest and fine.
+      - **Dropping the journal names to seem modest.** Accurate citation is not the problem;
+        inaccurate description is.
+
+  - type: text
+    heading: "10. Limitations of this analysis"
+    step: analysis
+    reveal: true
+    body: |
+      - **Fictional case; no outcome exists.** This is a pre-submission review. We cannot know
+        how any school would read the drafts or the revisions.
+      - **Authorship conventions vary by field and lab.** We do not assert a universal rule
+        about what 3rd of 8 means; we only insist that descriptions match what he did.
+      - **Availability of the suggested roles is unknown** (cardiac rehab volunteering, EMT
+        recertification). The plan names what each would prove so he can find equivalents.
+      - **Letter summaries, not letters.** Full letters could shift emphasis.
+      - **Readers differ.** A research-oriented reader may value the draft's science as written
+        and see little problem with "helped discover." We treat accuracy as non-negotiable
+        regardless of how a reader might react.
+      - **His career intentions are unformed** on the research proportion. Our recommendations
+        about "physician-scientist" depend on a question only he can answer.
+      - **Character limits** reference AMCAS facts pending verification; the revised hospice
+        paragraph is longer than the original, so the full PS would need cuts elsewhere.
+
+  - type: callout
+    kind: principle
+    heading: Transferable principles
+    step: generalize
+    body: |
+      1. **Position + contribution, in one sentence.** For every co-authored work: your author
+         position, the experiments or figures that were yours, and, where a reader could infer
+         more, what others did.
+      2. **Lead with what is most yours.** A modest venue with your judgment in it outweighs a
+         famous venue with your hands in it.
+      3. **Plan clinical experience by the evidence it produces**: continuity, responsibility,
+         contact with the people your work is meant for, and someone who can describe you
+         with patients.
+      4. **Contrast your measurement with the patient's.** For research applicants, the most
+         persuasive clinical insight is often the difference between what the lab measures and
+         what a patient lives with.
+      5. **Decide timing by what can change before submission,** not by how much more of your
+         strongest dimension you could add.
