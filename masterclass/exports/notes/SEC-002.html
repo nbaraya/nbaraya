@@ -1,0 +1,346 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Notes · SEC-002</title><style>/* Masterclass presentation styles — one visual identity for every artifact. */
+:root {
+  --fs: 18px;
+  --bg: #f7f6f3;
+  --paper: #ffffff;
+  --ink: #1d1d1f;
+  --ink-2: #55555a;
+  --ink-3: #85858b;
+  --rule: #e3e1dc;
+  --accent: #1f4e79;
+  --accent-soft: #e8eef5;
+  --good: #1f6f43;
+  --good-soft: #e6f2ea;
+  --bad: #9a3412;
+  --bad-soft: #fbece4;
+  --note: #6b5b00;
+  --note-soft: #fbf6dc;
+  --q: #5b3f8c;
+  --q-soft: #efe9f7;
+  --serif: "Iowan Old Style", "Charter", "Georgia", "Cambria", serif;
+  --sans: -apple-system, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono: "SF Mono", "Menlo", "Consolas", monospace;
+}
+* { box-sizing: border-box; }
+html { font-size: var(--fs); }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans);
+  line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 2rem 6rem; }
+.narrow { max-width: 820px; }
+
+/* top bar */
+.bar { position: sticky; top: 0; z-index: 20; background: rgba(247,246,243,.96);
+  border-bottom: 1px solid var(--rule); backdrop-filter: blur(6px); }
+.bar .wrap { display: flex; align-items: center; gap: .6rem; padding-top: .5rem;
+  padding-bottom: .5rem; flex-wrap: wrap; font-size: .72rem; }
+.bar .crumb { color: var(--ink-3); margin-right: auto; text-decoration: none; }
+.bar button, .btn { font: inherit; font-size: .72rem; border: 1px solid var(--rule);
+  background: var(--paper); color: var(--ink); padding: .3rem .7rem; border-radius: 6px;
+  cursor: pointer; }
+.bar button:hover, .btn:hover { border-color: var(--accent); }
+.bar button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.seg { display: inline-flex; }
+.seg button { border-radius: 0; margin-left: -1px; }
+.seg button:first-child { border-radius: 6px 0 0 6px; }
+.seg button:last-child { border-radius: 0 6px 6px 0; }
+
+/* header */
+header.art { padding: 2.6rem 0 1.2rem; }
+.kicker { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--accent); font-weight: 600; }
+h1 { font-family: var(--serif); font-weight: 600; font-size: 2.1rem; line-height: 1.2;
+  margin: .4rem 0 .6rem; letter-spacing: -.01em; }
+.summary { font-size: 1.02rem; color: var(--ink-2); max-width: 760px; margin: 0; }
+h2 { font-family: var(--serif); font-weight: 600; font-size: 1.45rem; margin: 0 0 .9rem;
+  line-height: 1.25; }
+h3 { font-size: 1rem; margin: 1.2rem 0 .4rem; }
+section.sec { background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+  padding: 1.8rem 2rem; margin: 1.4rem 0; }
+.step-tag { float: right; font-size: .62rem; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; padding: .1rem .55rem; }
+.md p { margin: 0 0 .9rem; }
+.md p:last-child { margin-bottom: 0; }
+.md ul, .md ol { margin: 0 0 .9rem; padding-left: 1.3rem; }
+.md li { margin: .25rem 0; }
+mark { background: #fff1a8; padding: 0 .1em; }
+.md table, table.data { border-collapse: collapse; width: 100%; font-size: .82rem; margin: .4rem 0 1rem; }
+.md th, .md td, table.data th, table.data td { border-bottom: 1px solid var(--rule);
+  padding: .5rem .6rem; text-align: left; vertical-align: top; }
+.md th, table.data th { font-weight: 600; color: var(--ink-2); background: #faf9f6; }
+.caption { font-size: .74rem; color: var(--ink-3); margin-top: .4rem; }
+
+/* reveal mechanics */
+.reveal-gate { display: none; }
+body.recording .sec.revealable:not(.shown) > .sec-body { display: none; }
+body.recording .sec.revealable:not(.shown) > .reveal-gate { display: block; }
+.reveal-gate button { font: inherit; font-size: .8rem; padding: .55rem 1rem;
+  border: 1px dashed var(--accent); color: var(--accent); background: var(--accent-soft);
+  border-radius: 8px; cursor: pointer; }
+
+/* callouts */
+.callout { border-left: 4px solid var(--accent); background: var(--accent-soft);
+  padding: .9rem 1.2rem; border-radius: 0 8px 8px 0; margin: 1.2rem 0; font-size: .9rem; }
+.callout.fiction { border-color: #8a6d1c; background: #fbf6e6; }
+.callout.caution { border-color: var(--bad); background: var(--bad-soft); }
+.callout.principle { border-color: var(--good); background: var(--good-soft); }
+.callout.data { border-color: var(--accent); }
+.callout .lbl { font-weight: 700; font-size: .68rem; text-transform: uppercase;
+  letter-spacing: .07em; display: block; margin-bottom: .2rem; color: var(--ink-2); }
+
+/* questions */
+ol.questions { counter-reset: q; list-style: none; padding: 0; margin: 0; }
+ol.questions li { counter-increment: q; position: relative; padding: .6rem 0 .6rem 2.6rem;
+  border-bottom: 1px solid var(--rule); font-size: 1.02rem; }
+ol.questions li:last-child { border-bottom: 0; }
+ol.questions li::before { content: counter(q); position: absolute; left: 0; top: .55rem;
+  width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--q-soft); color: var(--q);
+  font-weight: 700; font-size: .8rem; display: flex; align-items: center; justify-content: center; }
+
+/* essay */
+.essay-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em;
+  color: var(--ink-3); margin-bottom: .8rem; display: flex; justify-content: space-between; gap: 1rem; }
+.essay-tools { margin: 0 0 1rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+.para-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; position: relative; }
+.essay.annotating .para-row { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.para-text { font-family: var(--serif); font-size: 1.08rem; line-height: 1.75; }
+.para-text p { margin: 0 0 1.1rem; }
+.pnum { position: absolute; left: -1.9rem; top: .25rem; font: 600 .62rem var(--sans);
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; width: 1.35rem;
+  height: 1.35rem; display: flex; align-items: center; justify-content: center; cursor: pointer;
+  background: var(--paper); }
+.pnum.has { color: var(--accent); border-color: var(--accent); }
+.para-notes { display: none; }
+.essay.annotating .para-notes { display: block; }
+.essay.annotating .para-row:not(.open) .para-notes .anno { display: none; }
+.essay.annotating .para-row:not(.open) .para-notes .anno-closed { display: block; }
+.anno-closed { display: none; font-size: .72rem; color: var(--ink-3); padding-top: .3rem; cursor: pointer; }
+.anno { font-size: .8rem; border-left: 3px solid var(--ink-3); padding: .45rem .8rem;
+  margin: 0 0 .8rem; background: #faf9f6; border-radius: 0 6px 6px 0; }
+.anno.strength { border-color: var(--good); background: var(--good-soft); }
+.anno.weakness { border-color: var(--bad); background: var(--bad-soft); }
+.anno.note { border-color: var(--note); background: var(--note-soft); }
+.anno.question { border-color: var(--q); background: var(--q-soft); }
+.anno .t { font-weight: 700; display: block; margin-bottom: .15rem; }
+.anno p { margin: 0 0 .4rem; } .anno p:last-child { margin: 0; }
+mark.hl { background: transparent; }
+.essay.annotating .para-row.open mark.hl.strength { background: #cfe9d8; }
+.essay.annotating .para-row.open mark.hl.weakness { background: #f6d5c3; }
+.essay.annotating .para-row.open mark.hl.note { background: #f4e9a8; }
+.essay.annotating .para-row.open mark.hl.question { background: #e2d7f2; }
+.count { font: .72rem var(--sans); color: var(--ink-3); }
+.count.over { color: var(--bad); font-weight: 700; }
+
+/* rewrite */
+.rw-tools { margin-bottom: 1rem; }
+table.rw { width: 100%; border-collapse: collapse; table-layout: fixed; }
+table.rw th { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3);
+  text-align: left; padding: 0 1rem .6rem 0; }
+table.rw td { vertical-align: top; padding: .9rem 1.2rem .9rem 0; border-top: 1px solid var(--rule);
+  font-family: var(--serif); font-size: 1rem; line-height: 1.7; }
+table.rw td.empty { color: var(--ink-3); font-style: italic; font-family: var(--sans); font-size: .8rem; }
+table.rw tr.note td { border-top: 0; padding-top: 0; font-family: var(--sans); font-size: .78rem;
+  color: var(--ink-2); }
+table.rw tr.note td div { background: var(--note-soft); border-left: 3px solid var(--note);
+  padding: .4rem .7rem; border-radius: 0 6px 6px 0; }
+.rw.hide-notes tr.note { display: none; }
+.rw.only-original .col-rev, .rw.only-revised .col-orig { display: none; }
+.rw.only-original td, .rw.only-revised td { font-size: 1.08rem; }
+
+/* variants */
+.variant { border: 1px solid var(--rule); border-radius: 8px; padding: 1.1rem 1.3rem; margin: 0 0 1rem; }
+.variant .vh { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  margin-bottom: .5rem; }
+.variant .vl { font-weight: 700; font-size: .85rem; }
+.variant .vt { font-family: var(--serif); font-size: 1.03rem; line-height: 1.7; }
+.variant .vt p { margin: 0 0 .8rem; }
+.verdict { display: inline-block; font-size: .68rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .06em; padding: .15rem .55rem; border-radius: 99px; background: var(--accent-soft);
+  color: var(--accent); }
+.v-eval { margin-top: .8rem; padding-top: .8rem; border-top: 1px dashed var(--rule); font-size: .88rem; }
+body.recording .variant:not(.shown) .v-eval, body.recording .variant:not(.shown) .verdict { display: none; }
+.v-btn { display: none; }
+body.recording .variant:not(.shown) .v-btn { display: inline-block; }
+
+/* critique */
+.crit { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.crit:first-child { border-top: 0; padding-top: 0; }
+.crit .passage { font-family: var(--serif); font-style: italic; background: #faf9f6;
+  border-left: 3px solid var(--ink-3); padding: .5rem .9rem; margin-bottom: .6rem; }
+.crit dl { display: grid; grid-template-columns: 9rem 1fr; gap: .35rem 1rem; margin: 0; font-size: .88rem; }
+.crit dt { font-weight: 700; color: var(--ink-2); font-size: .72rem; text-transform: uppercase;
+  letter-spacing: .05em; padding-top: .2rem; }
+.crit dd { margin: 0; }
+body.recording .crit:not(.shown) dl { display: none; }
+.c-btn { display: none; }
+body.recording .crit:not(.shown) .c-btn { display: inline-block; }
+
+/* dossier */
+.metrics { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: .8rem;
+  margin-bottom: 1.2rem; }
+.metric { border: 1px solid var(--rule); border-radius: 8px; padding: .7rem .9rem; }
+.metric .ml { font-size: .66rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); }
+.metric .mv { font-size: 1.05rem; font-weight: 600; margin-top: .1rem; }
+
+/* timeline */
+.tl { border-left: 2px solid var(--rule); margin-left: .5rem; padding-left: 1.4rem; }
+.tl-item { position: relative; margin-bottom: 1.2rem; }
+.tl-item::before { content: ""; position: absolute; left: -1.85rem; top: .45rem; width: .7rem;
+  height: .7rem; border-radius: 50%; background: var(--accent); }
+.tl-when { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--accent);
+  font-weight: 700; }
+.tl-title { font-weight: 600; }
+
+/* decision tree */
+.dt-node { border: 1px solid var(--rule); border-radius: 8px; padding: .8rem 1rem; margin: .5rem 0; }
+.dt-q { font-weight: 600; }
+.dt-opt { margin: .5rem 0 0 1.2rem; }
+.dt-opt > summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.dt-leaf { background: var(--good-soft); border-radius: 6px; padding: .5rem .8rem; margin-top: .4rem; font-size: .9rem; }
+
+/* directory */
+.dir-tools { display: flex; gap: .6rem; flex-wrap: wrap; margin-bottom: .8rem; }
+.dir-tools input, .dir-tools select { font: inherit; font-size: .78rem; padding: .35rem .6rem;
+  border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); }
+.dir-tools input { min-width: 260px; }
+.dir-entry { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.dir-entry h3 { margin: 0 0 .1rem; font-size: 1rem; }
+.dir-entry .org { color: var(--ink-2); font-size: .82rem; }
+.dir-entry dl { display: grid; grid-template-columns: 10rem 1fr; gap: .25rem 1rem; font-size: .82rem;
+  margin: .6rem 0 0; }
+.dir-entry dt { color: var(--ink-3); }
+.dir-entry dd { margin: 0; }
+.dir-count { font-size: .74rem; color: var(--ink-3); align-self: center; }
+
+/* chart */
+.chart-q { font-weight: 600; margin-bottom: .6rem; }
+.chart svg { max-width: 100%; height: auto; font-family: var(--sans); }
+.chart .tip { position: fixed; pointer-events: none; background: #1d1d1f; color: #fff; font-size: .72rem;
+  padding: .35rem .55rem; border-radius: 5px; opacity: 0; transition: opacity .1s; z-index: 50; }
+.chart-anno { font-size: .85rem; margin: .8rem 0 0; padding-left: 1.2rem; }
+details.tableview { margin-top: .8rem; font-size: .78rem; }
+details.tableview summary { cursor: pointer; color: var(--accent); }
+
+/* notes page */
+.notes h2 { margin-top: 2rem; }
+.notes ul { padding-left: 1.2rem; }
+.meta-grid { display: grid; grid-template-columns: 12rem 1fr; gap: .4rem 1rem; font-size: .86rem; }
+.meta-grid dt { color: var(--ink-3); }
+.meta-grid dd { margin: 0; }
+.score { display: inline-block; min-width: 1.6rem; text-align: center; font-weight: 700;
+  border-radius: 5px; padding: 0 .3rem; background: var(--good-soft); color: var(--good); }
+.score.low { background: var(--bad-soft); color: var(--bad); }
+
+footer.art { font-size: .72rem; color: var(--ink-3); margin-top: 3rem; border-top: 1px solid var(--rule);
+  padding-top: 1rem; }
+@media print { .bar, .reveal-gate, .v-btn, .c-btn, .essay-tools, .rw-tools { display: none !important; }
+  body.recording .sec.revealable > .sec-body { display: block !important; } }
+</style></head><body class=""><div class="bar"><div class="wrap"><a class="crumb" href="../../dashboard/index.html">← Library</a><a class="btn" href="../SEC-002.html">Open artifact</a><span class="seg"><button data-mode="recording">Recording mode</button><button data-mode="study">Study mode</button></span><button id="reveal-all">Reveal all</button><button id="reset-reveals">Reset</button><button data-fs="-1">A−</button><button data-fs="1">A+</button></div></div><div class="wrap narrow notes"><header class="art"><div class="kicker">Presenter notes · private · SEC-002</div><h1>Writing about adversity</h1></header><section class="sec"><h2>Recording guide</h2><h3>Opening hook</h3><p>One of these essays is about an eviction and a motel. Another is about a broken wrist. The wrist essay is stronger. By the end you should be able to explain why without it sounding unfair.</p><h3>Primary objective</h3><p>Viewers can identify which approach their own adversity draft uses, its risks, and how to center response and change rather than intensity.</p><h3>Discussion points</h3><ul><li>Be careful in tone: Tobias's hardship was real and serious. The critique is of the essay's choices, not his life. Say this explicitly on camera.</li><li>Response A spends about two-thirds of its characters on what happened to the family; most of the rest is triumph lines and abstract lessons. Count it on screen.</li><li>In A, Tobias is mostly a recipient of events; the fact sheet shows he was an actor (tracking peak flows, asking the motel twice, reading paperwork).</li><li>B: ownership is real and specific, but an adversity prompt answered with a grade story risks reading as an academic explanation; competing views on whether that's right for this prompt.</li><li>C: the modest story works because the essay is about the applicant's response, and the response produced a change visible in her current job.</li><li>D: beautiful sentences; whose adversity is it? Where is Samir? The grandfather's-name moment is the best thing in it and it's left as an aphorism.</li><li>Privacy: A and D reveal family members' medical details. Neither family is shown to have consented (fact sheet open questions).</li><li>Competing over suffering: applicants with modest stories sometimes inflate; applicants with severe stories sometimes feel obligated to perform them. Both are traps.</li></ul><h3>Highlight on screen</h3><ul><li>A: 'No child should have to carry that much. But I did, because my family needed me.'</li><li>A: 'This experience taught me resilience, perseverance, and the true meaning of sacrifice.'</li><li>B: 'I want to be clear about the cause: it was me.'</li><li>C: 'I had nodded because I wanted to seem competent.'</li><li>D: 'Memory, I have learned, is not a filing cabinet but a river.'</li></ul><h3>Reveal sequence</h3><ol><li>Fiction callout; the prompt; the four applicant summaries.</li><li>Read all four responses without evaluations. Viewers rank them, then rank the hardships. Compare the two rankings.</li><li>Viewer questions.</li><li>Reveal evaluations A through D.</li><li>Comparison table: severity versus handling.</li><li>Rebuild Response A from the same fact sheet.</li><li>What to disclose and whose privacy; competing over suffering; lessons.</li></ol><h3>Caveats</h3><ul><li>The prompt is fictional; real adversity prompts differ in wording and limits. Read each school's actual question.</li><li>Readers differ; some may be more moved by A than we are. We argue our view and name the competing one.</li><li>We do not know how any school weighs adversity or context. Some applications have separate places to describe disadvantage; check each one.</li><li>Never suggest viewers should find or exaggerate hardship. 'I don't have a hardship story' is a legitimate starting point; Hana's essay shows ordinary challenges can work.</li></ul><h3>Key concluding lessons</h3><ul><li>Severity is not quality. The essay is judged on response, understanding and change.</li><li>Spend most characters on what you did and what changed, not on how bad it was.</li><li>Show your agency with small, specific actions.</li><li>Other people's medical and legal details belong to them; disclose only what the essay needs and ask first.</li><li>Don't compete over suffering: don't inflate a modest story, and don't feel obligated to perform a severe one.</li></ul></section><section class="sec"><h2>Publishing metadata</h2><dl class="meta-grid"><dt>Artifact ID</dt><dd>SEC-002</dd><dt>Series</dt><dd>Secondary Essay Laboratory</dd><dt>Subseries</dt><dd>Adversity and failure</dd><dt>Format</dt><dd>variants</dd><dt>Stage</dt><dd>secondary</dd><dt>Status</dt><dd>in_review</dd><dt>Alternative titles</dt><dd>A broken wrist beat an eviction story. Here's why. / Adversity essays: why more suffering doesn't make a stronger essay</dd><dt>Thumbnail concept</dt><dd>Two essay pages on a scale; the thin one labeled 'broken wrist' outweighs the thick one labeled 'eviction'. Text: 'It's not the hardship.'</dd><dt>Estimated duration</dt><dd>32 minutes</dd><dt>Audience</dt><dd>Applicants answering adversity, challenge or hardship secondary prompts, and anyone unsure whether their story is 'enough'</dd><dt>Learning objective</dt><dd>Judge and revise an adversity essay by how the applicant responded, understood and changed, not by how severe the hardship was.</dd><dt>Related artifacts</dt><dd>SEC-003, SEC-001, PS-004, INT-002</dd><dt>Applicant fact sheets</dt><dd>APL-071, APL-072, APL-073, APL-074</dd></dl><h3>YouTube description</h3><div class="md"><p>Many applicants believe the adversity essay rewards the hardest story. It doesn't, or
+at least it shouldn't, and it often punishes the writing habits hard stories invite.
+In this workshop we read four responses to one fictional adversity prompt: one that
+stacks up the intensity of a family eviction, one that owns a self-inflicted academic
+collapse, one about a broken wrist that turns into a lesson about patient instructions,
+and one that reflects beautifully on a grandmother's dementia without quite arriving.
+We rebuild the eviction essay from the same facts, and talk about what to disclose,
+family privacy, and why you should never compete over suffering.</p>
+<p>All applicants, essays, patients and prompts in this video are fictional and created
+for teaching. Nothing here guarantees any admissions outcome.</p></div></section><section class="sec"><h2>Sources and verification</h2><ul><li>No external factual claims.</li></ul></section><section class="sec"><h2>Quality review record</h2><p><b>Verdict:</b> not reviewed · <b>Reviewer:</b> — · <b>Date:</b> —</p></section></div><script>// Masterclass artifact page behaviour: recording/study modes, reveals, font size,
+// essay annotations, rewrite views, directory filters, chart tooltips.
+(function () {
+  const body = document.body;
+  const LS = window.localStorage;
+  const fsKey = "mc_fontsize";
+  const modeKey = "mc_mode";
+  function setFs(px) { document.documentElement.style.setProperty("--fs", px + "px"); LS.setItem(fsKey, px); }
+  setFs(parseInt(LS.getItem(fsKey) || "18", 10));
+  document.querySelectorAll("[data-fs]").forEach(b => b.addEventListener("click", () => {
+    const cur = parseInt(LS.getItem(fsKey) || "18", 10);
+    setFs(Math.max(13, Math.min(28, cur + parseInt(b.dataset.fs, 10))));
+  }));
+
+  function setMode(m) {
+    body.classList.toggle("recording", m === "recording");
+    document.querySelectorAll("[data-mode]").forEach(b => b.classList.toggle("on", b.dataset.mode === m));
+    LS.setItem(modeKey, m);
+  }
+  const urlMode = new URLSearchParams(location.search).get("mode");
+  setMode(urlMode || LS.getItem(modeKey) || "recording");
+  document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
+
+  // section reveals
+  document.querySelectorAll(".reveal-gate button").forEach(b => b.addEventListener("click", () => {
+    b.closest(".sec").classList.add("shown");
+  }));
+  // per-item reveals (variants, critiques)
+  document.querySelectorAll(".v-btn, .c-btn").forEach(b => b.addEventListener("click", () => {
+    b.closest(".variant, .crit").classList.add("shown");
+  }));
+  const resetBtn = document.getElementById("reset-reveals");
+  if (resetBtn) resetBtn.addEventListener("click", () => {
+    document.querySelectorAll(".shown").forEach(e => e.classList.remove("shown"));
+    document.querySelectorAll(".essay").forEach(e => e.classList.remove("annotating"));
+    document.querySelectorAll(".para-row.open").forEach(e => e.classList.remove("open"));
+    window.scrollTo({ top: 0 });
+  });
+  const allBtn = document.getElementById("reveal-all");
+  if (allBtn) allBtn.addEventListener("click", () => {
+    document.querySelectorAll(".sec.revealable, .variant, .crit").forEach(e => e.classList.add("shown"));
+  });
+
+  // essay annotations
+  document.querySelectorAll(".essay").forEach(es => {
+    const t = es.querySelector("[data-act=annotate]");
+    const all = es.querySelector("[data-act=openall]");
+    if (t) t.addEventListener("click", () => { es.classList.toggle("annotating"); t.classList.toggle("on"); });
+    if (all) all.addEventListener("click", () => {
+      es.classList.add("annotating"); if (t) t.classList.add("on");
+      es.querySelectorAll(".para-row").forEach(r => r.classList.add("open"));
+    });
+    es.querySelectorAll(".para-row").forEach(r => {
+      const open = () => { es.classList.add("annotating"); if (t) t.classList.add("on"); r.classList.toggle("open"); };
+      const n = r.querySelector(".pnum.has"); if (n) n.addEventListener("click", open);
+      const c = r.querySelector(".anno-closed"); if (c) c.addEventListener("click", open);
+    });
+  });
+
+  // rewrite views
+  document.querySelectorAll(".rw-wrap").forEach(w => {
+    const tbl = w.querySelector("table.rw");
+    w.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => {
+      tbl.classList.remove("only-original", "only-revised");
+      if (b.dataset.view !== "both") tbl.classList.add("only-" + b.dataset.view);
+      w.querySelectorAll("[data-view]").forEach(x => x.classList.toggle("on", x === b));
+    }));
+    const nb = w.querySelector("[data-act=notes]");
+    if (nb) nb.addEventListener("click", () => { tbl.classList.toggle("hide-notes"); nb.classList.toggle("on"); });
+  });
+
+  // directories
+  document.querySelectorAll(".directory").forEach(d => {
+    const q = d.querySelector("input.dq");
+    const sels = d.querySelectorAll("select.df");
+    const entries = d.querySelectorAll(".dir-entry");
+    const cnt = d.querySelector(".dir-count");
+    function apply() {
+      const term = (q.value || "").toLowerCase();
+      let shown = 0;
+      entries.forEach(e => {
+        let ok = !term || e.textContent.toLowerCase().includes(term);
+        sels.forEach(s => { if (s.value && e.dataset[s.dataset.field] !== s.value) ok = false; });
+        e.style.display = ok ? "" : "none"; if (ok) shown++;
+      });
+      cnt.textContent = shown + " of " + entries.length + " shown";
+    }
+    q.addEventListener("input", apply); sels.forEach(s => s.addEventListener("change", apply)); apply();
+  });
+
+  // chart tooltips
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  tip.parentElement.classList.add("chart");
+  document.querySelectorAll("[data-tip]").forEach(el => {
+    el.addEventListener("mousemove", ev => { tip.textContent = el.dataset.tip; tip.style.opacity = 1;
+      tip.style.left = (ev.clientX + 12) + "px"; tip.style.top = (ev.clientY + 12) + "px"; });
+    el.addEventListener("mouseleave", () => { tip.style.opacity = 0; });
+  });
+})();
+</script></body></html>

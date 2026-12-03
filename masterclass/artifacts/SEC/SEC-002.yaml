@@ -40,7 +40,7 @@ presenter_notes:
   objective: "Viewers can identify which approach their own adversity draft uses, its risks, and how to center response and change rather than intensity."
   discussion_points:
     - "Be careful in tone: Tobias's hardship was real and serious. The critique is of the essay's choices, not his life. Say this explicitly on camera."
-    - "Response A spends ~80% of its characters on what happened to the family and ~20% on abstract lessons. Count it on screen."
+    - "Response A spends about two-thirds of its characters on what happened to the family; most of the rest is triumph lines and abstract lessons. Count it on screen."
     - "In A, Tobias is mostly a recipient of events; the fact sheet shows he was an actor (tracking peak flows, asking the motel twice, reading paperwork)."
     - "B: ownership is real and specific, but an adversity prompt answered with a grade story risks reading as an academic explanation; competing views on whether that's right for this prompt."
     - "C: the modest story works because the essay is about the applicant's response, and the response produced a change visible in her current job."
@@ -134,8 +134,8 @@ sections:
           controlled, not melodramatic by the standards of many drafts. A reader will feel
           for Tobias. Many readers would rank it first on a quick pass. That is the trap.
 
-          **Problem 1: the essay is mostly the first third of the prompt.** Roughly the first
-          two paragraphs (about three-quarters of the characters) describe what happened.
+          **Problem 1: the essay is mostly the first third of the prompt.** The first two
+          paragraphs (about two-thirds of the characters) mostly describe what happened.
           "How did you respond" gets a list (worked, handed over paychecks, did homework, took
           over inhalers). "What did you learn" gets one paragraph of claims. The prompt's
           weight is the reverse.
@@ -179,7 +179,7 @@ sections:
 
           I cut my work hours to ten. Every Sunday I built a weekly calendar with study blocks and office hours written in like shifts. I retook General Chemistry II and earned an A-, and my semester GPA has averaged 3.78 since.
 
-          The bigger lesson was that avoidance compounds. Every unopened email made the next one harder to open. For two years I coached students on probation, and I told several of them about my F, because I remember how much shame made everything worse. I am not proud of that semester, and I am sorry I wasn't honest with my parents. But I am grateful for what it forced me to learn, and I will carry it into medicine, where avoidance has real consequences.
+          The bigger lesson was that avoidance compounds. Every unopened email made the next one harder to open. For two years I coached students on probation, and when one told me I was the first coach who did not seem to judge her, I told her about my F. I am not proud of that semester, and I am sorry I wasn't honest with my parents. But I am grateful for what it forced me to learn, and I will carry it into medicine, where avoidance has real consequences.
         verdict: "Strong ownership, narrow reflection"
         evaluation: |
           **What it does well.** This is genuine accountability. It names the grades plainly,
@@ -205,7 +205,7 @@ sections:
           Neither view is clearly right; it depends on what else his application says.
 
           **Problem 1: the most interesting part is the shortest.** The coaching sentence
-          (two years, students on probation, telling them about his F) is where his
+          (two years, students on probation, telling one of them about his F) is where his
           understanding becomes useful to other people. It gets one sentence. What did he
           do differently as a coach because of his own semester? The fact sheet suggests the
           calendar-reconstruction method came with him (his coaching role is helping students
@@ -332,7 +332,7 @@ sections:
       something applicants should try to maximize.
     columns: [Response, Severity of circumstances, Share spent on response and learning, Agency visible, Learning shown by changed behavior, Overall]
     rows:
-      - ["A Tobias", "Severe (housing loss, family medical and financial crisis)", "Low (~25%)", "Summarized", "None shown; virtues claimed", "Weakest"]
+      - ["A Tobias", "Severe (housing loss, family medical and financial crisis)", "Low (about a third, mostly claims)", "Summarized", "None shown; virtues claimed", "Weakest"]
       - ["B Elliot", "Moderate, self-caused", "High", "Strong", "Yes (calendar, retake, coaching), narrowly framed", "Strong with tradeoffs"]
       - ["C Hana", "Modest (temporary injury)", "Very high", "Strong, including her own mistakes", "Yes (pharmacy pickups, years later)", "Strongest"]
       - ["D Samir", "Significant, ongoing", "Moderate, but abstract", "Mostly hidden", "One change (stopped correcting), not developed", "Mixed"]
