@@ -311,7 +311,9 @@ sections:
               no fixing at all, which he expected to dislike. **Alternative:** See the
               before/after demonstration. **Principle:** When an experience is recent and
               short, specificity is the way to make it count; a summary sentence makes it
-              look like box-checking.
+              look like box-checking. Note also that the draft uses only about 3,300 of the
+              5,300 available characters: space is not what kept this paragraph to two
+              sentences.
       - text: |
           I want to become a physician-scientist who brings discoveries in regenerative biology from the laboratory to the bedside. The patients I met in cardiology clinic live with hearts that cannot repair themselves. I want to care for them as a physician, and I want to help develop the therapies that might one day allow their hearts to heal. My research has prepared me to ask rigorous questions; medical school will prepare me to answer them for patients.
         annotations:
@@ -657,7 +659,7 @@ sections:
           More recently, I began volunteering with a hospice program, where I visit patients weekly. Spending time with patients at the end of life has reminded me that medicine is not only about curing disease but about caring for the whole person.
         revised: |
           Four months ago I began visiting two hospice patients each week at a nursing facility. One is a retired machinist in his eighties with heart failure. We talk mostly about lathes. When I explained my fish to him, he laughed and said the fish get a better deal. His goal is to walk to the dining room on his own. Some weeks he makes it, with an aide beside us, and some weeks he does not. In the lab I measure scar area in square microns. He measures the walk to the dining room. I have started to think a physician has to hold both measurements, and that the second is the one the patient lives in. I expected to dislike hospice because nothing gets fixed. My other patient, a woman with dementia, rarely speaks; I read to her, and I do not know whether she knows I am there. I am still learning what my job is in that room.
-        note: "PS ¶6 (paragraph within the 5,300-character statement; the revised full PS would need cuts elsewhere, e.g., the ¶4 exposure list and ¶5 skills sentence). Replaces a stock sentence with his own observations and reflection, and keeps his uncertainty rather than resolving it."
+        note: "PS ¶6. The draft PS is about 3,300 characters, so this longer paragraph fits well within the 5,300 limit without cuts elsewhere. Replaces a stock sentence with his own observations and reflection, and keeps his uncertainty rather than resolving it."
     changes:
       - change: "Removed 'co-led' and 'identified ... a discovery'; added '3rd of 8 authors' and 'the macrophage experiments were a postdoc's'"
         why: "Accuracy. The fact sheet shows he performed injuries and histology for two figures and did not design the study."
@@ -710,8 +712,7 @@ sections:
         regardless of how a reader might react.
       - **His career intentions are unformed** on the research proportion. Our recommendations
         about "physician-scientist" depend on a question only he can answer.
-      - **Character limits** reference AMCAS facts pending verification; the revised hospice
-        paragraph is longer than the original, so the full PS would need cuts elsewhere.
+      - **Character limits** reference AMCAS facts pending verification.
 
   - type: callout
     kind: principle

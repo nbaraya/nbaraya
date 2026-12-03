@@ -1,0 +1,633 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>APP-003 · Research-heavy applicant: a first-author paper, a borrowed discovery, and a hospice patient who measures the walk to the dining room</title><style>/* Masterclass presentation styles — one visual identity for every artifact. */
+:root {
+  --fs: 18px;
+  --bg: #f7f6f3;
+  --paper: #ffffff;
+  --ink: #1d1d1f;
+  --ink-2: #55555a;
+  --ink-3: #85858b;
+  --rule: #e3e1dc;
+  --accent: #1f4e79;
+  --accent-soft: #e8eef5;
+  --good: #1f6f43;
+  --good-soft: #e6f2ea;
+  --bad: #9a3412;
+  --bad-soft: #fbece4;
+  --note: #6b5b00;
+  --note-soft: #fbf6dc;
+  --q: #5b3f8c;
+  --q-soft: #efe9f7;
+  --serif: "Iowan Old Style", "Charter", "Georgia", "Cambria", serif;
+  --sans: -apple-system, "Segoe UI", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --mono: "SF Mono", "Menlo", "Consolas", monospace;
+}
+* { box-sizing: border-box; }
+html { font-size: var(--fs); }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans);
+  line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+.wrap { max-width: 1180px; margin: 0 auto; padding: 0 2rem 6rem; }
+.narrow { max-width: 820px; }
+
+/* top bar */
+.bar { position: sticky; top: 0; z-index: 20; background: rgba(247,246,243,.96);
+  border-bottom: 1px solid var(--rule); backdrop-filter: blur(6px); }
+.bar .wrap { display: flex; align-items: center; gap: .6rem; padding-top: .5rem;
+  padding-bottom: .5rem; flex-wrap: wrap; font-size: .72rem; }
+.bar .crumb { color: var(--ink-3); margin-right: auto; text-decoration: none; }
+.bar button, .btn { font: inherit; font-size: .72rem; border: 1px solid var(--rule);
+  background: var(--paper); color: var(--ink); padding: .3rem .7rem; border-radius: 6px;
+  cursor: pointer; }
+.bar button:hover, .btn:hover { border-color: var(--accent); }
+.bar button.on { background: var(--accent); color: #fff; border-color: var(--accent); }
+.seg { display: inline-flex; }
+.seg button { border-radius: 0; margin-left: -1px; }
+.seg button:first-child { border-radius: 6px 0 0 6px; }
+.seg button:last-child { border-radius: 0 6px 6px 0; }
+
+/* header */
+header.art { padding: 2.6rem 0 1.2rem; }
+.kicker { font-size: .7rem; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--accent); font-weight: 600; }
+h1 { font-family: var(--serif); font-weight: 600; font-size: 2.1rem; line-height: 1.2;
+  margin: .4rem 0 .6rem; letter-spacing: -.01em; }
+.summary { font-size: 1.02rem; color: var(--ink-2); max-width: 760px; margin: 0; }
+h2 { font-family: var(--serif); font-weight: 600; font-size: 1.45rem; margin: 0 0 .9rem;
+  line-height: 1.25; }
+h3 { font-size: 1rem; margin: 1.2rem 0 .4rem; }
+section.sec { background: var(--paper); border: 1px solid var(--rule); border-radius: 10px;
+  padding: 1.8rem 2rem; margin: 1.4rem 0; }
+.step-tag { float: right; font-size: .62rem; text-transform: uppercase; letter-spacing: .08em;
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; padding: .1rem .55rem; }
+.md p { margin: 0 0 .9rem; }
+.md p:last-child { margin-bottom: 0; }
+.md ul, .md ol { margin: 0 0 .9rem; padding-left: 1.3rem; }
+.md li { margin: .25rem 0; }
+mark { background: #fff1a8; padding: 0 .1em; }
+.md table, table.data { border-collapse: collapse; width: 100%; font-size: .82rem; margin: .4rem 0 1rem; }
+.md th, .md td, table.data th, table.data td { border-bottom: 1px solid var(--rule);
+  padding: .5rem .6rem; text-align: left; vertical-align: top; }
+.md th, table.data th { font-weight: 600; color: var(--ink-2); background: #faf9f6; }
+.caption { font-size: .74rem; color: var(--ink-3); margin-top: .4rem; }
+
+/* reveal mechanics */
+.reveal-gate { display: none; }
+body.recording .sec.revealable:not(.shown) > .sec-body { display: none; }
+body.recording .sec.revealable:not(.shown) > .reveal-gate { display: block; }
+.reveal-gate button { font: inherit; font-size: .8rem; padding: .55rem 1rem;
+  border: 1px dashed var(--accent); color: var(--accent); background: var(--accent-soft);
+  border-radius: 8px; cursor: pointer; }
+
+/* callouts */
+.callout { border-left: 4px solid var(--accent); background: var(--accent-soft);
+  padding: .9rem 1.2rem; border-radius: 0 8px 8px 0; margin: 1.2rem 0; font-size: .9rem; }
+.callout.fiction { border-color: #8a6d1c; background: #fbf6e6; }
+.callout.caution { border-color: var(--bad); background: var(--bad-soft); }
+.callout.principle { border-color: var(--good); background: var(--good-soft); }
+.callout.data { border-color: var(--accent); }
+.callout .lbl { font-weight: 700; font-size: .68rem; text-transform: uppercase;
+  letter-spacing: .07em; display: block; margin-bottom: .2rem; color: var(--ink-2); }
+
+/* questions */
+ol.questions { counter-reset: q; list-style: none; padding: 0; margin: 0; }
+ol.questions li { counter-increment: q; position: relative; padding: .6rem 0 .6rem 2.6rem;
+  border-bottom: 1px solid var(--rule); font-size: 1.02rem; }
+ol.questions li:last-child { border-bottom: 0; }
+ol.questions li::before { content: counter(q); position: absolute; left: 0; top: .55rem;
+  width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--q-soft); color: var(--q);
+  font-weight: 700; font-size: .8rem; display: flex; align-items: center; justify-content: center; }
+
+/* essay */
+.essay-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .07em;
+  color: var(--ink-3); margin-bottom: .8rem; display: flex; justify-content: space-between; gap: 1rem; }
+.essay-tools { margin: 0 0 1rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+.para-row { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; position: relative; }
+.essay.annotating .para-row { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); }
+.para-text { font-family: var(--serif); font-size: 1.08rem; line-height: 1.75; }
+.para-text p { margin: 0 0 1.1rem; }
+.pnum { position: absolute; left: -1.9rem; top: .25rem; font: 600 .62rem var(--sans);
+  color: var(--ink-3); border: 1px solid var(--rule); border-radius: 99px; width: 1.35rem;
+  height: 1.35rem; display: flex; align-items: center; justify-content: center; cursor: pointer;
+  background: var(--paper); }
+.pnum.has { color: var(--accent); border-color: var(--accent); }
+.para-notes { display: none; }
+.essay.annotating .para-notes { display: block; }
+.essay.annotating .para-row:not(.open) .para-notes .anno { display: none; }
+.essay.annotating .para-row:not(.open) .para-notes .anno-closed { display: block; }
+.anno-closed { display: none; font-size: .72rem; color: var(--ink-3); padding-top: .3rem; cursor: pointer; }
+.anno { font-size: .8rem; border-left: 3px solid var(--ink-3); padding: .45rem .8rem;
+  margin: 0 0 .8rem; background: #faf9f6; border-radius: 0 6px 6px 0; }
+.anno.strength { border-color: var(--good); background: var(--good-soft); }
+.anno.weakness { border-color: var(--bad); background: var(--bad-soft); }
+.anno.note { border-color: var(--note); background: var(--note-soft); }
+.anno.question { border-color: var(--q); background: var(--q-soft); }
+.anno .t { font-weight: 700; display: block; margin-bottom: .15rem; }
+.anno p { margin: 0 0 .4rem; } .anno p:last-child { margin: 0; }
+mark.hl { background: transparent; }
+.essay.annotating .para-row.open mark.hl.strength { background: #cfe9d8; }
+.essay.annotating .para-row.open mark.hl.weakness { background: #f6d5c3; }
+.essay.annotating .para-row.open mark.hl.note { background: #f4e9a8; }
+.essay.annotating .para-row.open mark.hl.question { background: #e2d7f2; }
+.count { font: .72rem var(--sans); color: var(--ink-3); }
+.count.over { color: var(--bad); font-weight: 700; }
+
+/* rewrite */
+.rw-tools { margin-bottom: 1rem; }
+table.rw { width: 100%; border-collapse: collapse; table-layout: fixed; }
+table.rw th { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3);
+  text-align: left; padding: 0 1rem .6rem 0; }
+table.rw td { vertical-align: top; padding: .9rem 1.2rem .9rem 0; border-top: 1px solid var(--rule);
+  font-family: var(--serif); font-size: 1rem; line-height: 1.7; }
+table.rw td.empty { color: var(--ink-3); font-style: italic; font-family: var(--sans); font-size: .8rem; }
+table.rw tr.note td { border-top: 0; padding-top: 0; font-family: var(--sans); font-size: .78rem;
+  color: var(--ink-2); }
+table.rw tr.note td div { background: var(--note-soft); border-left: 3px solid var(--note);
+  padding: .4rem .7rem; border-radius: 0 6px 6px 0; }
+.rw.hide-notes tr.note { display: none; }
+.rw.only-original .col-rev, .rw.only-revised .col-orig { display: none; }
+.rw.only-original td, .rw.only-revised td { font-size: 1.08rem; }
+
+/* variants */
+.variant { border: 1px solid var(--rule); border-radius: 8px; padding: 1.1rem 1.3rem; margin: 0 0 1rem; }
+.variant .vh { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  margin-bottom: .5rem; }
+.variant .vl { font-weight: 700; font-size: .85rem; }
+.variant .vt { font-family: var(--serif); font-size: 1.03rem; line-height: 1.7; }
+.variant .vt p { margin: 0 0 .8rem; }
+.verdict { display: inline-block; font-size: .68rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .06em; padding: .15rem .55rem; border-radius: 99px; background: var(--accent-soft);
+  color: var(--accent); }
+.v-eval { margin-top: .8rem; padding-top: .8rem; border-top: 1px dashed var(--rule); font-size: .88rem; }
+body.recording .variant:not(.shown) .v-eval, body.recording .variant:not(.shown) .verdict { display: none; }
+.v-btn { display: none; }
+body.recording .variant:not(.shown) .v-btn { display: inline-block; }
+
+/* critique */
+.crit { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.crit:first-child { border-top: 0; padding-top: 0; }
+.crit .passage { font-family: var(--serif); font-style: italic; background: #faf9f6;
+  border-left: 3px solid var(--ink-3); padding: .5rem .9rem; margin-bottom: .6rem; }
+.crit dl { display: grid; grid-template-columns: 9rem 1fr; gap: .35rem 1rem; margin: 0; font-size: .88rem; }
+.crit dt { font-weight: 700; color: var(--ink-2); font-size: .72rem; text-transform: uppercase;
+  letter-spacing: .05em; padding-top: .2rem; }
+.crit dd { margin: 0; }
+body.recording .crit:not(.shown) dl { display: none; }
+.c-btn { display: none; }
+body.recording .crit:not(.shown) .c-btn { display: inline-block; }
+
+/* dossier */
+.metrics { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: .8rem;
+  margin-bottom: 1.2rem; }
+.metric { border: 1px solid var(--rule); border-radius: 8px; padding: .7rem .9rem; }
+.metric .ml { font-size: .66rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-3); }
+.metric .mv { font-size: 1.05rem; font-weight: 600; margin-top: .1rem; }
+
+/* timeline */
+.tl { border-left: 2px solid var(--rule); margin-left: .5rem; padding-left: 1.4rem; }
+.tl-item { position: relative; margin-bottom: 1.2rem; }
+.tl-item::before { content: ""; position: absolute; left: -1.85rem; top: .45rem; width: .7rem;
+  height: .7rem; border-radius: 50%; background: var(--accent); }
+.tl-when { font-size: .7rem; text-transform: uppercase; letter-spacing: .07em; color: var(--accent);
+  font-weight: 700; }
+.tl-title { font-weight: 600; }
+
+/* decision tree */
+.dt-node { border: 1px solid var(--rule); border-radius: 8px; padding: .8rem 1rem; margin: .5rem 0; }
+.dt-q { font-weight: 600; }
+.dt-opt { margin: .5rem 0 0 1.2rem; }
+.dt-opt > summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.dt-leaf { background: var(--good-soft); border-radius: 6px; padding: .5rem .8rem; margin-top: .4rem; font-size: .9rem; }
+
+/* directory */
+.dir-tools { display: flex; gap: .6rem; flex-wrap: wrap; margin-bottom: .8rem; }
+.dir-tools input, .dir-tools select { font: inherit; font-size: .78rem; padding: .35rem .6rem;
+  border: 1px solid var(--rule); border-radius: 6px; background: var(--paper); }
+.dir-tools input { min-width: 260px; }
+.dir-entry { border-top: 1px solid var(--rule); padding: 1rem 0; }
+.dir-entry h3 { margin: 0 0 .1rem; font-size: 1rem; }
+.dir-entry .org { color: var(--ink-2); font-size: .82rem; }
+.dir-entry dl { display: grid; grid-template-columns: 10rem 1fr; gap: .25rem 1rem; font-size: .82rem;
+  margin: .6rem 0 0; }
+.dir-entry dt { color: var(--ink-3); }
+.dir-entry dd { margin: 0; }
+.dir-count { font-size: .74rem; color: var(--ink-3); align-self: center; }
+
+/* chart */
+.chart-q { font-weight: 600; margin-bottom: .6rem; }
+.chart svg { max-width: 100%; height: auto; font-family: var(--sans); }
+.chart .tip { position: fixed; pointer-events: none; background: #1d1d1f; color: #fff; font-size: .72rem;
+  padding: .35rem .55rem; border-radius: 5px; opacity: 0; transition: opacity .1s; z-index: 50; }
+.chart-anno { font-size: .85rem; margin: .8rem 0 0; padding-left: 1.2rem; }
+details.tableview { margin-top: .8rem; font-size: .78rem; }
+details.tableview summary { cursor: pointer; color: var(--accent); }
+
+/* notes page */
+.notes h2 { margin-top: 2rem; }
+.notes ul { padding-left: 1.2rem; }
+.meta-grid { display: grid; grid-template-columns: 12rem 1fr; gap: .4rem 1rem; font-size: .86rem; }
+.meta-grid dt { color: var(--ink-3); }
+.meta-grid dd { margin: 0; }
+.score { display: inline-block; min-width: 1.6rem; text-align: center; font-weight: 700;
+  border-radius: 5px; padding: 0 .3rem; background: var(--good-soft); color: var(--good); }
+.score.low { background: var(--bad-soft); color: var(--bad); }
+
+footer.art { font-size: .72rem; color: var(--ink-3); margin-top: 3rem; border-top: 1px solid var(--rule);
+  padding-top: 1rem; }
+@media print { .bar, .reveal-gate, .v-btn, .c-btn, .essay-tools, .rw-tools { display: none !important; }
+  body.recording .sec.revealable > .sec-body { display: block !important; } }
+</style></head><body class=""><div class="bar"><div class="wrap"><a class="crumb" href="../dashboard/index.html">← Library</a><a class="btn" href="notes/APP-003.html">Presenter notes</a><span class="seg"><button data-mode="recording">Recording mode</button><button data-mode="study">Study mode</button></span><button id="reveal-all">Reveal all</button><button id="reset-reveals">Reset</button><button data-fs="-1">A−</button><button data-fs="1">A+</button></div></div><div class="wrap"><header class="art"><div class="kicker">Application Clinic · APP-003</div><h1>Research-heavy applicant: a first-author paper, a borrowed discovery, and a hospice patient who measures the walk to the dining room</h1><p class="summary">A pre-submission review of a fictional post-baccalaureate research technician (3.56, 511 on a
+second attempt, about 4,000 research hours, three publications) whose drafts explain his
+science far better than his reasons for clinical medicine. The case covers how to describe
+middle authorship honestly, why his own first-author work is undersold, and which specific
+clinical experiences would change the evidence, not just the hour count.</p></header><div class="callout fiction"><span class="lbl">Fictional educational example</span><div class="md"><p>Applicant APL-031, his essays, journals, schools, letters and the decision problem are
+<strong>fictional</strong>. Journal and school names are invented. No real school statistics or
+publication conventions are asserted as fact. Character limits reference AMCAS limits
+recorded in our facts file as pending verification.</p></div></div><section class="sec" id="s1"><span class="step-tag">present</span><h2>How to use this case</h2><div class="sec-body"><div class="md"><p>This is a <strong>pre-submission</strong> review: nothing has been sent. Read the packet as an
+editor would, and as a skeptical application reader would. Before revealing the
+analysis, write down (1) what he contributed to each publication, based only on the
+table, (2) where in the file you first learn why he wants to treat patients, and
+(3) whether you would advise him to apply this cycle.</p></div></div></section><section class="sec" id="s2"><span class="step-tag">present</span><h2>Applicant APL-031 (fictional)</h2><div class="sec-body"><div class="metrics"><div class="metric"><div class="ml">Cumulative GPA</div><div class="mv">3.56 (upward trend)</div></div><div class="metric"><div class="ml">Science (BCPM) GPA</div><div class="mv">3.47</div></div><div class="metric"><div class="ml">MCAT</div><div class="mv">504 → 511</div></div><div class="metric"><div class="ml">Research</div><div class="mv">~3,700 h (tech) + 450 h (undergrad)</div></div><div class="metric"><div class="ml">Clinical</div><div class="mv">92 h (+40 h shadowing)</div></div><div class="metric"><div class="ml">Publications</div><div class="mv">1 first-author, 2 middle-author</div></div><div class="metric"><div class="ml">Employment in college</div><div class="mv">~1,300 h (15 h/week)</div></div></div><div class="md"><p><strong>Background.</strong> 24. Grew up in a small town in a largely agricultural region of his
+home state. Mother is a dental hygienist; father leads a county road-maintenance crew.
+Worked 15 hours a week at the campus library all four years of college.</p>
+<p><strong>Education.</strong> Regional public university (unnamed), B.S. Biology, Chemistry minor;
+graduated two years ago. No post-baccalaureate coursework.</p>
+<p><strong>Current.</strong> Full-time Research Technician II in a zebrafish heart-regeneration lab at
+an academic medical center, about two years by planned submission.</p>
+<p><strong>Stage.</strong> Drafts complete, not submitted. Planning to submit early in the upcoming
+cycle, MD only, 18 schools.</p></div></div></section><section class="sec" id="s3"><span class="step-tag">present</span><h2>Academic record by year</h2><div class="sec-body"><div style="overflow-x:auto"><table class="data"><tr><th>Year</th><th>GPA</th><th>BCPM</th><th>Notes</th></tr><tr><td>Year 1</td><td>3.12</td><td>2.95</td><td>C+ General Chemistry II</td></tr><tr><td>Year 2</td><td>3.48</td><td>3.38</td><td>B Organic I; B+ Organic II</td></tr><tr><td>Year 3</td><td>3.79</td><td>3.72</td><td>Joined Drosophila lab; A Genetics; A- Biochemistry</td></tr><tr><td>Year 4</td><td>3.86</td><td>3.84</td><td>A Cell Biology; A Developmental Biology</td></tr><tr><td>Cumulative</td><td>3.56</td><td>3.47</td><td></td></tr></table></div><div class="caption">Strong upward trend while working 15 h/week. He attributes Year 1 to not knowing how to study and working more than he should have.</div></div></section><section class="sec" id="s4"><span class="step-tag">present</span><h2>MCAT history</h2><div class="sec-body"><div style="overflow-x:auto"><table class="data"><tr><th>Attempt</th><th>Total</th><th>Chem/Phys</th><th>CARS</th><th>Bio/Biochem</th><th>Psych/Soc</th></tr><tr><td>Summer after graduation</td><td>504</td><td>126</td><td>125</td><td>127</td><td>126</td></tr><tr><td>Spring of first technician year (studied while working full-time)</td><td>511</td><td>128</td><td>127</td><td>128</td><td>128</td></tr></table></div></div></section><section class="sec" id="s5"><span class="step-tag">present</span><h2>Experiences (draft entries)</h2><div class="sec-body"><div style="overflow-x:auto"><table class="data"><tr><th>Experience</th><th>Type</th><th>Dates</th><th>Hours</th><th>MME</th></tr><tr><td>Research Technician II, zebrafish cardiac-regeneration lab</td><td>Research / paid</td><td>Post-grad – present</td><td>3,700</td><td>Yes</td></tr><tr><td>Undergraduate researcher, Drosophila sleep genetics lab</td><td>Research</td><td>Y3 fall – Y4 spring</td><td>450</td><td>Yes</td></tr><tr><td>EMT, campus emergency medical service</td><td>Clinical volunteer</td><td>Y4 fall</td><td>60</td><td>Yes</td></tr><tr><td>Hospice companion volunteer (two patients, nursing facility)</td><td>Clinical volunteer</td><td>Last 4 months – present</td><td>32</td><td></td></tr><tr><td>Shadowing, cardiology (clinic, echo reading, one catheterization)</td><td>Shadowing</td><td>First technician year</td><td>40</td><td></td></tr><tr><td>Circulation desk assistant, campus library</td><td>Paid employment</td><td>Y1 – Y4</td><td>1,300</td><td></td></tr><tr><td>Science outreach, 'Fish Heart Saturdays' (public library)</td><td>Community service</td><td>Technician years, quarterly</td><td>30</td><td></td></tr><tr><td>Food pantry volunteer</td><td>Community service</td><td>Y2 – Y4</td><td>40</td><td></td></tr><tr><td>Publication: 1st of 3 authors, technical note, Journal of Developmental Methods (fictional)</td><td>Publication</td><td>—</td><td>—</td><td></td></tr><tr><td>Publication: 3rd of 8 authors, research article, Cardiac Regeneration Research (fictional)</td><td>Publication</td><td>—</td><td>—</td><td></td></tr><tr><td>Publication: 4th of 6 authors, undergraduate Drosophila paper, mid-tier genetics journal</td><td>Publication</td><td>—</td><td>—</td><td></td></tr><tr><td>Poster, national zebrafish research conference (methods work)</td><td>Presentation</td><td>First technician year</td><td>—</td><td></td></tr></table></div><div class="caption">MME = planned most-meaningful designation in his draft.</div></div></section><section class="sec" id="s6"><span class="step-tag">present</span><h2>What he actually did on each publication (from the fact sheet)</h2><div class="sec-body"><div style="overflow-x:auto"><table class="data"><tr><th>Paper</th><th>Position</th><th>His contribution</th><th>Not his contribution</th></tr><tr><td>Technical note: modified cryoinjury recovery protocol + Fiji scar-quantification macro</td><td>1st of 3</td><td>All experiments; wrote first draft; designed the protocol change and the macro</td><td>Senior-author supervision (PI); co-author postdoc</td></tr><tr><td>Research article: macrophage subset promotes scar resolution</td><td>3rd of 8</td><td>Cryoinjuries, AFOG histology and scar quantification for Figures 3 and 4 (96 fish); proposed pre-specified exclusion criteria</td><td>Study design, transgenic macrophage lines, flow cytometry, macrophage-depletion experiments (postdoc first author, graduate student)</td></tr><tr><td>Drosophila sleep paper</td><td>4th of 6</td><td>Sleep data for one supplementary figure</td><td>Everything else</td></tr></table></div><div class="caption">Compare this table with how the draft materials describe the same work.</div></div></section><section class="sec" id="s7"><span class="step-tag">present</span><h2>Selected activity descriptions (draft)</h2><div class="sec-body"><div class="variant"><div class="vh"><span class="vl">Research Technician II, zebrafish cardiac-regeneration lab</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">670 / 700 characters</span>  </span></div><div class="vt"><p>Research Technician II in a zebrafish cardiac regeneration laboratory. I co-led the histological analysis for our lab's recent study published in Cardiac Regeneration Research, which identified a macrophage population that drives scar resolution after cardiac injury, a discovery with implications for treating human heart failure. I perform ventricular cryoinjuries (600+), AFOG histology, and confocal imaging; manage husbandry schedules for 14 transgenic lines; and train rotating students. I also developed a Fiji macro for scar quantification and optimized our cryoinjury protocol (first-author methods paper). Presented at a national zebrafish research conference.</p></div></div><div class="variant"><div class="vh"><span class="vl">EMT, campus emergency medical service</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">414 / 700 characters</span>  </span></div><div class="vt"><p>Served as a certified EMT-B on my university's volunteer emergency medical service. Responded to medical emergencies on campus, including intoxication, injuries, and seizures. Obtained vital signs, assisted the crew chief with patient assessments, and completed documentation. Developed the ability to remain calm under pressure and communicate effectively with patients and team members in high-stress situations.</p></div></div><div class="variant"><div class="vh"><span class="vl">Hospice companion volunteer</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">225 / 700 characters</span>  </span></div><div class="vt"><p>Hospice companion volunteer providing weekly visits to patients at the end of life. Offer companionship and conversation to patients and support to families. Completed volunteer training in end-of-life care and communication.</p></div></div><div class="variant"><div class="vh"><span class="vl">Circulation desk assistant, campus library</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">303 / 700 characters</span>  </span></div><div class="vt"><p>Worked 15 hours per week throughout college at the campus library circulation desk to support my living expenses. Checked out materials, shelved, and opened and closed the library. In my final year I trained new student workers. Balancing this job with coursework and research taught me time management.</p></div></div><div class="variant"><div class="vh"><span class="vl">Science outreach, &#x27;Fish Heart Saturdays&#x27;</span><span><span class="count" title="AMCAS Work/Activities experience description limit (characters incl. spaces)">317 / 700 characters</span>  </span></div><div class="vt"><p>With a graduate student, I co-organized six Saturday sessions at a public library where children watched the beating hearts of live zebrafish larvae under a dissecting microscope. I brought the fish, set up the microscopes, and answered questions, the most common of which was whether the fish were okay. (They were.)</p></div></div></div></section><section class="sec" id="s8"><span class="step-tag">present</span><h2>Most meaningful experiences — additional remarks (draft)</h2><div class="sec-body"><div class="variant"><div class="vh"><span class="vl">MME 1 — Research technician</span><span><span class="count" title="AMCAS most-meaningful-experience additional remarks limit (characters incl. spaces)">1,110 / 1,325 characters</span>  </span></div><div class="vt"><p>Working as a full-time research technician has been the most formative experience of my scientific development. Over two years I have performed more than six hundred cryoinjuries and processed hundreds of hearts for histological analysis, and I have learned that reproducibility depends on discipline in the smallest steps of a protocol. My most significant contribution was to our lab's study of macrophages in cardiac regeneration, recently published in Cardiac Regeneration Research. By generating the histological data for two key figures, I helped show that a specific macrophage population is required for scar resolution, a finding that could eventually inform therapies for patients after myocardial infarction. Seeing this work published taught me how individual experiments become part of a larger scientific story. I also developed a scar-quantification macro and improved post-injury survival, which I published as a methods paper. These experiences have prepared me to approach medicine with scientific rigor and to contribute to research that translates laboratory discoveries into clinical care.</p></div></div><div class="variant"><div class="vh"><span class="vl">MME 2 — Undergraduate Drosophila research</span><span><span class="count" title="AMCAS most-meaningful-experience additional remarks limit (characters incl. spaces)">475 / 1,325 characters</span>  </span></div><div class="vt"><p>My first research experience taught me how to work in a lab. Under the mentorship of a graduate student, I learned to maintain fly stocks, run sleep assays, and above all to keep a real lab notebook, one that someone else could follow. My data contributed to a publication on the genetics of sleep regulation. Research also changed me as a student. After a difficult first year, having a reason to understand genetics and cell biology deeply helped my grades rise every year.</p></div></div><div class="variant"><div class="vh"><span class="vl">MME 3 — Campus EMS</span><span><span class="count" title="AMCAS most-meaningful-experience additional remarks limit (characters incl. spaces)">612 / 1,325 characters</span>  </span></div><div class="vt"><p>As an EMT, I learned to function in unpredictable situations. Most of our calls involved intoxicated students, but some were more serious. On one call, a student had a seizure in a dormitory stairwell. While the crew chief completed the assessment, I obtained vital signs and helped keep the patient calm. Experiences like this taught me the importance of remaining composed in emergencies and of clear communication within a team. Although I was only able to serve for one semester because of my job and research commitments, EMS showed me that I enjoy direct patient care and confirmed my interest in medicine.</p></div></div></div></section><section class="sec" id="s9"><span class="step-tag">present</span><h2>Personal statement (draft)</h2><div class="sec-body"><div class="essay"><div class="essay-label"><span>Personal statement — APL-031 draft (fictional). Annotations are closed; form your own view first.</span><span class="count" title="AMCAS Personal Comments Essay limit (characters incl. spaces)">3,264 / 5,300 characters</span></div><div class="essay-tools"><button class="btn" data-act="annotate">Annotations</button><button class="btn" data-act="openall">Open all annotations</button><span class="count">Click a paragraph number to reveal its notes</span></div><div style="padding-left:1.9rem"><div class="para-row"><span class="pnum has">1</span><div class="para-text"><p>A zebrafish heart can be frozen, scarred, and rebuilt. In my first month as a research technician, I performed my first ventricular cryoinjury: a probe cooled in liquid nitrogen, <mark class="hl strength">held against the ventricle of an anesthetized fish for twenty-three seconds</mark>. Thirty days later I sectioned that heart and stained it with AFOG, which colors fibrin red, collagen blue, and muscle orange-brown. The blue scar was already shrinking, and orange muscle was growing back into the wound. A human heart does not do this. After a heart attack, damaged human heart muscle is replaced by scar that remains for life.</p></div><div class="para-notes"><div class="anno-closed">¶1 — 1 annotation (click to open)</div><div class="anno strength"><span class="t">Precise, earned detail</span><div class="md"><p>"Twenty-three seconds" and the stain colors are details only someone who did the
+work would know. The opening is clear and confident. The question is whether the
+essay ever leaves the fish.</p></div></div></div></div><div class="para-row"><span class="pnum has">2</span><div class="para-text"><p>Understanding why zebrafish can regenerate heart tissue while humans cannot has been the focus of my work for the past two years. I have performed more than six hundred cryoinjuries and processed the hearts for histological analysis. Most importantly, I contributed to a larger study in our lab, recently published in Cardiac Regeneration Research, <mark class="hl weakness">in which I helped discover that a specific population of macrophages drives scar resolution</mark> after injury, a finding that may eventually inform therapies for human heart failure. <mark class="hl weakness">Along the way I also developed a semi-automated method</mark> for quantifying scar area and modified our injury protocol to improve survival, work that was published as a short methods paper.</p></div><div class="para-notes"><div class="anno-closed">¶2 — 2 annotations (click to open)</div><div class="anno weakness"><span class="t">Authorship drift</span><div class="md"><p><strong>Passage:</strong> "I helped discover that a specific population of macrophages drives
+scar resolution." <strong>Problem:</strong> He was 3rd of 8 authors and did not design the
+study or perform any macrophage experiment. "Helped discover" is not false in a
+loose sense, but it invites the reader to credit him with the discovery's
+intellectual content. <strong>Why it matters:</strong> Interviewers often ask research
+applicants to explain their projects; a question about how the macrophage
+population was identified will reach the edge of his contribution in one
+follow-up, and the mismatch costs credibility he otherwise has in abundance.
+<strong>Alternative:</strong> "For a lab study of macrophages in scar resolution, I performed
+the injuries and scar histology for two figures." <strong>Principle:</strong> Describe the
+work you did, not the finding the team reached.</p></div></div><div class="anno weakness"><span class="t">His own work is demoted to an afterthought</span><div class="md"><p>"Most importantly" goes to the borrowed finding; "Along the way I also" goes to
+the first-author work that is entirely his: a protocol change associated with
+7-day survival rising from 81% to 94% in the lab, and a macro that agreed with
+blinded raters better than they agreed with each other. The ranking is backward
+for what an application is trying to show: his judgment, initiative and rigor.</p></div></div></div></div><div class="para-row"><span class="pnum has">3</span><div class="para-text"><p>My path to research was not straightforward. During my first year of college I worked fifteen hours a week at the campus library and struggled academically. Joining a Drosophila sleep genetics lab in my third year gave me a reason to understand biology deeply, and <mark class="hl strength">my grades rose each year</mark>. <mark class="hl note">I co-authored a paper on the genetics of sleep regulation</mark> and learned, from a patient graduate student mentor, to keep a lab notebook that someone else could follow.</p></div><div class="para-notes"><div class="anno-closed">¶3 — 2 annotations (click to open)</div><div class="anno strength"><span class="t">Trend explained without excuse or drama</span><div class="md"><p>This is a good, proportionate treatment of the Year 1 record: a reason (work,
+study habits), a turning point, and a result readers can verify in the
+transcript. It does not need more space.</p></div></div><div class="anno note"><span class="t">Technically accurate, but vague in the same direction</span><div class="md"><p>He was 4th of 6 and produced one supplementary figure. "Co-authored" is
+accurate; paired with "helped discover" one paragraph earlier, it continues a
+pattern of describing papers rather than contributions.</p></div></div></div></div><div class="para-row"><span class="pnum has">4</span><div class="para-text"><p>Research showed me how a heart heals in a fish. Shadowing a cardiologist who collaborates with our lab showed me what happens when it does not heal in a person. In her heart-failure clinic <mark class="hl weakness">I met patients whose ejection fractions had fallen after heart attacks</mark>, sat in on echocardiogram reading sessions, and observed a cardiac catheterization. I saw how the questions I studied in the laboratory become decisions about medications, procedures, and prognosis.</p></div><div class="para-notes"><div class="anno-closed">¶4 — 1 annotation (click to open)</div><div class="anno weakness"><span class="t">Patients defined by a number</span><div class="md"><p><strong>Passage:</strong> "patients whose ejection fractions had fallen." <strong>Problem:</strong> The
+patients are characterized only by a measurement; this is an itinerary of
+exposures (clinic, echo, cath). <strong>Why it matters:</strong> This is exposure, not
+motivation. The fact sheet says he remembers ejection fractions more clearly than
+faces, and says so himself, which is an honest and interesting admission. It also
+holds one human detail he left out: the cardiologist adjusting a patient's
+diuretic plan around his fishing trips. <strong>Alternative:</strong> If this paragraph stays,
+use that detail; it shows medicine fitting treatment to a life. <strong>Principle:</strong>
+List-of-exposures paragraphs prove you were present. One observed decision about
+a person proves you were paying attention.</p></div></div></div></div><div class="para-row"><span class="pnum has">5</span><div class="para-text"><p>As an EMT with my university's campus emergency medical service, I responded to calls ranging from intoxication to seizures, took vital signs, and assisted the crew chief with patient assessments. This experience taught me to stay calm under pressure and to communicate clearly in stressful situations, <mark class="hl weakness">skills I also rely on in the laboratory</mark>.</p></div><div class="para-notes"><div class="anno-closed">¶5 — 1 annotation (click to open)</div><div class="anno weakness"><span class="t">The clinical paragraph returns to the lab</span><div class="md"><p>The one paragraph in which he had direct responsibility for patients ends by
+converting the experience into lab skills. Meanwhile, the seizure call contains
+a real moment of patient care (telling an embarrassed student she did not need to
+apologize, asking about her classes) that appears nowhere in the essay and only
+partly in the MME.</p></div></div></div></div><div class="para-row"><span class="pnum has">6</span><div class="para-text"><p>More recently, I began volunteering with a hospice program, where I visit patients weekly. Spending time with patients at the end of life has reminded me that <mark class="hl weakness">medicine is not only about curing disease but about caring for the whole person</mark>.</p></div><div class="para-notes"><div class="anno-closed">¶6 — 1 annotation (click to open)</div><div class="anno weakness"><span class="t">His best clinical material, compressed into a stock sentence</span><div class="md"><p><strong>Passage:</strong> "medicine is not only about curing disease but about caring for the
+whole person." <strong>Problem:</strong> A sentence any applicant could write, standing in for
+the most original clinical thinking in his history: a heart-failure patient whose
+goal is to walk to the dining room, the man's joke that "the fish get a better
+deal," and his own reflection that he measures scar area in square microns while
+the patient measures the walk. <strong>Why it matters:</strong> For a research-heavy applicant,
+this is exactly the evidence that would show his scientific frame meeting a
+patient's reality. It is also the only experience in which he chose a role with
+no fixing at all, which he expected to dislike. <strong>Alternative:</strong> See the
+before/after demonstration. <strong>Principle:</strong> When an experience is recent and
+short, specificity is the way to make it count; a summary sentence makes it
+look like box-checking. Note also that the draft uses only about 3,300 of the
+5,300 available characters: space is not what kept this paragraph to two
+sentences.</p></div></div></div></div><div class="para-row"><span class="pnum has">7</span><div class="para-text"><p>I want to become a <mark class="hl question">physician-scientist</mark> who <mark class="hl weakness">brings discoveries in regenerative biology from the laboratory to the bedside</mark>. The patients I met in cardiology clinic live with hearts that cannot repair themselves. I want to care for them as a physician, and I want to help develop the therapies that might one day allow their hearts to heal. My research has prepared me to ask rigorous questions; medical school will prepare me to answer them for patients.</p></div><div class="para-notes"><div class="anno-closed">¶7 — 2 annotations (click to open)</div><div class="anno weakness"><span class="t">A conclusion about therapies, not about caring for people</span><div class="md"><p>The motivation offered is to develop regenerative therapies, which is a research
+aim. "I want to care for them as a physician" is asserted once without evidence
+from the essay. A reader may also notice the tension with the hospice paragraph:
+most of his patients, real and hypothetical, will not be regenerated. The fact
+sheet suggests he has started to think about that tension; the essay does not.</p></div></div><div class="anno question"><span class="t">A term that invites a question</span><div class="md"><p>He applies MD-only and, per the fact sheet, has not considered what proportion of
+his career he wants in research. Using "physician-scientist" as his stated goal is
+fine, but he should be ready to say what he means by it.</p></div></div></div></div></div></div></div></section><section class="sec" id="s10"><span class="step-tag">present</span><h2>Two representative secondary essays (fictional schools and prompts)</h2><div class="sec-body"><div class="variant"><div class="vh"><span class="vl">Bellmere University School of Medicine (fictional) — &#x27;Describe a time you disagreed with a colleague or supervisor. How did you handle it?&#x27; (fictional limit: 2,000 characters)</span><span>  </span></div><div class="vt"><p>During our lab's study of macrophages in heart regeneration, I processed and measured the scars for two of the paper's figures. When the histology came back, the postdoc leading the project wanted to exclude several fish whose injuries looked too small. Her instinct was reasonable; a small injury might not test regeneration at all. But we had already seen which fish belonged to which group, and I worried that deciding exclusions after seeing the results could bias the comparison, even without anyone intending it.</p><p>I did not want to accuse her of anything, and I was the most junior person on the project. I asked if we could define a rule first: any injury smaller than a set fraction of the ventricle, measured with the quantification macro I had written, would be excluded, and we would apply the rule before unblinding. We discussed it at lab meeting. My PI agreed. The rule excluded two of the fish she had flagged and kept three.</p><p>She was annoyed for about a week. Then she started using the rule in her other projects, and I wrote it into the lab's protocol so that future students would not have to have the same argument. What I took from it is that a disagreement about data is easier when it is turned into a procedure everyone can see, and that being junior is not a reason to stay quiet about a problem, only a reason to bring a solution with it.</p></div></div><div class="variant"><div class="vh"><span class="vl">Westbrook College of Medicine (fictional, research-intensive) — &#x27;What do you hope to gain from medical training at Westbrook, and what will you contribute?&#x27; (fictional limit: 1,500 characters)</span><span>  </span></div><div class="vt"><p>I hope to gain the clinical knowledge and research training to become a physician-scientist in cardiovascular regeneration. Westbrook's strength in cardiovascular research and its research-intensive curriculum would allow me to continue studying how the heart repairs itself while learning to care for patients with heart disease. I am especially interested in opportunities for longitudinal research during medical school, which would let me build on my two years of experience in zebrafish cardiac regeneration.</p><p>I will contribute rigorous laboratory skills, including cryoinjury, histology, and image analysis, and experience publishing research. As a first-generation member of my family in research, I will also bring the perspective of someone who worked throughout college and understands the value of persistence. I hope to mentor students interested in research, as I have mentored rotating students in my lab.</p></div></div></div></section><section class="sec" id="s11"><span class="step-tag">present</span><h2>Draft school list (all fictional or generically described)</h2><div class="sec-body"><div style="overflow-x:auto"><table class="data"><tr><th>Group</th><th>Count</th><th>Examples (fictional)</th><th>Notes</th></tr><tr><td>Among the most selective research-intensive schools</td><td>9</td><td>Westbrook College of Medicine; Bellmere University SOM</td><td>Chosen mainly for cardiovascular research</td></tr><tr><td>Mid-sized schools with research emphasis</td><td>5</td><td>—</td><td></td></tr><tr><td>In-state public schools</td><td>3</td><td>Prairie State College of Medicine (mission: physicians for small towns)</td><td>He grew up in a small town in this state</td></tr><tr><td>Out-of-state public</td><td>1</td><td>—</td><td></td></tr></table></div><div class="caption">No real school data are used. Groupings describe the applicant's own categorization.</div></div></section><section class="sec" id="s12"><span class="step-tag">present</span><h2>Recommendation letters (summaries)</h2><div class="sec-body"><div style="overflow-x:auto"><table class="data"><tr><th>Writer</th><th>Summary</th></tr><tr><td>PI, zebrafish lab</td><td>Strong. Describes the survival improvement and the macro; 'the most careful technician I have hired'; the exclusion-criteria episode as evidence of integrity. States: 'I have less basis to comment on his clinical aptitude.'</td></tr><tr><td>Postdoctoral fellow (first author, macrophage paper)</td><td>Positive; technical reliability and teaching rotating students; says the exclusion criteria 'improved our paper.'</td></tr><tr><td>Undergraduate Drosophila PI</td><td>Solid; notes upward trend and that he worked throughout college.</td></tr><tr><td>Cardiologist (shadowing)</td><td>Brief and generic; based on several half-days.</td></tr><tr><td>Clinical supervisor</td><td>None. The hospice volunteer coordinator has met him at training and check-ins.</td></tr></table></div></div></section><section class="sec" id="s13"><h2>Hypothetical decision problem (FICTIONAL)</h2><div class="sec-body"><div class="callout caution"><span class="lbl">Caution</span><div class="md"><p>His PI has offered a <strong>third year</strong> with promotion to Research Technician III and the
+possibility ("possibly," in the PI's word) of a first-author research paper. He is
+deciding whether to <strong>submit this cycle with revised materials</strong> or <strong>wait a year</strong>.
+He has also asked: <em>How should I list and describe the macrophage paper?</em></p></div></div></div></section><section class="sec" id="s14"><span class="step-tag">reason</span><h2>Before we look closer</h2><div class="sec-body"><ol class="questions"><li>Using only the 'what he actually did' table, write one accurate sentence about his role in the macrophage paper. Then compare it with his activity description.</li><li>Which publication is the strongest evidence about <em>him</em>, and why?</li><li>Where in the personal statement do you first learn something he noticed about a patient as a person?</li><li>Which document in the file is the best writing, and what does it reveal that the PS does not?</li><li>Name one clinical experience that would produce a different <em>kind</em> of evidence than what he already has. What would it prove?</li><li>What would have to be true by submission for applying this cycle to be reasonable?</li></ol></div></section><section class="sec revealable" id="s15"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 1. Strongest evidence</button></div><div class="sec-body"><h2>1. Strongest evidence</h2><div class="md"><ul>
+<li><strong>Scientific rigor and judgment, documented three ways.</strong> The protocol change (7-day
+  survival 81% → 94%), the validated macro (agreement with each blinded rater higher than
+  the raters' agreement with each other), and the pre-specified exclusion criteria. All
+  three are corroborated by the PI and postdoc letters.</li>
+<li><strong>Integrity under social cost.</strong> The Bellmere essay shows the most junior person on a
+  project raising a bias concern without accusation, proposing a procedure, and accepting
+  the outcome (the rule kept three of the fish the postdoc had flagged, so it did not
+  simply vindicate him). Two letter writers independently mention it.</li>
+<li><strong>Academic trajectory.</strong> 3.12 → 3.48 → 3.79 → 3.86 while working 15 hours a week, and a
+  seven-point MCAT improvement while working full-time. The trend and context are more
+  informative than the cumulative numbers.</li>
+<li><strong>Sustained responsibility.</strong> Two years of full-time technical work, 14 transgenic lines,
+  training rotating students; four years of a library job.</li>
+</ul></div></div></section><section class="sec revealable" id="s16"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 2. Potential weaknesses (none of which guarantees any outcome)</button></div><div class="sec-body"><h2>2. Potential weaknesses (none of which guarantees any outcome)</h2><div class="crit"><div class="passage">Activity: 'I co-led the histological analysis for our lab's recent study ... which identified a macrophage population'; PS: 'I helped discover'; MME 1: 'I helped show that a specific macrophage population is required'</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>Three documents describe his role in a 3rd-of-8 paper in terms that imply intellectual ownership of the finding. 'Co-led' is not supported by the fact sheet: he performed the injuries and histology for two figures.</p></dd><dt>Why it matters</dt><dd class='md'><p>Accuracy is the issue, not modesty. Reviewers and interviewers can compare claims to author lists and letters, and the postdoc's letter describes his role as technical. A small overstatement can make a reader discount accurate claims elsewhere.</p></dd><dt>Alternative</dt><dd class='md'><p>Author position + exact contribution + (where ambiguity is likely) what others did. See the dedicated section below.</p></dd><dt>Principle</dt><dd class='md'><p>The finding belongs to the team; the contribution belongs to you. Describe the contribution.</p></dd></dl></div><div class="crit"><div class="passage">PS ¶4–¶6: 'patients whose ejection fractions had fallen'; EMS 'skills I also rely on in the laboratory'; hospice 'caring for the whole person'</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>Each clinical paragraph is either a list of exposures, a conversion back to lab skills, or a stock sentence. No patient speaks, and his own behavior toward a patient is never shown.</p></dd><dt>Why it matters</dt><dd class='md'><p>For a research-heavy applicant, the PS is where a reader looks for why medicine rather than research. The draft answers 'why regenerative therapy' and leaves 'why patient care' to assertion.</p></dd><dt>Alternative</dt><dd class='md'><p>Give hospice a full paragraph built from his own reflection; use the seizure-call moment in one or two sentences; cut the exposure list to one observed decision.</p></dd><dt>Principle</dt><dd class='md'><p>Motivation is shown by what you noticed about people and what you did about it.</p></dd></dl></div><div class="crit"><div class="passage">Experience table: clinical = 60 h EMS (ended Year 4 fall) + 32 h hospice (last four months).</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>Clinical experience is brief, with a gap of roughly two years between EMS and hospice, and only the hospice is current.</p></dd><dt>Why it matters</dt><dd class='md'><p>The issue is less the total than the kind of evidence: he has no sustained role with responsibility to the same patients, and no one who has watched him with patients can write a letter. The PI letter explicitly declines to comment on clinical aptitude.</p></dd><dt>Alternative</dt><dd class='md'><p>See experiential development in step 8: chosen for what each role would prove.</p></dd><dt>Principle</dt><dd class='md'><p>Plan clinical experience by the evidence it creates (continuity, responsibility, a letter writer), not by an hour target.</p></dd></dl></div><div class="crit"><div class="passage">Westbrook secondary: 'Westbrook's strength in cardiovascular research ... I will contribute rigorous laboratory skills'</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>Both halves of the answer are about research. He also writes 'first-generation member of my family in research,' an unusual phrase that is accurate but may be read as trying to borrow a category.</p></dd><dt>Why it matters</dt><dd class='md'><p>'Why us' answers are partly a test of whether the applicant has thought about being a medical student, not only a researcher at the school.</p></dd><dt>Alternative</dt><dd class='md'><p>Pair one research reason with one clinical-training reason drawn from his experience (e.g., interest in heart-failure care grounded in hospice and clinic). Describe his background plainly: he worked 15 hours a week throughout college.</p></dd><dt>Principle</dt><dd class='md'><p>Describe your background in its own words, not in a borrowed category.</p></dd></dl></div><div class="crit"><div class="passage">MME choices: research technician, undergraduate Drosophila research, campus EMS</div><button class="btn c-btn">Reveal critique</button><dl><dt>Problem</dt><dd class='md'><p>Two of three MMEs are research; the Drosophila MME largely repeats the PS paragraph on his academic turnaround.</p></dd><dt>Why it matters</dt><dd class='md'><p>MMEs signal what matters most. Two research MMEs reinforce the same dimension; the repetition spends space twice.</p></dd><dt>Alternative</dt><dd class='md'><p>Keep the technician MME (rewritten accurately). Replace the Drosophila MME with hospice, if he keeps visiting through submission, or keep EMS and make it about the seizure-call moment.</p></dd><dt>Principle</dt><dd class='md'><p>Choose MMEs to show different dimensions, not your two biggest hour counts.</p></dd></dl></div></div></section><section class="sec revealable" id="s17"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 3. Important versus minor</button></div><div class="sec-body"><h2>3. Important versus minor</h2><div class="md"><p><strong>Most important:</strong>
+- <strong>Authorship accuracy.</strong> It is fixable in an afternoon and is a credibility risk if left.
+- <strong>Communication of clinical motivation</strong> (the PS's clinical paragraphs and the hospice
+  description), because his best material already exists.
+- <strong>Brevity and recency of clinical experience</strong>, because it determines what he can write
+  and who can vouch for him.</p>
+<p><strong>Moderately important:</strong>
+- School list shape relative to his metrics and his small-town background (step 7).
+- MME selection and repetition.</p>
+<p><strong>Minor:</strong>
+- The Year 1 GPA and first MCAT: the trend and retake already tell a coherent story. A
+  retake or post-bac coursework is not where his time is best spent.
+- The library-job entry's generic last sentence ("taught me time management"). It could
+  be cut; 1,300 hours speak for themselves.
+- Unexplained jargon (AFOG, cryoinjury) in activity entries. Slightly reduces readability
+  for non-scientist readers; worth a light edit, not a rewrite.
+- Community service hours as a number. The outreach entry is charming and specific; the
+  service picture is modest but honest.</p></div></div></section><section class="sec revealable" id="s18"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: The authorship-accuracy issue, in detail</button></div><div class="sec-body"><h2>The authorship-accuracy issue, in detail</h2><div class="md"><p>His question was, "How should I list and describe the macrophage paper?" A workable
+approach for any co-authored work:</p>
+<ol>
+<li><strong>List it accurately in the publications section</strong>: full author list in published
+   order, title, journal, year, and status. Never reorder authors or move his name.
+   (General principle; how a given application form wants citations formatted should be
+   checked against that form's current instructions.)</li>
+<li><strong>In descriptions, state your position and your contribution in the same sentence.</strong>
+   "3rd of 8 authors; I performed the cryoinjuries and scar histology for Figures 3–4
+   (96 fish)."</li>
+<li><strong>Use verbs for what you did, not for what the paper found.</strong> <em>Performed, measured,
+   quantified, wrote, proposed</em> — not <em>discovered, identified, showed</em> when the finding
+   came from experiments you did not design.</li>
+<li><strong>When a reader might infer more, say what others did.</strong> "The macrophage experiments
+   were a postdoc's." This sounds like a concession; in practice it reads as confidence
+   and makes every other claim more believable.</li>
+<li><strong>"We" is acceptable for lab findings if your role is specified nearby.</strong> "We found
+   that..." followed by "my part was..." is honest. "We found" alone, in a personal
+   statement, will usually be read as "I found."</li>
+<li><strong>Lead with what is most yours.</strong> His 1st-of-3 methods note, in a modest journal, is
+   stronger evidence of initiative and judgment than a 3rd-of-8 position in a widely read
+   journal. Venue prestige is information about the paper, not about him.</li>
+<li><strong>Status words must be exact.</strong> Published, accepted, under review, submitted, in
+   preparation mean different things. (All three of his papers are published, so this is
+   not an issue here, but it would be for the "possible" third-year paper.)</li>
+</ol>
+<p><strong>Interview check:</strong> for every paper, he should be able to answer "What did you do?",
+"What did you not do?", and "What would you do next?" in under a minute each. If a
+description cannot survive those three questions, it overclaims.</p></div></div></section><section class="sec revealable" id="s19"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 4. Missing information</button></div><div class="sec-body"><h2>4. Missing information</h2><div class="md"><p><strong>In his history but not in the drafts:</strong>
+- Hospice: the machinist's goal of walking to the dining room on his own; "The fish get a
+  better deal"; his reflection about scar area versus the walk; his discomfort with the
+  patient who rarely speaks ("I am still learning what my job is in that room"); that he
+  expected to dislike hospice because "nothing gets fixed."
+- EMS: telling the embarrassed student she did not need to apologize and asking about her
+  classes; that he "liked being the calm one."
+- Shadowing: the cardiologist adjusting a diuretic plan around a patient's fishing trips.
+- The exact numbers behind his first-author work (81% → 94%; ICC values).</p>
+<p><strong>Unknown (open questions):</strong>
+- Whether his EMT certification is current or renewable.
+- Whether his medical center has an outpatient cardiac rehabilitation program that
+  accepts volunteers.
+- Whether the hospice coordinator would write a letter, and when.
+- How much of his career he wants in research; he has not considered it.
+- Whether a third year would actually produce a first-author research paper ("possibly").</p></div></div></section><section class="sec revealable" id="s20"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 5. Competing interpretations</button></div><div class="sec-body"><h2>5. Competing interpretations</h2><div class="md"><p><strong>A: A careful scientist whose clinical motivation is real but under-tested.</strong> He wanted
+medicine before the lab; research made him worry he would "only be useful to fish";
+hospice surprised him. The drafts just have not caught up with him.</p>
+<p><strong>B: A researcher drifting toward medicine as the respectable next step after a tech job.</strong>
+The PS's only stated goal is developing therapies; clinical experience is brief and
+mostly old; the most fluent writing is about fish. Under this reading, a reader should
+wonder whether research careers without an MD were considered.</p>
+<p><strong>C: A strong-character applicant whose integrity and steadiness are his central assets,
+undersold by a research frame.</strong> The exclusion-criteria episode, the library job, the
+seizure-call moment and the hospice visits all show the same person: calm, procedural,
+fair, willing to sit with discomfort. Under this reading, the research is evidence of
+character as much as of science.</p>
+<p>The drafts as written support B more than the fact sheet does. The fact sheet supports
+A and C. That gap is the editorial opportunity, and it is also a caution: the revision
+must not overcorrect into a clinical identity his experience cannot yet support. Four
+months of hospice is a beginning, and should be written as one.</p></div></div></section><section class="sec revealable" id="s21"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 6. Does the application communicate his actual strengths?</button></div><div class="sec-body"><h2>6. Does the application communicate his actual strengths?</h2><div class="md"><ul>
+<li><strong>Science: yes, but with the wrong emphasis.</strong> The borrowed finding is foregrounded and
+  his own first-author work is an afterthought. The materials make him look more like a
+  participant in someone else's discovery and less like the person who fixed the lab's
+  survival problem and its measurement problem.</li>
+<li><strong>Integrity: yes, in one place.</strong> The Bellmere essay is the best writing in the file,
+  plain, specific, fair to the other person. It is a secondary, so some schools will never
+  see it.</li>
+<li><strong>Calm, steadiness, care with people: mostly no.</strong> The EMS and hospice moments that show
+  this are summarized away.</li>
+<li><strong>His most interesting idea: no.</strong> "In the lab I measure scar area in square microns.
+  He measures the walk to the dining room." That contrast is the most persuasive thing he
+  could say about why a scientist would choose patient care, and it is absent.</li>
+</ul>
+<p>Notice a mechanism shared with APP-001 but expressed differently: the applicant's writing
+register follows his comfort. When he writes about methods he writes like a methods
+section; when he writes about a person (the Bellmere essay), he becomes plain and
+persuasive. The fix is to give him more people to write about, not more vocabulary.</p></div></div></section><section class="sec revealable" id="s22"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 7. Institutional alignment and strategy</button></div><div class="sec-body"><h2>7. Institutional alignment and strategy</h2><div class="md"><ul>
+<li><strong>List shape.</strong> Nine of eighteen schools are among the most selective research-intensive
+  schools, chosen for cardiovascular research. With a 3.56/511 and an upward trend, a list
+  weighted this heavily toward the most selective schools concentrates risk. We do not cite
+  school-specific data here because none is verified in our facts file; he should compare
+  his metrics with each school's current, school-reported figures before finalizing.</li>
+<li><strong>Unused alignment.</strong> He grew up in a small town in his home state and applies to an
+  in-state school whose stated mission is training physicians for small towns. Nothing in
+  his drafts mentions his hometown beyond the dossier. Whether he wants to practice in a
+  small town is <strong>unknown</strong>; he should not claim it unless true. But if it is true, it is
+  real alignment, and if it is not, he should know why he is applying there.</li>
+<li><strong>Research-intensive schools</strong> are reasonable targets for his research record. His
+  'why us' answers should still include one clinical reason grounded in his experience.</li>
+<li><strong>No school list change substitutes for fixing the materials.</strong></li>
+</ul></div></div></section><section class="sec revealable" id="s23"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: 8. Highest-value next steps (specific to APL-031)</button></div><div class="sec-body"><h2>8. Highest-value next steps (specific to APL-031)</h2><div class="md"><p><strong>A. Communication (before submission, either cycle)</strong>
+1. <strong>Rewrite every description of the macrophage paper</strong> with position + contribution
+   (see before/after). Remove "co-led," "helped discover," "helped show."
+2. <strong>Reorder emphasis:</strong> lead the research entry and PS ¶2 with the first-author work and
+   its numbers.
+3. <strong>Rebuild the PS's second half:</strong> cut the exposure list in ¶4 to one observed decision
+   (the diuretic plan and the fishing trips); replace the EMS skills sentence with the
+   seizure-call moment; give hospice a full paragraph using his own reflection; end on
+   what he wants to do for patients like the machinist, with research as a part of it.
+4. <strong>Re-pick MMEs:</strong> technician (accurate), plus EMS or hospice rewritten around specific
+   moments; drop the Drosophila MME, which repeats the PS.
+5. <strong>Prepare to explain "physician-scientist"</strong> or drop the term; he has not yet thought
+   about how much research he wants.</p>
+<p><strong>B. Experiential development (chosen for the evidence each would produce)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>What it would prove</th>
+<th>Why it fits him</th>
+<th>Cost / unknowns</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Continue hospice weekly with the same two patients through the whole cycle</strong></td>
+<td>Continuity; that he stays when nothing gets fixed; growth with the patient he finds uncomfortable</td>
+<td>It already contains his best material; the discomfort with the second patient is exactly where reflection could deepen</td>
+<td>Low cost. Whether the coordinator will write a letter, and when, is unknown; ask early</td>
+</tr>
+<tr>
+<td><strong>Outpatient cardiac rehabilitation volunteering at his medical center</strong> (if a program exists and accepts volunteers: unknown)</td>
+<td>Repeated contact with people recovering from the injury he models in fish; seeing recovery measured in function, not scar area</td>
+<td>Directly extends his scar-versus-walk insight; conversations recur weekly with the same patients</td>
+<td>Must fit around a full-time job; availability unknown</td>
+</tr>
+<tr>
+<td><strong>Part-time EMT shifts</strong> (if his certification is current or renewable: unknown)</td>
+<td>Responsibility for patient care, not observation; a supervisor who can describe him with patients</td>
+<td>He "liked being the calm one"; it is his only role with hands-on responsibility</td>
+<td>Highest time cost; recertification requirements not verified here</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Recommendation logic:</strong> do the first without exception; add <strong>one</strong> of the others, not
+both, and choose by availability. Two sustained roles described with specific moments
+will change the application more than three thin ones. More shadowing would add exposure
+of a kind he already has.</p>
+<p><strong>How this changes the application's evidence:</strong> from "observed cardiology patients and
+visited hospice recently" to "sustained relationships with patients at different points
+of heart disease, a clinical letter writer, and a coherent reason — grounded in contact,
+not theory — for a scientist to choose patient care."</p>
+<p><strong>C. The apply-now-or-wait decision (criteria, not a verdict)</strong></p>
+<p>Applying this cycle is reasonable <strong>if, by submission,</strong> (a) all authorship descriptions
+are accurate, (b) the PS has been rebuilt around his real clinical moments, (c) hospice is
+ongoing and he can describe it in specifics, and (d) the school list has been checked
+against current school-reported data. Waiting a year is reasonable <strong>if</strong> the year is used
+mainly for sustained patient-facing work (one of the options above) and a clinical letter,
+while keeping his job. A third year spent primarily to chase a <em>possible</em> first-author
+research paper is the weakest reason to wait: it adds evidence in the dimension that is
+already strongest. Neither choice guarantees any outcome; the question is which version
+of his application better represents who he is.</p></div></div></section><section class="sec revealable" id="s24"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: Before and after: research activity and PS hospice paragraph</button></div><div class="sec-body"><h2>Before and after: research activity and PS hospice paragraph</h2><div class="rw-wrap"><div class="rw-tools"><span class="seg"><button class="btn on" data-view="both">Side by side</button><button class="btn" data-view="original">Original only</button><button class="btn" data-view="revised">Revised only</button></span> <button class="btn" data-act="notes">Revision notes</button></div><table class="rw hide-notes"><tr><th class="col-orig">Draft · <span class="count">910 characters</span></th><th class="col-rev">Revised (fact-sheet facts only) · <span class="count">1,490 characters</span></th></tr><tr><td class="col-orig"><p>Research Technician II in a zebrafish cardiac regeneration laboratory. I co-led the histological analysis for our lab's recent study published in Cardiac Regeneration Research, which identified a macrophage population that drives scar resolution after cardiac injury, a discovery with implications for treating human heart failure. I perform ventricular cryoinjuries (600+), AFOG histology, and confocal imaging; manage husbandry schedules for 14 transgenic lines; and train rotating students. I also developed a Fiji macro for scar quantification and optimized our cryoinjury protocol (first-author methods paper). Presented at a national zebrafish research conference.</p></td><td class="col-rev"><p>Full-time technician in a zebrafish heart-regeneration lab; I have performed 600+ heart injuries. I changed our post-injury recovery protocol, and 7-day survival rose from 81% to 94%. I wrote a macro that cut scar measurement from ~15 to ~2 min per section; on 120 sections it agreed with two blinded raters more closely than they agreed with each other. I published both as first author in a methods journal. For a lab study of macrophages in scar resolution (3rd of 8 authors), I performed the injuries and scar histology for Figures 3-4 (96 fish); the macrophage experiments were a postdoc's. I manage breeding for 14 transgenic lines and train rotating students.</p></td></tr><tr class="note"><td colspan="2"><div>Activity description (limit 700). Leads with his own work and numbers; states author position and contribution in one sentence; names what he did not do; removes 'co-led' and 'discovery'; replaces jargon (AFOG, cryoinjury) with plain words.</div></td></tr><tr><td class="col-orig"><p>More recently, I began volunteering with a hospice program, where I visit patients weekly. Spending time with patients at the end of life has reminded me that medicine is not only about curing disease but about caring for the whole person.</p></td><td class="col-rev"><p>Four months ago I began visiting two hospice patients each week at a nursing facility. One is a retired machinist in his eighties with heart failure. We talk mostly about lathes. When I explained my fish to him, he laughed and said the fish get a better deal. His goal is to walk to the dining room on his own. Some weeks he makes it, with an aide beside us, and some weeks he does not. In the lab I measure scar area in square microns. He measures the walk to the dining room. I have started to think a physician has to hold both measurements, and that the second is the one the patient lives in. I expected to dislike hospice because nothing gets fixed. My other patient, a woman with dementia, rarely speaks; I read to her, and I do not know whether she knows I am there. I am still learning what my job is in that room.</p></td></tr><tr class="note"><td colspan="2"><div>PS ¶6. The draft PS is about 3,300 characters, so this longer paragraph fits well within the 5,300 limit without cuts elsewhere. Replaces a stock sentence with his own observations and reflection, and keeps his uncertainty rather than resolving it.</div></td></tr></table></div><h3>Revision decisions</h3><table class="data"><tr><th>Change</th><th>Why</th><th>Fact-sheet basis</th></tr><tr><td>Removed 'co-led' and 'identified ... a discovery'; added '3rd of 8 authors' and 'the macrophage experiments were a postdoc's'</td><td>Accuracy. The fact sheet shows he performed injuries and histology for two figures and did not design the study.</td><td>Fact sheet: accomplishments, middle-author paper contribution and non-contribution.</td></tr><tr><td>Moved the first-author work to the front, with its numbers</td><td>It is the work most attributable to his judgment and initiative.</td><td>Fact sheet: 81% → 94% survival; ~15 → ~2 min; ICC 0.93/0.91 vs 0.84 (summarized in words).</td></tr><tr><td>Dropped the conference poster from the research entry</td><td>Space; the poster can be listed as its own presentation entry.</td><td>Fact sheet: poster at a national zebrafish research conference.</td></tr><tr><td>Replaced the hospice stock sentence with the machinist, the dining-room walk, and his own measurement contrast</td><td>His most original clinical thinking was missing; specificity makes a four-month experience count without exaggerating it.</td><td>Fact sheet: hospice interactions and reflections, including 'nothing gets fixed' and 'I am still learning what my job is in that room.'</td></tr><tr><td>Did NOT add a conclusion that hospice confirmed his calling, any feelings not in the sheet, or any detail about the second patient beyond reading and uncertainty</td><td>None are documented; an editor should ask him before adding anything.</td><td>Fact sheet open_questions.</td></tr></table></div></section><section class="sec revealable" id="s25"><span class="step-tag">improve</span><div class="reveal-gate"><button>Reveal: 9. Low-value or unnecessary changes</button></div><div class="sec-body"><h2>9. Low-value or unnecessary changes</h2><div class="md"><ul>
+<li><strong>A third research year mainly to pursue a possible first-author research paper.</strong>
+  Strengthens his strongest dimension; does not address the open question.</li>
+<li><strong>Retaking the MCAT or adding post-bac coursework.</strong> The trend and the retake already
+  tell a coherent academic story.</li>
+<li><strong>More shadowing hours.</strong> He has exposure; he lacks responsibility and continuity.</li>
+<li><strong>Adding more clinical roles at once.</strong> Three thin commitments around a full-time job
+  would produce three thin descriptions.</li>
+<li><strong>Making the PS more emotional,</strong> or adding a family health story he has not lived. His
+  sister is a nurse; nothing in the fact sheet suggests she belongs in his essay.</li>
+<li><strong>Inflating the outreach or library entries.</strong> They are honest and fine.</li>
+<li><strong>Dropping the journal names to seem modest.</strong> Accurate citation is not the problem;
+  inaccurate description is.</li>
+</ul></div></div></section><section class="sec revealable" id="s26"><span class="step-tag">analysis</span><div class="reveal-gate"><button>Reveal: 10. Limitations of this analysis</button></div><div class="sec-body"><h2>10. Limitations of this analysis</h2><div class="md"><ul>
+<li><strong>Fictional case; no outcome exists.</strong> This is a pre-submission review. We cannot know
+  how any school would read the drafts or the revisions.</li>
+<li><strong>Authorship conventions vary by field and lab.</strong> We do not assert a universal rule
+  about what 3rd of 8 means; we only insist that descriptions match what he did.</li>
+<li><strong>Availability of the suggested roles is unknown</strong> (cardiac rehab volunteering, EMT
+  recertification). The plan names what each would prove so he can find equivalents.</li>
+<li><strong>Letter summaries, not letters.</strong> Full letters could shift emphasis.</li>
+<li><strong>Readers differ.</strong> A research-oriented reader may value the draft's science as written
+  and see little problem with "helped discover." We treat accuracy as non-negotiable
+  regardless of how a reader might react.</li>
+<li><strong>His career intentions are unformed</strong> on the research proportion. Our recommendations
+  about "physician-scientist" depend on a question only he can answer.</li>
+<li><strong>Character limits</strong> reference AMCAS facts pending verification.</li>
+</ul></div></div></section><section class="sec" id="s27"><span class="step-tag">generalize</span><h2>Transferable principles</h2><div class="sec-body"><div class="callout principle"><span class="lbl">Principle</span><div class="md"><ol>
+<li><strong>Position + contribution, in one sentence.</strong> For every co-authored work: your author
+   position, the experiments or figures that were yours, and, where a reader could infer
+   more, what others did.</li>
+<li><strong>Lead with what is most yours.</strong> A modest venue with your judgment in it outweighs a
+   famous venue with your hands in it.</li>
+<li><strong>Plan clinical experience by the evidence it produces</strong>: continuity, responsibility,
+   contact with the people your work is meant for, and someone who can describe you
+   with patients.</li>
+<li><strong>Contrast your measurement with the patient's.</strong> For research applicants, the most
+   persuasive clinical insight is often the difference between what the lab measures and
+   what a patient lives with.</li>
+<li><strong>Decide timing by what can change before submission,</strong> not by how much more of your
+   strongest dimension you could add.</li>
+</ol></div></div></div></section><footer class="art"><h3>Sources</h3><ul><li><a href="https://students-residents.aamc.org/applying-medical-school-amcas/publication/2027-amcas-applicant-guide">2027 AMCAS Applicant Guide (web chapters)</a> — Association of American Medical Colleges (accessed 2026-12-03)</li></ul><p>The Free Medical School Admissions Masterclass. Educational material only; not an official admissions rubric and not a prediction of any individual outcome.</p></footer></div><script>// Masterclass artifact page behaviour: recording/study modes, reveals, font size,
+// essay annotations, rewrite views, directory filters, chart tooltips.
+(function () {
+  const body = document.body;
+  const LS = window.localStorage;
+  const fsKey = "mc_fontsize";
+  const modeKey = "mc_mode";
+  function setFs(px) { document.documentElement.style.setProperty("--fs", px + "px"); LS.setItem(fsKey, px); }
+  setFs(parseInt(LS.getItem(fsKey) || "18", 10));
+  document.querySelectorAll("[data-fs]").forEach(b => b.addEventListener("click", () => {
+    const cur = parseInt(LS.getItem(fsKey) || "18", 10);
+    setFs(Math.max(13, Math.min(28, cur + parseInt(b.dataset.fs, 10))));
+  }));
+
+  function setMode(m) {
+    body.classList.toggle("recording", m === "recording");
+    document.querySelectorAll("[data-mode]").forEach(b => b.classList.toggle("on", b.dataset.mode === m));
+    LS.setItem(modeKey, m);
+  }
+  const urlMode = new URLSearchParams(location.search).get("mode");
+  setMode(urlMode || LS.getItem(modeKey) || "recording");
+  document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
+
+  // section reveals
+  document.querySelectorAll(".reveal-gate button").forEach(b => b.addEventListener("click", () => {
+    b.closest(".sec").classList.add("shown");
+  }));
+  // per-item reveals (variants, critiques)
+  document.querySelectorAll(".v-btn, .c-btn").forEach(b => b.addEventListener("click", () => {
+    b.closest(".variant, .crit").classList.add("shown");
+  }));
+  const resetBtn = document.getElementById("reset-reveals");
+  if (resetBtn) resetBtn.addEventListener("click", () => {
+    document.querySelectorAll(".shown").forEach(e => e.classList.remove("shown"));
+    document.querySelectorAll(".essay").forEach(e => e.classList.remove("annotating"));
+    document.querySelectorAll(".para-row.open").forEach(e => e.classList.remove("open"));
+    window.scrollTo({ top: 0 });
+  });
+  const allBtn = document.getElementById("reveal-all");
+  if (allBtn) allBtn.addEventListener("click", () => {
+    document.querySelectorAll(".sec.revealable, .variant, .crit").forEach(e => e.classList.add("shown"));
+  });
+
+  // essay annotations
+  document.querySelectorAll(".essay").forEach(es => {
+    const t = es.querySelector("[data-act=annotate]");
+    const all = es.querySelector("[data-act=openall]");
+    if (t) t.addEventListener("click", () => { es.classList.toggle("annotating"); t.classList.toggle("on"); });
+    if (all) all.addEventListener("click", () => {
+      es.classList.add("annotating"); if (t) t.classList.add("on");
+      es.querySelectorAll(".para-row").forEach(r => r.classList.add("open"));
+    });
+    es.querySelectorAll(".para-row").forEach(r => {
+      const open = () => { es.classList.add("annotating"); if (t) t.classList.add("on"); r.classList.toggle("open"); };
+      const n = r.querySelector(".pnum.has"); if (n) n.addEventListener("click", open);
+      const c = r.querySelector(".anno-closed"); if (c) c.addEventListener("click", open);
+    });
+  });
+
+  // rewrite views
+  document.querySelectorAll(".rw-wrap").forEach(w => {
+    const tbl = w.querySelector("table.rw");
+    w.querySelectorAll("[data-view]").forEach(b => b.addEventListener("click", () => {
+      tbl.classList.remove("only-original", "only-revised");
+      if (b.dataset.view !== "both") tbl.classList.add("only-" + b.dataset.view);
+      w.querySelectorAll("[data-view]").forEach(x => x.classList.toggle("on", x === b));
+    }));
+    const nb = w.querySelector("[data-act=notes]");
+    if (nb) nb.addEventListener("click", () => { tbl.classList.toggle("hide-notes"); nb.classList.toggle("on"); });
+  });
+
+  // directories
+  document.querySelectorAll(".directory").forEach(d => {
+    const q = d.querySelector("input.dq");
+    const sels = d.querySelectorAll("select.df");
+    const entries = d.querySelectorAll(".dir-entry");
+    const cnt = d.querySelector(".dir-count");
+    function apply() {
+      const term = (q.value || "").toLowerCase();
+      let shown = 0;
+      entries.forEach(e => {
+        let ok = !term || e.textContent.toLowerCase().includes(term);
+        sels.forEach(s => { if (s.value && e.dataset[s.dataset.field] !== s.value) ok = false; });
+        e.style.display = ok ? "" : "none"; if (ok) shown++;
+      });
+      cnt.textContent = shown + " of " + entries.length + " shown";
+    }
+    q.addEventListener("input", apply); sels.forEach(s => s.addEventListener("change", apply)); apply();
+  });
+
+  // chart tooltips
+  const tip = document.createElement("div"); tip.className = "tip"; document.body.appendChild(tip);
+  tip.parentElement.classList.add("chart");
+  document.querySelectorAll("[data-tip]").forEach(el => {
+    el.addEventListener("mousemove", ev => { tip.textContent = el.dataset.tip; tip.style.opacity = 1;
+      tip.style.left = (ev.clientX + 12) + "px"; tip.style.top = (ev.clientY + 12) + "px"; });
+    el.addEventListener("mouseleave", () => { tip.style.opacity = 0; });
+  });
+})();
+</script></body></html>
