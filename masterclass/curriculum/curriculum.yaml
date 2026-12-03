@@ -1,0 +1,640 @@
+# Master curriculum definition (source for curriculum/manifest.yaml).
+# Allocations and required topics come from the project brief and must not be replaced.
+# Each subseries: count (allocation), format, stage, and planned topics. Pilot items carry
+# fixed IDs. Remaining slots without a named topic are generated as "Open slot" entries
+# and get titled by the curriculum manager before production.
+series:
+  - name: Personal Statement Masterclass
+    prefix: PS
+    subseries:
+      - name: Exceptional full personal statements
+        count: 15
+        format: essay_critique
+        stage: [primary]
+        topics:
+          - {id: PS-001, title: An exceptional personal statement without a dramatic story}
+          - An exceptional personal statement based on ordinary clinical experiences
+          - A research-oriented applicant who communicates convincing motivation for patient care
+          - A service-oriented applicant who demonstrates a specific understanding of medicine
+          - A career changer with a credible explanation of their transition
+          - An applicant whose interest in medicine developed gradually
+          - A compelling personal statement based on employment outside healthcare
+          - A strong essay written in relatively simple language
+          - "Two excellent essays using substantially different structures (part 1)"
+          - "Two excellent essays using substantially different structures (part 2)"
+          - An essay that communicates growth through a mistake
+          - An essay demonstrating intellectual curiosity without becoming a research abstract
+          - An essay demonstrating compassion without sentimental language
+      - name: Subtly deficient full personal statements
+        count: 15
+        format: essay_critique
+        stage: [primary]
+        topics:
+          - {id: PS-002, title: A beautifully written essay that fails to explain why medicine}
+          - A dramatic patient story that reveals little about the applicant
+          - An essay that repeatedly states the applicant is compassionate
+          - An essay that reads like a résumé
+          - An essay dominated by childhood experiences
+          - An essay that spends too much time on a family member's illness
+          - An essay that portrays patients primarily as narrative devices
+          - An essay that excessively emphasizes intellectual prestige
+          - An essay that could equally explain interest in nursing, PA practice or social work
+          - An essay with several disconnected anecdotes
+          - An essay with impressive experiences but inadequate reflection
+          - An essay whose voice sounds excessively polished and generic
+          - An essay that overstates the applicant's clinical responsibility
+          - An essay that treats medicine as the solution to every social problem
+          - An essay that demonstrates professional immaturity despite good intentions
+      - name: Complete before-and-after rewrites
+        count: 20
+        format: rewrite
+        stage: [primary]
+        topics:
+          - {id: PS-003, title: Complete personal statement reconstruction}
+          - How to improve an essay without making it sound artificially sophisticated
+          - How to remove redundant paragraphs
+          - Rewriting the résumé essay into a narrative of development
+          - Rewriting the family-illness essay so the applicant becomes the subject
+          - Rewriting the disconnected-anecdotes essay
+          - Rewriting an essay that overstates clinical responsibility
+          - Rewriting the over-polished generic essay back into a real voice
+          - Cutting a 7,000-character draft to the AMCAS limit
+      - name: Introductions, conclusions and structural workshops
+        count: 15
+        format: variants
+        stage: [primary]
+        topics:
+          - {id: PS-004, title: Ten personal statement introductions}
+          - Ten personal statement conclusions
+          - How to connect experiences without manufacturing a theme
+          - How to write effectively within the current AMCAS character limit
+          - Chronological, thematic and braided structures compared
+          - Where the 'why medicine' answer should live in the essay
+      - name: Motivation for medicine workshops
+        count: 10
+        format: general
+        stage: [primary]
+        topics:
+          - How to communicate motivation without repeating "I want to become a physician"
+          - Exposure versus motivation
+          - The substitution test - why physician and not another health profession
+          - Motivation that developed gradually
+      - name: Reflection and storytelling workshops
+        count: 15
+        format: variants
+        stage: [primary]
+        topics:
+          - {id: PS-005, title: Three essays about the same experience}
+          - Claim versus evidence
+          - Description versus reflection
+          - Generic insight versus specific insight
+          - How to decide whether a particular story belongs in the personal statement
+      - name: Applicant-specific writing challenges
+        count: 10
+        format: essay_critique
+        stage: [primary]
+        topics:
+          - Writing as a thoughtful but unpolished writer
+          - Writing when English is not your first language
+          - Writing about a non-dramatic path
+  - name: Application Clinic
+    prefix: APP
+    subseries:
+      - name: High-stat applicants with hidden weaknesses
+        count: 15
+        format: applicant_dossier
+        stage: [primary]
+        topics:
+          - {id: APP-001, title: High-stat research applicant}
+          - 524 MCAT, 3.9 GPA, list of almost entirely highly selective schools
+          - Applicant whose application repeatedly emphasizes prestige
+          - Excellent qualifications, inconsistent motivations across essays
+          - Academically capable applicant with concerning professional judgment
+          - Multiple nonprofit leadership titles but limited demonstrated impact
+      - name: Lower-stat applicants with meaningful strengths
+        count: 10
+        format: applicant_dossier
+        stage: [primary]
+        topics:
+          - {id: APP-002, title: Strong applicant with a 510 MCAT}
+          - 508 MCAT, 3.3 GPA, substantial upward academic trend
+          - Applicant who worked full-time throughout college
+      - name: Research-heavy, service-heavy and clinical-heavy applicants
+        count: 15
+        format: applicant_dossier
+        stage: [primary]
+        topics:
+          - {id: APP-003, title: Research-heavy applicant}
+          - Four publications but minimal understanding of patient care
+          - Thousands of clinical hours with limited community engagement
+          - Many short-term activities
+          - Several years developing two exceptionally meaningful experiences
+          - Strong experiences outside traditional premed activities
+          - Excellent activities described with generic, repetitive language
+      - name: Reapplicant diagnostic cases
+        count: 15
+        format: applicant_dossier
+        stage: [reapplication]
+        topics:
+          - {id: APP-004, title: Reapplicant diagnostic workshop}
+          - Multiple interviews but no acceptances, incomplete evidence about interviews
+          - Applicant who reapplies without meaningful changes
+          - Applicant who improved substantially after an unsuccessful cycle
+          - Applicant whose interviews may not explain their unsuccessful cycle
+          - Applicant considering an MCAT retake despite more important deficiencies
+      - name: School-list and application-strategy failures
+        count: 10
+        format: applicant_dossier
+        stage: [primary, secondary]
+        topics:
+          - Applicant whose school list ignores state residency
+          - Applicant whose school list is financially unrealistic
+          - Strong primary application with poorly researched secondaries
+          - Applicant considering an unnecessary second gap year
+      - name: Nontraditional and contextually complex applicants
+        count: 10
+        format: applicant_dossier
+        stage: [primary]
+        topics:
+          - Engineering career changer with meaningful professional experience
+          - Applicant with substantial caregiving responsibilities
+          - Rural applicant interested in community medicine
+          - Experiences show maturity but essays fail to communicate it
+          - Strong MCAT but inconsistent academic performance
+      - name: Strong applicants with genuinely uncertain outcomes
+        count: 5
+        format: applicant_dossier
+        stage: [primary]
+        topics:
+          - No obvious major deficiencies, simulated outcome remains uncertain
+  - name: Work and Activities Workshop
+    prefix: WAA
+    subseries:
+      - name: Clinical activities
+        count: 20
+        format: variants
+        stage: [primary]
+        topics:
+          - {id: WAA-002, title: Clinical volunteering workshop}
+          - EMT
+          - Medical scribe
+          - Medical assistant
+          - CNA
+          - Patient care technician
+          - Hospice volunteer
+          - Hospital volunteer
+          - Free clinic volunteer
+          - Physician shadowing
+          - Crisis hotline volunteer
+          - Mental health support worker
+          - How to avoid claiming responsibilities outside one's professional scope
+      - name: Research activities
+        count: 15
+        format: rewrite
+        stage: [primary]
+        topics:
+          - {id: WAA-003, title: Research activity reconstruction}
+          - Basic science research assistant
+          - Clinical research coordinator
+          - Independent research
+          - Publications and how to discuss authorship accurately
+          - Poster presentations and research conferences
+          - How to explain a research project to an educated nonspecialist
+      - name: Community service
+        count: 15
+        format: variants
+        stage: [primary]
+        topics:
+          - Food bank volunteer
+          - Refugee support
+          - Disability support
+          - Homelessness outreach
+          - Community health education
+          - Tutoring
+          - How to describe service without portraying recipients as helpless
+      - name: Leadership, employment and other experiences
+        count: 15
+        format: variants
+        stage: [primary]
+        topics:
+          - {id: WAA-005, title: Leadership without inflated titles}
+          - Teaching assistant
+          - Student organization and nonprofit leadership
+          - Entrepreneurship and healthcare innovation
+          - Athletic participation
+          - Paid employment outside medicine
+          - Family caregiving
+          - Artistic pursuits
+          - Advocacy
+          - Military or other public service
+      - name: Most meaningful experiences
+        count: 10
+        format: variants
+        stage: [primary]
+        topics:
+          - {id: WAA-004, title: Choosing most meaningful experiences}
+          - How to avoid repeating the personal statement in MMEs
+      - name: Complete activities-section strategy
+        count: 15
+        format: variants
+        stage: [primary]
+        topics:
+          - {id: WAA-001, title: Ten activity descriptions compared}
+          - How to combine related experiences
+          - How to identify activities that add little new information
+          - When reflection helps and when a factual description is better
+          - Completed accomplishments versus future plans
+          - Using evidence of impact without inventing numbers
+  - name: Secondary Essay Laboratory
+    prefix: SEC
+    subseries:
+      - name: Why our school and mission alignment
+        count: 15
+        format: secondary_workshop
+        stage: [secondary]
+        topics:
+          - {id: SEC-001, title: Five 'why our school' essays}
+          - Why-us essays that could be submitted anywhere
+          - Why-us essays that simply list programs
+          - Explaining institutional alignment without flattery
+      - name: Diversity, perspective and background
+        count: 10
+        format: secondary_workshop
+        stage: [secondary]
+        topics:
+          - Communicating diversity through lived experiences and perspectives
+      - name: Adversity and failure
+        count: 15
+        format: secondary_workshop
+        stage: [secondary]
+        topics:
+          - {id: SEC-002, title: Writing about adversity}
+          - {id: SEC-003, title: Writing about failure}
+          - Discussing an unresolved challenge honestly
+          - Explaining academic difficulties with accountability
+          - Demonstrating growth through feedback
+      - name: Leadership, teamwork and conflict
+        count: 15
+        format: secondary_workshop
+        stage: [secondary]
+        topics:
+          - Writing about conflict without portraying oneself as entirely correct
+          - Demonstrating leadership without an official role
+      - name: Service, ethics and professional judgment
+        count: 10
+        format: secondary_workshop
+        stage: [secondary]
+        topics:
+          - Discussing service to underserved communities with humility
+          - Interest in service versus sustained evidence of service
+          - Writing about ethical dilemmas with appropriate nuance
+      - name: Gap years, career goals and additional information
+        count: 10
+        format: secondary_workshop
+        stage: [secondary]
+        topics:
+          - Communicating a purposeful gap year
+          - Discussing career interests without artificial certainty
+          - Whether to use an optional additional-information essay
+      - name: Complete secondary application strategy
+        count: 5
+        format: secondary_workshop
+        stage: [secondary]
+        topics:
+          - Avoiding redundancy across one school's prompts
+          - When a polished response does not answer the prompt
+          - Writing under different word and character constraints
+  - name: Premed Opportunity Database
+    prefix: OPP
+    subseries:
+      - name: Research internships and research employment
+        count: 20
+        format: opportunity_directory
+        stage: [exploration, development]
+        topics:
+          - {id: OPP-001, title: Paid undergraduate summer research programs}
+          - NIH summer and postbaccalaureate research opportunities
+          - NSF REU sites for biomedical students
+          - Amgen Scholars host programs
+          - Research opportunities for students without prior lab experience
+          - How to approach research mentors (with sample outreach)
+          - Research at universities without medical schools
+          - Clinical research coordinator positions
+      - name: Clinical employment and clinical volunteering
+        count: 15
+        format: opportunity_directory
+        stage: [exploration, development]
+        topics:
+          - {id: OPP-003, title: Clinical jobs compared}
+          - Clinical roles accessible without extensive certification
+          - Hospice and hospital volunteering
+          - Free clinics and community clinics
+      - name: Community service and advocacy
+        count: 15
+        format: opportunity_directory
+        stage: [exploration, development]
+        topics:
+          - {id: OPP-002, title: Meaningful nonclinical volunteering beyond the hospital}
+          - Food insecurity programs
+          - Refugee assistance
+          - Crisis counseling
+      - name: Scholarships, fellowships and competitions
+        count: 15
+        format: opportunity_directory
+        stage: [development]
+        topics:
+          - {id: OPP-004, title: Research competitions and fellowships}
+          - A practical directory of undergraduate research competitions
+          - AmeriCorps and public service fellowships
+      - name: Public health, innovation and entrepreneurship
+        count: 10
+        format: opportunity_directory
+        stage: [development]
+        topics:
+          - A practical directory of healthcare innovation opportunities
+          - CDC and public health training programs
+      - name: Gap year opportunities
+        count: 10
+        format: opportunity_directory
+        stage: [development]
+        topics:
+          - Gap year research positions compared with clinical employment
+      - name: Accessible and low-cost opportunity strategies
+        count: 5
+        format: opportunity_directory
+        stage: [exploration, development]
+        topics:
+          - High-value opportunities for students who cannot afford unpaid work
+          - Finding meaningful opportunities locally - a replicable search strategy
+          - How to evaluate an opportunity before committing
+          - Research and service opportunities for community college students
+  - name: Admissions Data Lab
+    prefix: DATA
+    subseries:
+      - name: GPA and MCAT analyses
+        count: 15
+        format: data_visualization
+        stage: [exploration, primary]
+        topics:
+          - {id: DATA-001, title: The actual GPA and MCAT acceptance grid}
+          - {id: DATA-002, title: High MCAT and lower GPA}
+          - Acceptance outcomes across GPA categories
+          - Acceptance outcomes across MCAT categories
+          - High GPA and lower MCAT
+          - Applicant versus matriculant academic metrics
+      - name: Historical trends and applicant characteristics
+        count: 10
+        format: data_visualization
+        stage: [exploration]
+        topics:
+          - Historical application and matriculation volume
+          - Undergraduate major distributions
+          - Changes in class sizes
+      - name: School-level and geographic analyses
+        count: 15
+        format: data_visualization
+        stage: [primary]
+        topics:
+          - In-state and out-of-state enrollment
+          - Geographic enrollment patterns
+          - Why school-level application counts can be misleading
+      - name: MD, DO and alternative pathways
+        count: 5
+        format: data_visualization
+        stage: [primary]
+        topics:
+          - MD versus DO applicant and matriculant statistics
+          - MD-PhD applicant statistics
+      - name: Statistical interpretation workshops
+        count: 10
+        format: data_visualization
+        stage: [exploration, primary]
+        topics:
+          - {id: DATA-003, title: Understanding acceptance statistics}
+          - Why school medians are not minimum requirements
+          - Why a national acceptance grid is not a personal calculator
+          - Why application statistics cannot establish the effect of an extracurricular
+      - name: Financial analyses
+        count: 5
+        format: data_visualization
+        stage: [primary, decision]
+        topics:
+          - Application cost comparisons
+          - School-level tuition and fees
+  - name: Medical School Selection Workshop
+    prefix: SCHOOL
+    subseries:
+      - name: Applicant-specific school-list construction
+        count: 20
+        format: school_comparison
+        stage: [primary]
+        topics:
+          - {id: SCHOOL-001, title: Constructing a school list for a 512 MCAT applicant}
+          - {id: SCHOOL-002, title: Constructing a school list for a 520 MCAT applicant}
+          - School list for a 505 MCAT applicant
+          - School list for a 508 MCAT applicant
+          - School list for a 510 MCAT applicant
+          - School list for a 515 MCAT applicant
+          - School list for a 518 MCAT applicant
+          - School list for a 524 MCAT applicant
+          - Lower GPA with strong upward trend
+          - High GPA and relatively low MCAT
+          - Exceptional research experience
+          - Sustained community service
+          - Strong clinical employment
+          - Nontraditional background
+      - name: Institutional mission comparisons
+        count: 10
+        format: school_comparison
+        stage: [primary, secondary]
+        topics:
+          - Interest in academic medicine
+          - Interest in primary care
+      - name: Residency and geographic considerations
+        count: 10
+        format: school_comparison
+        stage: [primary]
+        topics:
+          - Geographic limitations
+          - Interest in rural medicine
+      - name: Financial and MD/DO strategy
+        count: 10
+        format: school_comparison
+        stage: [primary, decision]
+        topics:
+          - Significant financial constraints
+          - Potential interest in MD and DO programs
+  - name: Interview Simulator
+    prefix: INT
+    subseries:
+      - name: Personal motivation and background questions
+        count: 15
+        format: interview_simulation
+        stage: [interview]
+        topics:
+          - {id: INT-001, title: Five 'tell me about yourself' responses}
+          - Why medicine?
+          - Why this school?
+          - Why physician rather than another healthcare profession?
+          - What have you learned from clinical experience?
+          - Explain a gap year
+          - Explain a weakness in the written application
+      - name: Behavioral interview questions
+        count: 15
+        format: interview_simulation
+        stage: [interview]
+        topics:
+          - Describe a meaningful failure
+          - Describe a time you received difficult feedback
+          - Describe a disagreement within a team
+          - Describe a leadership challenge
+          - Describe a difficult interpersonal interaction
+          - Describe a time you changed your mind
+          - Demonstrate intellectual humility
+      - name: Ethical and professional judgment scenarios
+        count: 15
+        format: interview_simulation
+        stage: [interview]
+        topics:
+          - Discuss an ethical dilemma
+          - Respond to suspected academic dishonesty
+          - Respond to a teammate behaving unprofessionally
+          - Confidentiality and boundaries
+          - Reason through competing patient interests
+          - Healthcare access
+          - Social determinants of health
+      - name: MMI and role-play stations
+        count: 15
+        format: interview_simulation
+        stage: [interview]
+        topics:
+          - {id: INT-002, title: Three MMI responses}
+          - Communicate with an upset patient (simulated role)
+          - Respond when you do not know the answer
+      - name: Complete interviews and follow-up workshops
+        count: 10
+        format: interview_simulation
+        stage: [interview]
+        topics:
+          - Handle a challenging interviewer follow-up
+          - Discuss a research project with a nonspecialist
+  - name: Applicant Development Roadmaps
+    prefix: PLAN
+    subseries:
+      - name: College-year-specific roadmaps
+        count: 15
+        format: roadmap
+        stage: [exploration, development]
+        topics:
+          - {id: PLAN-001, title: Building a premed application from freshman year}
+          - Starting college with no premed experience
+          - Sophomore with strong grades but no extracurriculars
+          - Junior with limited clinical exposure
+          - Senior considering whether to apply immediately
+          - Freshman struggling academically
+      - name: Academic improvement roadmaps
+        count: 10
+        format: roadmap
+        stage: [development]
+        topics:
+          - Student with a strong upward GPA trend
+          - Considering a postbaccalaureate program
+          - Considering an SMP
+          - Deciding whether to retake the MCAT
+          - Extensive clinical experience, limited academic confidence
+      - name: Extracurricular development roadmaps
+        count: 10
+        format: roadmap
+        stage: [development]
+        topics:
+          - Substantial research, limited service
+          - Deciding whether to pursue research
+          - Considering applying before the application is ready
+      - name: Gap year and reapplication roadmaps
+        count: 10
+        format: roadmap
+        stage: [development, reapplication]
+        topics:
+          - {id: PLAN-002, title: A purposeful gap year}
+          - Deciding among several possible gap year jobs
+          - Unsuccessful applicant planning a meaningful reapplication
+      - name: Financially or logistically constrained applicants
+        count: 5
+        format: roadmap
+        stage: [development]
+        topics:
+          - Student who needs to work throughout college
+          - Community college student
+          - University without a medical school
+          - Limited transportation
+          - Cannot afford unpaid experiences
+  - name: Recommendation Letter Workshop
+    prefix: REC
+    subseries:
+      - name: Letter comparison and critique
+        count: 8
+        format: variants
+        stage: [primary]
+        topics:
+          - Generic praise versus concrete evidence
+          - Describing intellectual curiosity
+          - Describing reliability
+          - Describing growth
+          - Describing teamwork
+      - name: Recommender selection and relationship-building
+        count: 6
+        format: general
+        stage: [development]
+        topics:
+          - Choosing a recommender who knows you well
+          - Prestige versus depth of knowledge
+          - Developing meaningful relationships with faculty
+      - name: Practical request and preparation
+        count: 6
+        format: general
+        stage: [primary]
+        topics:
+          - Requesting recommendations professionally
+          - Providing useful information to recommenders
+          - Understanding institution-specific letter requirements
+  - name: Application Logistics
+    prefix: LOG
+    subseries:
+      - name: Application mechanics workshops
+        count: 10
+        format: general
+        stage: [primary]
+        topics: [AMCAS, AACOMAS, TMDSAS, Transcript requirements, GPA calculation, Activity classification, Character limits, Recommendation letter mechanics]
+      - name: Timeline and planning tools
+        count: 10
+        format: calculator
+        stage: [primary]
+        topics: [Application timeline planner, Primary submission timing, Secondary application management]
+      - name: Financial planning tools
+        count: 5
+        format: calculator
+        stage: [primary]
+        topics: [Application budget calculator, Fee assistance]
+      - name: Interview, update and acceptance process
+        count: 5
+        format: general
+        stage: [interview, decision]
+        topics: [Interview scheduling, Update letters, Letters of continued interest, Acceptance decisions]
+  - name: Special Applicant Situations
+    prefix: SPEC
+    subseries:
+      - name: Reapplication and academic recovery
+        count: 10
+        format: general
+        stage: [reapplication]
+        topics: [Reapplying after an unsuccessful cycle, Identifying meaningful changes, Whether additional coursework is worthwhile, MCAT retake decisions, Postbaccalaureate programs, Special master's programs]
+      - name: Nontraditional and constrained applicants
+        count: 10
+        format: general
+        stage: [development, primary]
+        topics: [Career changes, Interrupted education, Family responsibilities, Financial hardship]
+      - name: Alternative pathways and complex circumstances
+        count: 10
+        format: decision_tree
+        stage: [primary]
+        topics: [Institutional actions, Academic misconduct disclosures, International applicant eligibility, BS/MD pathways, Early assurance pathways, MD-PhD pathways]

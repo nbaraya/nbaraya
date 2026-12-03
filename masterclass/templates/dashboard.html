@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Masterclass production library</title>
+<style>/*__CSS__*/
+.dash-head { padding: 2.2rem 0 1rem; }
+.filters { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; align-items: center; }
+.filters input, .filters select { font: inherit; font-size: .78rem; padding: .4rem .6rem; border: 1px solid var(--rule);
+  border-radius: 6px; background: var(--paper); }
+.filters input#q { min-width: 300px; }
+.tally { font-size: .76rem; color: var(--ink-3); margin-left: auto; }
+table.lib { width: 100%; border-collapse: collapse; background: var(--paper); border: 1px solid var(--rule);
+  border-radius: 10px; overflow: hidden; font-size: .8rem; }
+table.lib th { text-align: left; font-size: .66rem; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3);
+  padding: .6rem .7rem; border-bottom: 1px solid var(--rule); background: #faf9f6; position: sticky; top: 0; }
+table.lib td { padding: .55rem .7rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+table.lib tr.planned td { color: var(--ink-3); }
+table.lib .t { font-weight: 600; color: var(--ink); }
+table.lib tr.planned .t { font-weight: 400; color: var(--ink-3); }
+table.lib .s { font-size: .74rem; color: var(--ink-2); margin-top: .15rem; max-width: 560px; }
+.pill { display: inline-block; font-size: .64rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em;
+  padding: .1rem .45rem; border-radius: 99px; background: #eee; color: #555; white-space: nowrap; }
+.pill.ready { background: var(--good-soft); color: var(--good); }
+.pill.in_review, .pill.revise, .pill.draft { background: var(--note-soft); color: var(--note); }
+.pill.blocked, .pill.human_review { background: var(--bad-soft); color: var(--bad); }
+.pill.pilot { background: var(--accent-soft); color: var(--accent); }
+td.chk { text-align: center; } td.chk input { width: 1rem; height: 1rem; }
+.queue { background: var(--paper); border: 1px solid var(--rule); border-radius: 10px; padding: 1rem 1.3rem; margin: 1rem 0 1.4rem; }
+.queue h2 { font-size: 1.1rem; margin: 0 0 .5rem; }
+.queue ol { margin: 0; padding-left: 1.3rem; font-size: .84rem; }
+.queue li { margin: .3rem 0; }
+.queue .empty { font-size: .8rem; color: var(--ink-3); }
+.linkish { background: none; border: 0; color: var(--accent); cursor: pointer; font: inherit; font-size: .74rem; padding: 0; }
+</style></head>
+<body>
+<div class="wrap">
+  <header class="dash-head">
+    <div class="kicker">The Free Medical School Admissions Masterclass</div>
+    <h1>Production library</h1>
+    <p class="summary">Every planned and completed artifact. Open an artifact to record; open its notes for the recording guide.
+      Recording, publication and queue status are saved in this browser only.</p>
+  </header>
+
+  <div class="queue">
+    <h2>Today's recording queue</h2>
+    <ol id="queue"></ol>
+    <div class="empty" id="queue-empty">Add artifacts with the “+ queue” button. Drag order is the order you add them.</div>
+    <div style="margin-top:.6rem"><button class="btn" id="clear-queue">Clear queue</button></div>
+  </div>
+
+  <div class="filters">
+    <input id="q" placeholder="Search title, topic, ID…">
+    <select id="f-series"><option value="">All series</option></select>
+    <select id="f-stage"><option value="">All stages</option></select>
+    <select id="f-format"><option value="">All formats</option></select>
+    <select id="f-status"><option value="">All statuses</option></select>
+    <select id="f-rec"><option value="">Recorded: any</option><option value="yes">Recorded</option><option value="no">Not recorded</option></select>
+    <label style="font-size:.78rem"><input type="checkbox" id="f-built" checked> Built only</label>
+    <span class="tally" id="tally"></span>
+  </div>
+
+  <table class="lib">
+    <thead><tr><th>ID</th><th>Artifact</th><th>Series</th><th>Format</th><th>Status</th><th>Min</th>
+      <th>Recorded</th><th>Published</th><th></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+</div>
+<script>
+const DATA = /*__DATA__*/[];
+const LS = window.localStorage;
+const st = JSON.parse(LS.getItem("mc_status") || "{}");
+let queue = JSON.parse(LS.getItem("mc_queue") || "[]");
+function save() { LS.setItem("mc_status", JSON.stringify(st)); LS.setItem("mc_queue", JSON.stringify(queue)); }
+const $ = id => document.getElementById(id);
+function opts(sel, vals) { [...new Set(vals)].sort().forEach(v => { const o = document.createElement("option"); o.value = v; o.textContent = v.replace(/_/g, " "); sel.appendChild(o); }); }
+opts($("f-series"), DATA.map(d => d.series));
+opts($("f-stage"), DATA.flatMap(d => d.stage || []));
+opts($("f-format"), DATA.map(d => d.format));
+opts($("f-status"), DATA.map(d => d.status));
+function esc(s) { return String(s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function render() {
+  const q = $("q").value.toLowerCase(), se = $("f-series").value, sg = $("f-stage").value, fo = $("f-format").value,
+        su = $("f-status").value, rec = $("f-rec").value, built = $("f-built").checked;
+  const rows = DATA.filter(d => (!built || d.built) && (!se || d.series === se) && (!sg || (d.stage || []).includes(sg)) &&
+    (!fo || d.format === fo) && (!su || d.status === su) &&
+    (!rec || (rec === "yes") === !!(st[d.id] || {}).recorded) &&
+    (!q || (d.id + " " + d.title + " " + d.subseries + " " + (d.summary || "")).toLowerCase().includes(q)));
+  $("rows").innerHTML = rows.map(d => {
+    const s = st[d.id] || {};
+    const open = d.built ? `<a href="../exports/${d.id}.html">Open</a> · <a href="../exports/notes/${d.id}.html">Notes</a> · <button class="linkish" data-q="${d.id}">+ queue</button>` : "";
+    return `<tr class="${d.built ? "" : "planned"}"><td>${esc(d.id)}</td>
+      <td><div class="t">${d.built ? `<a href="../exports/${d.id}.html" style="color:inherit;text-decoration:none">${esc(d.title)}</a>` : esc(d.title)}</div>
+      <div class="s">${esc(d.subseries)}${d.summary ? " — " + esc(d.summary) : ""}</div></td>
+      <td>${esc(d.series)}</td><td>${esc((d.format || "").replace(/_/g, " "))}</td>
+      <td><span class="pill ${esc(d.status)}">${esc((d.status || "").replace(/_/g, " "))}</span></td>
+      <td>${d.duration || ""}</td>
+      <td class="chk">${d.built ? `<input type="checkbox" data-k="recorded" data-id="${d.id}" ${s.recorded ? "checked" : ""}>` : ""}</td>
+      <td class="chk">${d.built ? `<input type="checkbox" data-k="published" data-id="${d.id}" ${s.published ? "checked" : ""}>` : ""}</td>
+      <td style="white-space:nowrap">${open}</td></tr>`;
+  }).join("");
+  const builtN = DATA.filter(d => d.built).length, readyN = DATA.filter(d => d.status === "ready").length;
+  const recN = Object.values(st).filter(s => s.recorded).length, pubN = Object.values(st).filter(s => s.published).length;
+  $("tally").textContent = `${rows.length} shown · ${builtN} built · ${readyN} ready · ${recN} recorded · ${pubN} published · ${DATA.length} planned in total`;
+  renderQueue();
+}
+function renderQueue() {
+  const byId = Object.fromEntries(DATA.map(d => [d.id, d]));
+  queue = queue.filter(id => byId[id]);
+  $("queue").innerHTML = queue.map((id, i) => `<li><a href="../exports/${id}.html">${esc(id)} · ${esc(byId[id].title)}</a>
+    · <a href="../exports/notes/${id}.html">notes</a> · <button class="linkish" data-up="${i}">↑</button>
+    <button class="linkish" data-rm="${i}">remove</button>${(st[id] || {}).recorded ? " ✓ recorded" : ""}</li>`).join("");
+  $("queue-empty").style.display = queue.length ? "none" : "";
+}
+document.addEventListener("change", e => {
+  const t = e.target;
+  if (t.dataset.k) { st[t.dataset.id] = st[t.dataset.id] || {}; st[t.dataset.id][t.dataset.k] = t.checked; save(); render(); }
+});
+document.addEventListener("click", e => {
+  const t = e.target;
+  if (t.dataset.q) { if (!queue.includes(t.dataset.q)) queue.push(t.dataset.q); save(); renderQueue(); }
+  if (t.dataset.rm) { queue.splice(+t.dataset.rm, 1); save(); renderQueue(); }
+  if (t.dataset.up && +t.dataset.up > 0) { const i = +t.dataset.up; [queue[i-1], queue[i]] = [queue[i], queue[i-1]]; save(); renderQueue(); }
+});
+$("clear-queue").addEventListener("click", () => { queue = []; save(); renderQueue(); });
+["q", "f-series", "f-stage", "f-format", "f-status", "f-rec", "f-built"].forEach(id => $(id).addEventListener("input", render));
+render();
+</script>
+</body></html>
