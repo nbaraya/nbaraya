@@ -119,6 +119,12 @@ def main():
     years = sorted({y for _, y in a72})
     snippets["data003_trend"] = {"x": years, "series": [{"name": gname, "values": [a72[(gname, y)] for y in years]}
                                                          for gname in ["Applicants", "Acceptees", "Matriculants"]]}
+    rate_rows = [[yy, a72[("Applicants", yy)], a72[("Acceptees", yy)],
+                  round(100 * a72[("Acceptees", yy)] / a72[("Applicants", yy)], 1)] for yy in years]
+    write("a7_2_acceptees_per_100_applicants_by_year.csv",
+          ["academic_year", "applicants", "acceptees", "acceptees_per_100_applicants"], rate_rows)
+    snippets["data003_rate_by_year"] = {"x": years, "series": [{"name": "Acceptees per 100 applicants",
+                                                                "values": [r[3] for r in rate_rows]}]}
     y = "2025-2026"
     apps_n = 1066896
     ap, ac, ma, ft = (a72[(k, y)] for k in ["Applicants", "Acceptees", "Matriculants", "First-Time Applicants"])

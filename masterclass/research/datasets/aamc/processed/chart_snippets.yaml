@@ -89,7 +89,7 @@ data002_mix:
   - name: MCAT >517
     values: [92.2, 4.8, 2.0, 1.1]
 data003_trend:
-  x: [2016-2017, 2017-2018, 2018-2019, 2019-2020, 2020-2021, 2021-2022, 2022-2023, 2023-2024, 2024-2025, 2025-2026]
+  x: &id003 [2016-2017, 2017-2018, 2018-2019, 2019-2020, 2020-2021, 2021-2022, 2022-2023, 2023-2024, 2024-2025, 2025-2026]
   series:
   - name: Applicants
     values: [53042, 51680, 52777, 53368, 53030, 62443, 55189, 52577, 51946, 54699]
@@ -97,5 +97,10 @@ data003_trend:
     values: [22036, 22266, 22483, 22687, 23105, 23711, 23810, 24014, 24172, 24300]
   - name: Matriculants
     values: [21030, 21338, 21622, 21869, 22239, 22666, 22710, 22980, 23156, 23440]
+data003_rate_by_year:
+  x: *id003
+  series:
+  - name: Acceptees per 100 applicants
+    values: [41.5, 43.1, 42.6, 42.5, 43.6, 38.0, 43.1, 45.7, 46.5, 44.4]
 data003_ratios: {applications_per_applicant: 19.5, acceptees_per_100_applicants: 44.4, matriculants_per_100_applicants: 42.9, matriculants_per_100_acceptees: 96.5, matriculants_per_100_applications: 2.2,
   first_time_share_of_applicants_pct: 76.5}

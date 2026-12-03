@@ -1,0 +1,498 @@
+id: SEC-002
+series: Secondary Essay Laboratory
+subseries: Adversity and failure
+title: Writing about adversity
+format: variants
+stage: [secondary]
+status: in_review
+fictional: true
+applicants: [APL-071, APL-072, APL-073, APL-074]
+sources: []
+summary: |
+  Four fictional applicants answer one adversity prompt using four approaches: hardship
+  intensity, accountability, development, and perspective. The most severe hardship
+  produces the weakest essay, and a broken wrist produces one of the strongest. We look at
+  why, rebuild the weakest response from the same facts, and cover what to disclose, whose
+  privacy is involved, and why adversity essays are not a contest of suffering.
+metadata:
+  alt_titles:
+    - "A broken wrist beat an eviction story. Here's why."
+    - "Adversity essays: why more suffering doesn't make a stronger essay"
+  thumbnail: "Two essay pages on a scale; the thin one labeled 'broken wrist' outweighs the thick one labeled 'eviction'. Text: 'It's not the hardship.'"
+  youtube_description: |
+    Many applicants believe the adversity essay rewards the hardest story. It doesn't, or
+    at least it shouldn't, and it often punishes the writing habits hard stories invite.
+    In this workshop we read four responses to one fictional adversity prompt: one that
+    stacks up the intensity of a family eviction, one that owns a self-inflicted academic
+    collapse, one about a broken wrist that turns into a lesson about patient instructions,
+    and one that reflects beautifully on a grandmother's dementia without quite arriving.
+    We rebuild the eviction essay from the same facts, and talk about what to disclose,
+    family privacy, and why you should never compete over suffering.
+
+    All applicants, essays, patients and prompts in this video are fictional and created
+    for teaching. Nothing here guarantees any admissions outcome.
+  duration_min: 32
+  audience: "Applicants answering adversity, challenge or hardship secondary prompts, and anyone unsure whether their story is 'enough'"
+  objective: "Judge and revise an adversity essay by how the applicant responded, understood and changed, not by how severe the hardship was."
+  related: [SEC-003, SEC-001, PS-004, INT-002]
+presenter_notes:
+  hook: "One of these essays is about an eviction and a motel. Another is about a broken wrist. The wrist essay is stronger. By the end you should be able to explain why without it sounding unfair."
+  objective: "Viewers can identify which approach their own adversity draft uses, its risks, and how to center response and change rather than intensity."
+  discussion_points:
+    - "Be careful in tone: Tobias's hardship was real and serious. The critique is of the essay's choices, not his life. Say this explicitly on camera."
+    - "Response A spends ~80% of its characters on what happened to the family and ~20% on abstract lessons. Count it on screen."
+    - "In A, Tobias is mostly a recipient of events; the fact sheet shows he was an actor (tracking peak flows, asking the motel twice, reading paperwork)."
+    - "B: ownership is real and specific, but an adversity prompt answered with a grade story risks reading as an academic explanation; competing views on whether that's right for this prompt."
+    - "C: the modest story works because the essay is about the applicant's response, and the response produced a change visible in her current job."
+    - "D: beautiful sentences; whose adversity is it? Where is Samir? The grandfather's-name moment is the best thing in it and it's left as an aphorism."
+    - "Privacy: A and D reveal family members' medical details. Neither family is shown to have consented (fact sheet open questions)."
+    - "Competing over suffering: applicants with modest stories sometimes inflate; applicants with severe stories sometimes feel obligated to perform them. Both are traps."
+  highlight:
+    - "A: 'No child should have to carry that much. But I did, because my family needed me.'"
+    - "A: 'This experience taught me resilience, perseverance, and the true meaning of sacrifice.'"
+    - "B: 'I want to be clear about the cause: it was me.'"
+    - "C: 'I had nodded because I wanted to seem competent.'"
+    - "D: 'Memory, I have learned, is not a filing cabinet but a river.'"
+  reveal_sequence:
+    - "Fiction callout; the prompt; the four applicant summaries."
+    - "Read all four responses without evaluations. Viewers rank them, then rank the hardships. Compare the two rankings."
+    - "Viewer questions."
+    - "Reveal evaluations A through D."
+    - "Comparison table: severity versus handling."
+    - "Rebuild Response A from the same fact sheet."
+    - "What to disclose and whose privacy; competing over suffering; lessons."
+  caveats:
+    - "The prompt is fictional; real adversity prompts differ in wording and limits. Read each school's actual question."
+    - "Readers differ; some may be more moved by A than we are. We argue our view and name the competing one."
+    - "We do not know how any school weighs adversity or context. Some applications have separate places to describe disadvantage; check each one."
+    - "Never suggest viewers should find or exaggerate hardship. 'I don't have a hardship story' is a legitimate starting point; Hana's essay shows ordinary challenges can work."
+  key_lessons:
+    - "Severity is not quality. The essay is judged on response, understanding and change."
+    - "Spend most characters on what you did and what changed, not on how bad it was."
+    - "Show your agency with small, specific actions."
+    - "Other people's medical and legal details belong to them; disclose only what the essay needs and ask first."
+    - "Don't compete over suffering: don't inflate a modest story, and don't feel obligated to perform a severe one."
+sections:
+  - type: callout
+    kind: fiction
+    body: |
+      **Everything here is fictional.** The four applicants, their families, the patients
+      described (composites), the prompt and all essays were invented for teaching. No
+      essay was submitted or accepted anywhere. Do not copy these essays or borrow their
+      experiences.
+
+  - type: callout
+    kind: principle
+    label: Read this first
+    body: |
+      **More suffering does not make a stronger essay.** This artifact deliberately places a
+      modest hardship handled well next to a severe hardship handled poorly. The critique of
+      the weaker essays is a critique of writing choices, never of the person or of what
+      they went through.
+
+  - type: text
+    heading: "The prompt (fictional)"
+    step: present
+    body: |
+      > *Describe a significant challenge or adversity you have faced. How did you respond,
+      > and what did you learn?* **(2,000 characters maximum, including spaces)**
+
+      Written for this workshop. Real adversity prompts vary in wording ("challenge,"
+      "hardship," "obstacle," "setback") and limits; the exact wording changes what a
+      good answer emphasizes, so read the school's own question.
+
+      Notice the prompt has three parts. The hardship is only the first.
+
+  - type: table
+    heading: "The four applicants (fictional): fact sheet summaries"
+    step: present
+    columns: [Response, Applicant, The adversity, Selected facts the essay could use]
+    rows:
+      - ["A (hardship intensity)", "Tobias Ferreira, APL-071, Biology senior, pharmacy technician", "Junior year of high school: father's workplace back injury, two surgeries, delayed workers' comp; family evicted; 7 months with aunt's family (9 people, 2 bedrooms), then 6 weeks in an extended-stay motel; now stable", "Worked ~20 hrs/week, gave paychecks to his mother; tracked younger sister's asthma inhaler doses and peak flows for a nurse practitioner; asked the motel twice for a non-smoking room; became the family's reader of paperwork; NP once asked how *he* was and he said 'fine'; sister had no ED visits during the motel period (cause unknown); still defaults to taking over tasks. Says he doesn't want 'pity points' or to portray his father as a victim. Family consent to disclosure: not discussed."]
+      - ["B (accountability)", "Elliot Marchetti, APL-073, Neuroscience grad, clinical research coordinator", "Freshman spring: 1.86 semester GPA (F in Gen Chem II, W in Calc II), academic probation; self-caused avoidance", "Volunteered for 25 hrs/week at father's business; stopped attending lectures; didn't open a grade email for two weeks; advisor had him reconstruct a week and he found no study time; cut work to 10 hrs; weekly calendar; retook chem (A-); 3.78 average since; two years as a peer coach for students on probation, trained 4 coaches."]
+      - ["C (development)", "Hana Kowalczyk, APL-072, Chemistry grad, hospital outpatient pharmacy technician", "Sophomore fall: fractured dominant wrist (scaphoid), initially missed as a sprain; 12 weeks cast, 1 month splint", "Hid it from professors for 3 weeks; 58 on first orgo exam; TA flagged unsafe glassware handling; disability services accommodations; withdrew from lab, retook in summer (A-); B in lecture; nodded through PA's instructions, remembered nothing, wet the cast twice; now asks patients what they remember at discharge pickups and brings the pharmacist."]
+      - ["D (perspective)", "Samir Vale, APL-074, English/Biology senior", "Since Sep 2022: three evenings a week caring for grandmother (Nani) with Alzheimer's while his mother works", "Evening meds from his mother's pill organizer, dinner, washing up; sundowning since 2024 ('go home' while at home); learned from a support-group handout to stop correcting; plays 1960s Hindi film songs around 6 p.m., which settles her on many nights; once answered to his late grandfather's name and still doesn't know if that was kind; missed a study group without explaining why; fatigue, guilt about leaving for medical school. Consent of family: unknown."]
+
+  - type: variants
+    heading: Four responses
+    step: present
+    show_counts: true
+    items:
+      - label: "Response A — Tobias (hardship intensity)"
+        text: |
+          Nine people lived in my aunt's two-bedroom apartment for seven months: her family of four and mine of five. I was sixteen. My father had herniated a disc at the warehouse where he drove a forklift, and after two surgeries and months of delayed workers' compensation payments, we were evicted. When we left my aunt's, we spent six weeks in an extended-stay motel with no kitchen, in a room that reeked of cigarette smoke, while my little sister, who has asthma, tried to breathe.
+
+          Everything fell on us at once. My mother worked double shifts. My father was recovering from surgery. I worked twenty hours a week at a pizza restaurant and handed my paychecks to my mother for groceries and gas. After closing shifts that ended at 11:30 at night, I did my homework. I took over my sister's inhalers and her doctor's appointments because no one else could. No child should have to carry that much. But I did, because my family needed me.
+
+          Despite everything, I graduated with a 3.7 GPA. I refused to let our circumstances define my future.
+
+          This experience taught me resilience, perseverance, and the true meaning of sacrifice. It showed me what it feels like to be vulnerable, and it gave me deep empathy for patients facing hardship. As a physician, I will never forget the smell of that motel room, and I will treat every patient with the dignity my family deserved. My adversity did not break me; it made me who I am.
+        verdict: "Severe hardship, weak handling"
+        evaluation: |
+          **Why it persuades at first.** The hardship is serious and real, the details are
+          concrete (nine people, two bedrooms, 11:30 closing shifts), and the essay is
+          controlled, not melodramatic by the standards of many drafts. A reader will feel
+          for Tobias. Many readers would rank it first on a quick pass. That is the trap.
+
+          **Problem 1: the essay is mostly the first third of the prompt.** Roughly the first
+          two paragraphs (about three-quarters of the characters) describe what happened.
+          "How did you respond" gets a list (worked, handed over paychecks, did homework, took
+          over inhalers). "What did you learn" gets one paragraph of claims. The prompt's
+          weight is the reverse.
+
+          **Problem 2: Tobias appears as someone things happen to.** The fact sheet shows a
+          person making decisions: he kept a log of his sister's doses and peak-flow numbers
+          *because the nurse practitioner asked for them*; he asked the motel front desk twice
+          for a non-smoking room; he became the person who read the family's insurance and
+          workers' comp letters. None of that is here. ==I took over my sister's inhalers and her doctor's appointments because no one else could== compresses his most
+          interesting actions into a summary.
+
+          **Problem 3: claims instead of learning.** ==This experience taught me resilience, perseverance, and the true meaning of sacrifice== names three virtues and shows
+          none of them changing anything. ==it gave me deep empathy for patients facing hardship== is the conclusion nearly every adversity essay reaches, and here nothing
+          supports it. The fact sheet holds a far better candidate: the NP asked how *he* was,
+          and he said "fine."
+
+          **Problem 4: a stance he doesn't hold.** ==No child should have to carry that much. But I did== asks the reader for sympathy. Tobias, per his fact sheet, does not
+          want "pity points." When an essay's emotional posture conflicts with the writer's
+          actual view, it usually sounds borrowed, and here it does.
+
+          **Problem 5: family privacy.** The essay discloses his father's diagnosis and
+          surgeries, the eviction, and his sister's asthma. His father appears mainly as
+          injured, which Tobias specifically does not want. The fact sheet says the family
+          has not been asked. None of the father's medical details are needed for the essay
+          to work.
+
+          **The 3.7 line.** ==Despite everything, I graduated with a 3.7 GPA== is relevant
+          context and worth keeping somewhere. As a standalone triumph sentence, followed by
+          ==I refused to let our circumstances define my future==, it shifts into a familiar
+          overcoming narrative instead of showing how.
+
+          **Principle.** The severity of a hardship is context. The essay is the response.
+          See the rebuild below, which uses only facts already on the sheet.
+      - label: "Response B — Elliot (accountability)"
+        text: |
+          In the spring of my freshman year, I failed General Chemistry II, withdrew from Calculus II, and earned a 1.86 GPA. I was placed on academic probation. I want to be clear about the cause: it was me.
+
+          Classes were remote, and I was living at home and working about 25 hours a week for my father's landscaping business. He never asked for those hours; I volunteered for them. In February I stopped attending live lectures and told myself I would catch up on the recordings. I didn't. I never went to office hours. When my chemistry midterm grade arrived, I didn't open the email for two weeks. When my parents asked how school was going, I said it was fine.
+
+          Probation required a meeting with an advisor. She asked me to bring my calendar from the semester. I didn't have one. She had me reconstruct one week, hour by hour, and I saw that I had not set aside a single hour to study.
+
+          I cut my work hours to ten. Every Sunday I built a weekly calendar with study blocks and office hours written in like shifts. I retook General Chemistry II and earned an A-, and my semester GPA has averaged 3.78 since.
+
+          The bigger lesson was that avoidance compounds. Every unopened email made the next one harder to open. For two years I coached students on probation, and I told several of them about my F, because I remember how much shame made everything worse. I am not proud of that semester, and I am sorry I wasn't honest with my parents. But I am grateful for what it forced me to learn, and I will carry it into medicine, where avoidance has real consequences.
+        verdict: "Strong ownership, narrow reflection"
+        evaluation: |
+          **What it does well.** This is genuine accountability. It names the grades plainly,
+          assigns the cause without hedging (he even preempts the remote-learning excuse by
+          noting his father never asked for the hours), and gives specific, verifiable
+          change: work cut to 10 hours, a weekly calendar, an A- on the retake, a 3.78
+          average. The advisor's reconstructed week is a real turning-point detail that shows
+          rather than tells. ==Every unopened email made the next one harder to open== is a
+          true, specific insight about avoidance.
+
+          **Is this the right story for an adversity prompt?** Competing views:
+
+          - *For:* The prompt says "challenge or adversity," and a self-made crisis is a
+            challenge. Handling your own failure well is arguably more informative than
+            enduring something external.
+          - *Against:* The essay doubles as a transcript explanation. If the school has a
+            separate place to explain academic issues, or if the probation is already
+            addressed elsewhere in his application, this prompt may be better used for
+            something that adds new information. And a prompt about adversity that is
+            answered with a story of self-caused failure risks reading as a misread prompt
+            to some readers.
+
+          Neither view is clearly right; it depends on what else his application says.
+
+          **Problem 1: the most interesting part is the shortest.** The coaching sentence
+          (two years, students on probation, telling them about his F) is where his
+          understanding becomes useful to other people. It gets one sentence. What did he
+          do differently as a coach because of his own semester? The fact sheet suggests the
+          calendar-reconstruction method came with him (his coaching role is helping students
+          build weekly calendars); that connection would show learning that transferred.
+
+          **Problem 2: over-apology.** ==I want to be clear about the cause: it was me==
+          and ==I am not proud of that semester, and I am sorry I wasn't honest with my parents== are sincere, but together they spend characters on contrition rather than
+          on change. Ownership is shown best by what you did, which he already shows. A
+          reader doesn't need the apology restated.
+
+          **Problem 3: a generic exit.** ==I will carry it into medicine, where avoidance has real consequences== is true and could end anyone's essay. A specific
+          consequence he has seen in his current research-coordinator work would be stronger;
+          the fact sheet doesn't provide one, so the honest fix is to end on the coaching.
+
+          **Principle.** Ownership is the floor, not the ceiling. Once you've owned it,
+          spend the remaining space on what you now do differently and who else it helped.
+      - label: "Response C — Hana (development)"
+        text: |
+          This is not a dramatic story. In October of my sophomore year, I slipped on wet stairs and broke the scaphoid in my right wrist. Urgent care called it a sprain; an X-ray ten days later found the fracture. I spent twelve weeks in a cast. People break wrists all the time. What made it hard was mostly me.
+
+          For three weeks I told no professors. I took notes left-handed, fell behind in organic chemistry, and scored a 58 on the first exam. In lab, my TA saw me fumble glassware and told me to talk to the instructor. I was embarrassed and briefly angry at him. He was right. Disability services arranged a note-taker, extended time, and an exam scribe. I learned dictation software. I withdrew from the lab, retook it that summer, and finished the lecture with a B.
+
+          The part I think about most happened at my orthopedic follow-up. The physician assistant explained cast care and warned that scaphoid fractures heal slowly. I nodded through all of it. Outside, I realized I remembered almost nothing. I got the cast wet twice in two weeks and needed a new one.
+
+          I had nodded because I wanted to seem competent. Now I see it from the other side of the counter. As a pharmacy technician, I hand out discharge prescriptions, and I asked my pharmacist if I could ask patients with new medications what they remembered. A man picking up a new blood thinner told me, "They told me all that upstairs." He couldn't say how often to take it. I got the pharmacist.
+
+          I still sometimes wait too long to ask for help. Now I notice when I'm doing it.
+        verdict: "Modest adversity, excellent handling"
+        evaluation: |
+          **Why it works.** The hardship is ordinary, and the essay says so in its first
+          sentence, which disarms the reader's "is this enough?" question before it forms.
+          Then it spends almost all its space on the prompt's second and third parts: how she
+          responded (badly, then well) and what she learned. Three features make it strong:
+
+          - **Honest sequencing of her own response.** She hid the injury for three weeks,
+            scored a 58, was angry at the TA who was right, and then asked for help. The
+            essay doesn't skip to the good part. ==I was embarrassed and briefly angry at him. He was right.== Eight words of self-assessment do more than a paragraph of
+            "I learned humility."
+          - **An insight with a mechanism.** ==I had nodded because I wanted to seem competent.== This isn't "I learned empathy for patients." It identifies *why*
+            patients don't absorb instructions, from the inside, and it's specific enough to
+            be tested.
+          - **Evidence the insight changed behavior.** The pharmacy anecdote shows the
+            lesson operating years later in a role relevant to medicine, and stays within her
+            scope (she flags; the pharmacist counsels).
+
+          **The ending.** ==I still sometimes wait too long to ask for help. Now I notice when I'm doing it.== An honest, partial claim of growth is more credible than a
+          completed transformation.
+
+          **Possible weaknesses.** Some readers may still feel the stakes are low and want
+          more reflection on what the semester cost. A reader might also wonder whether a
+          wrist fracture "counts" as adversity; the opening line answers that directly, but a
+          school whose prompt explicitly asks about *significant hardship* may expect
+          something different, and Hana should read the exact wording. The two lessons
+          (asking for help, understanding instructions) are slightly separate threads; the
+          pharmacy paragraph ties them together only implicitly.
+
+          **Principle.** A modest adversity can carry a strong essay when the essay is about
+          the response, the response includes your own mistakes, and the learning is visible
+          in what you do now.
+      - label: "Response D — Samir (perspective)"
+        text: |
+          Memory, I have learned, is not a filing cabinet but a river. My grandmother, Nani, was diagnosed with Alzheimer's disease in 2021, and for more than three years I have cared for her three evenings a week while my mother works. In that time, I have watched the river change course.
+
+          Dementia forces us to ask what remains of a person when memory fades. Philosophers have long linked identity to continuity of memory. Yet Nani, who is often confused in the evenings, still settles when I play the Hindi film songs she loved in the 1960s. Something persists beneath memory: habit, rhythm, a self written in music.
+
+          In the late afternoons, she began asking to go home, though she was in her own house. At first I corrected her. Correction, I learned, only deepens distress. A person with dementia lives in a reality no less real for being different from ours. When I stopped correcting and asked her about home instead, our evenings grew gentler.
+
+          One night she called me by my late grandfather's name. I answered as him. I still do not know whether that was kindness or deception. Perhaps, in caregiving, the line between the two is thinner than we admit.
+
+          Caring for Nani has shown me that medicine is not only about curing disease but about honoring personhood when cure is impossible. It has taught me patience, humility, and the importance of meeting patients where they are. As a future physician, I hope to care for patients like Nani not as collections of symptoms but as whole people whose stories continue even when they can no longer tell them.
+        verdict: "Thoughtful but floating"
+        evaluation: |
+          **What it does well.** It is the best-written essay of the four at the sentence
+          level, and it contains a genuinely good moment: ==One night she called me by my late grandfather's name. I answered as him. I still do not know whether that was kindness or deception.== That is a real ethical uncertainty, honestly left open.
+          The shift from correcting to asking about home is a real change in behavior.
+
+          **Problem 1: whose adversity is this?** The essay is about Nani's illness and about
+          dementia in general. The prompt asks about a challenge *Samir* faced and how *he*
+          responded. His own costs (evenings for three years, fatigue, a missed study group
+          he didn't explain, guilt about leaving for medical school) are entirely absent. The
+          reader can't see what this asked of him, so can't see how he met it.
+
+          **Problem 2: abstraction where action should be.** ==Memory, I have learned, is not a filing cabinet but a river== and ==Philosophers have long linked identity to continuity of memory== spend the opening on a thesis about memory. The fact sheet
+          has better material in his own hands: he chose to play the songs around 6 p.m.
+          because of a pattern he noticed; he learned not to correct her from a support-group
+          handout he sought out. Those are decisions. The essay converts them into
+          observations about dementia.
+
+          **Problem 3: the best moment becomes an aphorism.** After the grandfather's-name
+          scene, ==Perhaps, in caregiving, the line between the two is thinner than we admit== resolves an unresolved question with a pleasing generality. What did Samir
+          do the next time? Did he ask anyone? The open question is more interesting than the
+          closing line. (We don't know the answers; an editor would ask him.)
+
+          **Problem 4: the generic last paragraph.** ==honoring personhood==, ==meeting patients where they are==, ==not as collections of symptoms but as whole people==:
+          each phrase is a common conclusion and none adds information.
+
+          **Privacy and dignity.** The essay describes Nani's diagnosis and confusion in
+          detail. It is respectful, but she cannot consent, and the fact sheet doesn't say
+          whether his mother was asked. Writing about someone who can't read or answer your
+          essay deserves extra care: include what your story needs, and nothing for effect.
+
+          **Principle.** Perspective essays work when the perspective is earned by specific
+          actions and costs you describe. Reflection should come after the reader has seen
+          you do something, not instead.
+
+  - type: questions
+    heading: Before the analysis
+    step: reason
+    items:
+      - "Rank the four essays. Then rank the four hardships by severity. How similar are the two rankings, and what does that tell you?"
+      - "In Response A, how many characters describe what happened to Tobias's family, and how many describe what Tobias did and learned?"
+      - "Response B is about a hardship the applicant caused. Is it a good answer to an adversity prompt? What would you want to know about the rest of his application first?"
+      - "Hana's first sentence is 'This is not a dramatic story.' Does that help or hurt? Why?"
+      - "Find a sentence in Response D that could appear unchanged in another applicant's dementia essay."
+      - "Which essays disclose medical information about someone other than the applicant? Was each disclosure necessary?"
+
+  - type: table
+    heading: Severity of hardship versus quality of handling
+    step: analysis
+    reveal: true
+    caption: |
+      Our educational judgments for these fictional drafts. "Severity" is a rough
+      description of circumstances, not a judgment of anyone's experience, and is not
+      something applicants should try to maximize.
+    columns: [Response, Severity of circumstances, Share spent on response and learning, Agency visible, Learning shown by changed behavior, Overall]
+    rows:
+      - ["A Tobias", "Severe (housing loss, family medical and financial crisis)", "Low (~25%)", "Summarized", "None shown; virtues claimed", "Weakest"]
+      - ["B Elliot", "Moderate, self-caused", "High", "Strong", "Yes (calendar, retake, coaching), narrowly framed", "Strong with tradeoffs"]
+      - ["C Hana", "Modest (temporary injury)", "Very high", "Strong, including her own mistakes", "Yes (pharmacy pickups, years later)", "Strongest"]
+      - ["D Samir", "Significant, ongoing", "Moderate, but abstract", "Mostly hidden", "One change (stopped correcting), not developed", "Mixed"]
+
+  - type: critique
+    heading: What separates the strong responses from the weak ones
+    step: analysis
+    reveal: true
+    items:
+      - passage: "Response A: \"This experience taught me resilience, perseverance, and the true meaning of sacrifice.\""
+        problem: Learning is asserted as a list of virtues, with no change in understanding or behavior shown.
+        why: |
+          Readers can't verify virtues; they can only see actions. A claimed lesson with no
+          evidence reads as the expected conclusion, regardless of how real the hardship was.
+        alternative: |
+          Replace each claimed virtue with one specific thing you now do differently, or one
+          thing you now understand that you didn't. Hana's "I had nodded because I wanted to
+          seem competent" is the model: a mechanism, not a label.
+        principle: Show the lesson operating, not its name.
+      - passage: "Response A: \"I took over my sister's inhalers and her doctor's appointments because no one else could.\""
+        problem: The applicant's most distinctive actions are compressed into one summary sentence.
+        why: |
+          In an adversity essay, agency is the evidence. The fact sheet's specific actions
+          (logging peak flows for the NP, asking the motel twice) show judgment and
+          persistence. A summary sentence shows neither.
+        alternative: Expand one or two concrete actions into sentences; cut description of circumstances to make room.
+        principle: Your small decisions under pressure are more informative than the size of the pressure.
+      - passage: "Response D: \"Memory, I have learned, is not a filing cabinet but a river.\""
+        problem: The essay opens on a thesis about dementia rather than on the applicant's experience.
+        why: |
+          Adversity prompts ask about the applicant. A reflective essay about a loved one's
+          illness can leave the reader knowing a lot about the illness and little about the
+          writer's response.
+        alternative: "Open with a specific evening: what he did at 6 p.m. and why."
+        principle: Perspective must be earned by action on the page.
+      - passage: "Response B: \"I want to be clear about the cause: it was me.\" ... \"I am not proud of that semester, and I am sorry...\""
+        problem: Ownership is stated repeatedly, consuming space that could show further change.
+        why: |
+          Contrition is not the same as accountability. Accountability is shown by what
+          changed. Over-apologizing can make a reader wonder whether the writer has moved on.
+        alternative: Own it once, clearly, then spend the space on the coaching work.
+        principle: Own it once; then show the change.
+
+  - type: rewrite
+    heading: Rebuilding Response A from the same facts
+    step: improve
+    reveal: true
+    original_label: "Response A (Tobias, original)"
+    revised_label: "Revision (fact sheet only)"
+    pairs:
+      - original: |
+          Nine people lived in my aunt's two-bedroom apartment for seven months: her family of four and mine of five. I was sixteen. My father had herniated a disc at the warehouse where he drove a forklift, and after two surgeries and months of delayed workers' compensation payments, we were evicted. When we left my aunt's, we spent six weeks in an extended-stay motel with no kitchen, in a room that reeked of cigarette smoke, while my little sister, who has asthma, tried to breathe.
+        revised: |
+          In my junior year of high school, my father was hurt at work, his workers' compensation was delayed for months, and my family lost our apartment. We lived with my aunt's family for seven months, then in an extended-stay motel for six weeks. My parents held us together. My part was smaller and more specific.
+        note: Circumstances compressed from about 480 characters to about 300. Father's diagnosis and surgeries removed (not needed; family hasn't been asked; Tobias doesn't want him shown as a victim).
+      - original: |
+          Everything fell on us at once. My mother worked double shifts. My father was recovering from surgery. I worked twenty hours a week at a pizza restaurant and handed my paychecks to my mother for groceries and gas. After closing shifts that ended at 11:30 at night, I did my homework. I took over my sister's inhalers and her doctor's appointments because no one else could. No child should have to carry that much. But I did, because my family needed me.
+        revised: |
+          I worked twenty hours a week at a pizza place and gave my paychecks to my mother. I became the one who read things closely: insurance letters, school forms, workers' comp notices. And I kept track of my younger sister's asthma. The nurse practitioner at our health center asked for her inhaler doses and peak-flow numbers, so I logged them in my phone and brought them to visits. When our first motel room turned out to be a smoking room, I asked the front desk to move us. They said no, then yes the second time.
+        note: The sympathy line is cut. The summary "took over inhalers" becomes the specific actions in the fact sheet (logging for the NP, asking the motel twice, reading paperwork).
+      - original: |
+          Despite everything, I graduated with a 3.7 GPA. I refused to let our circumstances define my future.
+        revised: |
+          At one visit, the nurse practitioner turned to me and asked how I was doing. I said "fine." I didn't know what else to say.
+        note: The triumph paragraph gives way to the essay's real turning point, which the original left out. The 3.7 is visible on his transcript and can be dropped here.
+      - original: |
+          This experience taught me resilience, perseverance, and the true meaning of sacrifice. It showed me what it feels like to be vulnerable, and it gave me deep empathy for patients facing hardship. As a physician, I will never forget the smell of that motel room, and I will treat every patient with the dignity my family deserved. My adversity did not break me; it made me who I am.
+        revised: |
+          My sister had no emergency visits while we lived in the motel. I don't know if my notes had anything to do with it. What I learned was how much of illness happens outside the exam room. Now, as a pharmacy technician, much of my day is that part: prior authorizations, coupons, showing parents how to use a spacer. I am still learning not to take over every task myself, a habit from that year. I also still don't have a good answer to her question. I do think it was the right one to ask.
+        note: Claimed virtues replaced by a stated uncertainty, a connection to current work, and an honest limitation. Ends on the NP's question rather than a triumph line.
+    changes:
+      - change: Cut medical details about father; shortened circumstances
+        why: Privacy, and to move space from what happened to how he responded.
+        fact_basis: "Fact sheet: open question on family consent; reflection that he doesn't want his father portrayed as a victim."
+      - change: Added peak-flow log, motel request, reading paperwork
+        why: Shows agency with specific actions.
+        fact_basis: "Fact sheet: caregiving entry (NP asked for doses and numbers; asked front desk twice); observations (family's 'translator' for paperwork)."
+      - change: Added the NP asking how he was
+        why: The most revealing moment in his file; it gives the essay a real ending question.
+        fact_basis: "Fact sheet: caregiving interactions."
+      - change: Did not claim his tracking prevented ED visits
+        why: The fact sheet says he doesn't know; the revision says so.
+        fact_basis: "Fact sheet: accomplishments note on uncertainty."
+      - change: Connected to pharmacy work and named a lingering habit
+        why: Learning visible in current behavior; an honest limit.
+        fact_basis: "Fact sheet: pharmacy technician entry; reflection on taking over tasks."
+      - change: "Did NOT add what he did differently after the NP's question"
+        why: Unknown. An editor would ask Tobias before adding anything.
+        fact_basis: "Fact sheet: open question."
+
+  - type: text
+    heading: What to disclose, and whose story it is
+    step: generalize
+    body: |
+      Adversity essays often involve other people's private information: a parent's
+      illness, a sibling's diagnosis, a family's legal or immigration situation, someone's
+      addiction or death. Some guidelines:
+
+      - **Disclose what the essay needs, not what proves severity.** Tobias's revised essay
+        works without his father's diagnosis. Ask of each private detail: if I cut this,
+        does the reader lose understanding of *my response*? If not, cut it.
+      - **Ask the people involved, when you can.** A family member may be fine with
+        "my father was hurt at work" and not with surgical details. Someone who can't
+        consent (a grandparent with dementia, a young sibling) deserves extra restraint.
+      - **Your own health and history are yours to share or not.** You are not required
+        to disclose a mental health condition, disability, or personal trauma to answer an
+        adversity prompt. If you do write about one, focus on your response and current
+        functioning, and consider whether you're comfortable discussing it in an interview.
+      - **Patients are not your material.** Composite or de-identify, and don't include
+        details that could identify anyone.
+      - **Choosing a smaller story is legitimate.** You may have a serious hardship you'd
+        rather not write about. Picking a different challenge you can discuss comfortably is
+        not dishonest.
+
+  - type: text
+    heading: Don't compete over suffering
+    step: generalize
+    body: |
+      Applicants absorb the idea that adversity essays reward the hardest story. That idea
+      produces two opposite mistakes:
+
+      - **Inflating a modest story.** An applicant with an ordinary challenge dramatizes
+        it, adds weight it didn't have, or reaches for someone else's hardship (a patient's,
+        a relative's) to borrow stakes. Readers tend to notice the mismatch between the
+        language and the event. Hana's essay does the opposite: it names the event's size
+        honestly and earns attention through what she learned.
+      - **Performing a severe story.** An applicant with a genuinely hard history feels
+        obligated to display it in full, in the most affecting terms, as if pain were
+        currency. The essay becomes about the hardship, the applicant becomes a spectator to
+        it, and the reader can't see the person's judgment. Tobias's original is this case.
+
+      In both, the fix is the same: treat severity as context, and make the essay about
+      response, understanding and change. How readers weigh context, background or
+      disadvantage in a particular school's process is not something we can state, and
+      many applications have separate places to describe circumstances; use those where
+      they exist rather than turning the essay into a list.
+
+  - type: callout
+    kind: principle
+    body: |
+      The prompt asks three things: what you faced, how you responded, and what you learned.
+      Readers can only evaluate you on the second and third. Give them most of the space.
+
+  - type: text
+    heading: Transferable lessons
+    step: generalize
+    body: |
+      1. **Measure your draft.** Highlight circumstances in one color and your response and
+         learning in another. If circumstances dominate, cut them first.
+      2. **Find your smallest specific action** (a question you asked, a log you kept, a
+         call you made) and give it a full sentence.
+      3. **Include your own missteps** in the response when they're true. A response that
+         starts badly and improves is more credible than one that's perfect from day one.
+      4. **Replace virtue words with behavior.** "Resilience" → what you did the next day.
+      5. **Leave genuine uncertainty open.** "I still don't know" is often the most
+         trustworthy sentence in an essay.
+      6. **Check privacy before polish.** Remove other people's details the essay doesn't
+         need, and ask when you can.
+
+      **Limits.** These are educational judgments on fictional drafts. Real readers vary,
+      and we can't say how any school weighs adversity. A reader could reasonably prefer
+      Elliot's essay to Hana's; we'd still argue both beat Tobias's original, and that the
+      rebuild shows his material was never the problem.
