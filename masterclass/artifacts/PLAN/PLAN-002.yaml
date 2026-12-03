@@ -1,0 +1,353 @@
+id: PLAN-002
+series: Applicant Development Roadmaps
+subseries: Gap year and reapplication roadmaps
+title: A purposeful gap year
+format: roadmap
+stage: [development, primary]
+status: in_review
+fictional: true
+applicants: [APL-062]
+sources: []
+summary: |
+  A fictional senior with strong research, thin clinical exposure, an MCAT below his own goal,
+  unclear motivation and little sustained service compares four gap-year plans. We weigh what
+  each fixes, what it leaves untouched, cost, risk and the evidence it would produce, recommend
+  one for this applicant, say what would change it, and lay it out month by month against a
+  generic application cycle.
+
+metadata:
+  alt_titles:
+    - "Scribe, Research Job, Service Year or MCAT Retake? Choosing a Gap Year That Fixes the Right Thing"
+    - "The Gap Year Plan That Addresses Your Real Weakness (Not the One You Want to Fix)"
+  thumbnail: "Four doors labeled Scribe / Research / Service year / MCAT retake; a student holding a list with 'clinical?' 'why medicine?' 'service?' 'MCAT 506' and only one checkmark."
+  youtube_description: |
+    A gap year is not automatically a strength. It helps when it produces evidence that answers
+    the questions your application leaves open. In this case study a fictional neuroscience
+    senior with a strong research record, 60 hours of clinical volunteering, a 506 MCAT, an
+    unfocused personal statement and almost no sustained service compares four gap-year plans:
+    full-time scribe, clinical research coordinator, a service year at a community health
+    center, and an MCAT retake with part-time work. We compare them in one table (what each
+    fixes, what it doesn't, cost, risk, evidence generated), argue for one plan, say exactly what
+    would change the recommendation, and build a month-by-month timeline against a generic
+    application cycle.
+
+    The applicant and all positions are fictional. Program pay, requirements and cycle dates
+    vary; check current information yourself.
+  duration_min: 25
+  audience: "College juniors and seniors, and recent graduates, deciding what to do with one or more gap years"
+  objective: "Students can choose gap-year activities by matching each option to the specific unanswered questions in their own application, and set decision criteria for retaking the MCAT."
+  related: [PLAN-001, PLAN-003, PS-002, WAA-004]
+
+presenter_notes:
+  hook: "Wesley wants to spend his gap year fixing his MCAT. His PI is offering him a paid job in the lab. Neither addresses the question an application reader is most likely to ask him: why a physician?"
+  objective: "Show that a gap year should be allocated to the weaknesses with the most strategic and educational value, which are often not the ones the applicant wants to work on."
+  discussion_points:
+    - "Rank weaknesses by how much they leave a reader unable to evaluate, not by how measurable they are."
+    - "The 'easy yes' (research job) strengthens an existing strength; the reader already believes it."
+    - "MCAT retake: decide with a pre-set criterion (practice scores) rather than anxiety."
+    - "Motivation is not fixed by rewriting; it's fixed by experiences that test it."
+    - "Cost and risk are real constraints; living at home changes the math for him."
+  highlight:
+    - "Practice scores 505, 509, 507, 510 vs actual 506."
+    - "PS opener: 'The human brain contains roughly 86 billion neurons'; the SLP is the most vivid person in his draft."
+    - "'The research job is the easy yes. That's partly why I don't trust it.'"
+    - "The 'what it does not address' column."
+  reveal_sequence:
+    - "Present Wesley's dossier and weaknesses; let viewers rank them."
+    - "Questions section."
+    - "Reveal the weakness ranking."
+    - "Reveal the comparison table row by row."
+    - "Reveal the recommendation and 'what would change it'."
+    - "Reveal the MCAT decision tree."
+    - "Walk the month-by-month timeline."
+    - "Close with generalizable principles."
+  caveats:
+    - "No position named here is a real program; pay, training and availability are unknown and vary."
+    - "How schools view multiple MCAT scores varies; do not state a policy."
+    - "Cycle timing is described generically; check the current cycle's published dates."
+    - "Reasonable advisors could choose the service year; present it as a close second."
+  key_lessons:
+    - "Fix the weakness that leaves the biggest unanswered question, not the most measurable one."
+    - "A gap year is valuable when it produces specific evidence you can describe and reflect on."
+    - "Set MCAT retake criteria before studying, based on practice performance."
+    - "Doubling down on an existing strength is a real cost when other gaps remain."
+    - "Write down what would change your plan, and check those conditions on a schedule."
+
+sections:
+  - type: callout
+    kind: fiction
+    body: |
+      Wesley Haddad, his college, his city and every position described here are fictional.
+      Real positions vary widely in pay, training, hours and availability.
+
+  - type: dossier
+    heading: Applicant APL-062 — Wesley Haddad (fictional)
+    step: present
+    metrics:
+      - {label: Status, value: "Senior, graduating May 2027"}
+      - {label: Major, value: "Neuroscience, small liberal arts college"}
+      - {label: GPA, value: "3.58 overall / 3.49 science (3.21 → 3.86 trend)"}
+      - {label: MCAT, value: "506 (126/127/126/127)"}
+      - {label: Research, value: "950 h, EEG lab; poster"}
+      - {label: Clinical, value: "60 h wayfinding desk + 25 h shadowing"}
+      - {label: Service, value: "40 h, sporadic"}
+    body: |
+      Can live rent-free with his parents in Ashford (fictional), a mid-sized city with a
+      regional medical center, an inpatient rehabilitation unit and two community health
+      centers. About $6,000 in savings; about $18,000 in federal loans (has not looked up
+      repayment timing). Shared family car. His advisor suggested he not apply in the cycle that
+      opens right after graduation, so the plan below applies roughly one year after graduation.
+
+  - type: text
+    heading: Four potential weaknesses, in his own words and on paper
+    step: present
+    body: |
+      1. **Thin clinical exposure.** Sixty hours directing visitors (no patient care) and two
+         weeks shadowing a neurologist. "I don't actually know what a doctor's day looks like
+         outside a fifteen-minute clinic visit."
+      2. **MCAT below his own goal.** 506 against a self-set goal of 510+, for which he has no
+         school-specific reason. Last four practice exams: 505, 509, 507, 510. He tested a week
+         after a grant-deadline crunch while working full time in the lab.
+      3. **Motivation unclear.** His personal statement draft opens with "The human brain
+         contains roughly 86 billion neurons." Two paragraphs cover his grandfather's stroke and
+         aphasia; the most vivid person in them is the speech-language pathologist, not a
+         physician. He cannot yet say why physician rather than SLP, neuropsychologist or
+         researcher.
+      4. **Limited service.** Forty hours over three years, all one-day events.
+
+      **Strengths:** a strong upward GPA trend, 950 hours of research with real responsibility,
+      steady paid work, leadership with concrete output (a speaker series, a middle-school
+      outreach afternoon).
+
+      His instinct: "I'd rather fix the MCAT first. Everything else feels vague." His PI has
+      offered a full-time research assistant job. "The research job is the easy yes. That's
+      partly why I don't trust it."
+
+  - type: questions
+    heading: Before comparing plans
+    step: reason
+    items:
+      - "Rank Wesley's four weaknesses by importance. What is your ranking based on?"
+      - "Which weakness would a reader notice first? Which would they find hardest to look past?"
+      - "Is a 506 with practice scores of 505–510 a strong case for retaking? What would make it one?"
+      - "Can a better personal statement fix unclear motivation? What would have to happen first?"
+      - "What does the research job add that his application does not already show?"
+
+  - type: text
+    heading: Ranking the weaknesses for this applicant
+    step: analysis
+    reveal: true
+    body: |
+      **1. Motivation and clinical exposure (one problem, not two).** A reader cannot evaluate
+      whether Wesley understands the work of a physician, because he has barely observed it, and
+      his essay's most admired professional is an SLP. This is the largest unanswered question in
+      the file, and no amount of rewriting fixes it: the essay can only be as specific as the
+      experiences behind it. It is also the weakness with the most *educational* value for him,
+      since he genuinely does not know whether he wants this job.
+
+      **2. Service.** Forty sporadic hours leaves "service orientation" mostly unsupported. Less
+      urgent than clinical exposure, but easy to address alongside it with one sustained weekly
+      commitment.
+
+      **3. MCAT.** A 506 is below his goal, but his practice scores (505–510) suggest his true
+      range is not far above it. A retake carries real cost (months of study) and uncertain gain.
+      It deserves a decision rule, not a year.
+
+      **Not a weakness to spend the year on:** research. He already has 950 hours and a poster.
+      A further year in the lab would strengthen what readers already believe.
+
+      **Competing interpretation:** some advisors would rank the MCAT first because it is a
+      visible number that some schools may screen on. That is a reasonable concern; the
+      recommendation below handles it with a time-boxed retake decision rather than ignoring it.
+
+  - type: table
+    heading: Four gap-year plans compared
+    step: analysis
+    reveal: true
+    caption: "All positions are generic descriptions, not real programs. Pay, training requirements, hours and availability vary by employer and region and are Unknown for Ashford. 'Cost' includes opportunity cost."
+    columns: [Plan, "Weakness it addresses", "What it does not address", Cost, Risk, "Evidence it would generate"]
+    rows:
+      - ["**1. Full-time clinical scribe** (ED or hospital medicine), plus weekly service", "Clinical exposure; motivation (sees physician reasoning and work at length); with the service add-on, service", "Hands-on patient care (scribes document, they don't treat); MCAT unless studied for separately", "Paid, typically modest hourly wage (varies; Unknown locally). Living at home makes it workable.", "Low-moderate: role is observational; shift work can crowd out MCAT study; positions may not be available", "Hundreds of hours observing clinical decisions; specific stories about physician work; a supervising clinician who knows his work; a sustained service commitment"]
+      - ["**2. Clinical research coordinator** (e.g., stroke or neurology trials at the regional medical center)", "Some patient contact (screening, consent, follow-up visits); fits his neuro interest", "Motivation for physician work specifically (he would see trials, not care); service; reinforces an existing strength", "Paid; often more than scribing (varies; Unknown)", "Moderate: patient contact varies widely by position; easy to end up doing mostly data and regulatory work", "Clinical-research skills, probably a strong letter; patient interactions only if the role includes them"]
+      - ["**3. Service year at a community health center** (patient navigation / community health work, stipend-based)", "Service; clinical-adjacent patient contact; tests motivation by showing barriers to care", "Physician work up close (may see little of it); MCAT; physician letter less likely", "Stipend-based, often low (amount Unknown); living at home matters", "Moderate: placement may be largely administrative; low income for a year with loans", "Sustained service with specific patients; insight into access and systems; navigation stories"]
+      - ["**4. MCAT retake + part-time barista job + some volunteering**", "MCAT (if score improves)", "Clinical exposure, motivation and service mostly unaddressed; little new to write about", "Low income; test fees; study materials", "High: practice range (505–510) suggests the score may not move much; even a better score leaves the main question open", "A second score (possibly higher, possibly not); little else"]
+
+  - type: text
+    heading: Considered and set aside — postbaccalaureate or special master's program
+    step: analysis
+    reveal: true
+    body: |
+      Academic-record programs (postbac coursework, special master's programs) are designed
+      mainly for applicants whose coursework does not yet show readiness. Wesley's GPA has a
+      strong upward trend (3.86 junior year, 3.80 senior fall), so his academic record is not
+      his main gap. These programs typically carry substantial tuition (varies by program) and
+      would not address clinical exposure, motivation or service. They would become relevant
+      only if his record changed or an advisor identified a specific academic concern.
+
+  - type: text
+    heading: The recommendation — and what would change it
+    step: analysis
+    reveal: true
+    body: |
+      **Recommended: Plan 1 (full-time clinical scribe) + one sustained weekly service
+      commitment, with a time-boxed MCAT decision in senior spring.**
+
+      Why this gives Wesley the greatest educational and strategic value:
+
+      - **It tests the question he cannot answer.** Scribing puts him beside physicians for full
+        shifts, documenting their reasoning. If he still wants this work after months of it, his
+        essay will be able to say why with specific evidence. If he doesn't, he learns that
+        before applying, which is just as valuable.
+      - **The service commitment covers the second gap** without a second job. A weekly role
+        with direct contact (for example at the inpatient rehabilitation unit's volunteer
+        program or a community health center, if such roles exist; availability Unknown) gives
+        him one sustained, people-facing commitment. A rehabilitation setting would also let him
+        see SLPs, therapists and physicians side by side, which speaks to his real uncertainty.
+      - **It is financially workable** because he lives at home.
+      - **The MCAT gets a rule, not a year** (see decision tree).
+
+      **Close second: Plan 3 (service year).** It addresses service more strongly and may test
+      motivation through patients' barriers to care, but it shows less of physician work, which is
+      his most specific unanswered question.
+
+      **This recommendation would change if:**
+
+      1. **Senior-spring practice exams average clearly above 510.** Retake early (before starting
+         full time) and keep Plan 1.
+      2. **No scribe position is available in Ashford.** Look for other paid patient-facing roles
+         (patient care technician, nursing assistant; training requirements vary by state), or
+         take Plan 3.
+      3. **Early shadowing in the rehab unit draws him toward SLP or rehabilitation work.** Pause
+         the medical application plan; explore those careers directly. That would be a good
+         outcome of the year, not a failure.
+      4. **A clinical research coordinator role turns out to be mostly patient-facing** (for
+         example, enrolling and following stroke patients) and he finds he is drawn to
+         physician-scientist work. Plan 2 then addresses both clinical exposure and a clarified
+         motivation.
+      5. **Income needs are higher than expected** once he checks loan repayment. Choose the
+         better-paying clinical role and keep service smaller but steady.
+      6. **His academic record were the main weakness** (it is not). Then a postbac or special
+         master's program would move up.
+
+  - type: decision_tree
+    heading: "The MCAT retake decision (set the rule before you study)"
+    step: analysis
+    reveal: true
+    root:
+      question: "After 6–8 weeks of targeted review in senior spring, what do his full-length practice exams show?"
+      options:
+        - label: "Consistently and clearly above his previous range (e.g., several at 511+)"
+          node:
+            question: "Has he checked how the schools he is likely to apply to treat multiple scores? (Policies vary.)"
+            options:
+              - label: "Yes, and a retake is reasonable for his list"
+                result: |
+                  Retake shortly after graduation, before starting full-time work. Do not let
+                  study bleed into the first months of the clinical job.
+              - label: "Not yet"
+                result: "Check first, using each school's current published information. Then decide."
+        - label: "Still in the 505–510 range"
+          result: |
+            Do not retake now. A retake in the same range adds a score without adding
+            information. Put the year into clinical work and service, and build a school list
+            appropriate to a 506 with an advisor. Revisit only if circumstances change.
+        - label: "Mixed (one high score, others in range)"
+          result: |
+            Treat as "not yet." Extend review only if it does not delay the start of clinical
+            work; otherwise apply with the current score.
+
+  - type: timeline
+    heading: Month-by-month plan (recommended path) relative to a generic cycle
+    step: improve
+    reveal: true
+    items:
+      - when: "Senior spring: January"
+        title: "Decide and apply for positions"
+        body: |
+          Decline or defer the research-assistant offer (ask his PI whether it could stay open;
+          unknown). Apply for scribe positions in Ashford. Start a 6–8 week MCAT review focused on
+          his weaker sections, with a practice exam schedule.
+      - when: "February–March"
+        title: "MCAT checkpoint; start service"
+        body: |
+          Full-length practice exams; apply the retake rule. Contact the rehabilitation unit and a
+          community health center about weekly volunteer roles for the summer onward. Ask Dr.
+          Lindqvist and one professor whether they would write letters next year.
+      - when: "April–May"
+        title: "Finish college; retake only if the rule says so"
+        body: |
+          Graduate in May. If retaking, test soon after graduation. Begin keeping a weekly log of
+          specific observations (what a clinician decided, why, what surprised him).
+      - when: "June (gap year month 1)"
+        title: "Start scribe training"
+        body: "Training and first shifts. Start the weekly service role."
+      - when: "July–August (months 2–3)"
+        title: "Settle in; observe deliberately"
+        body: |
+          Learn the documentation workflow. Note situations where he is unsure of the rules (his
+          old pattern from the wayfinding desk) and what he does now instead.
+      - when: "September–October (months 4–5)"
+        title: "Test the motivation question honestly"
+        body: |
+          Spend a few hours observing in the rehabilitation unit (SLP, therapists, physiatry) if
+          the volunteer program permits. Write a one-page answer: why physician, specifically?
+          If the honest answer is "I'm not sure," that is the trigger to revisit the plan.
+      - when: "November–December (months 6–7)"
+        title: "Build the school list and request letters"
+        body: |
+          With an advisor, build a list that fits his MCAT, GPA trend and interests, using each
+          school's current published information. Request letters (PI, professor, a clinician
+          supervisor who has seen his work if possible). Confirm each school's letter
+          requirements; they vary.
+      - when: "January–February (months 8–9)"
+        title: "Rewrite the personal statement from the new evidence"
+        body: |
+          Start from his log, not from the "86 billion neurons" opening. Draft Work/Activities
+          entries. Ask what he can now say about physician work that he could not a year ago.
+      - when: "March–April (months 10–11)"
+        title: "Finalize the application"
+        body: |
+          Finish essays and descriptions; collect transcripts. Keep working and keep the service
+          commitment steady.
+      - when: "Late spring (cycle opens; month 12)"
+        title: "Submit the primary application"
+        body: |
+          The primary application typically opens in late spring; check the current cycle's
+          dates. Submit when the application is complete and strong; ask an advisor how timing
+          matters for his particular schools.
+      - when: "Summer (cycle months 1–3)"
+        title: "Secondaries while working"
+        body: "Complete secondaries promptly while continuing shifts and service. Reuse the log for school-specific prompts."
+      - when: "Fall–winter (second gap year)"
+        title: "Interviews; keep working"
+        body: |
+          Interviews while continuing clinical work and service; the work continues to generate
+          material for update letters if schools accept them (policies vary).
+      - when: "Spring (second gap year)"
+        title: "Decisions and next steps"
+        body: |
+          If accepted, plan the transition. If not, the same year has prepared him for a
+          stronger reapplication (see the reapplication roadmaps).
+
+  - type: text
+    heading: What generalizes
+    step: generalize
+    body: |
+      1. **List the questions your file leaves a reader unable to answer.** Rank weaknesses by
+         that, not by how easily you can measure progress.
+      2. **Combine weaknesses that share a cause.** Wesley's clinical exposure and motivation are
+         one problem; one plan addresses both.
+      3. **Count the cost of the easy yes.** Strengthening what readers already believe has an
+         opportunity cost.
+      4. **Give the MCAT a rule.** Decide in advance what practice performance would justify a
+         retake, and check how your schools treat multiple scores.
+      5. **Write down what would change your plan**, and check it at fixed points.
+      6. **A gap year can answer "should I do this?" as well as "how do I get in?"** Both are
+         good outcomes.
+
+  - type: callout
+    kind: principle
+    body: |
+      A purposeful gap year produces specific evidence for the biggest open question in your
+      application. Choose the plan by the question it answers, then make sure you will be able to
+      describe what you saw, did and decided.
