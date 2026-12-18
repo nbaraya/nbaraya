@@ -1,0 +1,19 @@
+{
+  "name": "mercor-auto-apply",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Finds Mercor listings that fit your profile and submits the one-tap applications.",
+  "scripts": {
+    "setup": "npm install && npx playwright install chromium",
+    "login": "node apply.mjs login",
+    "profile": "node apply.mjs profile",
+    "discover": "node apply.mjs discover",
+    "dry-run": "node apply.mjs apply --dry-run",
+    "apply": "node apply.mjs apply"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "playwright": "^1.51.0"
+  }
+}
