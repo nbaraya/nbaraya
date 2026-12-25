@@ -1,0 +1,12 @@
+Mean and minimum coverage (%) over true sensitivity 0.80 to 0.99, 191 values
+20 | Wald: mean 76.4 min 18.2 | Wilson: mean 95.7 min 89.9 | Clopper-Pearson: mean 98.4 min 96.1
+30 | Wald: mean 82.5 min 26.0 | Wilson: mean 95.5 min 89.9 | Clopper-Pearson: mean 98.0 min 95.6
+50 | Wald: mean 87.6 min 39.5 | Wilson: mean 95.4 min 89.5 | Clopper-Pearson: mean 97.5 min 95.3
+100 | Wald: mean 91.6 min 63.3 | Wilson: mean 95.2 min 92.1 | Clopper-Pearson: mean 96.9 min 95.1
+200 | Wald: mean 93.3 min 80.0 | Wilson: mean 95.2 min 93.3 | Clopper-Pearson: mean 96.4 min 95.0
+500 | Wald: mean 94.3 min 87.1 | Wilson: mean 95.0 min 93.5 | Clopper-Pearson: mean 95.9 min 95.2
+P(every case detected | sensitivity 0.95, n=30) = 21.5%
+P(every case detected | sensitivity 0.95, n=50) = 7.7%
+P(every case detected | sensitivity 0.95, n=100) = 0.6%
+Wald coverage at sensitivity 0.95: n=20: 63.9%, n=30: 78.2%, n=50: 92.0%, n=100: 87.7%, n=200: 92.6%, n=500: 93.2%
+Smallest n from which Wald coverage at sensitivity 0.95 stays at or above 93% (to n=1000): 526

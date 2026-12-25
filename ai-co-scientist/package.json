@@ -1,0 +1,30 @@
+{
+  "name": "ai-co-scientist",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A human-in-the-loop team of research agents: question to submission-ready manuscript.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "demo": "DEMO=1 node server.js",
+    "test": "CROSSREF_GAP_MS=0 node --test test/*.test.js",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "docx": "^9.21.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
