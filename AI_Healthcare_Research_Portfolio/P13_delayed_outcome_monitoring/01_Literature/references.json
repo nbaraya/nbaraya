@@ -267,12 +267,12 @@
  {
   "key": "yin2026",
   "authors": [
-   "Aaron Ontoyin Yin",
-   "Kelvin Amoaba",
-   "Zakari Salifu",
-   "Yigit Ihlamur",
-   "Fuat Alican",
-   "Ben Griffin"
+   "Yin AO",
+   "Amoaba K",
+   "Salifu Z",
+   "Ihlamur Y",
+   "Alican F",
+   "Griffin B"
   ],
   "title": "Drift or Immaturity? Correcting for Maturity Matters; Learning a Young Cohort's Own Speed Rarely Helps",
   "journal": "arXiv preprint",
@@ -286,7 +286,7 @@
  {
   "key": "solozobov2026",
   "authors": [
-   "Oleg Solozobov"
+   "Solozobov O"
   ],
   "title": "Evidence Sufficiency Under Delayed Ground Truth: Proxy Monitoring for Risk Decision Systems",
   "journal": "arXiv preprint",
@@ -300,7 +300,7 @@
  {
   "key": "dong2026",
   "authors": [
-   "Zhe Dong"
+   "Dong Z"
   ],
   "title": "When Early Offline Evaluation Rejects Better Conversion Models",
   "journal": "arXiv preprint",
@@ -314,12 +314,12 @@
  {
   "key": "fengcmi2022",
   "authors": [
-   "Jean Feng",
-   "Alexej Gossmann",
-   "Gene Pennello",
-   "Nicholas Petrick",
-   "Berkman Sahiner",
-   "Romain Pirracchio"
+   "Feng J",
+   "Gossmann A",
+   "Pennello G",
+   "Petrick N",
+   "Sahiner B",
+   "Pirracchio R"
   ],
   "title": "Monitoring machine learning (ML)-based risk prediction algorithms in the presence of confounding medical interventions",
   "journal": "arXiv preprint",
@@ -333,8 +333,8 @@
  {
   "key": "prati2026",
   "authors": [
-   "Ronaldo C. Prati",
-   "Elaine Ribeiro de Faria"
+   "Prati RC",
+   "de Faria ER"
   ],
   "title": "A Temporal Algebraic Framework for Data Stream Evaluation Under Delayed Labels and Distribution Shifts",
   "journal": "arXiv preprint",
@@ -348,10 +348,10 @@
  {
   "key": "franck2025",
   "authors": [
-   "Christopher T. Franck",
-   "Anne R. Driscoll",
-   "Zoe Szajnfarber",
-   "William H. Woodall"
+   "Franck CT",
+   "Driscoll AR",
+   "Szajnfarber Z",
+   "Woodall WH"
   ],
   "title": "Monitoring the calibration of probability forecasts with an application to concept drift detection involving image classification",
   "journal": "arXiv preprint",

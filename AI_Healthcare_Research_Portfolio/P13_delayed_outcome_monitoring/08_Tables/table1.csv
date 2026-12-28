@@ -1,0 +1,9 @@
+,Readmission within 30 days,"In-hospital death, ICU"
+Source records,"101,766","8,000"
+Eligible patients,"69,973","8,000"
+Training / calibration,"34,986 / 13,995","2,800 / 1,200"
+Held-out pool (events),"20,992 (1,925)","4,000 (568)"
+"Event rate, %",9.2,14.2
+AUROC,0.64,0.86
+Observed:expected,1.04,1.06
+Calibration slope,0.88,1.04

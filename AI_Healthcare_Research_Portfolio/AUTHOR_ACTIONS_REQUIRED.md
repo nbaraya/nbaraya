@@ -8,4 +8,5 @@
 7. **Confirm journal rules and fees** on the journal's site (see `PUBLICATION_STRATEGY.md`).
 8. **Decide on a language-model budget** for P16, P18 and P19. Nothing has been spent.
 9. **P02: read Singh and Kaur (doi 10.1109/lsens.2026.3760465) in full.** It uses the same data; only the abstract was read.
-10. **Consider co-authors**: a cardiologist for P01 and P14, a quality-measurement expert for P07, a statistician for P08 and P13.
+10. **P13: judge whether the assumed reporting delays are realistic**, ideally with time-stamped outcomes from a hospital.
+11. **Consider co-authors**: a cardiologist for P01 and P14, a quality-measurement expert for P07, a statistician for P08 and P13.

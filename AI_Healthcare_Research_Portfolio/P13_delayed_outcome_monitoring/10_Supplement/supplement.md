@@ -1,11 +1,11 @@
-# Supplementary tables
+# Supplement
 
-Scenario codes: casemix, sicker patients; vol_up/vol_down, volume x1.5/x0.67; faster/slower, mean lag 1/15 days; asc_up/asc_down, event capture 100%/75%; step15 etc., odds ratio 1.5; feed, half of predictions swapped. 95% simulation intervals in brackets.
+Scenario codes: casemix, sicker patients; vol_up/vol_down, volume ×1.5/×0.67; faster/slower, mean lag 1/15 days; asc_up/asc_down, event capture 100%/75%; step15 etc., odds ratio 1.5; feed, half of predictions swapped. Brackets: 95% simulation intervals.
 
 **Table S1. False-alarm probability within 365 days (%), ICU mortality model, 10 patients per day, events recorded first.**
 
 | Scenario | Chart | Oracle | Complete-case | Maturity window | Delay-adjusted |
-|---|---|---|---|---|---|
+|--------------------|----------|----------|----------|----------|----------|
 | none | cusum | 11.7 (10.2 to 13.3) | 9.9 (8.5 to 11.5) | 10.3 (8.8 to 12.1) | 10.2 (8.7 to 12.0) |
 | none | oe | 10.1 (8.6 to 11.8) | 9.7 (8.4 to 11.4) | 9.5 (8.0 to 10.9) | 9.6 (7.9 to 11.4) |
 | casemix | cusum | 26.9 (24.4 to 28.9) | 29.6 (26.8 to 32.6) | 22.1 (20.0 to 24.6) | 23.5 (20.9 to 26.1) |
@@ -23,10 +23,10 @@ Scenario codes: casemix, sicker patients; vol_up/vol_down, volume x1.5/x0.67; fa
 | asc_down | cusum | 9.4 (7.8 to 10.7) | 2.9 (2.2 to 3.7) | 1.9 (1.2 to 2.5) | 1.1 (0.7 to 1.7) |
 | asc_down | oe | 9.9 (8.4 to 11.8) | 1.7 (1.1 to 2.4) | 1.8 (1.1 to 2.5) | 0.6 (0.3 to 1.0) |
 
-**Table S2. Deterioration alarmed within 90 days (%) and median days to alarm, 30 patients per day, readmission model, events recorded first.**
+**Table S2. Deterioration alarmed within 90 days (%) and median days to alarm, readmission model, 30 patients per day, events recorded first.**
 
 | Scenario | Chart | Oracle | Complete-case | Maturity window | Delay-adjusted |
-|---|---|---|---|---|---|
+|--------------------|----------|----------|----------|----------|----------|
 | step15 | cusum | 99.9 (99.8 to 100.0); median 22 | 97.2 (96.4 to 97.9); median 50 | 92.4 (91.1 to 93.6); median 66 | 98.8 (98.0 to 99.2); median 48 |
 | step15 | oe | 100.0 (99.9 to 100.0); median 31 | 98.0 (97.3 to 98.7); median 51 | 86.3 (84.8 to 88.1); median 76 | 98.2 (97.6 to 98.8); median 49 |
 | step125 | cusum | 72.2 (69.9 to 74.8); median 57 | 43.8 (41.2 to 46.7); median 101 | 37.1 (34.6 to 40.1); median 106 | 52.9 (50.0 to 55.7); median 86 |
@@ -50,11 +50,22 @@ A median of 365 means that at least half of streams never alarmed.
 
 **Table S3 (post hoc). False-alarm probability (%) by new mean label lag, no deterioration.** Baseline mean lag is 5 days.
 
-| Mean lag | Chart | Oracle | Complete-case | Maturity window (43 d) | Delay-adjusted | Non-events / events captured by day 43 |
-|---|---|---|---|---|---|---|
+| Mean lag | Chart | Oracle | Complete-case | Maturity window (43 d) | Delay-adjusted | Non-events / events arrived by day 43 |
+|----------------------------|----------|----------|----------|----------|----------|----------|
 | 7 | cusum | 9.6 | 9.6 | 33.6 | 9.7 | 88% / 98% |
 | 7 | oe | 11.5 | 24.1 | 45.5 | 2.6 | 88% / 98% |
 | 10 | cusum | 8.7 | 12.4 | 92.5 | 13.5 | 74% / 93% |
 | 10 | oe | 9.8 | 60.1 | 98.8 | 0.6 | 74% / 93% |
 | 15 | cusum | 9.8 | 17.5 | 100.0 | 38.6 | 56% / 83% |
 | 15 | oe | 10.8 | 97.8 | 100.0 | 0.5 | 56% / 83% |
+
+**Table S4 (post hoc). Learned-delay CUSUM: false alarms over time after labels slow (cumulative %).**
+
+| Chart | Setting | Day 30 | Day 45 | Day 60 | Day 75 | Day 90 | Day 120 | Day 180 | Day 365 |
+|----------------------------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
+| known_cusum | none | 1.0 | 1.7 | 2.2 | 2.4 | 3.1 | 3.9 | 5.3 | 9.8 |
+| known_cusum | slower | 0.5 | 0.5 | 13.6 | 27.5 | 30.6 | 32.4 | 34.2 | 39.0 |
+| learned_cusum | none | 1.2 | 1.8 | 2.4 | 2.8 | 3.3 | 4.0 | 5.0 | 9.1 |
+| learned_cusum | slower | 0.5 | 0.5 | 20.1 | 30.3 | 33.4 | 34.2 | 36.2 | 41.3 |
+
+Estimated share of recorded non-events arriving by day 43 after the slowdown (true value before, 96%; after, 56%): day 45, 96%; day 60, 90%; day 75, 81%; day 90, 71%; day 105, 60%; day 120, 57%.

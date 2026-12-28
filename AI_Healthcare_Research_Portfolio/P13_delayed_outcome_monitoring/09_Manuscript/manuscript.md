@@ -1,26 +1,30 @@
 # How long can a clinical risk model deteriorate unnoticed when outcomes arrive late? A simulation study of delayed and incomplete labels
 
-Naman Baraya, Washington University School of Medicine in St. Louis
+**Naman Baraya**
+Washington University School of Medicine in St. Louis, St. Louis, Missouri, USA
+Correspondence: [AUTHOR TO CONFIRM]
 
-*Running title:* Monitoring clinical AI with delayed outcomes
+**Alternative titles:** (1) Monitoring clinical AI when outcomes arrive late: what speed costs in robustness. (2) Alarm limits for clinical AI depend on how outcomes are recorded.
+
+**Keywords:** clinical prediction models; model monitoring; calibration drift; reporting delay; statistical process control; simulation
 
 ## Abstract
 
-**Background.** Hospitals check deployed risk models against patient outcomes, but outcomes arrive late, events and non-events arrive at different times, and some never arrive. Using partial follow-up is known to detect change sooner than waiting. What that speed costs when hospital operations change is less clear.
+**Background.** Hospitals check deployed risk models against outcomes, but outcomes arrive late and some never arrive. Using partial follow-up detects deterioration sooner than waiting. What this costs when hospital operations change is unclear.
 
-**Methods.** We trained models for 30-day readmission (69,973 patients) and intensive care mortality (8,000 patients) on public data. Held-out patients were resampled into simulated daily streams; dates, label delays, missing labels and deterioration were all simulated. Cumulative sum (CUSUM) and rolling observed:expected charts used labels received so far (complete-case), a fixed maturity window, or a delay-adjusted likelihood. All limits gave a 10% yearly false-alarm probability while operations were stable. The primary outcome was mean time to detect a 1.5-fold rise in the odds of the outcome.
+**Methods.** We trained readmission (69,973 patients) and intensive care mortality (8,000 patients) models on public data and resampled held-out patients into simulated streams. All dates, delays, missing labels and deterioration were simulated. Cumulative sum (CUSUM) charts used labels received so far (complete-case), a 43-day maturity window, or a delay-adjusted likelihood. Limits gave 10% yearly false-alarm probability under stable operation. The primary outcome was mean time to detect a 1.5-fold rise in outcome odds.
 
-**Results.** At 30 patients per day, the maturity-window CUSUM took 68.0 days and the delay-adjusted CUSUM 49.4, a difference of 18.6 days (95% CI 17.7 to 19.4). A chart with instant labels took 24.0. Raising volume tenfold cut that instant-label time from 54.5 to 9.1 days but left the extra time due to late labels (label cost) of the delay-adjusted chart at 24.6 to 27.6 days. With no deterioration, slower labels caused false alarms in 100% of maturity-window (43-day) streams, higher volume in 31.8% of complete-case streams, and better event capture in 50.4% to 58.1% of streams across the three label-based CUSUMs. A post hoc 75-day window CUSUM had no material rise in false alarms except after better event capture, but took 99.2 days.
+**Results.** At 30 patients per day, detection took 68.0 days with the maturity window and 49.4 with delay adjustment (difference 18.6, 95% CI 17.7 to 19.4), against 24.0 with instant labels. Higher volume shortened evidence accumulation but not the wait for labels. Without deterioration, slower labels caused false alarms in 100% of maturity-window and 38.6% of delay-adjusted streams, higher volume in 31.8% of complete-case streams, and better event capture in 50.4% to 58.1% across all three. In post hoc analyses, learning the delay from recorded dates did not prevent false alarms under slower labels (41.3%); a 75-day window did (12.1%), but detection took 99.2 days.
 
-**Conclusions.** In these simulations, matched false-alarm rates held only while label reporting stayed stable. Reporting speed and completeness should be monitored alongside the model.
+**Conclusions.** In these simulations, false-alarm rates matched under stable reporting diverged when reporting changed. Reporting speed and completeness should be monitored alongside the model.
 
 ## Introduction
 
 A hospital that deploys a risk model needs to know when the model stops being right. Calibration, the agreement between predicted and observed risk, can worsen over years even when a model still ranks patients well [1]. Continual monitoring is therefore widely recommended [2], although a recent review found that the design of monitoring systems is seldom justified by how well they perform [3].
 
-Most methods for detecting calibration drift start when the outcome is known [4,5]. In practice there is a gap. A readmission is recorded on the day the patient returns, but the absence of a readmission is only certain after 30 days. A death outside hospital may appear months later, through a registry, or never. During this gap a team has three options: analyse the labels it has, wait until nearly all labels are in, or model the delay.
+Most methods for detecting calibration drift start when the outcome is known [4, 5]. In practice there is a gap. A readmission is recorded on the day the patient returns, but the absence of a readmission is only certain after 30 days. A death outside hospital may appear months later, through a registry, or never. During this gap a team has three options: analyse the labels it has, wait until nearly all labels are in, or model the delay.
 
-Parts of this problem are solved. Risk-adjusted cumulative sum (CUSUM) charts are established for surgical and hospital outcomes [6,7]. Time-to-event versions use partial follow-up [8,9]. Steiner and Jones compared charts with the same false-alarm behaviour in a cardiac surgery example: charts that updated continuously signalled a doubling of the odds of death after a median of 56 to 62 days, against 77 days for a chart that waited 30 days for each patient [10]. Outbreak surveillance has similar corrections for reporting delay [11,12], and online advertising has models for delayed conversions [13]. Recent preprints show that immature labels can be mistaken for drift [14], that delay corrections can mislead comparisons of two models [15], that delayed labels bias stream metrics [16], and that monitoring without labels cannot see a change confined to the outcome [17].
+Parts of this problem are solved. Risk-adjusted cumulative sum (CUSUM) charts are established for surgical and hospital outcomes [6, 7]. Time-to-event versions use partial follow-up [8, 9]. Steiner and Jones compared charts with the same false-alarm behaviour in a cardiac surgery example: charts that updated continuously signalled a doubling of the odds of death after a median of 56 to 62 days, against 77 days for a chart that waited 30 days for each patient [10]. Outbreak surveillance has similar corrections for reporting delay [11, 12], and online advertising has models for delayed conversions [13]. Recent preprints show that immature labels can be mistaken for drift [14], that delay corrections can mislead comparisons of two models [15], that delayed labels bias stream metrics [16], and that monitoring without labels cannot see a change confined to the outcome [17].
 
 These comparisons mostly set and test the alarm limit under one stable reporting process. Hospitals are not stable. Admissions rise, a coding backlog develops, or a new data feed captures events that used to be missed. None of these means the model has deteriorated, but each changes which labels have arrived.
 
@@ -30,7 +34,7 @@ We asked three questions. How long does deterioration go undetected under each s
 
 ### Design
 
-This is a simulation study built on real patients and real model predictions, reported with reference to published guidance for simulation studies [18]. The scenarios, primary outcome and primary contrast were fixed in a version-controlled internal protocol before any stream was simulated. The protocol was not publicly registered. Three later additions are listed in it: two post hoc analyses, identified below, and a note that one planned misspecified chart is algebraically identical to a chart already included.
+This is a simulation study built on real patients and real model predictions, reported with reference to published guidance for simulation studies [18]. The scenarios, primary outcome and primary contrast were fixed in a version-controlled internal protocol before any stream was simulated. The protocol was not publicly registered. Later additions are listed in it with dates: three post hoc analyses, identified below, and a note that one planned misspecified chart is algebraically identical to a chart already included.
 
 ### Patients and models
 
@@ -79,7 +83,7 @@ In the primary scenario the maturity-window CUSUM detected deterioration after a
 
 The complete-case CUSUM was almost as fast as the delay-adjusted CUSUM (51.4 days; difference 2.0 days, 95% CI 1.2 to 2.7). This has a simple explanation. If the delay and the chance of recording are the same for events and non-events, a waiting patient carries no information and the two charts are identical. When they differ but remain stable, much of the resulting bias is absorbed when the limit is set. The gap was larger when events were reported late (9.0 days, 95% CI 7.9 to 10.0) and for a small deterioration (20.7 days, 95% CI 17.1 to 23.7).
 
-Adjustment was not always faster. With late-reported events, the adjusted O:E chart was slower than the maturity-window O:E chart by 4.0 days (95% CI 0.5 to 7.6), because few recent events had been recorded and the ratio was unstable.
+Adjustment was not always faster. With late-reported events, the adjusted O:E chart was slower than the maturity-window O:E chart by 4.0 days (95% CI 0.5 to 7.6), probably because few recent events had been recorded and the ratio was unstable.
 
 ### Evidence time and label cost
 
@@ -105,31 +109,39 @@ When capture of events fell to 75% at the time of deterioration, mean detection 
 
 No chart detected the feed failure in the readmission model: alarms were raised in 9.9% to 10.7% of CUSUM streams. Mixing up patients' predictions leaves total observed and expected events in balance.
 
-### Wrong delay models and a longer window
+### Wrong delay models
 
 With limits recalculated, ignoring administrative lag or assuming complete recording cost the delay-adjusted CUSUM little (51.2 and 50.2 days, against 49.4). With the limit taken from the correct model instead, ignoring the lag raised the false-alarm probability to 21.4% and assuming complete recording lowered it to 2.6%.
 
-After seeing the failure under slower labels, we tested a 75-day window, long enough for 97% of recorded non-events even with the longer lag. This analysis was post hoc. Its false-alarm probability was 12.1% with slower labels, 9.8% with faster labels and 10.3% with higher volume. Improved event capture still caused false alarms (47.4%). Mean detection time was 99.2 days, twice that of the delay-adjusted CUSUM.
+### Two possible remedies
+
+Both analyses in this section were post hoc.
+
+**Learning the delay.** The delay-adjusted charts above assumed a fixed delay distribution. We tested a version that estimates it each day from the arrival dates of the last 60 days, separately for events and non-events, with the standard correction for recent patients whose labels have not had time to arrive. The window length was fixed in writing beforehand and no other was tried; 1,000 streams were used per setting. In stable operation it cost little: mean detection time was 52.1 days, 2.6 days (95% CI 1.9 to 3.5) longer than with the delay known. It did not solve the problem of slower labels (Table 4). The CUSUM gave false alarms in 41.3% (95% CI 37.2 to 46.8) of streams, compared with 39.0% for the fixed version. The reason is timing. Non-events are not confirmed for at least 30 days, so a slowdown in their labels cannot be seen, let alone learned, before then. Sixty days after the slowdown the estimated share of non-events arriving by day 43 was still 90%, against a true 56%, and it took about 120 days to converge. Most of the false alarms came earlier: 20.1% of streams had alarmed by day 60 and 33.4% by day 90.
+
+Learning helped the O:E chart more. With faster labels its false alarms fell from 62.6% to 12.4%. With slower labels and real deterioration, mean detection time fell from 301.3 to 80.2 days, although without deterioration its false alarms rose from 0.7% to 32.7%. Learning made little difference when event capture improved (53.3% for the CUSUM). It could not have: the share of events that is never recorded cannot be estimated from labels alone, because missing events look the same as events that did not happen.
+
+**A longer window.** After seeing the failure under slower labels, we tested a 75-day window, long enough for 97% of recorded non-events even with the longer lag. Its CUSUM false-alarm probability was 12.1% with slower labels, 9.8% with faster labels and 10.3% with higher volume. Improved event capture still caused false alarms (47.4%). Mean detection time was 99.2 days, twice that of the delay-adjusted CUSUM.
 
 ## Discussion
 
 In these simulated streams, a delay-adjusted chart found a 1.5-fold rise in the odds of an outcome about 19 days sooner than a chart that waited for labels to mature. That result agrees with earlier work in surgery [10] and extends it to machine-learned risk models with incomplete, outcome-dependent labels. It is a confirmation, not a discovery. Two other findings are less familiar.
 
-First, more patients do not shorten the wait for labels. Larger volume made evidence accumulate much faster, but label cost stayed almost constant. A large hospital network that wants faster detection of a 30-day outcome gains more from quicker labels, or from earlier outcomes, than from pooling more sites.
+First, more patients did not shorten the wait for labels. Larger volume made evidence accumulate much faster, but label cost stayed almost constant. A large hospital network that wants faster detection of a 30-day outcome gains more from quicker labels, or from earlier outcomes, than from pooling more sites.
 
 Second, waiting is not automatically the safe choice. A window chosen because 95% of labels arrive within it depends on that remaining true. When non-events are confirmed last, a delay of two extra days removed enough non-events to roughly triple false alarms. The window needs to suit the slowest plausible reporting, not the usual reporting, and in our setting that protection cost about 50 days compared with the delay-adjusted chart.
 
-More generally, matching charts on false alarms, the usual basis of comparison, says little about how they behave when operations change. Each strategy embeds an assumption: complete-case monitoring assumes steady volume and reporting, a maturity window assumes a stable upper limit on delay, and adjustment assumes a known delay distribution. All assume stable capture of events. The last is hard to escape. An improved data feed and a deteriorating model produce the same labels.
+More generally, matching charts on false alarms, the usual basis of comparison, says little about how they behave when operations change. Each strategy embeds an assumption: complete-case monitoring assumes steady volume and reporting, a maturity window assumes a stable upper limit on delay, and adjustment assumes a known delay distribution. Learning the delay from recent dates weakens that last assumption but does not remove it, because a slowdown can only be learned after the slower labels arrive, and by then the alarm may have sounded. All assume stable capture of events. The last is hard to escape. An improved data feed and a deteriorating model produce the same labels.
 
 ### Practical implications
 
-These findings suggest, but do not prove, some steps for monitoring teams. Record when each label arrived, not only its value, and chart the reporting delay and the proportion of patients ever labelled, separately for events and non-events where possible. Before acting on an alarm, check whether volume, turnaround or data sources changed. Recalculate limits after any planned change in outcome capture. For the maturity approach, assess a patient group only when enough of its labels have arrived, not when a fixed number of days has passed. We did not test these steps. Comparing observed with expected events alone is also insufficient, as the undetected feed failure shows; a measure of discrimination or input checks would be needed.
+These findings suggest, but do not prove, some steps for monitoring teams. Record when each label arrived, not only its value, and chart the reporting delay and the proportion of patients ever labelled, separately for events and non-events where possible. Before acting on an alarm, check whether volume, turnaround or data sources changed. When a change in turnaround is planned or detected, pausing or re-basing the chart may be safer than letting it adapt by itself. Recalculate limits after any planned change in outcome capture. For the maturity approach, assess a patient group only when enough of its labels have arrived, not when a fixed number of days has passed. We did not test these steps. Comparing observed with expected events alone is also insufficient, as the undetected feed failure shows; a measure of discrimination or input checks would be needed.
 
 ### Limitations
 
 The largest limitation is that everything about time was simulated. The delay, missingness and change values were chosen to be plausible and were not measured in a hospital. The numbers of days should not be transferred to a real service; the directions and mechanisms are more likely to hold, and can be recomputed for local values with the code. Streams were resampled from one pool per model and lacked seasons, weekdays, clustering, repeat patients and gradual staff adaptation, all of which would add variation and probably false alarms. Operational changes were abrupt and permanent. Clinicians did not respond to predictions; treatment prompted by a model alters the outcomes used to judge it, which needs different methods [21].
 
-The delay-adjusted chart knew the true delay model. In practice it would be estimated, and could be updated when reporting changes, so our results may overstate both its speed and its fragility. We studied only excess events, one CUSUM design and one O:E window. The primary deterioration matched the odds ratio for which the CUSUM was designed, which favours CUSUMs over O:E charts. Missing labels were never recorded; in some systems an unrecorded event is instead filed as a non-event, which we did not simulate. Both datasets are old, public and from the United States, and the readmission model discriminated weakly, although the main results were similar in the stronger mortality model. Our literature search was not a systematic review.
+The main delay-adjusted chart knew the true delay model, which favours it under stable operation. The learned version was tested with one estimator, one window length and abrupt changes only, and it still assumed the correct proportions of labels never recorded; a shorter window, a parametric model or a rule that withholds alarms while the delay is shifting might do better. We studied only excess events, one CUSUM design and one O:E window. The primary deterioration matched the odds ratio for which the CUSUM was designed, which favours CUSUMs over O:E charts. Missing labels were never recorded; in some systems an unrecorded event is instead filed as a non-event, which we did not simulate. Both datasets are old, public and from the United States, and the readmission model discriminated weakly, although the main results were similar in the stronger mortality model. Our literature search was not a systematic review.
 
 ### Conclusion
 
@@ -165,7 +177,7 @@ An AI system (Claude, Anthropic) carried out the literature search, wrote the pr
 2. Feng J, Phillips RV, Malenica I, Bishara A, Hubbard AE, Celi LA, et al. Clinical artificial intelligence quality improvement: towards continual monitoring and updating of AI algorithms in healthcare. npj Digital Medicine. 2022;5:66. doi:10.1038/s41746-022-00611-y
 3. Feng J, Xia F, Singh K, Pirracchio R. Not All Clinical AI Monitoring Systems Are Created Equal: Review and Recommendations. NEJM AI. 2025;2. doi:10.1056/aira2400657
 4. Davis SE, Greevy RA, Lasko TA, Walsh CG, Matheny ME. Detection of calibration drift in clinical prediction models to inform model updating. Journal of Biomedical Informatics. 2020;112:103611. doi:10.1016/j.jbi.2020.103611
-5. Christopher T. Franck, Anne R. Driscoll, Zoe Szajnfarber, William H. Woodall. Monitoring the calibration of probability forecasts with an application to concept drift detection involving image classification. arXiv preprint. 2025. arXiv:2510.25573
+5. Franck CT, Driscoll AR, Szajnfarber Z, Woodall WH. Monitoring the calibration of probability forecasts with an application to concept drift detection involving image classification. arXiv preprint. 2025. arXiv:2510.25573
 6. Steiner SH, Cook RJ, Farewell VT, Treasure T. Monitoring surgical performance using risk-adjusted cumulative sum charts. Biostatistics. 2000;1:441-452. doi:10.1093/biostatistics/1.4.441
 7. Rasmussen TB, Pilgaard Ulrichsen S, Nørgaard M. Use of risk-adjusted CUSUM charts to monitor 30-day mortality in Danish hospitals. Clinical Epidemiology. 2018;10:445-456. doi:10.2147/clep.s157162
 8. Biswas P, Kalbfleisch JD. A risk‐adjusted CUSUM in continuous time based on the Cox model. Statistics in Medicine. 2008;27:3382-3406. doi:10.1002/sim.3216
@@ -174,26 +186,26 @@ An AI system (Claude, Anthropic) carried out the literature search, wrote the pr
 11. Noufaily A, Farrington P, Garthwaite P, Enki DG, Andrews N, Charlett A. Detection of Infectious Disease Outbreaks From Laboratory Data With Reporting Delays. Journal of the American Statistical Association. 2016;111:488-499. doi:10.1080/01621459.2015.1119047
 12. Salmon M, Schumacher D, Stark K, Höhle M. Bayesian outbreak detection in the presence of reporting delays. Biometrical Journal. 2015;57:1051-1067. doi:10.1002/bimj.201400159
 13. Chapelle O. Modeling delayed feedback in display advertising. Proceedings of the 20th ACM SIGKDD international conference on Knowledge discovery and data mining. 2014:1097-1105. doi:10.1145/2623330.2623634
-14. Aaron Ontoyin Yin, Kelvin Amoaba, Zakari Salifu, Yigit Ihlamur, Fuat Alican, Ben Griffin. Drift or Immaturity? Correcting for Maturity Matters; Learning a Young Cohort's Own Speed Rarely Helps. arXiv preprint. 2026. arXiv:2611.34991
-15. Zhe Dong. When Early Offline Evaluation Rejects Better Conversion Models. arXiv preprint. 2026. arXiv:2612.13650
-16. Ronaldo C. Prati, Elaine Ribeiro de Faria. A Temporal Algebraic Framework for Data Stream Evaluation Under Delayed Labels and Distribution Shifts. arXiv preprint. 2026. arXiv:2611.21914
-17. Oleg Solozobov. Evidence Sufficiency Under Delayed Ground Truth: Proxy Monitoring for Risk Decision Systems. arXiv preprint. 2026. arXiv:2604.15740
+14. Yin AO, Amoaba K, Salifu Z, Ihlamur Y, Alican F, Griffin B. Drift or Immaturity? Correcting for Maturity Matters; Learning a Young Cohort's Own Speed Rarely Helps. arXiv preprint. 2026. arXiv:2611.34991
+15. Dong Z. When Early Offline Evaluation Rejects Better Conversion Models. arXiv preprint. 2026. arXiv:2612.13650
+16. Prati RC, de Faria ER. A Temporal Algebraic Framework for Data Stream Evaluation Under Delayed Labels and Distribution Shifts. arXiv preprint. 2026. arXiv:2611.21914
+17. Solozobov O. Evidence Sufficiency Under Delayed Ground Truth: Proxy Monitoring for Risk Decision Systems. arXiv preprint. 2026. arXiv:2604.15740
 18. Morris TP, White IR, Crowther MJ. Using simulation studies to evaluate statistical methods. Statistics in Medicine. 2019;38:2074-2102. doi:10.1002/sim.8086
 19. Strack B, DeShazo JP, Gennings C, Olmo JL, Ventura S, Cios KJ, et al. Impact of HbA1c Measurement on Hospital Readmission Rates: Analysis of 70,000 Clinical Database Patient Records. BioMed Research International. 2014;2014:1-11. doi:10.1155/2014/781670
 20. Goldberger AL, Amaral LAN, Glass L, Hausdorff JM, Ivanov PC, Mark RG, et al. PhysioBank, PhysioToolkit, and PhysioNet. Circulation. 2000;101:e215-e220. doi:10.1161/01.cir.101.23.e215
-21. Jean Feng, Alexej Gossmann, Gene Pennello, Nicholas Petrick, Berkman Sahiner, Romain Pirracchio. Monitoring machine learning (ML)-based risk prediction algorithms in the presence of confounding medical interventions. arXiv preprint. 2022. arXiv:2211.09781
+21. Feng J, Gossmann A, Pennello G, Petrick N, Sahiner B, Pirracchio R. Monitoring machine learning (ML)-based risk prediction algorithms in the presence of confounding medical interventions. arXiv preprint. 2022. arXiv:2211.09781
 
 ## Tables
 
 **Table 1. Data and models (main data division).**
 
 | | Readmission within 30 days | In-hospital death, ICU |
-|---|---|---|
+|--------------------|----------|----------|
 | Source records | 101,766 | 8,000 |
 | Eligible patients | 69,973 | 8,000 |
 | Training / calibration | 34,986 / 13,995 | 2,800 / 1,200 |
 | Held-out pool (events) | 20,992 (1,925) | 4,000 (568) |
-| Event rate | 9.2% | 14.2% |
+| Event rate, % | 9.2 | 14.2 |
 | AUROC | 0.64 | 0.86 |
 | Observed:expected | 1.04 | 1.06 |
 | Calibration slope | 0.88 | 1.04 |
@@ -203,7 +215,7 @@ AUROC, area under the receiver operating characteristic curve.
 **Table 2. Mean days to detection.** Unless stated, readmission model, 30 patients per day, events recorded first, odds ratio 1.5. Undetected streams count as 365 days; 2,000 streams per row.
 
 | Setting | Oracle | Complete-case | Maturity window | Delay-adjusted | Maturity minus adjusted (95% CI) |
-|---|---|---|---|---|---|
+|--------------------|----------|----------|----------|----------|----------|
 | **CUSUM** | | | | | |
 | Readmission, 10/day | 54.5 | 85.0 | 101.5 | 82.1 | 19.4 (17.7 to 20.7) |
 | **Readmission, 30/day (primary)** | 24.0 | 51.4 | 68.0 | 49.4 | 18.6 (17.7 to 19.4) |
@@ -224,7 +236,7 @@ AUROC, area under the receiver operating characteristic curve.
 **Table 3. False-alarm probability within 365 days (%) after changes without deterioration.** Readmission model, 30 patients per day, events recorded first. The first five result columns are CUSUM charts. Limits were set for 10% under stable operation. Confidence intervals are in 08_Tables/table3_false_alarm_probability.csv.
 
 | Change, no deterioration | Oracle | Complete-case | Maturity 43 d | Delay-adjusted | Maturity 75 d (post hoc) | O:E complete-case | O:E maturity 43 d | O:E delay-adjusted |
-|---|---|---|---|---|---|---|---|---|
+|----------------------------|----------|----------|----------|----------|----------|----------|----------|----------|
 | None (independent check) | 9.7 | 9.7 | 11.4 | 9.7 | 10.7 | 10.2 | 9.8 | 10.8 |
 | Sicker case mix | 5.3 | 8.6 | 6.9 | 6.5 | not run | 2.7 | 4.0 | 3.2 |
 | Volume ×1.5 | 11.4 | 31.8 | 11.4 | 11.7 | 10.3 | 11.3 | 3.2 | 2.1 |
@@ -234,10 +246,25 @@ AUROC, area under the receiver operating characteristic curve.
 | Event capture 90→100% | 9.7 | 50.4 | 58.1 | 54.4 | 47.4 | 56.8 | 67.3 | 71.6 |
 | Event capture 90→75% | 9.4 | 1.2 | 1.7 | 0.9 | 2.4 | 0.5 | 1.8 | 0.7 |
 
+**Table 4. Known and learned label delay (post hoc).** False-alarm probability within 365 days (%) and mean days to detection. Readmission model, 30 patients per day, events recorded first, 1,000 streams per row; limits from 2,000 streams. "Known" means the delay distribution before the change.
+
+| Setting | CUSUM, known delay | CUSUM, learned delay | O:E, known delay | O:E, learned delay |
+|--------------------|----------|----------|----------|----------|
+| No change | 9.8 | 9.1 | 9.8 | 9.4 |
+| Labels slower, lag 5→15 d | 39.0 | 41.3 | 0.7 | 32.7 |
+| Labels faster, lag 5→1 d | 12.3 | 10.2 | 62.6 | 12.4 |
+| Volume ×1.5 | 12.3 | 12.4 | 1.5 | 1.6 |
+| Volume ×0.67 | 7.1 | 5.6 | 29.0 | 30.7 |
+| Event capture 90→100% | 56.0 | 53.3 | 72.1 | 70.9 |
+| Event capture 90→75% | 1.3 | 1.5 | 0.8 | 0.6 |
+| *Mean days to detection* | | | | |
+| Odds ratio 1.5 | 49.5 | 52.1 | 49.9 | 50.6 |
+| Odds ratio 1.5 with slower labels | 51.1 | 50.7 | 301.3 | 80.2 |
+
 ## Figure legends
 
-**Figure 1. Detection time divided into evidence time and label cost.** CUSUM charts, readmission model, odds ratio 1.5. Grey: mean detection time with instant labels (oracle). Colour: additional days due to delayed and missing labels. Bars show 95% simulation intervals for the total. Components may not sum exactly because of rounding.
+![**Figure 1. Detection time divided into evidence time and label cost.** CUSUM charts, readmission model, odds ratio 1.5. Grey: mean detection time with instant labels (oracle). Colour: additional days due to delayed and missing labels. Bars show 95% simulation intervals for the total. Components may not sum exactly because of rounding.](../07_Figures/figure1_decomposition.png)
 
-**Figure 2. False alarms when hospital operations change but the model does not deteriorate.** (A) CUSUM charts; (B) rolling 60-day observed:expected charts. Readmission model, 30 patients per day. Dashed line: intended 10%. Dotted line: 20%, the prespecified threshold for a material increase. Open circles: post hoc 75-day window (not run for case mix). Horizontal lines: 95% simulation intervals.
+![**Figure 2. False alarms when hospital operations change but the model does not deteriorate.** (A) CUSUM charts; (B) rolling 60-day observed:expected charts. Readmission model, 30 patients per day. Dashed line: intended 10%. Dotted line: 20%, the prespecified threshold for a material increase. Open circles: post hoc 75-day window (not run for case mix). Horizontal lines: 95% simulation intervals.](../07_Figures/figure2_benign_changes.png)
 
-**Figure 3. Deterioration alone and combined with an operational change.** Cumulative percentage of streams in which each CUSUM had alarmed after a sudden 1.5-fold rise in the odds of the outcome: (A) alone; (B) with volume reduced to 0.67; (C) with mean label lag rising from 5 to 15 days; (D) with event capture falling from 90% to 75%. In (C) the maturity-window and delay-adjusted charts also raise false alarms without deterioration (Table 3).
+![**Figure 3. Deterioration alone and combined with an operational change.** Cumulative percentage of streams in which each CUSUM had alarmed after a sudden 1.5-fold rise in the odds of the outcome: (A) alone; (B) with volume reduced to 0.67; (C) with mean label lag rising from 5 to 15 days; (D) with event capture falling from 90% to 75%. In (C) the maturity-window and delay-adjusted charts also raise false alarms without deterioration (Table 3).](../07_Figures/figure3_masking.png)

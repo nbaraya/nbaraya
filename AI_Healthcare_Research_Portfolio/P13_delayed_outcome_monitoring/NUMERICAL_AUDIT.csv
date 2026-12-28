@@ -1,0 +1,908 @@
+location,context,reported,source_file,source_path,multiplier,raw_value
+manuscript line 15,**Methods.** We trained readmission (,"69,973",05_Results/results.json,models/0/diabetes/eligible,1,69973
+manuscript line 15,n (# patients) and intensive care mortality (,"8,000",05_Results/results.json,models/0/icu/eligible,1,8000
+manuscript line 17,"ts.** At 30 patients per day, detection took ",68.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/maturity_cusum/rmdt,1,68.003
+manuscript line 17,ion took # days with the maturity window and ,49.4,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_cusum/rmdt,1,49.4355
+manuscript line 17,ndow and # with delay adjustment (difference ,18.6,05_Results/results.json,primary/estimate,1,18.5675
+manuscript line 17," with delay adjustment (difference #, 95% CI ",17.7,05_Results/results.json,primary/ci/0,1,17.650974999999995
+manuscript line 17," delay adjustment (difference #, 95% CI # to ",19.4,05_Results/results.json,primary/ci/1,1,19.433324999999993
+manuscript line 17,"tment (difference #, 95% CI # to #), against ",24.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/oracle_cusum/rmdt,1,23.963
+manuscript line 17,"ration, slower labels caused false alarms in ",100,05_Results/results.json,main/diabetes|0|30|event_first|slower/maturity_cusum/p365,100,1.0
+manuscript line 17,ed false alarms in #% of maturity-window and ,38.6,05_Results/results.json,main/diabetes|0|30|event_first|slower/adjusted_cusum/p365,100,0.3855
+manuscript line 17," of delay-adjusted streams, higher volume in ",31.8,05_Results/results.json,main/diabetes|0|30|event_first|vol_up/complete_cusum/p365,100,0.318
+manuscript line 17,"te-case streams, and better event capture in ",50.4,05_Results/results.json,main/diabetes|0|30|event_first|asc_up/complete_cusum/p365,100,0.504
+manuscript line 17,"e streams, and better event capture in #% to ",58.1,05_Results/results.json,main/diabetes|0|30|event_first|asc_up/maturity_cusum/p365,100,0.5805
+manuscript line 17,ot prevent false alarms under slower labels (,41.3,05_Results/posthoc_learned_delay.json,slower/learned_cusum/p365,100,0.413
+manuscript line 17,der slower labels (#%); a 75-day window did (,12.1,05_Results/posthoc_long_window.json,slower/maturity75_cusum/p365,100,0.121
+manuscript line 17,"a 75-day window did (#%), but detection took ",99.2,05_Results/posthoc_long_window.json,step15/maturity75_cusum/rmdt,1,99.2395
+manuscript line 59,corded labels had arrived for both outcomes: ,43,05_Results/results.json,settings/M/event_first,1,43
+manuscript line 59,"r both outcomes: # days in the main setting, ",36,05_Results/results.json,settings/M/same_delay,1,36
+manuscript line 59,"in the main setting, # with equal delays and ",75,05_Results/results.json,settings/M/event_late,1,75
+manuscript line 78, the receiver operating characteristic curve ,0.64,05_Results/results.json,models/0/diabetes/auroc,1,0.6407134377134902
+manuscript line 78,istic curve #) and the mortality model well (,0.86,05_Results/results.json,models/0/icu/auroc,1,0.8595381291243968
+manuscript line 78,alarm probabilities in the main setting were ,9.7,05_Results/results.json,check/diabetes|0|30|event_first|none/adjusted_cusum/p365,100,0.0965
+manuscript line 78,probabilities in the main setting were #% to ,11.4,05_Results/results.json,check/diabetes|0|30|event_first|none/maturity_cusum/p365,100,0.114
+manuscript line 78,etting were #% to #% for the four CUSUMs and ,9.8,05_Results/results.json,check/diabetes|0|30|event_first|none/maturity_oe/p365,100,0.0985
+manuscript line 78, were #% to #% for the four CUSUMs and #% to ,11.3,05_Results/results.json,check/diabetes|0|30|event_first|none/oracle_oe/p365,100,0.113
+manuscript line 82,CUSUM detected deterioration after a mean of ,68.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/maturity_cusum/rmdt,1,68.003
+manuscript line 82,cted deterioration after a mean of # (95% CI ,67.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/maturity_cusum/rmdt_ci/0,1,66.963975
+manuscript line 82,deterioration after a mean of # (95% CI # to ,69.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/maturity_cusum/rmdt_ci/1,1,68.959475
+manuscript line 82,o #) days and the delay-adjusted CUSUM after ,49.4,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_cusum/rmdt,1,49.4355
+manuscript line 82,and the delay-adjusted CUSUM after # (95% CI ,48.5,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_cusum/rmdt_ci/0,1,48.45495
+manuscript line 82,he delay-adjusted CUSUM after # (95% CI # to ,50.4,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_cusum/rmdt_ci/1,1,50.3731
+manuscript line 82,r # (95% CI # to #) days. The difference was ,18.6,05_Results/results.json,primary/estimate,1,18.5675
+manuscript line 82,o #) days. The difference was # days (95% CI ,17.7,05_Results/results.json,primary/ci/0,1,17.650974999999995
+manuscript line 82,days. The difference was # days (95% CI # to ,19.4,05_Results/results.json,primary/ci/1,1,19.433324999999993
+manuscript line 82,with yearly false-alarm probabilities of 5% (,18.3,05_Results/results.json,fap_sensitivity/0.05/maturity-adjusted_cusum,1,18.2835
+manuscript line 82,-alarm probabilities of 5% (# days) and 20% (,18.8,05_Results/results.json,fap_sensitivity/0.2/maturity-adjusted_cusum,1,18.801
+manuscript line 82,"% (# days) and 20% (# days), and ranged from ",18.4,05_Results/results.json,splits/diabetes/2,1,18.358
+manuscript line 82,"days) and 20% (# days), and ranged from # to ",19.2,05_Results/results.json,splits/diabetes/3,1,19.159
+manuscript line 82,ortality model at 10 patients per day it was ,16.8,05_Results/results.json,main/icu|0|10|event_first|step15/contrasts/maturity-adjusted_cusum/estimate,1,16.799
+manuscript line 82,at 10 patients per day it was # days (95% CI ,14.9,05_Results/results.json,main/icu|0|10|event_first|step15/contrasts/maturity-adjusted_cusum/ci/0,1,14.949600000000002
+manuscript line 82, patients per day it was # days (95% CI # to ,18.4,05_Results/results.json,main/icu|0|10|event_first|step15/contrasts/maturity-adjusted_cusum/ci/1,1,18.419237499999994
+manuscript line 82," was # days (95% CI # to #), with a range of ",16.8,05_Results/results.json,splits/icu/0,1,16.799
+manuscript line 82,"# days (95% CI # to #), with a range of # to ",20.7,05_Results/results.json,splits/icu/2,1,20.74
+manuscript line 84, almost as fast as the delay-adjusted CUSUM (,51.4,05_Results/results.json,main/diabetes|0|30|event_first|step15/complete_cusum/rmdt,1,51.4105
+manuscript line 84,the delay-adjusted CUSUM (# days; difference ,2.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/contrasts/complete-adjusted_cusum/estimate,1,1.975
+manuscript line 84,"ted CUSUM (# days; difference # days, 95% CI ",1.2,05_Results/results.json,main/diabetes|0|30|event_first|step15/contrasts/complete-adjusted_cusum/ci/0,1,1.1862875
+manuscript line 84,"USUM (# days; difference # days, 95% CI # to ",2.7,05_Results/results.json,main/diabetes|0|30|event_first|step15/contrasts/complete-adjusted_cusum/ci/1,1,2.7001000000000026
+manuscript line 84,p was larger when events were reported late (,9.0,05_Results/results.json,main/diabetes|0|30|event_late|step15/contrasts/complete-adjusted_cusum/estimate,1,9.039
+manuscript line 84,"en events were reported late (# days, 95% CI ",7.9,05_Results/results.json,main/diabetes|0|30|event_late|step15/contrasts/complete-adjusted_cusum/ci/0,1,7.934924999999991
+manuscript line 84,"ents were reported late (# days, 95% CI # to ",10.0,05_Results/results.json,main/diabetes|0|30|event_late|step15/contrasts/complete-adjusted_cusum/ci/1,1,10.048062500000002
+manuscript line 84,5% CI # to #) and for a small deterioration (,20.7,05_Results/results.json,main/diabetes|0|30|event_first|step125/contrasts/complete-adjusted_cusum/estimate,1,20.6935
+manuscript line 84,"nd for a small deterioration (# days, 95% CI ",17.1,05_Results/results.json,main/diabetes|0|30|event_first|step125/contrasts/complete-adjusted_cusum/ci/0,1,17.11898749999999
+manuscript line 84,"r a small deterioration (# days, 95% CI # to ",23.7,05_Results/results.json,main/diabetes|0|30|event_first|step125/contrasts/complete-adjusted_cusum/ci/1,1,23.745050000000003
+manuscript line 86,slower than the maturity-window O:E chart by ,4.0,05_Results/results.json,main/diabetes|0|30|event_late|step15/contrasts/maturity-adjusted_oe/estimate,-1,-3.9645
+manuscript line 86, maturity-window O:E chart by # days (95% CI ,0.5,05_Results/results.json,main/diabetes|0|30|event_late|step15/contrasts/maturity-adjusted_oe/ci/1,-1,-0.493437500000003
+manuscript line 86,rity-window O:E chart by # days (95% CI # to ,7.6,05_Results/results.json,main/diabetes|0|30|event_late|step15/contrasts/maturity-adjusted_oe/ci/0,-1,-7.590899999999996
+manuscript line 90,The oracle needed ,54.5,05_Results/results.json,main/diabetes|0|10|event_first|step15/oracle_cusum/rmdt,1,54.535
+manuscript line 90,"The oracle needed #, ",24.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/oracle_cusum/rmdt,1,23.963
+manuscript line 90,"The oracle needed #, # and ",9.1,05_Results/results.json,main/diabetes|0|100|event_first|step15/oracle_cusum/rmdt,1,9.097
+manuscript line 90,per day (Figure 1). Label cost hardly moved: ,27.6,05_Results/results.json,main/diabetes|0|10|event_first|step15/adjusted_cusum/label_cost,1,27.572000000000003
+manuscript line 90," day (Figure 1). Label cost hardly moved: #, ",25.5,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_cusum/label_cost,1,25.472499999999997
+manuscript line 90,"Figure 1). Label cost hardly moved: #, # and ",24.6,05_Results/results.json,main/diabetes|0|100|event_first|step15/adjusted_cusum/label_cost,1,24.583999999999996
+manuscript line 90, and # days for the delay-adjusted CUSUM and ,47.0,05_Results/results.json,main/diabetes|0|10|event_first|step15/maturity_cusum/label_cost,1,46.971500000000006
+manuscript line 90,"d # days for the delay-adjusted CUSUM and #, ",44.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/maturity_cusum/label_cost,1,44.04
+manuscript line 90,"ys for the delay-adjusted CUSUM and #, # and ",43.4,05_Results/results.json,main/diabetes|0|100|event_first|step15/maturity_cusum/label_cost,1,43.443
+manuscript line 90,f the window. Labels therefore accounted for ,34,05_Results/results.json,"label_cost/rmdt, adjusted_cusum, 10/day",1,33.5805716930347
+manuscript line 90,'s detection time at the smallest volume and ,73,05_Results/results.json,"label_cost/rmdt, adjusted_cusum, 100/day",1,72.99070692675394
+manuscript line 96, streams. The delay-adjusted CUSUM did so in ,38.6,05_Results/results.json,main/diabetes|0|30|event_first|slower/adjusted_cusum/p365,100,0.3855
+manuscript line 96, did so in #% and the complete-case CUSUM in ,17.5,05_Results/results.json,main/diabetes|0|30|event_first|slower/complete_cusum/p365,100,0.175
+manuscript line 96,"nts are confirmed last. With the longer lag, ",56,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/15/nonevent,100,0.5565095526614159
+manuscript line 96,"he longer lag, #% of recorded non-events but ",83,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/15/event,100,0.8318137573453654
+manuscript line 96,"rded events arrived by day 43, compared with ",96,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/5/nonevent,100,0.9582735629650039
+manuscript line 96,"ents arrived by day 43, compared with #% and ",99,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/5/event,100,0.9943699281114613
+manuscript line 96, of 7 days gave a false-alarm probability of ,33.6,05_Results/posthoc_lag_dose.json,p365/7/maturity_cusum,100,0.336
+manuscript line 96,"rm probability of #% for this chart, against ",9.7,05_Results/posthoc_lag_dose.json,p365/7/adjusted_cusum,100,0.0965
+manuscript line 96,% for the delay-adjusted CUSUM; 10 days gave ,92.5,05_Results/posthoc_lag_dose.json,p365/10/maturity_cusum,100,0.9255
+manuscript line 96,he delay-adjusted CUSUM; 10 days gave #% and ,13.5,05_Results/posthoc_lag_dose.json,p365/10/adjusted_cusum,100,0.1345
+manuscript line 96,wer labels had no such effect on this chart (,9.0,05_Results/results.json,main/diabetes|0|30|same_delay|slower/maturity_cusum/p365,100,0.09
+manuscript line 98, 50% rise in volume produced false alarms in ,31.8,05_Results/results.json,main/diabetes|0|30|event_first|vol_up/complete_cusum/p365,100,0.318
+manuscript line 98,before their non-events. The delay-adjusted (,11.7,05_Results/results.json,main/diabetes|0|30|event_first|vol_up/adjusted_cusum/p365,100,0.117
+manuscript line 98,The delay-adjusted (#%) and maturity-window (,11.4,05_Results/results.json,main/diabetes|0|30|event_first|vol_up/maturity_cusum/p365,100,0.114
+manuscript line 98,d: a fall in volume caused the false alarms (,30.9,05_Results/results.json,main/diabetes|0|30|event_late|vol_down/complete_cusum/p365,100,0.309
+manuscript line 98,"ore when volume fell, but so did the oracle (",28.0,05_Results/results.json,main/diabetes|0|30|event_first|vol_down/oracle_oe/p365,100,0.28
+manuscript line 100,hree label-based CUSUMs gave false alarms in ,50.4,05_Results/results.json,main/diabetes|0|30|event_first|asc_up/complete_cusum/p365,100,0.504
+manuscript line 100,abel-based CUSUMs gave false alarms in #% to ,58.1,05_Results/results.json,main/diabetes|0|30|event_first|asc_up/maturity_cusum/p365,100,0.5805
+manuscript line 100,"n #% to #% of streams, and the O:E charts in ",56.8,05_Results/results.json,main/diabetes|0|30|event_first|asc_up/complete_oe/p365,100,0.568
+manuscript line 100,"o #% of streams, and the O:E charts in #% to ",71.6,05_Results/results.json,main/diabetes|0|30|event_first|asc_up/adjusted_oe/p365,100,0.716
+manuscript line 102,ted charts. This was true for the O:E chart (,63.3,05_Results/results.json,main/diabetes|0|30|event_first|faster/adjusted_oe/p365,100,0.633
+manuscript line 102,or the O:E chart (#%) but not for the CUSUM (,11.6,05_Results/results.json,main/diabetes|0|30|event_first|faster/adjusted_cusum/p365,100,0.116
+manuscript line 104,he oracle CUSUM's false-alarm probability to ,26.9,05_Results/results.json,main/icu|0|10|event_first|casemix/oracle_cusum/p365,100,0.2685
+manuscript line 108,"f deterioration, mean detection time rose to ",99.1,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/adjusted_cusum/rmdt,1,99.093
+manuscript line 108,"rose to # days for the delay-adjusted CUSUM, ",132.2,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/maturity_cusum/rmdt,1,132.1795
+manuscript line 108,"djusted CUSUM, # for the maturity window and ",133.5,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/complete_cusum/rmdt,1,133.5155
+manuscript line 108,hich detected deterioration within a year in ,39.5,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/adjusted_oe/p365,100,0.395
+manuscript line 108,on within a year in #% of streams instead of ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_oe/p365,100,1.0
+manuscript line 108,y CUSUM alarmed earlier under slower labels (,56.5,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/maturity_cusum/rmdt,1,56.4725
+manuscript line 110,the readmission model: alarms were raised in ,9.9,05_Results/results.json,main/diabetes|0|30|event_first|feed/maturity_cusum/p365,100,0.099
+manuscript line 110,admission model: alarms were raised in #% to ,10.7,05_Results/results.json,main/diabetes|0|30|event_first|feed/complete_cusum/p365,100,0.107
+manuscript line 114,ording cost the delay-adjusted CUSUM little (,51.2,05_Results/results.json,main/diabetes|0|30|event_first|step15/adj_nolag_cusum/rmdt,1,51.2075
+manuscript line 114, cost the delay-adjusted CUSUM little (# and ,50.2,05_Results/results.json,main/diabetes|0|30|event_first|step15/adj_fullasc_cusum/rmdt,1,50.238
+manuscript line 114,"adjusted CUSUM little (# and # days, against ",49.4,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_cusum/rmdt,1,49.4355
+manuscript line 114,he lag raised the false-alarm probability to ,21.4,05_Results/results.json,check/diabetes|0|30|event_first|none/adj_nolag_cusum/p365_limit_from_correct_chart,100,0.2145
+manuscript line 114,nd assuming complete recording lowered it to ,2.6,05_Results/results.json,check/diabetes|0|30|event_first|none/adj_fullasc_cusum/p365_limit_from_correct_chart,100,0.026
+manuscript line 120,tion it cost little: mean detection time was ,52.1,05_Results/posthoc_learned_delay.json,step15/learned_cusum/rmdt,1,52.086
+manuscript line 120,"cost little: mean detection time was # days, ",2.6,05_Results/posthoc_learned_delay.json,step15/learned_minus_known_cusum/estimate,1,2.57
+manuscript line 120,"an detection time was # days, # days (95% CI ",1.9,05_Results/posthoc_learned_delay.json,step15/learned_minus_known_cusum/ci/0,1,1.9149499999999993
+manuscript line 120,"tection time was # days, # days (95% CI # to ",3.5,05_Results/posthoc_learned_delay.json,step15/learned_minus_known_cusum/ci/1,1,3.4974
+manuscript line 120,ls (Table 4). The CUSUM gave false alarms in ,41.3,05_Results/posthoc_learned_delay.json,slower/learned_cusum/p365,100,0.413
+manuscript line 120,). The CUSUM gave false alarms in #% (95% CI ,37.2,05_Results/posthoc_learned_delay.json,slower/learned_cusum/p365_ci/0,100,0.371975
+manuscript line 120,e CUSUM gave false alarms in #% (95% CI # to ,46.8,05_Results/posthoc_learned_delay.json,slower/learned_cusum/p365_ci/1,100,0.468025
+manuscript line 120,"#% (95% CI # to #) of streams, compared with ",39.0,05_Results/posthoc_learned_delay.json,slower/known_cusum/p365,100,0.39
+manuscript line 120,e of non-events arriving by day 43 was still ,90,05_Results/posthoc_learned_delay.json,nonevent_share_arrived_by_day43/estimated/60,100,0.9034774303436279
+manuscript line 120,"iving by day 43 was still #%, against a true ",56,05_Results/posthoc_learned_delay.json,nonevent_share_arrived_by_day43/true_new,100,0.5565095526614159
+manuscript line 120,erge. Most of the false alarms came earlier: ,20.1,05_Results/posthoc_learned_delay.json,slower/learned_cusum/alarmed_by_day/60,100,0.201
+manuscript line 120,ier: #% of streams had alarmed by day 60 and ,33.4,05_Results/posthoc_learned_delay.json,slower/learned_cusum/alarmed_by_day/90,100,0.334
+manuscript line 122,ith faster labels its false alarms fell from ,62.6,05_Results/posthoc_learned_delay.json,faster/known_oe/p365,100,0.626
+manuscript line 122,ster labels its false alarms fell from #% to ,12.4,05_Results/posthoc_learned_delay.json,faster/learned_oe/p365,100,0.124
+manuscript line 122,"deterioration, mean detection time fell from ",301.3,05_Results/posthoc_learned_delay.json,step15+slower/known_oe/rmdt,1,301.299
+manuscript line 122,"ioration, mean detection time fell from # to ",80.2,05_Results/posthoc_learned_delay.json,step15+slower/learned_oe/rmdt,1,80.176
+manuscript line 122,out deterioration its false alarms rose from ,0.7,05_Results/posthoc_learned_delay.json,slower/known_oe/p365,100,0.007
+manuscript line 122,terioration its false alarms rose from #% to ,32.7,05_Results/posthoc_learned_delay.json,slower/learned_oe/p365,100,0.327
+manuscript line 122,ttle difference when event capture improved (,53.3,05_Results/posthoc_learned_delay.json,asc_up/learned_cusum/p365,100,0.533
+manuscript line 124,", we tested a 75-day window, long enough for ",97,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/15/nonevent_by_75,100,0.9738336906354199
+manuscript line 124,r lag. Its CUSUM false-alarm probability was ,12.1,05_Results/posthoc_long_window.json,slower/maturity75_cusum/p365,100,0.121
+manuscript line 124,"alarm probability was #% with slower labels, ",9.8,05_Results/posthoc_long_window.json,faster/maturity75_cusum/p365,100,0.0975
+manuscript line 124,"ith slower labels, #% with faster labels and ",10.3,05_Results/posthoc_long_window.json,vol_up/maturity75_cusum/p365,100,0.103
+manuscript line 124,ved event capture still caused false alarms (,47.4,05_Results/posthoc_long_window.json,asc_up/maturity75_cusum/p365,100,0.4745
+manuscript line 124,d false alarms (#%). Mean detection time was ,99.2,05_Results/posthoc_long_window.json,step15/maturity75_cusum/rmdt,1,99.2395
+manuscript line 204,| Source records | ,"101,766",05_Results/results.json,models/0/diabetes/rows,1,101766
+manuscript line 204,| Source records | # | ,"8,000",05_Results/results.json,models/0/icu/rows,1,8000
+manuscript line 205,| Eligible patients | ,"69,973",05_Results/results.json,models/0/diabetes/eligible,1,69973
+manuscript line 205,| Eligible patients | # | ,"8,000",05_Results/results.json,models/0/icu/eligible,1,8000
+manuscript line 206,| Training / calibration | ,"34,986",05_Results/results.json,models/0/diabetes/train,1,34986
+manuscript line 206,| Training / calibration | # / ,"13,995",05_Results/results.json,models/0/diabetes/calib,1,13995
+manuscript line 206,| Training / calibration | # / # | ,"2,800",05_Results/results.json,models/0/icu/train,1,2800
+manuscript line 206,| Training / calibration | # / # | # / ,"1,200",05_Results/results.json,models/0/icu/calib,1,1200
+manuscript line 207,| Held-out pool (events) | ,"20,992",05_Results/results.json,models/0/diabetes/pool,1,20992
+manuscript line 207,| Held-out pool (events) | # (,"1,925",05_Results/results.json,models/0/diabetes/pool_events,1,1925
+manuscript line 207,| Held-out pool (events) | # (#) | ,"4,000",05_Results/results.json,models/0/icu/pool,1,4000
+manuscript line 207,| Held-out pool (events) | # (#) | # (,568,05_Results/results.json,models/0/icu/pool_events,1,568
+manuscript line 208,"| Event rate, % | ",9.2,05_Results/results.json,models/0/diabetes/event_rate,100,0.0917016006097561
+manuscript line 208,"| Event rate, % | # | ",14.2,05_Results/results.json,models/0/icu/event_rate,100,0.142
+manuscript line 209,| AUROC | ,0.64,05_Results/results.json,models/0/diabetes/auroc,1,0.6407134377134902
+manuscript line 209,| AUROC | # | ,0.86,05_Results/results.json,models/0/icu/auroc,1,0.8595381291243968
+manuscript line 210,| Observed:expected | ,1.04,05_Results/results.json,models/0/diabetes/OE,1,1.0431017350604097
+manuscript line 210,| Observed:expected | # | ,1.06,05_Results/results.json,models/0/icu/OE,1,1.0591057101836088
+manuscript line 211,| Calibration slope | ,0.88,05_Results/results.json,models/0/diabetes/cal_slope,1,0.8798958039190471
+manuscript line 211,| Calibration slope | # | ,1.04,05_Results/results.json,models/0/icu/cal_slope,1,1.0447319338247818
+manuscript line 220,"| Readmission, 10/day | ",54.5,05_Results/results.json,main/diabetes|0|10|event_first|step15/oracle_cusum/rmdt,1,54.535
+manuscript line 220,"| Readmission, 10/day | # | ",85.0,05_Results/results.json,main/diabetes|0|10|event_first|step15/complete_cusum/rmdt,1,84.9785
+manuscript line 220,"| Readmission, 10/day | # | # | ",101.5,05_Results/results.json,main/diabetes|0|10|event_first|step15/maturity_cusum/rmdt,1,101.5065
+manuscript line 220,"| Readmission, 10/day | # | # | # | ",82.1,05_Results/results.json,main/diabetes|0|10|event_first|step15/adjusted_cusum/rmdt,1,82.107
+manuscript line 220,"| Readmission, 10/day | # | # | # | # | ",19.4,05_Results/results.json,main/diabetes|0|10|event_first|step15/contrasts/maturity-adjusted_cusum/estimate,1,19.3995
+manuscript line 220,"| Readmission, 10/day | # | # | # | # | # (",17.7,05_Results/results.json,main/diabetes|0|10|event_first|step15/contrasts/maturity-adjusted_cusum/ci/0,1,17.653824999999998
+manuscript line 220,"eadmission, 10/day | # | # | # | # | # (# to ",20.7,05_Results/results.json,main/diabetes|0|10|event_first|step15/contrasts/maturity-adjusted_cusum/ci/1,1,20.714074999999998
+manuscript line 221,"| **Readmission, 30/day (primary)** | ",24.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/oracle_cusum/rmdt,1,23.963
+manuscript line 221,"| **Readmission, 30/day (primary)** | # | ",51.4,05_Results/results.json,main/diabetes|0|30|event_first|step15/complete_cusum/rmdt,1,51.4105
+manuscript line 221," **Readmission, 30/day (primary)** | # | # | ",68.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/maturity_cusum/rmdt,1,68.003
+manuscript line 221,"eadmission, 30/day (primary)** | # | # | # | ",49.4,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_cusum/rmdt,1,49.4355
+manuscript line 221,"ission, 30/day (primary)** | # | # | # | # | ",18.6,05_Results/results.json,main/diabetes|0|30|event_first|step15/contrasts/maturity-adjusted_cusum/estimate,1,18.5675
+manuscript line 221,"ion, 30/day (primary)** | # | # | # | # | # (",17.7,05_Results/results.json,main/diabetes|0|30|event_first|step15/contrasts/maturity-adjusted_cusum/ci/0,1,17.650974999999995
+manuscript line 221,30/day (primary)** | # | # | # | # | # (# to ,19.4,05_Results/results.json,main/diabetes|0|30|event_first|step15/contrasts/maturity-adjusted_cusum/ci/1,1,19.433324999999993
+manuscript line 222,"| Readmission, 100/day | ",9.1,05_Results/results.json,main/diabetes|0|100|event_first|step15/oracle_cusum/rmdt,1,9.097
+manuscript line 222,"| Readmission, 100/day | # | ",35.8,05_Results/results.json,main/diabetes|0|100|event_first|step15/complete_cusum/rmdt,1,35.765
+manuscript line 222,"| Readmission, 100/day | # | # | ",52.5,05_Results/results.json,main/diabetes|0|100|event_first|step15/maturity_cusum/rmdt,1,52.54
+manuscript line 222,"| Readmission, 100/day | # | # | # | ",33.7,05_Results/results.json,main/diabetes|0|100|event_first|step15/adjusted_cusum/rmdt,1,33.681
+manuscript line 222,"| Readmission, 100/day | # | # | # | # | ",18.9,05_Results/results.json,main/diabetes|0|100|event_first|step15/contrasts/maturity-adjusted_cusum/estimate,1,18.859
+manuscript line 222,"| Readmission, 100/day | # | # | # | # | # (",18.5,05_Results/results.json,main/diabetes|0|100|event_first|step15/contrasts/maturity-adjusted_cusum/ci/0,1,18.473087500000002
+manuscript line 222,"admission, 100/day | # | # | # | # | # (# to ",19.4,05_Results/results.json,main/diabetes|0|100|event_first|step15/contrasts/maturity-adjusted_cusum/ci/1,1,19.369550000000004
+manuscript line 223,| Same delay for both outcomes | ,23.7,05_Results/results.json,main/diabetes|0|30|same_delay|step15/oracle_cusum/rmdt,1,23.6545
+manuscript line 223,| Same delay for both outcomes | # | ,49.2,05_Results/results.json,main/diabetes|0|30|same_delay|step15/complete_cusum/rmdt,1,49.1575
+manuscript line 223,| Same delay for both outcomes | # | # | ,62.2,05_Results/results.json,main/diabetes|0|30|same_delay|step15/maturity_cusum/rmdt,1,62.2155
+manuscript line 223,| Same delay for both outcomes | # | # | # | ,47.8,05_Results/results.json,main/diabetes|0|30|same_delay|step15/adjusted_cusum/rmdt,1,47.823
+manuscript line 223,me delay for both outcomes | # | # | # | # | ,14.4,05_Results/results.json,main/diabetes|0|30|same_delay|step15/contrasts/maturity-adjusted_cusum/estimate,1,14.3925
+manuscript line 223,delay for both outcomes | # | # | # | # | # (,13.6,05_Results/results.json,main/diabetes|0|30|same_delay|step15/contrasts/maturity-adjusted_cusum/ci/0,1,13.628987500000004
+manuscript line 223, for both outcomes | # | # | # | # | # (# to ,15.1,05_Results/results.json,main/diabetes|0|30|same_delay|step15/contrasts/maturity-adjusted_cusum/ci/1,1,15.138149999999998
+manuscript line 224,| Events reported late | ,23.6,05_Results/results.json,main/diabetes|0|30|event_late|step15/oracle_cusum/rmdt,1,23.55
+manuscript line 224,| Events reported late | # | ,80.2,05_Results/results.json,main/diabetes|0|30|event_late|step15/complete_cusum/rmdt,1,80.241
+manuscript line 224,| Events reported late | # | # | ,101.1,05_Results/results.json,main/diabetes|0|30|event_late|step15/maturity_cusum/rmdt,1,101.0725
+manuscript line 224,| Events reported late | # | # | # | ,71.2,05_Results/results.json,main/diabetes|0|30|event_late|step15/adjusted_cusum/rmdt,1,71.202
+manuscript line 224,| Events reported late | # | # | # | # | ,29.9,05_Results/results.json,main/diabetes|0|30|event_late|step15/contrasts/maturity-adjusted_cusum/estimate,1,29.8705
+manuscript line 224,| Events reported late | # | # | # | # | # (,28.6,05_Results/results.json,main/diabetes|0|30|event_late|step15/contrasts/maturity-adjusted_cusum/ci/0,1,28.617949999999997
+manuscript line 224,ents reported late | # | # | # | # | # (# to ,31.0,05_Results/results.json,main/diabetes|0|30|event_late|step15/contrasts/maturity-adjusted_cusum/ci/1,1,31.005924999999998
+manuscript line 225,| Odds ratio 1.25 | ,72.6,05_Results/results.json,main/diabetes|0|30|event_first|step125/oracle_cusum/rmdt,1,72.5915
+manuscript line 225,| Odds ratio 1.25 | # | ,121.3,05_Results/results.json,main/diabetes|0|30|event_first|step125/complete_cusum/rmdt,1,121.338
+manuscript line 225,| Odds ratio 1.25 | # | # | ,123.0,05_Results/results.json,main/diabetes|0|30|event_first|step125/maturity_cusum/rmdt,1,122.9985
+manuscript line 225,| Odds ratio 1.25 | # | # | # | ,100.6,05_Results/results.json,main/diabetes|0|30|event_first|step125/adjusted_cusum/rmdt,1,100.6445
+manuscript line 225,| Odds ratio 1.25 | # | # | # | # | ,22.4,05_Results/results.json,main/diabetes|0|30|event_first|step125/contrasts/maturity-adjusted_cusum/estimate,1,22.354
+manuscript line 225,| Odds ratio 1.25 | # | # | # | # | # (,18.8,05_Results/results.json,main/diabetes|0|30|event_first|step125/contrasts/maturity-adjusted_cusum/ci/0,1,18.76582500000001
+manuscript line 225,| Odds ratio 1.25 | # | # | # | # | # (# to ,25.3,05_Results/results.json,main/diabetes|0|30|event_first|step125/contrasts/maturity-adjusted_cusum/ci/1,1,25.299237499999997
+manuscript line 226,| Odds ratio 2.0 | ,10.1,05_Results/results.json,main/diabetes|0|30|event_first|step20/oracle_cusum/rmdt,1,10.1445
+manuscript line 226,| Odds ratio 2.0 | # | ,33.7,05_Results/results.json,main/diabetes|0|30|event_first|step20/complete_cusum/rmdt,1,33.6925
+manuscript line 226,| Odds ratio 2.0 | # | # | ,53.2,05_Results/results.json,main/diabetes|0|30|event_first|step20/maturity_cusum/rmdt,1,53.194
+manuscript line 226,| Odds ratio 2.0 | # | # | # | ,33.4,05_Results/results.json,main/diabetes|0|30|event_first|step20/adjusted_cusum/rmdt,1,33.403
+manuscript line 226,| Odds ratio 2.0 | # | # | # | # | ,19.8,05_Results/results.json,main/diabetes|0|30|event_first|step20/contrasts/maturity-adjusted_cusum/estimate,1,19.791
+manuscript line 226,| Odds ratio 2.0 | # | # | # | # | # (,19.4,05_Results/results.json,main/diabetes|0|30|event_first|step20/contrasts/maturity-adjusted_cusum/ci/0,1,19.402475000000003
+manuscript line 226,| Odds ratio 2.0 | # | # | # | # | # (# to ,20.2,05_Results/results.json,main/diabetes|0|30|event_first|step20/contrasts/maturity-adjusted_cusum/ci/1,1,20.235062499999998
+manuscript line 227,| Gradual rise over 120 days | ,89.7,05_Results/results.json,main/diabetes|0|30|event_first|gradual/oracle_cusum/rmdt,1,89.6615
+manuscript line 227,| Gradual rise over 120 days | # | ,116.9,05_Results/results.json,main/diabetes|0|30|event_first|gradual/complete_cusum/rmdt,1,116.886
+manuscript line 227,| Gradual rise over 120 days | # | # | ,134.3,05_Results/results.json,main/diabetes|0|30|event_first|gradual/maturity_cusum/rmdt,1,134.326
+manuscript line 227,| Gradual rise over 120 days | # | # | # | ,112.6,05_Results/results.json,main/diabetes|0|30|event_first|gradual/adjusted_cusum/rmdt,1,112.5555
+manuscript line 227,Gradual rise over 120 days | # | # | # | # | ,21.8,05_Results/results.json,main/diabetes|0|30|event_first|gradual/contrasts/maturity-adjusted_cusum/estimate,1,21.7705
+manuscript line 227,dual rise over 120 days | # | # | # | # | # (,20.2,05_Results/results.json,main/diabetes|0|30|event_first|gradual/contrasts/maturity-adjusted_cusum/ci/0,1,20.204000000000008
+manuscript line 227,rise over 120 days | # | # | # | # | # (# to ,23.7,05_Results/results.json,main/diabetes|0|30|event_first|gradual/contrasts/maturity-adjusted_cusum/ci/1,1,23.66779999999999
+manuscript line 228,| Prevalence shift | ,22.1,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/oracle_cusum/rmdt,1,22.1425
+manuscript line 228,| Prevalence shift | # | ,48.7,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/complete_cusum/rmdt,1,48.661
+manuscript line 228,| Prevalence shift | # | # | ,66.4,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/maturity_cusum/rmdt,1,66.4025
+manuscript line 228,| Prevalence shift | # | # | # | ,47.8,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/adjusted_cusum/rmdt,1,47.8105
+manuscript line 228,| Prevalence shift | # | # | # | # | ,18.6,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/contrasts/maturity-adjusted_cusum/estimate,1,18.592
+manuscript line 228,| Prevalence shift | # | # | # | # | # (,17.8,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/contrasts/maturity-adjusted_cusum/ci/0,1,17.818225
+manuscript line 228,| Prevalence shift | # | # | # | # | # (# to ,19.4,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/contrasts/maturity-adjusted_cusum/ci/1,1,19.422174999999996
+manuscript line 229,"| ICU mortality, 10/day | ",56.3,05_Results/results.json,main/icu|0|10|event_first|step15/oracle_cusum/rmdt,1,56.342
+manuscript line 229,"| ICU mortality, 10/day | # | ",85.9,05_Results/results.json,main/icu|0|10|event_first|step15/complete_cusum/rmdt,1,85.906
+manuscript line 229,"| ICU mortality, 10/day | # | # | ",101.6,05_Results/results.json,main/icu|0|10|event_first|step15/maturity_cusum/rmdt,1,101.5785
+manuscript line 229,"| ICU mortality, 10/day | # | # | # | ",84.8,05_Results/results.json,main/icu|0|10|event_first|step15/adjusted_cusum/rmdt,1,84.7795
+manuscript line 229,"| ICU mortality, 10/day | # | # | # | # | ",16.8,05_Results/results.json,main/icu|0|10|event_first|step15/contrasts/maturity-adjusted_cusum/estimate,1,16.799
+manuscript line 229,"| ICU mortality, 10/day | # | # | # | # | # (",14.9,05_Results/results.json,main/icu|0|10|event_first|step15/contrasts/maturity-adjusted_cusum/ci/0,1,14.949600000000002
+manuscript line 229," mortality, 10/day | # | # | # | # | # (# to ",18.4,05_Results/results.json,main/icu|0|10|event_first|step15/contrasts/maturity-adjusted_cusum/ci/1,1,18.419237499999994
+manuscript line 230,"| ICU mortality, 30/day | ",24.5,05_Results/results.json,main/icu|0|30|event_first|step15/oracle_cusum/rmdt,1,24.5395
+manuscript line 230,"| ICU mortality, 30/day | # | ",52.2,05_Results/results.json,main/icu|0|30|event_first|step15/complete_cusum/rmdt,1,52.182
+manuscript line 230,"| ICU mortality, 30/day | # | # | ",68.0,05_Results/results.json,main/icu|0|30|event_first|step15/maturity_cusum/rmdt,1,67.9745
+manuscript line 230,"| ICU mortality, 30/day | # | # | # | ",50.9,05_Results/results.json,main/icu|0|30|event_first|step15/adjusted_cusum/rmdt,1,50.8795
+manuscript line 230,"| ICU mortality, 30/day | # | # | # | # | ",17.1,05_Results/results.json,main/icu|0|30|event_first|step15/contrasts/maturity-adjusted_cusum/estimate,1,17.095
+manuscript line 230,"| ICU mortality, 30/day | # | # | # | # | # (",16.5,05_Results/results.json,main/icu|0|30|event_first|step15/contrasts/maturity-adjusted_cusum/ci/0,1,16.4629
+manuscript line 230," mortality, 30/day | # | # | # | # | # (# to ",18.1,05_Results/results.json,main/icu|0|30|event_first|step15/contrasts/maturity-adjusted_cusum/ci/1,1,18.109262500000007
+manuscript line 232,"| Readmission, 30/day | ",31.3,05_Results/results.json,main/diabetes|0|30|event_first|step15/oracle_oe/rmdt,1,31.2975
+manuscript line 232,"| Readmission, 30/day | # | ",51.8,05_Results/results.json,main/diabetes|0|30|event_first|step15/complete_oe/rmdt,1,51.802
+manuscript line 232,"| Readmission, 30/day | # | # | ",75.5,05_Results/results.json,main/diabetes|0|30|event_first|step15/maturity_oe/rmdt,1,75.499
+manuscript line 232,"| Readmission, 30/day | # | # | # | ",49.4,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_oe/rmdt,1,49.449
+manuscript line 232,"| Readmission, 30/day | # | # | # | # | ",26.1,05_Results/results.json,main/diabetes|0|30|event_first|step15/contrasts/maturity-adjusted_oe/estimate,1,26.05
+manuscript line 232,"| Readmission, 30/day | # | # | # | # | # (",25.3,05_Results/results.json,main/diabetes|0|30|event_first|step15/contrasts/maturity-adjusted_oe/ci/0,1,25.311775
+manuscript line 232,"eadmission, 30/day | # | # | # | # | # (# to ",26.8,05_Results/results.json,main/diabetes|0|30|event_first|step15/contrasts/maturity-adjusted_oe/ci/1,1,26.841587499999996
+manuscript line 233,| Events reported late | ,31.4,05_Results/results.json,main/diabetes|0|30|event_late|step15/oracle_oe/rmdt,1,31.432
+manuscript line 233,| Events reported late | # | ,93.0,05_Results/results.json,main/diabetes|0|30|event_late|step15/complete_oe/rmdt,1,93.022
+manuscript line 233,| Events reported late | # | # | ,106.4,05_Results/results.json,main/diabetes|0|30|event_late|step15/maturity_oe/rmdt,1,106.43
+manuscript line 233,| Events reported late | # | # | # | ,110.4,05_Results/results.json,main/diabetes|0|30|event_late|step15/adjusted_oe/rmdt,1,110.3945
+manuscript line 233,| Events reported late | # | # | # | # | ,−4.0,05_Results/results.json,main/diabetes|0|30|event_late|step15/contrasts/maturity-adjusted_oe/estimate,1,-3.9645
+manuscript line 233,| Events reported late | # | # | # | # | # (,−7.6,05_Results/results.json,main/diabetes|0|30|event_late|step15/contrasts/maturity-adjusted_oe/ci/0,1,-7.590899999999996
+manuscript line 233,ents reported late | # | # | # | # | # (# to ,−0.5,05_Results/results.json,main/diabetes|0|30|event_late|step15/contrasts/maturity-adjusted_oe/ci/1,1,-0.493437500000003
+manuscript line 234,"| ICU mortality, 10/day | ",61.1,05_Results/results.json,main/icu|0|10|event_first|step15/oracle_oe/rmdt,1,61.135
+manuscript line 234,"| ICU mortality, 10/day | # | ",105.7,05_Results/results.json,main/icu|0|10|event_first|step15/complete_oe/rmdt,1,105.715
+manuscript line 234,"| ICU mortality, 10/day | # | # | ",107.1,05_Results/results.json,main/icu|0|10|event_first|step15/maturity_oe/rmdt,1,107.054
+manuscript line 234,"| ICU mortality, 10/day | # | # | # | ",98.3,05_Results/results.json,main/icu|0|10|event_first|step15/adjusted_oe/rmdt,1,98.26
+manuscript line 234,"| ICU mortality, 10/day | # | # | # | # | ",8.8,05_Results/results.json,main/icu|0|10|event_first|step15/contrasts/maturity-adjusted_oe/estimate,1,8.794
+manuscript line 234,"| ICU mortality, 10/day | # | # | # | # | # (",5.5,05_Results/results.json,main/icu|0|10|event_first|step15/contrasts/maturity-adjusted_oe/ci/0,1,5.465449999999999
+manuscript line 234," mortality, 10/day | # | # | # | # | # (# to ",12.7,05_Results/results.json,main/icu|0|10|event_first|step15/contrasts/maturity-adjusted_oe/ci/1,1,12.716537499999996
+manuscript line 240,| None (independent check) | ,9.7,05_Results/results.json,check/diabetes|0|30|event_first|none/oracle_cusum/p365,100,0.0965
+manuscript line 240,| None (independent check) | # | ,9.7,05_Results/results.json,check/diabetes|0|30|event_first|none/complete_cusum/p365,100,0.097
+manuscript line 240,| None (independent check) | # | # | ,11.4,05_Results/results.json,check/diabetes|0|30|event_first|none/maturity_cusum/p365,100,0.114
+manuscript line 240,| None (independent check) | # | # | # | ,9.7,05_Results/results.json,check/diabetes|0|30|event_first|none/adjusted_cusum/p365,100,0.0965
+manuscript line 240,| None (independent check) | # | # | # | # | ,10.7,05_Results/posthoc_long_window.json,none/maturity75_cusum/p365,100,0.1065
+manuscript line 240,ne (independent check) | # | # | # | # | # | ,10.2,05_Results/results.json,check/diabetes|0|30|event_first|none/complete_oe/p365,100,0.102
+manuscript line 240,independent check) | # | # | # | # | # | # | ,9.8,05_Results/results.json,check/diabetes|0|30|event_first|none/maturity_oe/p365,100,0.0985
+manuscript line 240,pendent check) | # | # | # | # | # | # | # | ,10.8,05_Results/results.json,check/diabetes|0|30|event_first|none/adjusted_oe/p365,100,0.1075
+manuscript line 241,| Sicker case mix | ,5.3,05_Results/results.json,main/diabetes|0|30|event_first|casemix/oracle_cusum/p365,100,0.0535
+manuscript line 241,| Sicker case mix | # | ,8.6,05_Results/results.json,main/diabetes|0|30|event_first|casemix/complete_cusum/p365,100,0.086
+manuscript line 241,| Sicker case mix | # | # | ,6.9,05_Results/results.json,main/diabetes|0|30|event_first|casemix/maturity_cusum/p365,100,0.069
+manuscript line 241,| Sicker case mix | # | # | # | ,6.5,05_Results/results.json,main/diabetes|0|30|event_first|casemix/adjusted_cusum/p365,100,0.065
+manuscript line 241, Sicker case mix | # | # | # | # | not run | ,2.7,05_Results/results.json,main/diabetes|0|30|event_first|casemix/complete_oe/p365,100,0.027
+manuscript line 241,ker case mix | # | # | # | # | not run | # | ,4.0,05_Results/results.json,main/diabetes|0|30|event_first|casemix/maturity_oe/p365,100,0.04
+manuscript line 241,case mix | # | # | # | # | not run | # | # | ,3.2,05_Results/results.json,main/diabetes|0|30|event_first|casemix/adjusted_oe/p365,100,0.032
+manuscript line 242,| Volume ×1.5 | ,11.4,05_Results/results.json,main/diabetes|0|30|event_first|vol_up/oracle_cusum/p365,100,0.114
+manuscript line 242,| Volume ×1.5 | # | ,31.8,05_Results/results.json,main/diabetes|0|30|event_first|vol_up/complete_cusum/p365,100,0.318
+manuscript line 242,| Volume ×1.5 | # | # | ,11.4,05_Results/results.json,main/diabetes|0|30|event_first|vol_up/maturity_cusum/p365,100,0.114
+manuscript line 242,| Volume ×1.5 | # | # | # | ,11.7,05_Results/results.json,main/diabetes|0|30|event_first|vol_up/adjusted_cusum/p365,100,0.117
+manuscript line 242,| Volume ×1.5 | # | # | # | # | ,10.3,05_Results/posthoc_long_window.json,vol_up/maturity75_cusum/p365,100,0.103
+manuscript line 242,| Volume ×1.5 | # | # | # | # | # | ,11.3,05_Results/results.json,main/diabetes|0|30|event_first|vol_up/complete_oe/p365,100,0.1135
+manuscript line 242,| Volume ×1.5 | # | # | # | # | # | # | ,3.2,05_Results/results.json,main/diabetes|0|30|event_first|vol_up/maturity_oe/p365,100,0.0325
+manuscript line 242,| Volume ×1.5 | # | # | # | # | # | # | # | ,2.1,05_Results/results.json,main/diabetes|0|30|event_first|vol_up/adjusted_oe/p365,100,0.0215
+manuscript line 243,| Volume ×0.67 | ,7.6,05_Results/results.json,main/diabetes|0|30|event_first|vol_down/oracle_cusum/p365,100,0.0765
+manuscript line 243,| Volume ×0.67 | # | ,6.6,05_Results/results.json,main/diabetes|0|30|event_first|vol_down/complete_cusum/p365,100,0.0655
+manuscript line 243,| Volume ×0.67 | # | # | ,7.1,05_Results/results.json,main/diabetes|0|30|event_first|vol_down/maturity_cusum/p365,100,0.071
+manuscript line 243,| Volume ×0.67 | # | # | # | ,6.8,05_Results/results.json,main/diabetes|0|30|event_first|vol_down/adjusted_cusum/p365,100,0.0675
+manuscript line 243,| Volume ×0.67 | # | # | # | # | ,7.8,05_Results/posthoc_long_window.json,vol_down/maturity75_cusum/p365,100,0.078
+manuscript line 243,| Volume ×0.67 | # | # | # | # | # | ,30.2,05_Results/results.json,main/diabetes|0|30|event_first|vol_down/complete_oe/p365,100,0.302
+manuscript line 243,| Volume ×0.67 | # | # | # | # | # | # | ,24.9,05_Results/results.json,main/diabetes|0|30|event_first|vol_down/maturity_oe/p365,100,0.2495
+manuscript line 243,| Volume ×0.67 | # | # | # | # | # | # | # | ,30.5,05_Results/results.json,main/diabetes|0|30|event_first|vol_down/adjusted_oe/p365,100,0.305
+manuscript line 244,"| Labels faster, lag 5→1 d | ",8.5,05_Results/results.json,main/diabetes|0|30|event_first|faster/oracle_cusum/p365,100,0.0845
+manuscript line 244,"| Labels faster, lag 5→1 d | # | ",11.8,05_Results/results.json,main/diabetes|0|30|event_first|faster/complete_cusum/p365,100,0.1185
+manuscript line 244,"| Labels faster, lag 5→1 d | # | # | ",4.5,05_Results/results.json,main/diabetes|0|30|event_first|faster/maturity_cusum/p365,100,0.0455
+manuscript line 244,"| Labels faster, lag 5→1 d | # | # | # | ",11.6,05_Results/results.json,main/diabetes|0|30|event_first|faster/adjusted_cusum/p365,100,0.116
+manuscript line 244,"| Labels faster, lag 5→1 d | # | # | # | # | ",9.8,05_Results/posthoc_long_window.json,faster/maturity75_cusum/p365,100,0.0975
+manuscript line 244,"bels faster, lag 5→1 d | # | # | # | # | # | ",3.6,05_Results/results.json,main/diabetes|0|30|event_first|faster/complete_oe/p365,100,0.036
+manuscript line 244," faster, lag 5→1 d | # | # | # | # | # | # | ",3.8,05_Results/results.json,main/diabetes|0|30|event_first|faster/maturity_oe/p365,100,0.038
+manuscript line 244,"ter, lag 5→1 d | # | # | # | # | # | # | # | ",63.3,05_Results/results.json,main/diabetes|0|30|event_first|faster/adjusted_oe/p365,100,0.633
+manuscript line 245,"| Labels slower, lag 5→15 d | ",9.8,05_Results/results.json,main/diabetes|0|30|event_first|slower/oracle_cusum/p365,100,0.0975
+manuscript line 245,"| Labels slower, lag 5→15 d | # | ",17.5,05_Results/results.json,main/diabetes|0|30|event_first|slower/complete_cusum/p365,100,0.175
+manuscript line 245,"| Labels slower, lag 5→15 d | # | # | ",100.0,05_Results/results.json,main/diabetes|0|30|event_first|slower/maturity_cusum/p365,100,1.0
+manuscript line 245,"| Labels slower, lag 5→15 d | # | # | # | ",38.6,05_Results/results.json,main/diabetes|0|30|event_first|slower/adjusted_cusum/p365,100,0.3855
+manuscript line 245," Labels slower, lag 5→15 d | # | # | # | # | ",12.1,05_Results/posthoc_long_window.json,slower/maturity75_cusum/p365,100,0.121
+manuscript line 245,"els slower, lag 5→15 d | # | # | # | # | # | ",97.8,05_Results/results.json,main/diabetes|0|30|event_first|slower/complete_oe/p365,100,0.978
+manuscript line 245,"slower, lag 5→15 d | # | # | # | # | # | # | ",100.0,05_Results/results.json,main/diabetes|0|30|event_first|slower/maturity_oe/p365,100,1.0
+manuscript line 245,"er, lag 5→15 d | # | # | # | # | # | # | # | ",0.5,05_Results/results.json,main/diabetes|0|30|event_first|slower/adjusted_oe/p365,100,0.005
+manuscript line 246,| Event capture 90→100% | ,9.7,05_Results/results.json,main/diabetes|0|30|event_first|asc_up/oracle_cusum/p365,100,0.0965
+manuscript line 246,| Event capture 90→100% | # | ,50.4,05_Results/results.json,main/diabetes|0|30|event_first|asc_up/complete_cusum/p365,100,0.504
+manuscript line 246,| Event capture 90→100% | # | # | ,58.1,05_Results/results.json,main/diabetes|0|30|event_first|asc_up/maturity_cusum/p365,100,0.5805
+manuscript line 246,| Event capture 90→100% | # | # | # | ,54.4,05_Results/results.json,main/diabetes|0|30|event_first|asc_up/adjusted_cusum/p365,100,0.544
+manuscript line 246,| Event capture 90→100% | # | # | # | # | ,47.4,05_Results/posthoc_long_window.json,asc_up/maturity75_cusum/p365,100,0.4745
+manuscript line 246, Event capture 90→100% | # | # | # | # | # | ,56.8,05_Results/results.json,main/diabetes|0|30|event_first|asc_up/complete_oe/p365,100,0.568
+manuscript line 246,nt capture 90→100% | # | # | # | # | # | # | ,67.3,05_Results/results.json,main/diabetes|0|30|event_first|asc_up/maturity_oe/p365,100,0.673
+manuscript line 246,apture 90→100% | # | # | # | # | # | # | # | ,71.6,05_Results/results.json,main/diabetes|0|30|event_first|asc_up/adjusted_oe/p365,100,0.716
+manuscript line 247,| Event capture 90→75% | ,9.4,05_Results/results.json,main/diabetes|0|30|event_first|asc_down/oracle_cusum/p365,100,0.094
+manuscript line 247,| Event capture 90→75% | # | ,1.2,05_Results/results.json,main/diabetes|0|30|event_first|asc_down/complete_cusum/p365,100,0.012
+manuscript line 247,| Event capture 90→75% | # | # | ,1.7,05_Results/results.json,main/diabetes|0|30|event_first|asc_down/maturity_cusum/p365,100,0.017
+manuscript line 247,| Event capture 90→75% | # | # | # | ,0.9,05_Results/results.json,main/diabetes|0|30|event_first|asc_down/adjusted_cusum/p365,100,0.0085
+manuscript line 247,| Event capture 90→75% | # | # | # | # | ,2.4,05_Results/posthoc_long_window.json,asc_down/maturity75_cusum/p365,100,0.0235
+manuscript line 247,| Event capture 90→75% | # | # | # | # | # | ,0.5,05_Results/results.json,main/diabetes|0|30|event_first|asc_down/complete_oe/p365,100,0.0055
+manuscript line 247,ent capture 90→75% | # | # | # | # | # | # | ,1.8,05_Results/results.json,main/diabetes|0|30|event_first|asc_down/maturity_oe/p365,100,0.0175
+manuscript line 247,capture 90→75% | # | # | # | # | # | # | # | ,0.7,05_Results/results.json,main/diabetes|0|30|event_first|asc_down/adjusted_oe/p365,100,0.0065
+manuscript line 253,| No change | ,9.8,05_Results/posthoc_learned_delay.json,none/known_cusum/p365,100,0.098
+manuscript line 253,| No change | # | ,9.1,05_Results/posthoc_learned_delay.json,none/learned_cusum/p365,100,0.091
+manuscript line 253,| No change | # | # | ,9.8,05_Results/posthoc_learned_delay.json,none/known_oe/p365,100,0.098
+manuscript line 253,| No change | # | # | # | ,9.4,05_Results/posthoc_learned_delay.json,none/learned_oe/p365,100,0.094
+manuscript line 254,"| Labels slower, lag 5→15 d | ",39.0,05_Results/posthoc_learned_delay.json,slower/known_cusum/p365,100,0.39
+manuscript line 254,"| Labels slower, lag 5→15 d | # | ",41.3,05_Results/posthoc_learned_delay.json,slower/learned_cusum/p365,100,0.413
+manuscript line 254,"| Labels slower, lag 5→15 d | # | # | ",0.7,05_Results/posthoc_learned_delay.json,slower/known_oe/p365,100,0.007
+manuscript line 254,"| Labels slower, lag 5→15 d | # | # | # | ",32.7,05_Results/posthoc_learned_delay.json,slower/learned_oe/p365,100,0.327
+manuscript line 255,"| Labels faster, lag 5→1 d | ",12.3,05_Results/posthoc_learned_delay.json,faster/known_cusum/p365,100,0.123
+manuscript line 255,"| Labels faster, lag 5→1 d | # | ",10.2,05_Results/posthoc_learned_delay.json,faster/learned_cusum/p365,100,0.102
+manuscript line 255,"| Labels faster, lag 5→1 d | # | # | ",62.6,05_Results/posthoc_learned_delay.json,faster/known_oe/p365,100,0.626
+manuscript line 255,"| Labels faster, lag 5→1 d | # | # | # | ",12.4,05_Results/posthoc_learned_delay.json,faster/learned_oe/p365,100,0.124
+manuscript line 256,| Volume ×1.5 | ,12.3,05_Results/posthoc_learned_delay.json,vol_up/known_cusum/p365,100,0.123
+manuscript line 256,| Volume ×1.5 | # | ,12.4,05_Results/posthoc_learned_delay.json,vol_up/learned_cusum/p365,100,0.124
+manuscript line 256,| Volume ×1.5 | # | # | ,1.5,05_Results/posthoc_learned_delay.json,vol_up/known_oe/p365,100,0.015
+manuscript line 256,| Volume ×1.5 | # | # | # | ,1.6,05_Results/posthoc_learned_delay.json,vol_up/learned_oe/p365,100,0.016
+manuscript line 257,| Volume ×0.67 | ,7.1,05_Results/posthoc_learned_delay.json,vol_down/known_cusum/p365,100,0.071
+manuscript line 257,| Volume ×0.67 | # | ,5.6,05_Results/posthoc_learned_delay.json,vol_down/learned_cusum/p365,100,0.056
+manuscript line 257,| Volume ×0.67 | # | # | ,29.0,05_Results/posthoc_learned_delay.json,vol_down/known_oe/p365,100,0.29
+manuscript line 257,| Volume ×0.67 | # | # | # | ,30.7,05_Results/posthoc_learned_delay.json,vol_down/learned_oe/p365,100,0.307
+manuscript line 258,| Event capture 90→100% | ,56.0,05_Results/posthoc_learned_delay.json,asc_up/known_cusum/p365,100,0.56
+manuscript line 258,| Event capture 90→100% | # | ,53.3,05_Results/posthoc_learned_delay.json,asc_up/learned_cusum/p365,100,0.533
+manuscript line 258,| Event capture 90→100% | # | # | ,72.1,05_Results/posthoc_learned_delay.json,asc_up/known_oe/p365,100,0.721
+manuscript line 258,| Event capture 90→100% | # | # | # | ,70.9,05_Results/posthoc_learned_delay.json,asc_up/learned_oe/p365,100,0.709
+manuscript line 259,| Event capture 90→75% | ,1.3,05_Results/posthoc_learned_delay.json,asc_down/known_cusum/p365,100,0.013
+manuscript line 259,| Event capture 90→75% | # | ,1.5,05_Results/posthoc_learned_delay.json,asc_down/learned_cusum/p365,100,0.015
+manuscript line 259,| Event capture 90→75% | # | # | ,0.8,05_Results/posthoc_learned_delay.json,asc_down/known_oe/p365,100,0.008
+manuscript line 259,| Event capture 90→75% | # | # | # | ,0.6,05_Results/posthoc_learned_delay.json,asc_down/learned_oe/p365,100,0.006
+manuscript line 261,| Odds ratio 1.5 | ,49.5,05_Results/posthoc_learned_delay.json,step15/known_cusum/rmdt,1,49.516
+manuscript line 261,| Odds ratio 1.5 | # | ,52.1,05_Results/posthoc_learned_delay.json,step15/learned_cusum/rmdt,1,52.086
+manuscript line 261,| Odds ratio 1.5 | # | # | ,49.9,05_Results/posthoc_learned_delay.json,step15/known_oe/rmdt,1,49.862
+manuscript line 261,| Odds ratio 1.5 | # | # | # | ,50.6,05_Results/posthoc_learned_delay.json,step15/learned_oe/rmdt,1,50.563
+manuscript line 262,| Odds ratio 1.5 with slower labels | ,51.1,05_Results/posthoc_learned_delay.json,step15+slower/known_cusum/rmdt,1,51.13
+manuscript line 262,| Odds ratio 1.5 with slower labels | # | ,50.7,05_Results/posthoc_learned_delay.json,step15+slower/learned_cusum/rmdt,1,50.72
+manuscript line 262, Odds ratio 1.5 with slower labels | # | # | ,301.3,05_Results/posthoc_learned_delay.json,step15+slower/known_oe/rmdt,1,301.299
+manuscript line 262,s ratio 1.5 with slower labels | # | # | # | ,80.2,05_Results/posthoc_learned_delay.json,step15+slower/learned_oe/rmdt,1,80.176
+supplement line 9,| none | cusum | ,11.7,05_Results/results.json,check/icu|0|10|event_first|none/oracle_cusum/p365,100,0.117
+supplement line 9,| none | cusum | # (,10.2,05_Results/results.json,check/icu|0|10|event_first|none/oracle_cusum/p365_ci/0,100,0.1024875
+supplement line 9,| none | cusum | # (# to ,13.3,05_Results/results.json,check/icu|0|10|event_first|none/oracle_cusum/p365_ci/1,100,0.133
+supplement line 9,| none | cusum | # (# to #) | ,9.9,05_Results/results.json,check/icu|0|10|event_first|none/complete_cusum/p365,100,0.099
+supplement line 9,| none | cusum | # (# to #) | # (,8.5,05_Results/results.json,check/icu|0|10|event_first|none/complete_cusum/p365_ci/0,100,0.08498750000000001
+supplement line 9,| none | cusum | # (# to #) | # (# to ,11.5,05_Results/results.json,check/icu|0|10|event_first|none/complete_cusum/p365_ci/1,100,0.1145
+supplement line 9,| none | cusum | # (# to #) | # (# to #) | ,10.3,05_Results/results.json,check/icu|0|10|event_first|none/maturity_cusum/p365,100,0.1035
+supplement line 9, none | cusum | # (# to #) | # (# to #) | # (,8.8,05_Results/results.json,check/icu|0|10|event_first|none/maturity_cusum/p365_ci/0,100,0.088
+supplement line 9, | cusum | # (# to #) | # (# to #) | # (# to ,12.1,05_Results/results.json,check/icu|0|10|event_first|none/maturity_cusum/p365_ci/1,100,0.12101249999999998
+supplement line 9,sum | # (# to #) | # (# to #) | # (# to #) | ,10.2,05_Results/results.json,check/icu|0|10|event_first|none/adjusted_cusum/p365,100,0.1025
+supplement line 9, | # (# to #) | # (# to #) | # (# to #) | # (,8.7,05_Results/results.json,check/icu|0|10|event_first|none/adjusted_cusum/p365_ci/0,100,0.0869875
+supplement line 9,(# to #) | # (# to #) | # (# to #) | # (# to ,12.0,05_Results/results.json,check/icu|0|10|event_first|none/adjusted_cusum/p365_ci/1,100,0.11951249999999998
+supplement line 10,| none | oe | ,10.1,05_Results/results.json,check/icu|0|10|event_first|none/oracle_oe/p365,100,0.101
+supplement line 10,| none | oe | # (,8.6,05_Results/results.json,check/icu|0|10|event_first|none/oracle_oe/p365_ci/0,100,0.0864875
+supplement line 10,| none | oe | # (# to ,11.8,05_Results/results.json,check/icu|0|10|event_first|none/oracle_oe/p365_ci/1,100,0.1185
+supplement line 10,| none | oe | # (# to #) | ,9.7,05_Results/results.json,check/icu|0|10|event_first|none/complete_oe/p365,100,0.0965
+supplement line 10,| none | oe | # (# to #) | # (,8.4,05_Results/results.json,check/icu|0|10|event_first|none/complete_oe/p365_ci/0,100,0.0839875
+supplement line 10,| none | oe | # (# to #) | # (# to ,11.4,05_Results/results.json,check/icu|0|10|event_first|none/complete_oe/p365_ci/1,100,0.11351249999999999
+supplement line 10,| none | oe | # (# to #) | # (# to #) | ,9.5,05_Results/results.json,check/icu|0|10|event_first|none/maturity_oe/p365,100,0.095
+supplement line 10,| none | oe | # (# to #) | # (# to #) | # (,8.0,05_Results/results.json,check/icu|0|10|event_first|none/maturity_oe/p365_ci/0,100,0.08
+supplement line 10,one | oe | # (# to #) | # (# to #) | # (# to ,10.9,05_Results/results.json,check/icu|0|10|event_first|none/maturity_oe/p365_ci/1,100,0.1095
+supplement line 10, oe | # (# to #) | # (# to #) | # (# to #) | ,9.6,05_Results/results.json,check/icu|0|10|event_first|none/adjusted_oe/p365,100,0.0955
+supplement line 10, | # (# to #) | # (# to #) | # (# to #) | # (,7.9,05_Results/results.json,check/icu|0|10|event_first|none/adjusted_oe/p365_ci/0,100,0.079
+supplement line 10,(# to #) | # (# to #) | # (# to #) | # (# to ,11.4,05_Results/results.json,check/icu|0|10|event_first|none/adjusted_oe/p365_ci/1,100,0.11401249999999999
+supplement line 11,| casemix | cusum | ,26.9,05_Results/results.json,main/icu|0|10|event_first|casemix/oracle_cusum/p365,100,0.2685
+supplement line 11,| casemix | cusum | # (,24.4,05_Results/results.json,main/icu|0|10|event_first|casemix/oracle_cusum/p365_ci/0,100,0.2444875
+supplement line 11,| casemix | cusum | # (# to ,28.9,05_Results/results.json,main/icu|0|10|event_first|casemix/oracle_cusum/p365_ci/1,100,0.28901249999999995
+supplement line 11,| casemix | cusum | # (# to #) | ,29.6,05_Results/results.json,main/icu|0|10|event_first|casemix/complete_cusum/p365,100,0.296
+supplement line 11,| casemix | cusum | # (# to #) | # (,26.8,05_Results/results.json,main/icu|0|10|event_first|casemix/complete_cusum/p365_ci/0,100,0.2679875
+supplement line 11,| casemix | cusum | # (# to #) | # (# to ,32.6,05_Results/results.json,main/icu|0|10|event_first|casemix/complete_cusum/p365_ci/1,100,0.326025
+supplement line 11, casemix | cusum | # (# to #) | # (# to #) | ,22.1,05_Results/results.json,main/icu|0|10|event_first|casemix/maturity_cusum/p365,100,0.2215
+supplement line 11,semix | cusum | # (# to #) | # (# to #) | # (,20.0,05_Results/results.json,main/icu|0|10|event_first|casemix/maturity_cusum/p365_ci/0,100,0.2
+supplement line 11, | cusum | # (# to #) | # (# to #) | # (# to ,24.6,05_Results/results.json,main/icu|0|10|event_first|casemix/maturity_cusum/p365_ci/1,100,0.2455
+supplement line 11,sum | # (# to #) | # (# to #) | # (# to #) | ,23.5,05_Results/results.json,main/icu|0|10|event_first|casemix/adjusted_cusum/p365,100,0.235
+supplement line 11, | # (# to #) | # (# to #) | # (# to #) | # (,20.9,05_Results/results.json,main/icu|0|10|event_first|casemix/adjusted_cusum/p365_ci/0,100,0.2095
+supplement line 11,(# to #) | # (# to #) | # (# to #) | # (# to ,26.1,05_Results/results.json,main/icu|0|10|event_first|casemix/adjusted_cusum/p365_ci/1,100,0.2605
+supplement line 12,| casemix | oe | ,0.1,05_Results/results.json,main/icu|0|10|event_first|casemix/oracle_oe/p365,100,0.001
+supplement line 12,| casemix | oe | # (,0.0,05_Results/results.json,main/icu|0|10|event_first|casemix/oracle_oe/p365_ci/0,100,0.0
+supplement line 12,| casemix | oe | # (# to ,0.2,05_Results/results.json,main/icu|0|10|event_first|casemix/oracle_oe/p365_ci/1,100,0.0025
+supplement line 12,| casemix | oe | # (# to #) | ,0.4,05_Results/results.json,main/icu|0|10|event_first|casemix/complete_oe/p365,100,0.004
+supplement line 12,| casemix | oe | # (# to #) | # (,0.1,05_Results/results.json,main/icu|0|10|event_first|casemix/complete_oe/p365_ci/0,100,0.0015
+supplement line 12,| casemix | oe | # (# to #) | # (# to ,0.7,05_Results/results.json,main/icu|0|10|event_first|casemix/complete_oe/p365_ci/1,100,0.007
+supplement line 12,| casemix | oe | # (# to #) | # (# to #) | ,1.5,05_Results/results.json,main/icu|0|10|event_first|casemix/maturity_oe/p365,100,0.015
+supplement line 12, casemix | oe | # (# to #) | # (# to #) | # (,0.9,05_Results/results.json,main/icu|0|10|event_first|casemix/maturity_oe/p365_ci/0,100,0.0095
+supplement line 12,mix | oe | # (# to #) | # (# to #) | # (# to ,2.1,05_Results/results.json,main/icu|0|10|event_first|casemix/maturity_oe/p365_ci/1,100,0.02051249999999999
+supplement line 12, oe | # (# to #) | # (# to #) | # (# to #) | ,0.7,05_Results/results.json,main/icu|0|10|event_first|casemix/adjusted_oe/p365,100,0.0065
+supplement line 12, | # (# to #) | # (# to #) | # (# to #) | # (,0.3,05_Results/results.json,main/icu|0|10|event_first|casemix/adjusted_oe/p365_ci/0,100,0.003
+supplement line 12,(# to #) | # (# to #) | # (# to #) | # (# to ,1.0,05_Results/results.json,main/icu|0|10|event_first|casemix/adjusted_oe/p365_ci/1,100,0.01
+supplement line 13,| vol_up | cusum | ,16.2,05_Results/results.json,main/icu|0|10|event_first|vol_up/oracle_cusum/p365,100,0.1615
+supplement line 13,| vol_up | cusum | # (,14.0,05_Results/results.json,main/icu|0|10|event_first|vol_up/oracle_cusum/p365_ci/0,100,0.13998750000000001
+supplement line 13,| vol_up | cusum | # (# to ,18.0,05_Results/results.json,main/icu|0|10|event_first|vol_up/oracle_cusum/p365_ci/1,100,0.18
+supplement line 13,| vol_up | cusum | # (# to #) | ,20.1,05_Results/results.json,main/icu|0|10|event_first|vol_up/complete_cusum/p365,100,0.2005
+supplement line 13,| vol_up | cusum | # (# to #) | # (,17.8,05_Results/results.json,main/icu|0|10|event_first|vol_up/complete_cusum/p365_ci/0,100,0.1779875
+supplement line 13,| vol_up | cusum | # (# to #) | # (# to ,22.4,05_Results/results.json,main/icu|0|10|event_first|vol_up/complete_cusum/p365_ci/1,100,0.2245
+supplement line 13,| vol_up | cusum | # (# to #) | # (# to #) | ,14.4,05_Results/results.json,main/icu|0|10|event_first|vol_up/maturity_cusum/p365,100,0.144
+supplement line 13,ol_up | cusum | # (# to #) | # (# to #) | # (,12.2,05_Results/results.json,main/icu|0|10|event_first|vol_up/maturity_cusum/p365_ci/0,100,0.122
+supplement line 13, | cusum | # (# to #) | # (# to #) | # (# to ,16.3,05_Results/results.json,main/icu|0|10|event_first|vol_up/maturity_cusum/p365_ci/1,100,0.163
+supplement line 13,sum | # (# to #) | # (# to #) | # (# to #) | ,12.8,05_Results/results.json,main/icu|0|10|event_first|vol_up/adjusted_cusum/p365,100,0.1275
+supplement line 13, | # (# to #) | # (# to #) | # (# to #) | # (,10.6,05_Results/results.json,main/icu|0|10|event_first|vol_up/adjusted_cusum/p365_ci/0,100,0.106
+supplement line 13,(# to #) | # (# to #) | # (# to #) | # (# to ,15.0,05_Results/results.json,main/icu|0|10|event_first|vol_up/adjusted_cusum/p365_ci/1,100,0.1505
+supplement line 14,| vol_up | oe | ,2.6,05_Results/results.json,main/icu|0|10|event_first|vol_up/oracle_oe/p365,100,0.0265
+supplement line 14,| vol_up | oe | # (,2.0,05_Results/results.json,main/icu|0|10|event_first|vol_up/oracle_oe/p365_ci/0,100,0.019987500000000002
+supplement line 14,| vol_up | oe | # (# to ,3.5,05_Results/results.json,main/icu|0|10|event_first|vol_up/oracle_oe/p365_ci/1,100,0.0345
+supplement line 14,| vol_up | oe | # (# to #) | ,4.5,05_Results/results.json,main/icu|0|10|event_first|vol_up/complete_oe/p365,100,0.0445
+supplement line 14,| vol_up | oe | # (# to #) | # (,3.6,05_Results/results.json,main/icu|0|10|event_first|vol_up/complete_oe/p365_ci/0,100,0.0359875
+supplement line 14,| vol_up | oe | # (# to #) | # (# to ,5.4,05_Results/results.json,main/icu|0|10|event_first|vol_up/complete_oe/p365_ci/1,100,0.05401249999999999
+supplement line 14,| vol_up | oe | # (# to #) | # (# to #) | ,3.5,05_Results/results.json,main/icu|0|10|event_first|vol_up/maturity_oe/p365,100,0.035
+supplement line 14,| vol_up | oe | # (# to #) | # (# to #) | # (,2.6,05_Results/results.json,main/icu|0|10|event_first|vol_up/maturity_oe/p365_ci/0,100,0.0265
+supplement line 14,_up | oe | # (# to #) | # (# to #) | # (# to ,4.5,05_Results/results.json,main/icu|0|10|event_first|vol_up/maturity_oe/p365_ci/1,100,0.045
+supplement line 14, oe | # (# to #) | # (# to #) | # (# to #) | ,1.9,05_Results/results.json,main/icu|0|10|event_first|vol_up/adjusted_oe/p365,100,0.0195
+supplement line 14, | # (# to #) | # (# to #) | # (# to #) | # (,1.3,05_Results/results.json,main/icu|0|10|event_first|vol_up/adjusted_oe/p365_ci/0,100,0.013
+supplement line 14,(# to #) | # (# to #) | # (# to #) | # (# to ,2.8,05_Results/results.json,main/icu|0|10|event_first|vol_up/adjusted_oe/p365_ci/1,100,0.0275
+supplement line 15,| vol_down | cusum | ,8.6,05_Results/results.json,main/icu|0|10|event_first|vol_down/oracle_cusum/p365,100,0.086
+supplement line 15,| vol_down | cusum | # (,7.0,05_Results/results.json,main/icu|0|10|event_first|vol_down/oracle_cusum/p365_ci/0,100,0.0695
+supplement line 15,| vol_down | cusum | # (# to ,9.9,05_Results/results.json,main/icu|0|10|event_first|vol_down/oracle_cusum/p365_ci/1,100,0.099
+supplement line 15,| vol_down | cusum | # (# to #) | ,7.2,05_Results/results.json,main/icu|0|10|event_first|vol_down/complete_cusum/p365,100,0.072
+supplement line 15,| vol_down | cusum | # (# to #) | # (,5.9,05_Results/results.json,main/icu|0|10|event_first|vol_down/complete_cusum/p365_ci/0,100,0.059
+supplement line 15,| vol_down | cusum | # (# to #) | # (# to ,8.5,05_Results/results.json,main/icu|0|10|event_first|vol_down/complete_cusum/p365_ci/1,100,0.085
+supplement line 15,vol_down | cusum | # (# to #) | # (# to #) | ,8.1,05_Results/results.json,main/icu|0|10|event_first|vol_down/maturity_cusum/p365,100,0.081
+supplement line 15,_down | cusum | # (# to #) | # (# to #) | # (,6.3,05_Results/results.json,main/icu|0|10|event_first|vol_down/maturity_cusum/p365_ci/0,100,0.0635
+supplement line 15, | cusum | # (# to #) | # (# to #) | # (# to ,9.4,05_Results/results.json,main/icu|0|10|event_first|vol_down/maturity_cusum/p365_ci/1,100,0.0945
+supplement line 15,sum | # (# to #) | # (# to #) | # (# to #) | ,7.6,05_Results/results.json,main/icu|0|10|event_first|vol_down/adjusted_cusum/p365,100,0.0765
+supplement line 15, | # (# to #) | # (# to #) | # (# to #) | # (,6.3,05_Results/results.json,main/icu|0|10|event_first|vol_down/adjusted_cusum/p365_ci/0,100,0.063
+supplement line 15,(# to #) | # (# to #) | # (# to #) | # (# to ,9.4,05_Results/results.json,main/icu|0|10|event_first|vol_down/adjusted_cusum/p365_ci/1,100,0.0945
+supplement line 16,| vol_down | oe | ,29.2,05_Results/results.json,main/icu|0|10|event_first|vol_down/oracle_oe/p365,100,0.292
+supplement line 16,| vol_down | oe | # (,27.1,05_Results/results.json,main/icu|0|10|event_first|vol_down/oracle_oe/p365_ci/0,100,0.2705
+supplement line 16,| vol_down | oe | # (# to ,31.8,05_Results/results.json,main/icu|0|10|event_first|vol_down/oracle_oe/p365_ci/1,100,0.318
+supplement line 16,| vol_down | oe | # (# to #) | ,33.6,05_Results/results.json,main/icu|0|10|event_first|vol_down/complete_oe/p365,100,0.3355
+supplement line 16,| vol_down | oe | # (# to #) | # (,30.6,05_Results/results.json,main/icu|0|10|event_first|vol_down/complete_oe/p365_ci/0,100,0.306
+supplement line 16,| vol_down | oe | # (# to #) | # (# to ,36.4,05_Results/results.json,main/icu|0|10|event_first|vol_down/complete_oe/p365_ci/1,100,0.3635
+supplement line 16,| vol_down | oe | # (# to #) | # (# to #) | ,27.8,05_Results/results.json,main/icu|0|10|event_first|vol_down/maturity_oe/p365,100,0.2775
+supplement line 16,vol_down | oe | # (# to #) | # (# to #) | # (,25.2,05_Results/results.json,main/icu|0|10|event_first|vol_down/maturity_oe/p365_ci/0,100,0.2519875
+supplement line 16,own | oe | # (# to #) | # (# to #) | # (# to ,30.0,05_Results/results.json,main/icu|0|10|event_first|vol_down/maturity_oe/p365_ci/1,100,0.299525
+supplement line 16, oe | # (# to #) | # (# to #) | # (# to #) | ,31.1,05_Results/results.json,main/icu|0|10|event_first|vol_down/adjusted_oe/p365,100,0.3115
+supplement line 16, | # (# to #) | # (# to #) | # (# to #) | # (,28.0,05_Results/results.json,main/icu|0|10|event_first|vol_down/adjusted_oe/p365_ci/0,100,0.2799875
+supplement line 16,(# to #) | # (# to #) | # (# to #) | # (# to ,34.7,05_Results/results.json,main/icu|0|10|event_first|vol_down/adjusted_oe/p365_ci/1,100,0.347
+supplement line 17,| faster | cusum | ,11.6,05_Results/results.json,main/icu|0|10|event_first|faster/oracle_cusum/p365,100,0.1155
+supplement line 17,| faster | cusum | # (,9.8,05_Results/results.json,main/icu|0|10|event_first|faster/oracle_cusum/p365_ci/0,100,0.0975
+supplement line 17,| faster | cusum | # (# to ,13.2,05_Results/results.json,main/icu|0|10|event_first|faster/oracle_cusum/p365_ci/1,100,0.1315
+supplement line 17,| faster | cusum | # (# to #) | ,11.6,05_Results/results.json,main/icu|0|10|event_first|faster/complete_cusum/p365,100,0.116
+supplement line 17,| faster | cusum | # (# to #) | # (,9.8,05_Results/results.json,main/icu|0|10|event_first|faster/complete_cusum/p365_ci/0,100,0.0985
+supplement line 17,| faster | cusum | # (# to #) | # (# to ,13.4,05_Results/results.json,main/icu|0|10|event_first|faster/complete_cusum/p365_ci/1,100,0.1335
+supplement line 17,| faster | cusum | # (# to #) | # (# to #) | ,6.9,05_Results/results.json,main/icu|0|10|event_first|faster/maturity_cusum/p365,100,0.0685
+supplement line 17,aster | cusum | # (# to #) | # (# to #) | # (,5.5,05_Results/results.json,main/icu|0|10|event_first|faster/maturity_cusum/p365_ci/0,100,0.0545
+supplement line 17, | cusum | # (# to #) | # (# to #) | # (# to ,8.2,05_Results/results.json,main/icu|0|10|event_first|faster/maturity_cusum/p365_ci/1,100,0.082
+supplement line 17,sum | # (# to #) | # (# to #) | # (# to #) | ,11.7,05_Results/results.json,main/icu|0|10|event_first|faster/adjusted_cusum/p365,100,0.1165
+supplement line 17, | # (# to #) | # (# to #) | # (# to #) | # (,9.8,05_Results/results.json,main/icu|0|10|event_first|faster/adjusted_cusum/p365_ci/0,100,0.0985
+supplement line 17,(# to #) | # (# to #) | # (# to #) | # (# to ,13.9,05_Results/results.json,main/icu|0|10|event_first|faster/adjusted_cusum/p365_ci/1,100,0.1385
+supplement line 18,| faster | oe | ,10.3,05_Results/results.json,main/icu|0|10|event_first|faster/oracle_oe/p365,100,0.1035
+supplement line 18,| faster | oe | # (,8.6,05_Results/results.json,main/icu|0|10|event_first|faster/oracle_oe/p365_ci/0,100,0.0865
+supplement line 18,| faster | oe | # (# to ,12.1,05_Results/results.json,main/icu|0|10|event_first|faster/oracle_oe/p365_ci/1,100,0.121
+supplement line 18,| faster | oe | # (# to #) | ,4.1,05_Results/results.json,main/icu|0|10|event_first|faster/complete_oe/p365,100,0.041
+supplement line 18,| faster | oe | # (# to #) | # (,3.1,05_Results/results.json,main/icu|0|10|event_first|faster/complete_oe/p365_ci/0,100,0.031
+supplement line 18,| faster | oe | # (# to #) | # (# to ,5.1,05_Results/results.json,main/icu|0|10|event_first|faster/complete_oe/p365_ci/1,100,0.0505
+supplement line 18,| faster | oe | # (# to #) | # (# to #) | ,5.8,05_Results/results.json,main/icu|0|10|event_first|faster/maturity_oe/p365,100,0.058
+supplement line 18,| faster | oe | # (# to #) | # (# to #) | # (,4.6,05_Results/results.json,main/icu|0|10|event_first|faster/maturity_oe/p365_ci/0,100,0.0464875
+supplement line 18,ter | oe | # (# to #) | # (# to #) | # (# to ,7.4,05_Results/results.json,main/icu|0|10|event_first|faster/maturity_oe/p365_ci/1,100,0.07351249999999998
+supplement line 18, oe | # (# to #) | # (# to #) | # (# to #) | ,52.1,05_Results/results.json,main/icu|0|10|event_first|faster/adjusted_oe/p365,100,0.5215
+supplement line 18, | # (# to #) | # (# to #) | # (# to #) | # (,48.8,05_Results/results.json,main/icu|0|10|event_first|faster/adjusted_oe/p365_ci/0,100,0.48798749999999996
+supplement line 18,(# to #) | # (# to #) | # (# to #) | # (# to ,56.0,05_Results/results.json,main/icu|0|10|event_first|faster/adjusted_oe/p365_ci/1,100,0.560025
+supplement line 19,| slower | cusum | ,10.2,05_Results/results.json,main/icu|0|10|event_first|slower/oracle_cusum/p365,100,0.1015
+supplement line 19,| slower | cusum | # (,8.3,05_Results/results.json,main/icu|0|10|event_first|slower/oracle_cusum/p365_ci/0,100,0.0835
+supplement line 19,| slower | cusum | # (# to ,11.5,05_Results/results.json,main/icu|0|10|event_first|slower/oracle_cusum/p365_ci/1,100,0.11451249999999999
+supplement line 19,| slower | cusum | # (# to #) | ,9.8,05_Results/results.json,main/icu|0|10|event_first|slower/complete_cusum/p365,100,0.098
+supplement line 19,| slower | cusum | # (# to #) | # (,8.2,05_Results/results.json,main/icu|0|10|event_first|slower/complete_cusum/p365_ci/0,100,0.0825
+supplement line 19,| slower | cusum | # (# to #) | # (# to ,11.6,05_Results/results.json,main/icu|0|10|event_first|slower/complete_cusum/p365_ci/1,100,0.116
+supplement line 19,| slower | cusum | # (# to #) | # (# to #) | ,99.5,05_Results/results.json,main/icu|0|10|event_first|slower/maturity_cusum/p365,100,0.9945
+supplement line 19,lower | cusum | # (# to #) | # (# to #) | # (,99.1,05_Results/results.json,main/icu|0|10|event_first|slower/maturity_cusum/p365_ci/0,100,0.991
+supplement line 19, | cusum | # (# to #) | # (# to #) | # (# to ,99.8,05_Results/results.json,main/icu|0|10|event_first|slower/maturity_cusum/p365_ci/1,100,0.9975
+supplement line 19,sum | # (# to #) | # (# to #) | # (# to #) | ,13.6,05_Results/results.json,main/icu|0|10|event_first|slower/adjusted_cusum/p365,100,0.136
+supplement line 19, | # (# to #) | # (# to #) | # (# to #) | # (,11.6,05_Results/results.json,main/icu|0|10|event_first|slower/adjusted_cusum/p365_ci/0,100,0.1155
+supplement line 19,(# to #) | # (# to #) | # (# to #) | # (# to ,15.6,05_Results/results.json,main/icu|0|10|event_first|slower/adjusted_cusum/p365_ci/1,100,0.1555
+supplement line 20,| slower | oe | ,9.2,05_Results/results.json,main/icu|0|10|event_first|slower/oracle_oe/p365,100,0.0915
+supplement line 20,| slower | oe | # (,7.8,05_Results/results.json,main/icu|0|10|event_first|slower/oracle_oe/p365_ci/0,100,0.078
+supplement line 20,| slower | oe | # (# to ,10.6,05_Results/results.json,main/icu|0|10|event_first|slower/oracle_oe/p365_ci/1,100,0.106
+supplement line 20,| slower | oe | # (# to #) | ,75.8,05_Results/results.json,main/icu|0|10|event_first|slower/complete_oe/p365,100,0.758
+supplement line 20,| slower | oe | # (# to #) | # (,72.8,05_Results/results.json,main/icu|0|10|event_first|slower/complete_oe/p365_ci/0,100,0.7284875000000001
+supplement line 20,| slower | oe | # (# to #) | # (# to ,78.5,05_Results/results.json,main/icu|0|10|event_first|slower/complete_oe/p365_ci/1,100,0.7845125
+supplement line 20,| slower | oe | # (# to #) | # (# to #) | ,99.7,05_Results/results.json,main/icu|0|10|event_first|slower/maturity_oe/p365,100,0.997
+supplement line 20,| slower | oe | # (# to #) | # (# to #) | # (,99.5,05_Results/results.json,main/icu|0|10|event_first|slower/maturity_oe/p365_ci/0,100,0.9945
+supplement line 20,wer | oe | # (# to #) | # (# to #) | # (# to ,99.9,05_Results/results.json,main/icu|0|10|event_first|slower/maturity_oe/p365_ci/1,100,0.999
+supplement line 20, oe | # (# to #) | # (# to #) | # (# to #) | ,0.4,05_Results/results.json,main/icu|0|10|event_first|slower/adjusted_oe/p365,100,0.004
+supplement line 20, | # (# to #) | # (# to #) | # (# to #) | # (,0.1,05_Results/results.json,main/icu|0|10|event_first|slower/adjusted_oe/p365_ci/0,100,0.0014875000000000008
+supplement line 20,(# to #) | # (# to #) | # (# to #) | # (# to ,0.7,05_Results/results.json,main/icu|0|10|event_first|slower/adjusted_oe/p365_ci/1,100,0.007
+supplement line 21,| asc_up | cusum | ,10.4,05_Results/results.json,main/icu|0|10|event_first|asc_up/oracle_cusum/p365,100,0.1045
+supplement line 21,| asc_up | cusum | # (,8.8,05_Results/results.json,main/icu|0|10|event_first|asc_up/oracle_cusum/p365_ci/0,100,0.0879875
+supplement line 21,| asc_up | cusum | # (# to ,12.0,05_Results/results.json,main/icu|0|10|event_first|asc_up/oracle_cusum/p365_ci/1,100,0.12
+supplement line 21,| asc_up | cusum | # (# to #) | ,39.3,05_Results/results.json,main/icu|0|10|event_first|asc_up/complete_cusum/p365,100,0.393
+supplement line 21,| asc_up | cusum | # (# to #) | # (,36.4,05_Results/results.json,main/icu|0|10|event_first|asc_up/complete_cusum/p365_ci/0,100,0.3635
+supplement line 21,| asc_up | cusum | # (# to #) | # (# to ,42.3,05_Results/results.json,main/icu|0|10|event_first|asc_up/complete_cusum/p365_ci/1,100,0.423
+supplement line 21,| asc_up | cusum | # (# to #) | # (# to #) | ,43.9,05_Results/results.json,main/icu|0|10|event_first|asc_up/maturity_cusum/p365,100,0.4385
+supplement line 21,sc_up | cusum | # (# to #) | # (# to #) | # (,40.8,05_Results/results.json,main/icu|0|10|event_first|asc_up/maturity_cusum/p365_ci/0,100,0.40798749999999995
+supplement line 21, | cusum | # (# to #) | # (# to #) | # (# to ,46.9,05_Results/results.json,main/icu|0|10|event_first|asc_up/maturity_cusum/p365_ci/1,100,0.4695
+supplement line 21,sum | # (# to #) | # (# to #) | # (# to #) | ,38.4,05_Results/results.json,main/icu|0|10|event_first|asc_up/adjusted_cusum/p365,100,0.3835
+supplement line 21, | # (# to #) | # (# to #) | # (# to #) | # (,35.1,05_Results/results.json,main/icu|0|10|event_first|asc_up/adjusted_cusum/p365_ci/0,100,0.3515
+supplement line 21,(# to #) | # (# to #) | # (# to #) | # (# to ,41.8,05_Results/results.json,main/icu|0|10|event_first|asc_up/adjusted_cusum/p365_ci/1,100,0.4175
+supplement line 22,| asc_up | oe | ,10.0,05_Results/results.json,main/icu|0|10|event_first|asc_up/oracle_oe/p365,100,0.1
+supplement line 22,| asc_up | oe | # (,8.6,05_Results/results.json,main/icu|0|10|event_first|asc_up/oracle_oe/p365_ci/0,100,0.0855
+supplement line 22,| asc_up | oe | # (# to ,11.6,05_Results/results.json,main/icu|0|10|event_first|asc_up/oracle_oe/p365_ci/1,100,0.116
+supplement line 22,| asc_up | oe | # (# to #) | ,24.9,05_Results/results.json,main/icu|0|10|event_first|asc_up/complete_oe/p365,100,0.249
+supplement line 22,| asc_up | oe | # (# to #) | # (,22.2,05_Results/results.json,main/icu|0|10|event_first|asc_up/complete_oe/p365_ci/0,100,0.2219875
+supplement line 22,| asc_up | oe | # (# to #) | # (# to ,27.5,05_Results/results.json,main/icu|0|10|event_first|asc_up/complete_oe/p365_ci/1,100,0.275
+supplement line 22,| asc_up | oe | # (# to #) | # (# to #) | ,32.0,05_Results/results.json,main/icu|0|10|event_first|asc_up/maturity_oe/p365,100,0.3205
+supplement line 22,| asc_up | oe | # (# to #) | # (# to #) | # (,29.0,05_Results/results.json,main/icu|0|10|event_first|asc_up/maturity_oe/p365_ci/0,100,0.29048749999999995
+supplement line 22,_up | oe | # (# to #) | # (# to #) | # (# to ,34.9,05_Results/results.json,main/icu|0|10|event_first|asc_up/maturity_oe/p365_ci/1,100,0.349
+supplement line 22, oe | # (# to #) | # (# to #) | # (# to #) | ,52.2,05_Results/results.json,main/icu|0|10|event_first|asc_up/adjusted_oe/p365,100,0.522
+supplement line 22, | # (# to #) | # (# to #) | # (# to #) | # (,48.4,05_Results/results.json,main/icu|0|10|event_first|asc_up/adjusted_oe/p365_ci/0,100,0.48398749999999996
+supplement line 22,(# to #) | # (# to #) | # (# to #) | # (# to ,56.4,05_Results/results.json,main/icu|0|10|event_first|asc_up/adjusted_oe/p365_ci/1,100,0.5640124999999999
+supplement line 23,| asc_down | cusum | ,9.4,05_Results/results.json,main/icu|0|10|event_first|asc_down/oracle_cusum/p365,100,0.094
+supplement line 23,| asc_down | cusum | # (,7.8,05_Results/results.json,main/icu|0|10|event_first|asc_down/oracle_cusum/p365_ci/0,100,0.0785
+supplement line 23,| asc_down | cusum | # (# to ,10.7,05_Results/results.json,main/icu|0|10|event_first|asc_down/oracle_cusum/p365_ci/1,100,0.10651249999999998
+supplement line 23,| asc_down | cusum | # (# to #) | ,2.9,05_Results/results.json,main/icu|0|10|event_first|asc_down/complete_cusum/p365,100,0.0285
+supplement line 23,| asc_down | cusum | # (# to #) | # (,2.2,05_Results/results.json,main/icu|0|10|event_first|asc_down/complete_cusum/p365_ci/0,100,0.022
+supplement line 23,| asc_down | cusum | # (# to #) | # (# to ,3.7,05_Results/results.json,main/icu|0|10|event_first|asc_down/complete_cusum/p365_ci/1,100,0.037
+supplement line 23,asc_down | cusum | # (# to #) | # (# to #) | ,1.9,05_Results/results.json,main/icu|0|10|event_first|asc_down/maturity_cusum/p365,100,0.0195
+supplement line 23,_down | cusum | # (# to #) | # (# to #) | # (,1.2,05_Results/results.json,main/icu|0|10|event_first|asc_down/maturity_cusum/p365_ci/0,100,0.0125
+supplement line 23, | cusum | # (# to #) | # (# to #) | # (# to ,2.5,05_Results/results.json,main/icu|0|10|event_first|asc_down/maturity_cusum/p365_ci/1,100,0.0255
+supplement line 23,sum | # (# to #) | # (# to #) | # (# to #) | ,1.1,05_Results/results.json,main/icu|0|10|event_first|asc_down/adjusted_cusum/p365,100,0.011
+supplement line 23, | # (# to #) | # (# to #) | # (# to #) | # (,0.7,05_Results/results.json,main/icu|0|10|event_first|asc_down/adjusted_cusum/p365_ci/0,100,0.0065
+supplement line 23,(# to #) | # (# to #) | # (# to #) | # (# to ,1.7,05_Results/results.json,main/icu|0|10|event_first|asc_down/adjusted_cusum/p365_ci/1,100,0.0165
+supplement line 24,| asc_down | oe | ,9.9,05_Results/results.json,main/icu|0|10|event_first|asc_down/oracle_oe/p365,100,0.099
+supplement line 24,| asc_down | oe | # (,8.4,05_Results/results.json,main/icu|0|10|event_first|asc_down/oracle_oe/p365_ci/0,100,0.08448750000000001
+supplement line 24,| asc_down | oe | # (# to ,11.8,05_Results/results.json,main/icu|0|10|event_first|asc_down/oracle_oe/p365_ci/1,100,0.11751249999999998
+supplement line 24,| asc_down | oe | # (# to #) | ,1.7,05_Results/results.json,main/icu|0|10|event_first|asc_down/complete_oe/p365,100,0.017
+supplement line 24,| asc_down | oe | # (# to #) | # (,1.1,05_Results/results.json,main/icu|0|10|event_first|asc_down/complete_oe/p365_ci/0,100,0.0115
+supplement line 24,| asc_down | oe | # (# to #) | # (# to ,2.4,05_Results/results.json,main/icu|0|10|event_first|asc_down/complete_oe/p365_ci/1,100,0.024
+supplement line 24,| asc_down | oe | # (# to #) | # (# to #) | ,1.8,05_Results/results.json,main/icu|0|10|event_first|asc_down/maturity_oe/p365,100,0.018
+supplement line 24,asc_down | oe | # (# to #) | # (# to #) | # (,1.1,05_Results/results.json,main/icu|0|10|event_first|asc_down/maturity_oe/p365_ci/0,100,0.011
+supplement line 24,own | oe | # (# to #) | # (# to #) | # (# to ,2.5,05_Results/results.json,main/icu|0|10|event_first|asc_down/maturity_oe/p365_ci/1,100,0.0255
+supplement line 24, oe | # (# to #) | # (# to #) | # (# to #) | ,0.6,05_Results/results.json,main/icu|0|10|event_first|asc_down/adjusted_oe/p365,100,0.006
+supplement line 24, | # (# to #) | # (# to #) | # (# to #) | # (,0.3,05_Results/results.json,main/icu|0|10|event_first|asc_down/adjusted_oe/p365_ci/0,100,0.003
+supplement line 24,(# to #) | # (# to #) | # (# to #) | # (# to ,1.0,05_Results/results.json,main/icu|0|10|event_first|asc_down/adjusted_oe/p365_ci/1,100,0.01
+supplement line 30,| step15 | cusum | ,99.9,05_Results/results.json,main/diabetes|0|30|event_first|step15/oracle_cusum/p90,100,0.999
+supplement line 30,| step15 | cusum | # (,99.8,05_Results/results.json,main/diabetes|0|30|event_first|step15/oracle_cusum/p90_ci/0,100,0.9975
+supplement line 30,| step15 | cusum | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/oracle_cusum/p90_ci/1,100,1.0
+supplement line 30,| step15 | cusum | # (# to #); median ,22,05_Results/results.json,main/diabetes|0|30|event_first|step15/oracle_cusum/median,1,22.0
+supplement line 30,| step15 | cusum | # (# to #); median # | ,97.2,05_Results/results.json,main/diabetes|0|30|event_first|step15/complete_cusum/p90,100,0.972
+supplement line 30,| step15 | cusum | # (# to #); median # | # (,96.4,05_Results/results.json,main/diabetes|0|30|event_first|step15/complete_cusum/p90_ci/0,100,0.9635
+supplement line 30,p15 | cusum | # (# to #); median # | # (# to ,97.9,05_Results/results.json,main/diabetes|0|30|event_first|step15/complete_cusum/p90_ci/1,100,0.9785
+supplement line 30, | # (# to #); median # | # (# to #); median ,50,05_Results/results.json,main/diabetes|0|30|event_first|step15/complete_cusum/median,1,50.0
+supplement line 30, (# to #); median # | # (# to #); median # | ,92.4,05_Results/results.json,main/diabetes|0|30|event_first|step15/maturity_cusum/p90,100,0.924
+supplement line 30, to #); median # | # (# to #); median # | # (,91.1,05_Results/results.json,main/diabetes|0|30|event_first|step15/maturity_cusum/p90_ci/0,100,0.9114875
+supplement line 30,); median # | # (# to #); median # | # (# to ,93.6,05_Results/results.json,main/diabetes|0|30|event_first|step15/maturity_cusum/p90_ci/1,100,0.9355125
+supplement line 30, | # (# to #); median # | # (# to #); median ,66,05_Results/results.json,main/diabetes|0|30|event_first|step15/maturity_cusum/median,1,66.0
+supplement line 30, (# to #); median # | # (# to #); median # | ,98.8,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_cusum/p90,100,0.9875
+supplement line 30, to #); median # | # (# to #); median # | # (,98.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_cusum/p90_ci/0,100,0.9805
+supplement line 30,); median # | # (# to #); median # | # (# to ,99.2,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_cusum/p90_ci/1,100,0.992
+supplement line 30, | # (# to #); median # | # (# to #); median ,48,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_cusum/median,1,48.0
+supplement line 31,| step15 | oe | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/oracle_oe/p90,100,0.9995
+supplement line 31,| step15 | oe | # (,99.9,05_Results/results.json,main/diabetes|0|30|event_first|step15/oracle_oe/p90_ci/0,100,0.9985
+supplement line 31,| step15 | oe | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/oracle_oe/p90_ci/1,100,1.0
+supplement line 31,| step15 | oe | # (# to #); median ,31,05_Results/results.json,main/diabetes|0|30|event_first|step15/oracle_oe/median,1,31.0
+supplement line 31,| step15 | oe | # (# to #); median # | ,98.0,05_Results/results.json,main/diabetes|0|30|event_first|step15/complete_oe/p90,100,0.9805
+supplement line 31,| step15 | oe | # (# to #); median # | # (,97.3,05_Results/results.json,main/diabetes|0|30|event_first|step15/complete_oe/p90_ci/0,100,0.973
+supplement line 31,step15 | oe | # (# to #); median # | # (# to ,98.7,05_Results/results.json,main/diabetes|0|30|event_first|step15/complete_oe/p90_ci/1,100,0.987
+supplement line 31, | # (# to #); median # | # (# to #); median ,51,05_Results/results.json,main/diabetes|0|30|event_first|step15/complete_oe/median,1,51.0
+supplement line 31, (# to #); median # | # (# to #); median # | ,86.3,05_Results/results.json,main/diabetes|0|30|event_first|step15/maturity_oe/p90,100,0.863
+supplement line 31, to #); median # | # (# to #); median # | # (,84.8,05_Results/results.json,main/diabetes|0|30|event_first|step15/maturity_oe/p90_ci/0,100,0.8475
+supplement line 31,); median # | # (# to #); median # | # (# to ,88.1,05_Results/results.json,main/diabetes|0|30|event_first|step15/maturity_oe/p90_ci/1,100,0.881
+supplement line 31, | # (# to #); median # | # (# to #); median ,76,05_Results/results.json,main/diabetes|0|30|event_first|step15/maturity_oe/median,1,76.0
+supplement line 31, (# to #); median # | # (# to #); median # | ,98.2,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_oe/p90,100,0.9825
+supplement line 31, to #); median # | # (# to #); median # | # (,97.6,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_oe/p90_ci/0,100,0.976
+supplement line 31,); median # | # (# to #); median # | # (# to ,98.8,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_oe/p90_ci/1,100,0.988
+supplement line 31, | # (# to #); median # | # (# to #); median ,49,05_Results/results.json,main/diabetes|0|30|event_first|step15/adjusted_oe/median,1,49.0
+supplement line 32,| step125 | cusum | ,72.2,05_Results/results.json,main/diabetes|0|30|event_first|step125/oracle_cusum/p90,100,0.722
+supplement line 32,| step125 | cusum | # (,69.9,05_Results/results.json,main/diabetes|0|30|event_first|step125/oracle_cusum/p90_ci/0,100,0.6989875
+supplement line 32,| step125 | cusum | # (# to ,74.8,05_Results/results.json,main/diabetes|0|30|event_first|step125/oracle_cusum/p90_ci/1,100,0.7475
+supplement line 32,| step125 | cusum | # (# to #); median ,57,05_Results/results.json,main/diabetes|0|30|event_first|step125/oracle_cusum/median,1,57.0
+supplement line 32,| step125 | cusum | # (# to #); median # | ,43.8,05_Results/results.json,main/diabetes|0|30|event_first|step125/complete_cusum/p90,100,0.438
+supplement line 32, step125 | cusum | # (# to #); median # | # (,41.2,05_Results/results.json,main/diabetes|0|30|event_first|step125/complete_cusum/p90_ci/0,100,0.4125
+supplement line 32,125 | cusum | # (# to #); median # | # (# to ,46.7,05_Results/results.json,main/diabetes|0|30|event_first|step125/complete_cusum/p90_ci/1,100,0.4670125
+supplement line 32, | # (# to #); median # | # (# to #); median ,101,05_Results/results.json,main/diabetes|0|30|event_first|step125/complete_cusum/median,1,101.0
+supplement line 32, (# to #); median # | # (# to #); median # | ,37.1,05_Results/results.json,main/diabetes|0|30|event_first|step125/maturity_cusum/p90,100,0.3715
+supplement line 32, to #); median # | # (# to #); median # | # (,34.6,05_Results/results.json,main/diabetes|0|30|event_first|step125/maturity_cusum/p90_ci/0,100,0.34648749999999995
+supplement line 32,); median # | # (# to #); median # | # (# to ,40.1,05_Results/results.json,main/diabetes|0|30|event_first|step125/maturity_cusum/p90_ci/1,100,0.401
+supplement line 32, | # (# to #); median # | # (# to #); median ,106,05_Results/results.json,main/diabetes|0|30|event_first|step125/maturity_cusum/median,1,106.0
+supplement line 32, (# to #); median # | # (# to #); median # | ,52.9,05_Results/results.json,main/diabetes|0|30|event_first|step125/adjusted_cusum/p90,100,0.5295
+supplement line 32, to #); median # | # (# to #); median # | # (,50.0,05_Results/results.json,main/diabetes|0|30|event_first|step125/adjusted_cusum/p90_ci/0,100,0.4995
+supplement line 32,); median # | # (# to #); median # | # (# to ,55.7,05_Results/results.json,main/diabetes|0|30|event_first|step125/adjusted_cusum/p90_ci/1,100,0.557
+supplement line 32, | # (# to #); median # | # (# to #); median ,86,05_Results/results.json,main/diabetes|0|30|event_first|step125/adjusted_cusum/median,1,86.0
+supplement line 33,| step125 | oe | ,78.2,05_Results/results.json,main/diabetes|0|30|event_first|step125/oracle_oe/p90,100,0.7825
+supplement line 33,| step125 | oe | # (,76.0,05_Results/results.json,main/diabetes|0|30|event_first|step125/oracle_oe/p90_ci/0,100,0.7599875
+supplement line 33,| step125 | oe | # (# to ,80.2,05_Results/results.json,main/diabetes|0|30|event_first|step125/oracle_oe/p90_ci/1,100,0.8020125
+supplement line 33,| step125 | oe | # (# to #); median ,56,05_Results/results.json,main/diabetes|0|30|event_first|step125/oracle_oe/median,1,56.0
+supplement line 33,| step125 | oe | # (# to #); median # | ,52.5,05_Results/results.json,main/diabetes|0|30|event_first|step125/complete_oe/p90,100,0.525
+supplement line 33,| step125 | oe | # (# to #); median # | # (,49.7,05_Results/results.json,main/diabetes|0|30|event_first|step125/complete_oe/p90_ci/0,100,0.497
+supplement line 33,tep125 | oe | # (# to #); median # | # (# to ,56.2,05_Results/results.json,main/diabetes|0|30|event_first|step125/complete_oe/p90_ci/1,100,0.5625
+supplement line 33, | # (# to #); median # | # (# to #); median ,86,05_Results/results.json,main/diabetes|0|30|event_first|step125/complete_oe/median,1,86.0
+supplement line 33, (# to #); median # | # (# to #); median # | ,31.2,05_Results/results.json,main/diabetes|0|30|event_first|step125/maturity_oe/p90,100,0.312
+supplement line 33, to #); median # | # (# to #); median # | # (,28.7,05_Results/results.json,main/diabetes|0|30|event_first|step125/maturity_oe/p90_ci/0,100,0.287
+supplement line 33,); median # | # (# to #); median # | # (# to ,33.7,05_Results/results.json,main/diabetes|0|30|event_first|step125/maturity_oe/p90_ci/1,100,0.337
+supplement line 33, | # (# to #); median # | # (# to #); median ,102,05_Results/results.json,main/diabetes|0|30|event_first|step125/maturity_oe/median,1,101.5
+supplement line 33, (# to #); median # | # (# to #); median # | ,55.9,05_Results/results.json,main/diabetes|0|30|event_first|step125/adjusted_oe/p90,100,0.5585
+supplement line 33, to #); median # | # (# to #); median # | # (,53.3,05_Results/results.json,main/diabetes|0|30|event_first|step125/adjusted_oe/p90_ci/0,100,0.533
+supplement line 33,); median # | # (# to #); median # | # (# to ,58.4,05_Results/results.json,main/diabetes|0|30|event_first|step125/adjusted_oe/p90_ci/1,100,0.5840124999999999
+supplement line 33, | # (# to #); median # | # (# to #); median ,82,05_Results/results.json,main/diabetes|0|30|event_first|step125/adjusted_oe/median,1,82.0
+supplement line 34,| step20 | cusum | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/oracle_cusum/p90,100,1.0
+supplement line 34,| step20 | cusum | # (,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/oracle_cusum/p90_ci/0,100,1.0
+supplement line 34,| step20 | cusum | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/oracle_cusum/p90_ci/1,100,1.0
+supplement line 34,| step20 | cusum | # (# to #); median ,10,05_Results/results.json,main/diabetes|0|30|event_first|step20/oracle_cusum/median,1,10.0
+supplement line 34,| step20 | cusum | # (# to #); median # | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/complete_cusum/p90,100,1.0
+supplement line 34,| step20 | cusum | # (# to #); median # | # (,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/complete_cusum/p90_ci/0,100,1.0
+supplement line 34,p20 | cusum | # (# to #); median # | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/complete_cusum/p90_ci/1,100,1.0
+supplement line 34, | # (# to #); median # | # (# to #); median ,34,05_Results/results.json,main/diabetes|0|30|event_first|step20/complete_cusum/median,1,34.0
+supplement line 34, (# to #); median # | # (# to #); median # | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/maturity_cusum/p90,100,1.0
+supplement line 34, to #); median # | # (# to #); median # | # (,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/maturity_cusum/p90_ci/0,100,1.0
+supplement line 34,); median # | # (# to #); median # | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/maturity_cusum/p90_ci/1,100,1.0
+supplement line 34, | # (# to #); median # | # (# to #); median ,53,05_Results/results.json,main/diabetes|0|30|event_first|step20/maturity_cusum/median,1,53.0
+supplement line 34, (# to #); median # | # (# to #); median # | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/adjusted_cusum/p90,100,1.0
+supplement line 34, to #); median # | # (# to #); median # | # (,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/adjusted_cusum/p90_ci/0,100,1.0
+supplement line 34,); median # | # (# to #); median # | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/adjusted_cusum/p90_ci/1,100,1.0
+supplement line 34, | # (# to #); median # | # (# to #); median ,34,05_Results/results.json,main/diabetes|0|30|event_first|step20/adjusted_cusum/median,1,34.0
+supplement line 35,| step20 | oe | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/oracle_oe/p90,100,1.0
+supplement line 35,| step20 | oe | # (,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/oracle_oe/p90_ci/0,100,1.0
+supplement line 35,| step20 | oe | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/oracle_oe/p90_ci/1,100,1.0
+supplement line 35,| step20 | oe | # (# to #); median ,17,05_Results/results.json,main/diabetes|0|30|event_first|step20/oracle_oe/median,1,17.0
+supplement line 35,| step20 | oe | # (# to #); median # | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/complete_oe/p90,100,1.0
+supplement line 35,| step20 | oe | # (# to #); median # | # (,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/complete_oe/p90_ci/0,100,1.0
+supplement line 35,step20 | oe | # (# to #); median # | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/complete_oe/p90_ci/1,100,1.0
+supplement line 35, | # (# to #); median # | # (# to #); median ,38,05_Results/results.json,main/diabetes|0|30|event_first|step20/complete_oe/median,1,38.0
+supplement line 35, (# to #); median # | # (# to #); median # | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/maturity_oe/p90,100,1.0
+supplement line 35, to #); median # | # (# to #); median # | # (,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/maturity_oe/p90_ci/0,100,1.0
+supplement line 35,); median # | # (# to #); median # | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/maturity_oe/p90_ci/1,100,1.0
+supplement line 35, | # (# to #); median # | # (# to #); median ,61,05_Results/results.json,main/diabetes|0|30|event_first|step20/maturity_oe/median,1,61.0
+supplement line 35, (# to #); median # | # (# to #); median # | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/adjusted_oe/p90,100,1.0
+supplement line 35, to #); median # | # (# to #); median # | # (,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/adjusted_oe/p90_ci/0,100,1.0
+supplement line 35,); median # | # (# to #); median # | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step20/adjusted_oe/p90_ci/1,100,1.0
+supplement line 35, | # (# to #); median # | # (# to #); median ,36,05_Results/results.json,main/diabetes|0|30|event_first|step20/adjusted_oe/median,1,36.0
+supplement line 36,| gradual | cusum | ,48.3,05_Results/results.json,main/diabetes|0|30|event_first|gradual/oracle_cusum/p90,100,0.483
+supplement line 36,| gradual | cusum | # (,45.9,05_Results/results.json,main/diabetes|0|30|event_first|gradual/oracle_cusum/p90_ci/0,100,0.459
+supplement line 36,| gradual | cusum | # (# to ,50.9,05_Results/results.json,main/diabetes|0|30|event_first|gradual/oracle_cusum/p90_ci/1,100,0.509
+supplement line 36,| gradual | cusum | # (# to #); median ,92,05_Results/results.json,main/diabetes|0|30|event_first|gradual/oracle_cusum/median,1,92.0
+supplement line 36,| gradual | cusum | # (# to #); median # | ,16.5,05_Results/results.json,main/diabetes|0|30|event_first|gradual/complete_cusum/p90,100,0.165
+supplement line 36, gradual | cusum | # (# to #); median # | # (,14.7,05_Results/results.json,main/diabetes|0|30|event_first|gradual/complete_cusum/p90_ci/0,100,0.147
+supplement line 36,ual | cusum | # (# to #); median # | # (# to ,18.4,05_Results/results.json,main/diabetes|0|30|event_first|gradual/complete_cusum/p90_ci/1,100,0.1845
+supplement line 36, | # (# to #); median # | # (# to #); median ,119,05_Results/results.json,main/diabetes|0|30|event_first|gradual/complete_cusum/median,1,119.0
+supplement line 36, (# to #); median # | # (# to #); median # | ,6.8,05_Results/results.json,main/diabetes|0|30|event_first|gradual/maturity_cusum/p90,100,0.0675
+supplement line 36, to #); median # | # (# to #); median # | # (,5.5,05_Results/results.json,main/diabetes|0|30|event_first|gradual/maturity_cusum/p90_ci/0,100,0.0555
+supplement line 36,); median # | # (# to #); median # | # (# to ,8.0,05_Results/results.json,main/diabetes|0|30|event_first|gradual/maturity_cusum/p90_ci/1,100,0.08
+supplement line 36, | # (# to #); median # | # (# to #); median ,137,05_Results/results.json,main/diabetes|0|30|event_first|gradual/maturity_cusum/median,1,137.0
+supplement line 36, (# to #); median # | # (# to #); median # | ,18.6,05_Results/results.json,main/diabetes|0|30|event_first|gradual/adjusted_cusum/p90,100,0.1865
+supplement line 36, to #); median # | # (# to #); median # | # (,16.3,05_Results/results.json,main/diabetes|0|30|event_first|gradual/adjusted_cusum/p90_ci/0,100,0.1634875
+supplement line 36,); median # | # (# to #); median # | # (# to ,21.2,05_Results/results.json,main/diabetes|0|30|event_first|gradual/adjusted_cusum/p90_ci/1,100,0.212
+supplement line 36, | # (# to #); median # | # (# to #); median ,114,05_Results/results.json,main/diabetes|0|30|event_first|gradual/adjusted_cusum/median,1,114.0
+supplement line 37,| gradual | oe | ,50.8,05_Results/results.json,main/diabetes|0|30|event_first|gradual/oracle_oe/p90,100,0.5085
+supplement line 37,| gradual | oe | # (,48.1,05_Results/results.json,main/diabetes|0|30|event_first|gradual/oracle_oe/p90_ci/0,100,0.4815
+supplement line 37,| gradual | oe | # (# to ,53.3,05_Results/results.json,main/diabetes|0|30|event_first|gradual/oracle_oe/p90_ci/1,100,0.533
+supplement line 37,| gradual | oe | # (# to #); median ,90,05_Results/results.json,main/diabetes|0|30|event_first|gradual/oracle_oe/median,1,90.0
+supplement line 37,| gradual | oe | # (# to #); median # | ,16.8,05_Results/results.json,main/diabetes|0|30|event_first|gradual/complete_oe/p90,100,0.1675
+supplement line 37,| gradual | oe | # (# to #); median # | # (,14.8,05_Results/results.json,main/diabetes|0|30|event_first|gradual/complete_oe/p90_ci/0,100,0.1485
+supplement line 37,radual | oe | # (# to #); median # | # (# to ,18.9,05_Results/results.json,main/diabetes|0|30|event_first|gradual/complete_oe/p90_ci/1,100,0.189
+supplement line 37, | # (# to #); median # | # (# to #); median ,117,05_Results/results.json,main/diabetes|0|30|event_first|gradual/complete_oe/median,1,117.0
+supplement line 37, (# to #); median # | # (# to #); median # | ,4.9,05_Results/results.json,main/diabetes|0|30|event_first|gradual/maturity_oe/p90,100,0.0485
+supplement line 37, to #); median # | # (# to #); median # | # (,3.9,05_Results/results.json,main/diabetes|0|30|event_first|gradual/maturity_oe/p90_ci/0,100,0.0385
+supplement line 37,); median # | # (# to #); median # | # (# to ,6.0,05_Results/results.json,main/diabetes|0|30|event_first|gradual/maturity_oe/p90_ci/1,100,0.06
+supplement line 37, | # (# to #); median # | # (# to #); median ,136,05_Results/results.json,main/diabetes|0|30|event_first|gradual/maturity_oe/median,1,136.0
+supplement line 37, (# to #); median # | # (# to #); median # | ,20.2,05_Results/results.json,main/diabetes|0|30|event_first|gradual/adjusted_oe/p90,100,0.2025
+supplement line 37, to #); median # | # (# to #); median # | # (,18.4,05_Results/results.json,main/diabetes|0|30|event_first|gradual/adjusted_oe/p90_ci/0,100,0.1835
+supplement line 37,); median # | # (# to #); median # | # (# to ,22.3,05_Results/results.json,main/diabetes|0|30|event_first|gradual/adjusted_oe/p90_ci/1,100,0.2225125
+supplement line 37, | # (# to #); median # | # (# to #); median ,114,05_Results/results.json,main/diabetes|0|30|event_first|gradual/adjusted_oe/median,1,114.0
+supplement line 38,| prevalence | cusum | ,99.9,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/oracle_cusum/p90,100,0.9985
+supplement line 38,| prevalence | cusum | # (,99.7,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/oracle_cusum/p90_ci/0,100,0.9965
+supplement line 38,| prevalence | cusum | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/oracle_cusum/p90_ci/1,100,1.0
+supplement line 38,| prevalence | cusum | # (# to #); median ,20,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/oracle_cusum/median,1,20.0
+supplement line 38, prevalence | cusum | # (# to #); median # | ,98.2,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/complete_cusum/p90,100,0.9825
+supplement line 38,evalence | cusum | # (# to #); median # | # (,97.6,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/complete_cusum/p90_ci/0,100,0.976
+supplement line 38,nce | cusum | # (# to #); median # | # (# to ,98.8,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/complete_cusum/p90_ci/1,100,0.988
+supplement line 38, | # (# to #); median # | # (# to #); median ,47,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/complete_cusum/median,1,47.0
+supplement line 38, (# to #); median # | # (# to #); median # | ,94.4,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/maturity_cusum/p90,100,0.944
+supplement line 38, to #); median # | # (# to #); median # | # (,93.3,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/maturity_cusum/p90_ci/0,100,0.933
+supplement line 38,); median # | # (# to #); median # | # (# to ,95.4,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/maturity_cusum/p90_ci/1,100,0.954
+supplement line 38, | # (# to #); median # | # (# to #); median ,64,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/maturity_cusum/median,1,64.0
+supplement line 38, (# to #); median # | # (# to #); median # | ,98.8,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/adjusted_cusum/p90,100,0.9875
+supplement line 38, to #); median # | # (# to #); median # | # (,98.2,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/adjusted_cusum/p90_ci/0,100,0.9825
+supplement line 38,); median # | # (# to #); median # | # (# to ,99.2,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/adjusted_cusum/p90_ci/1,100,0.9925
+supplement line 38, | # (# to #); median # | # (# to #); median ,46,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/adjusted_cusum/median,1,46.0
+supplement line 39,| prevalence | oe | ,99.9,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/oracle_oe/p90,100,0.999
+supplement line 39,| prevalence | oe | # (,99.8,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/oracle_oe/p90_ci/0,100,0.9975
+supplement line 39,| prevalence | oe | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/oracle_oe/p90_ci/1,100,1.0
+supplement line 39,| prevalence | oe | # (# to #); median ,29,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/oracle_oe/median,1,29.0
+supplement line 39,| prevalence | oe | # (# to #); median # | ,98.6,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/complete_oe/p90,100,0.986
+supplement line 39, prevalence | oe | # (# to #); median # | # (,98.0,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/complete_oe/p90_ci/0,100,0.9795
+supplement line 39,alence | oe | # (# to #); median # | # (# to ,99.1,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/complete_oe/p90_ci/1,100,0.9905
+supplement line 39, | # (# to #); median # | # (# to #); median ,49,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/complete_oe/median,1,49.0
+supplement line 39, (# to #); median # | # (# to #); median # | ,90.9,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/maturity_oe/p90,100,0.909
+supplement line 39, to #); median # | # (# to #); median # | # (,89.5,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/maturity_oe/p90_ci/0,100,0.8955
+supplement line 39,); median # | # (# to #); median # | # (# to ,92.2,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/maturity_oe/p90_ci/1,100,0.922
+supplement line 39, | # (# to #); median # | # (# to #); median ,74,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/maturity_oe/median,1,74.0
+supplement line 39, (# to #); median # | # (# to #); median # | ,98.9,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/adjusted_oe/p90,100,0.989
+supplement line 39, to #); median # | # (# to #); median # | # (,98.4,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/adjusted_oe/p90_ci/0,100,0.9839875
+supplement line 39,); median # | # (# to #); median # | # (# to ,99.4,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/adjusted_oe/p90_ci/1,100,0.9935
+supplement line 39, | # (# to #); median # | # (# to #); median ,48,05_Results/results.json,main/diabetes|0|30|event_first|prevalence/adjusted_oe/median,1,48.0
+supplement line 40,| feed | cusum | ,2.4,05_Results/results.json,main/diabetes|0|30|event_first|feed/oracle_cusum/p90,100,0.024
+supplement line 40,| feed | cusum | # (,1.7,05_Results/results.json,main/diabetes|0|30|event_first|feed/oracle_cusum/p90_ci/0,100,0.0165
+supplement line 40,| feed | cusum | # (# to ,3.2,05_Results/results.json,main/diabetes|0|30|event_first|feed/oracle_cusum/p90_ci/1,100,0.0325
+supplement line 40,| feed | cusum | # (# to #); median ,365,05_Results/results.json,main/diabetes|0|30|event_first|feed/oracle_cusum/median,1,365.0
+supplement line 40,| feed | cusum | # (# to #); median # | ,3.1,05_Results/results.json,main/diabetes|0|30|event_first|feed/complete_cusum/p90,100,0.031
+supplement line 40,| feed | cusum | # (# to #); median # | # (,2.3,05_Results/results.json,main/diabetes|0|30|event_first|feed/complete_cusum/p90_ci/0,100,0.023
+supplement line 40,eed | cusum | # (# to #); median # | # (# to ,3.9,05_Results/results.json,main/diabetes|0|30|event_first|feed/complete_cusum/p90_ci/1,100,0.039
+supplement line 40, | # (# to #); median # | # (# to #); median ,365,05_Results/results.json,main/diabetes|0|30|event_first|feed/complete_cusum/median,1,365.0
+supplement line 40, (# to #); median # | # (# to #); median # | ,2.2,05_Results/results.json,main/diabetes|0|30|event_first|feed/maturity_cusum/p90,100,0.0225
+supplement line 40, to #); median # | # (# to #); median # | # (,1.7,05_Results/results.json,main/diabetes|0|30|event_first|feed/maturity_cusum/p90_ci/0,100,0.0165
+supplement line 40,); median # | # (# to #); median # | # (# to ,2.9,05_Results/results.json,main/diabetes|0|30|event_first|feed/maturity_cusum/p90_ci/1,100,0.0295
+supplement line 40, | # (# to #); median # | # (# to #); median ,365,05_Results/results.json,main/diabetes|0|30|event_first|feed/maturity_cusum/median,1,365.0
+supplement line 40, (# to #); median # | # (# to #); median # | ,2.7,05_Results/results.json,main/diabetes|0|30|event_first|feed/adjusted_cusum/p90,100,0.027
+supplement line 40, to #); median # | # (# to #); median # | # (,2.0,05_Results/results.json,main/diabetes|0|30|event_first|feed/adjusted_cusum/p90_ci/0,100,0.02
+supplement line 40,); median # | # (# to #); median # | # (# to ,3.5,05_Results/results.json,main/diabetes|0|30|event_first|feed/adjusted_cusum/p90_ci/1,100,0.0355
+supplement line 40, | # (# to #); median # | # (# to #); median ,365,05_Results/results.json,main/diabetes|0|30|event_first|feed/adjusted_cusum/median,1,365.0
+supplement line 41,| feed | oe | ,2.9,05_Results/results.json,main/diabetes|0|30|event_first|feed/oracle_oe/p90,100,0.029
+supplement line 41,| feed | oe | # (,2.1,05_Results/results.json,main/diabetes|0|30|event_first|feed/oracle_oe/p90_ci/0,100,0.0215
+supplement line 41,| feed | oe | # (# to ,3.8,05_Results/results.json,main/diabetes|0|30|event_first|feed/oracle_oe/p90_ci/1,100,0.03751249999999999
+supplement line 41,| feed | oe | # (# to #); median ,365,05_Results/results.json,main/diabetes|0|30|event_first|feed/oracle_oe/median,1,365.0
+supplement line 41,| feed | oe | # (# to #); median # | ,3.3,05_Results/results.json,main/diabetes|0|30|event_first|feed/complete_oe/p90,100,0.033
+supplement line 41,| feed | oe | # (# to #); median # | # (,2.5,05_Results/results.json,main/diabetes|0|30|event_first|feed/complete_oe/p90_ci/0,100,0.0245
+supplement line 41,| feed | oe | # (# to #); median # | # (# to ,4.2,05_Results/results.json,main/diabetes|0|30|event_first|feed/complete_oe/p90_ci/1,100,0.0415
+supplement line 41, | # (# to #); median # | # (# to #); median ,365,05_Results/results.json,main/diabetes|0|30|event_first|feed/complete_oe/median,1,365.0
+supplement line 41, (# to #); median # | # (# to #); median # | ,2.1,05_Results/results.json,main/diabetes|0|30|event_first|feed/maturity_oe/p90,100,0.021
+supplement line 41, to #); median # | # (# to #); median # | # (,1.5,05_Results/results.json,main/diabetes|0|30|event_first|feed/maturity_oe/p90_ci/0,100,0.015
+supplement line 41,); median # | # (# to #); median # | # (# to ,2.9,05_Results/results.json,main/diabetes|0|30|event_first|feed/maturity_oe/p90_ci/1,100,0.029
+supplement line 41, | # (# to #); median # | # (# to #); median ,365,05_Results/results.json,main/diabetes|0|30|event_first|feed/maturity_oe/median,1,365.0
+supplement line 41, (# to #); median # | # (# to #); median # | ,2.7,05_Results/results.json,main/diabetes|0|30|event_first|feed/adjusted_oe/p90,100,0.027
+supplement line 41, to #); median # | # (# to #); median # | # (,2.0,05_Results/results.json,main/diabetes|0|30|event_first|feed/adjusted_oe/p90_ci/0,100,0.02
+supplement line 41,); median # | # (# to #); median # | # (# to ,3.5,05_Results/results.json,main/diabetes|0|30|event_first|feed/adjusted_oe/p90_ci/1,100,0.0345
+supplement line 41, | # (# to #); median # | # (# to #); median ,365,05_Results/results.json,main/diabetes|0|30|event_first|feed/adjusted_oe/median,1,365.0
+supplement line 42,| step15+vol_down | cusum | ,98.4,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/oracle_cusum/p90,100,0.984
+supplement line 42,| step15+vol_down | cusum | # (,97.9,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/oracle_cusum/p90_ci/0,100,0.979
+supplement line 42,| step15+vol_down | cusum | # (# to ,99.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/oracle_cusum/p90_ci/1,100,0.9895
+supplement line 42,step15+vol_down | cusum | # (# to #); median ,32,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/oracle_cusum/median,1,32.0
+supplement line 42,15+vol_down | cusum | # (# to #); median # | ,78.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/complete_cusum/p90,100,0.7805
+supplement line 42,vol_down | cusum | # (# to #); median # | # (,75.9,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/complete_cusum/p90_ci/0,100,0.7595
+supplement line 42,own | cusum | # (# to #); median # | # (# to ,80.2,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/complete_cusum/p90_ci/1,100,0.8015125
+supplement line 42, | # (# to #); median # | # (# to #); median ,71,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/complete_cusum/median,1,71.0
+supplement line 42, (# to #); median # | # (# to #); median # | ,74.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/maturity_cusum/p90,100,0.74
+supplement line 42, to #); median # | # (# to #); median # | # (,71.9,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/maturity_cusum/p90_ci/0,100,0.719
+supplement line 42,); median # | # (# to #); median # | # (# to ,76.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/maturity_cusum/p90_ci/1,100,0.7600125
+supplement line 42, | # (# to #); median # | # (# to #); median ,76,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/maturity_cusum/median,1,76.0
+supplement line 42, (# to #); median # | # (# to #); median # | ,90.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/adjusted_cusum/p90,100,0.9005
+supplement line 42, to #); median # | # (# to #); median # | # (,88.4,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/adjusted_cusum/p90_ci/0,100,0.8845
+supplement line 42,); median # | # (# to #); median # | # (# to ,91.5,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/adjusted_cusum/p90_ci/1,100,0.9145125
+supplement line 42, | # (# to #); median # | # (# to #); median ,59,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/adjusted_cusum/median,1,59.0
+supplement line 43,| step15+vol_down | oe | ,99.7,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/oracle_oe/p90,100,0.9965
+supplement line 43,| step15+vol_down | oe | # (,99.4,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/oracle_oe/p90_ci/0,100,0.994
+supplement line 43,| step15+vol_down | oe | # (# to ,99.9,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/oracle_oe/p90_ci/1,100,0.999
+supplement line 43,| step15+vol_down | oe | # (# to #); median ,37,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/oracle_oe/median,1,37.0
+supplement line 43,tep15+vol_down | oe | # (# to #); median # | ,95.5,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/complete_oe/p90,100,0.9545
+supplement line 43,15+vol_down | oe | # (# to #); median # | # (,94.2,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/complete_oe/p90_ci/0,100,0.9424875
+supplement line 43,l_down | oe | # (# to #); median # | # (# to ,96.4,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/complete_oe/p90_ci/1,100,0.964
+supplement line 43, | # (# to #); median # | # (# to #); median ,56,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/complete_oe/median,1,56.0
+supplement line 43, (# to #); median # | # (# to #); median # | ,76.8,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/maturity_oe/p90,100,0.768
+supplement line 43, to #); median # | # (# to #); median # | # (,74.3,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/maturity_oe/p90_ci/0,100,0.743
+supplement line 43,); median # | # (# to #); median # | # (# to ,78.9,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/maturity_oe/p90_ci/1,100,0.7885125
+supplement line 43, | # (# to #); median # | # (# to #); median ,81,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/maturity_oe/median,1,81.0
+supplement line 43, (# to #); median # | # (# to #); median # | ,96.4,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/adjusted_oe/p90,100,0.9635
+supplement line 43, to #); median # | # (# to #); median # | # (,95.5,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/adjusted_oe/p90_ci/0,100,0.955
+supplement line 43,); median # | # (# to #); median # | # (# to ,97.2,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/adjusted_oe/p90_ci/1,100,0.9715
+supplement line 43, | # (# to #); median # | # (# to #); median ,52,05_Results/results.json,main/diabetes|0|30|event_first|step15+vol_down/adjusted_oe/median,1,52.0
+supplement line 44,| step15+slower | cusum | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/oracle_cusum/p90,100,0.9995
+supplement line 44,| step15+slower | cusum | # (,99.9,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/oracle_cusum/p90_ci/0,100,0.9985
+supplement line 44,| step15+slower | cusum | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/oracle_cusum/p90_ci/1,100,1.0
+supplement line 44,| step15+slower | cusum | # (# to #); median ,21,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/oracle_cusum/median,1,21.0
+supplement line 44,ep15+slower | cusum | # (# to #); median # | ,99.4,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/complete_cusum/p90,100,0.994
+supplement line 44,5+slower | cusum | # (# to #); median # | # (,99.1,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/complete_cusum/p90_ci/0,100,0.991
+supplement line 44,wer | cusum | # (# to #); median # | # (# to ,99.8,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/complete_cusum/p90_ci/1,100,0.9975
+supplement line 44, | # (# to #); median # | # (# to #); median ,48,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/complete_cusum/median,1,48.0
+supplement line 44, (# to #); median # | # (# to #); median # | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/maturity_cusum/p90,100,1.0
+supplement line 44, to #); median # | # (# to #); median # | # (,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/maturity_cusum/p90_ci/0,100,1.0
+supplement line 44,); median # | # (# to #); median # | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/maturity_cusum/p90_ci/1,100,1.0
+supplement line 44, | # (# to #); median # | # (# to #); median ,56,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/maturity_cusum/median,1,56.0
+supplement line 44, (# to #); median # | # (# to #); median # | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/adjusted_cusum/p90,100,1.0
+supplement line 44, to #); median # | # (# to #); median # | # (,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/adjusted_cusum/p90_ci/0,100,1.0
+supplement line 44,); median # | # (# to #); median # | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/adjusted_cusum/p90_ci/1,100,1.0
+supplement line 44, | # (# to #); median # | # (# to #); median ,50,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/adjusted_cusum/median,1,50.0
+supplement line 45,| step15+slower | oe | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/oracle_oe/p90,100,0.9995
+supplement line 45,| step15+slower | oe | # (,99.9,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/oracle_oe/p90_ci/0,100,0.9985
+supplement line 45,| step15+slower | oe | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/oracle_oe/p90_ci/1,100,1.0
+supplement line 45,| step15+slower | oe | # (# to #); median ,31,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/oracle_oe/median,1,31.0
+supplement line 45, step15+slower | oe | # (# to #); median # | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/complete_oe/p90,100,1.0
+supplement line 45,ep15+slower | oe | # (# to #); median # | # (,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/complete_oe/p90_ci/0,100,1.0
+supplement line 45,slower | oe | # (# to #); median # | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/complete_oe/p90_ci/1,100,1.0
+supplement line 45, | # (# to #); median # | # (# to #); median ,49,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/complete_oe/median,1,49.0
+supplement line 45, (# to #); median # | # (# to #); median # | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/maturity_oe/p90,100,1.0
+supplement line 45, to #); median # | # (# to #); median # | # (,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/maturity_oe/p90_ci/0,100,1.0
+supplement line 45,); median # | # (# to #); median # | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/maturity_oe/p90_ci/1,100,1.0
+supplement line 45, | # (# to #); median # | # (# to #); median ,64,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/maturity_oe/median,1,64.0
+supplement line 45, (# to #); median # | # (# to #); median # | ,7.1,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/adjusted_oe/p90,100,0.071
+supplement line 45, to #); median # | # (# to #); median # | # (,6.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/adjusted_oe/p90_ci/0,100,0.0605
+supplement line 45,); median # | # (# to #); median # | # (# to ,8.4,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/adjusted_oe/p90_ci/1,100,0.084
+supplement line 45, | # (# to #); median # | # (# to #); median ,365,05_Results/results.json,main/diabetes|0|30|event_first|step15+slower/adjusted_oe/median,1,365.0
+supplement line 46,| step15+asc_down | cusum | ,99.9,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/oracle_cusum/p90,100,0.999
+supplement line 46,| step15+asc_down | cusum | # (,99.8,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/oracle_cusum/p90_ci/0,100,0.9975
+supplement line 46,| step15+asc_down | cusum | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/oracle_cusum/p90_ci/1,100,1.0
+supplement line 46,step15+asc_down | cusum | # (# to #); median ,22,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/oracle_cusum/median,1,22.0
+supplement line 46,15+asc_down | cusum | # (# to #); median # | ,39.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/complete_cusum/p90,100,0.3895
+supplement line 46,asc_down | cusum | # (# to #); median # | # (,36.6,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/complete_cusum/p90_ci/0,100,0.366
+supplement line 46,own | cusum | # (# to #); median # | # (# to ,41.2,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/complete_cusum/p90_ci/1,100,0.41201249999999995
+supplement line 46, | # (# to #); median # | # (# to #); median ,111,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/complete_cusum/median,1,111.0
+supplement line 46, (# to #); median # | # (# to #); median # | ,32.6,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/maturity_cusum/p90,100,0.3255
+supplement line 46, to #); median # | # (# to #); median # | # (,29.7,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/maturity_cusum/p90_ci/0,100,0.297
+supplement line 46,); median # | # (# to #); median # | # (# to ,35.3,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/maturity_cusum/p90_ci/1,100,0.35251249999999995
+supplement line 46, | # (# to #); median # | # (# to #); median ,114,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/maturity_cusum/median,1,114.5
+supplement line 46, (# to #); median # | # (# to #); median # | ,52.9,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/adjusted_cusum/p90,100,0.529
+supplement line 46, to #); median # | # (# to #); median # | # (,50.1,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/adjusted_cusum/p90_ci/0,100,0.5009875
+supplement line 46,); median # | # (# to #); median # | # (# to ,55.5,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/adjusted_cusum/p90_ci/1,100,0.5555
+supplement line 46, | # (# to #); median # | # (# to #); median ,87,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/adjusted_cusum/median,1,87.0
+supplement line 47,| step15+asc_down | oe | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/oracle_oe/p90,100,0.9995
+supplement line 47,| step15+asc_down | oe | # (,99.8,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/oracle_oe/p90_ci/0,100,0.998
+supplement line 47,| step15+asc_down | oe | # (# to ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/oracle_oe/p90_ci/1,100,1.0
+supplement line 47,| step15+asc_down | oe | # (# to #); median ,31,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/oracle_oe/median,1,31.0
+supplement line 47,tep15+asc_down | oe | # (# to #); median # | ,50.1,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/complete_oe/p90,100,0.501
+supplement line 47,15+asc_down | oe | # (# to #); median # | # (,46.7,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/complete_oe/p90_ci/0,100,0.4674875
+supplement line 47,c_down | oe | # (# to #); median # | # (# to ,53.0,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/complete_oe/p90_ci/1,100,0.5300125
+supplement line 47, | # (# to #); median # | # (# to #); median ,90,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/complete_oe/median,1,90.0
+supplement line 47, (# to #); median # | # (# to #); median # | ,28.8,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/maturity_oe/p90,100,0.2885
+supplement line 47, to #); median # | # (# to #); median # | # (,26.3,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/maturity_oe/p90_ci/0,100,0.2634875
+supplement line 47,); median # | # (# to #); median # | # (# to ,31.1,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/maturity_oe/p90_ci/1,100,0.3115
+supplement line 47, | # (# to #); median # | # (# to #); median ,104,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/maturity_oe/median,1,104.0
+supplement line 47, (# to #); median # | # (# to #); median # | ,39.1,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/adjusted_oe/p90,100,0.3915
+supplement line 47, to #); median # | # (# to #); median # | # (,36.6,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/adjusted_oe/p90_ci/0,100,0.36648749999999997
+supplement line 47,); median # | # (# to #); median # | # (# to ,41.9,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/adjusted_oe/p90_ci/1,100,0.4185
+supplement line 47, | # (# to #); median # | # (# to #); median ,114,05_Results/results.json,main/diabetes|0|30|event_first|step15+asc_down/adjusted_oe/median,1,113.5
+supplement line 55,| 7 | cusum | ,9.6,05_Results/posthoc_lag_dose.json,p365/7/oracle_cusum,100,0.096
+supplement line 55,| 7 | cusum | # | ,9.6,05_Results/posthoc_lag_dose.json,p365/7/complete_cusum,100,0.096
+supplement line 55,| 7 | cusum | # | # | ,33.6,05_Results/posthoc_lag_dose.json,p365/7/maturity_cusum,100,0.336
+supplement line 55,| 7 | cusum | # | # | # | ,9.7,05_Results/posthoc_lag_dose.json,p365/7/adjusted_cusum,100,0.0965
+supplement line 55,| 7 | cusum | # | # | # | # | ,88,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/7/nonevent,100,0.8801571272571108
+supplement line 55,| 7 | cusum | # | # | # | # | #% / ,98,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/7/event,100,0.9777472733131363
+supplement line 56,| 7 | oe | ,11.5,05_Results/posthoc_lag_dose.json,p365/7/oracle_oe,100,0.1145
+supplement line 56,| 7 | oe | # | ,24.1,05_Results/posthoc_lag_dose.json,p365/7/complete_oe,100,0.2405
+supplement line 56,| 7 | oe | # | # | ,45.5,05_Results/posthoc_lag_dose.json,p365/7/maturity_oe,100,0.4545
+supplement line 56,| 7 | oe | # | # | # | ,2.6,05_Results/posthoc_lag_dose.json,p365/7/adjusted_oe,100,0.026
+supplement line 56,| 7 | oe | # | # | # | # | ,88,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/7/nonevent,100,0.8801571272571108
+supplement line 56,| 7 | oe | # | # | # | # | #% / ,98,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/7/event,100,0.9777472733131363
+supplement line 57,| 10 | cusum | ,8.7,05_Results/posthoc_lag_dose.json,p365/10/oracle_cusum,100,0.087
+supplement line 57,| 10 | cusum | # | ,12.4,05_Results/posthoc_lag_dose.json,p365/10/complete_cusum,100,0.1245
+supplement line 57,| 10 | cusum | # | # | ,92.5,05_Results/posthoc_lag_dose.json,p365/10/maturity_cusum,100,0.9255
+supplement line 57,| 10 | cusum | # | # | # | ,13.5,05_Results/posthoc_lag_dose.json,p365/10/adjusted_cusum,100,0.1345
+supplement line 57,| 10 | cusum | # | # | # | # | ,74,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/10/nonevent,100,0.7446777341138335
+supplement line 57,| 10 | cusum | # | # | # | # | #% / ,93,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/10/event,100,0.9330609246481139
+supplement line 58,| 10 | oe | ,9.8,05_Results/posthoc_lag_dose.json,p365/10/oracle_oe,100,0.098
+supplement line 58,| 10 | oe | # | ,60.1,05_Results/posthoc_lag_dose.json,p365/10/complete_oe,100,0.601
+supplement line 58,| 10 | oe | # | # | ,98.8,05_Results/posthoc_lag_dose.json,p365/10/maturity_oe,100,0.9875
+supplement line 58,| 10 | oe | # | # | # | ,0.6,05_Results/posthoc_lag_dose.json,p365/10/adjusted_oe,100,0.006
+supplement line 58,| 10 | oe | # | # | # | # | ,74,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/10/nonevent,100,0.7446777341138335
+supplement line 58,| 10 | oe | # | # | # | # | #% / ,93,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/10/event,100,0.9330609246481139
+supplement line 59,| 15 | cusum | ,9.8,05_Results/results.json,main/diabetes|0|30|event_first|slower/oracle_cusum/p365,100,0.0975
+supplement line 59,| 15 | cusum | # | ,17.5,05_Results/results.json,main/diabetes|0|30|event_first|slower/complete_cusum/p365,100,0.175
+supplement line 59,| 15 | cusum | # | # | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|slower/maturity_cusum/p365,100,1.0
+supplement line 59,| 15 | cusum | # | # | # | ,38.6,05_Results/results.json,main/diabetes|0|30|event_first|slower/adjusted_cusum/p365,100,0.3855
+supplement line 59,| 15 | cusum | # | # | # | # | ,56,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/15/nonevent,100,0.5565095526614159
+supplement line 59,| 15 | cusum | # | # | # | # | #% / ,83,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/15/event,100,0.8318137573453654
+supplement line 60,| 15 | oe | ,10.8,05_Results/results.json,main/diabetes|0|30|event_first|slower/oracle_oe/p365,100,0.1085
+supplement line 60,| 15 | oe | # | ,97.8,05_Results/results.json,main/diabetes|0|30|event_first|slower/complete_oe/p365,100,0.978
+supplement line 60,| 15 | oe | # | # | ,100.0,05_Results/results.json,main/diabetes|0|30|event_first|slower/maturity_oe/p365,100,1.0
+supplement line 60,| 15 | oe | # | # | # | ,0.5,05_Results/results.json,main/diabetes|0|30|event_first|slower/adjusted_oe/p365,100,0.005
+supplement line 60,| 15 | oe | # | # | # | # | ,56,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/15/nonevent,100,0.5565095526614159
+supplement line 60,| 15 | oe | # | # | # | # | #% / ,83,05_Results/posthoc_lag_dose.json,captured_by_day_43_among_arriving/15/event,100,0.8318137573453654
+supplement line 66,| known_cusum | none | ,1.0,05_Results/posthoc_learned_delay.json,none/known_cusum/alarmed_by_day/30,100,0.01
+supplement line 66,| known_cusum | none | # | ,1.7,05_Results/posthoc_learned_delay.json,none/known_cusum/alarmed_by_day/45,100,0.017
+supplement line 66,| known_cusum | none | # | # | ,2.2,05_Results/posthoc_learned_delay.json,none/known_cusum/alarmed_by_day/60,100,0.022
+supplement line 66,| known_cusum | none | # | # | # | ,2.4,05_Results/posthoc_learned_delay.json,none/known_cusum/alarmed_by_day/75,100,0.024
+supplement line 66,| known_cusum | none | # | # | # | # | ,3.1,05_Results/posthoc_learned_delay.json,none/known_cusum/alarmed_by_day/90,100,0.031
+supplement line 66,| known_cusum | none | # | # | # | # | # | ,3.9,05_Results/posthoc_learned_delay.json,none/known_cusum/alarmed_by_day/120,100,0.039
+supplement line 66,known_cusum | none | # | # | # | # | # | # | ,5.3,05_Results/posthoc_learned_delay.json,none/known_cusum/alarmed_by_day/180,100,0.053
+supplement line 66,n_cusum | none | # | # | # | # | # | # | # | ,9.8,05_Results/posthoc_learned_delay.json,none/known_cusum/alarmed_by_day/365,100,0.098
+supplement line 67,| known_cusum | slower | ,0.5,05_Results/posthoc_learned_delay.json,slower/known_cusum/alarmed_by_day/30,100,0.005
+supplement line 67,| known_cusum | slower | # | ,0.5,05_Results/posthoc_learned_delay.json,slower/known_cusum/alarmed_by_day/45,100,0.005
+supplement line 67,| known_cusum | slower | # | # | ,13.6,05_Results/posthoc_learned_delay.json,slower/known_cusum/alarmed_by_day/60,100,0.136
+supplement line 67,| known_cusum | slower | # | # | # | ,27.5,05_Results/posthoc_learned_delay.json,slower/known_cusum/alarmed_by_day/75,100,0.275
+supplement line 67,| known_cusum | slower | # | # | # | # | ,30.6,05_Results/posthoc_learned_delay.json,slower/known_cusum/alarmed_by_day/90,100,0.306
+supplement line 67,| known_cusum | slower | # | # | # | # | # | ,32.4,05_Results/posthoc_learned_delay.json,slower/known_cusum/alarmed_by_day/120,100,0.324
+supplement line 67,own_cusum | slower | # | # | # | # | # | # | ,34.2,05_Results/posthoc_learned_delay.json,slower/known_cusum/alarmed_by_day/180,100,0.342
+supplement line 67,cusum | slower | # | # | # | # | # | # | # | ,39.0,05_Results/posthoc_learned_delay.json,slower/known_cusum/alarmed_by_day/365,100,0.39
+supplement line 68,| learned_cusum | none | ,1.2,05_Results/posthoc_learned_delay.json,none/learned_cusum/alarmed_by_day/30,100,0.012
+supplement line 68,| learned_cusum | none | # | ,1.8,05_Results/posthoc_learned_delay.json,none/learned_cusum/alarmed_by_day/45,100,0.018
+supplement line 68,| learned_cusum | none | # | # | ,2.4,05_Results/posthoc_learned_delay.json,none/learned_cusum/alarmed_by_day/60,100,0.024
+supplement line 68,| learned_cusum | none | # | # | # | ,2.8,05_Results/posthoc_learned_delay.json,none/learned_cusum/alarmed_by_day/75,100,0.028
+supplement line 68,| learned_cusum | none | # | # | # | # | ,3.3,05_Results/posthoc_learned_delay.json,none/learned_cusum/alarmed_by_day/90,100,0.033
+supplement line 68,| learned_cusum | none | # | # | # | # | # | ,4.0,05_Results/posthoc_learned_delay.json,none/learned_cusum/alarmed_by_day/120,100,0.04
+supplement line 68,arned_cusum | none | # | # | # | # | # | # | ,5.0,05_Results/posthoc_learned_delay.json,none/learned_cusum/alarmed_by_day/180,100,0.05
+supplement line 68,d_cusum | none | # | # | # | # | # | # | # | ,9.1,05_Results/posthoc_learned_delay.json,none/learned_cusum/alarmed_by_day/365,100,0.091
+supplement line 69,| learned_cusum | slower | ,0.5,05_Results/posthoc_learned_delay.json,slower/learned_cusum/alarmed_by_day/30,100,0.005
+supplement line 69,| learned_cusum | slower | # | ,0.5,05_Results/posthoc_learned_delay.json,slower/learned_cusum/alarmed_by_day/45,100,0.005
+supplement line 69,| learned_cusum | slower | # | # | ,20.1,05_Results/posthoc_learned_delay.json,slower/learned_cusum/alarmed_by_day/60,100,0.201
+supplement line 69,| learned_cusum | slower | # | # | # | ,30.3,05_Results/posthoc_learned_delay.json,slower/learned_cusum/alarmed_by_day/75,100,0.303
+supplement line 69,| learned_cusum | slower | # | # | # | # | ,33.4,05_Results/posthoc_learned_delay.json,slower/learned_cusum/alarmed_by_day/90,100,0.334
+supplement line 69,learned_cusum | slower | # | # | # | # | # | ,34.2,05_Results/posthoc_learned_delay.json,slower/learned_cusum/alarmed_by_day/120,100,0.342
+supplement line 69,ned_cusum | slower | # | # | # | # | # | # | ,36.2,05_Results/posthoc_learned_delay.json,slower/learned_cusum/alarmed_by_day/180,100,0.362
+supplement line 69,cusum | slower | # | # | # | # | # | # | # | ,41.3,05_Results/posthoc_learned_delay.json,slower/learned_cusum/alarmed_by_day/365,100,0.413
+supplement line 71,"ay 43 after the slowdown (true value before, ",96,05_Results/posthoc_learned_delay.json,nonevent_share_arrived_by_day43/assumed_old,100,0.9582735629650039
+supplement line 71," the slowdown (true value before, #%; after, ",56,05_Results/posthoc_learned_delay.json,nonevent_share_arrived_by_day43/true_new,100,0.5565095526614159
+supplement line 71," (true value before, #%; after, #%): day 45, ",96,05_Results/posthoc_learned_delay.json,nonevent_share_arrived_by_day43/estimated/45,100,0.9571283459663391
+supplement line 71," before, #%; after, #%): day 45, #%; day 60, ",90,05_Results/posthoc_learned_delay.json,nonevent_share_arrived_by_day43/estimated/60,100,0.9034774303436279
+supplement line 71," after, #%): day 45, #%; day 60, #%; day 75, ",81,05_Results/posthoc_learned_delay.json,nonevent_share_arrived_by_day43/estimated/75,100,0.8110327124595642
+supplement line 71," day 45, #%; day 60, #%; day 75, #%; day 90, ",71,05_Results/posthoc_learned_delay.json,nonevent_share_arrived_by_day43/estimated/90,100,0.7075052857398987
+supplement line 71,"day 60, #%; day 75, #%; day 90, #%; day 105, ",60,05_Results/posthoc_learned_delay.json,nonevent_share_arrived_by_day43/estimated/105,100,0.6049060821533203
+supplement line 71,"ay 75, #%; day 90, #%; day 105, #%; day 120, ",57,05_Results/posthoc_learned_delay.json,nonevent_share_arrived_by_day43/estimated/120,100,0.5662550926208496
+typed in manuscript,about 19 days sooner,about 19 days sooner,derived,primary/estimate,1,18.5675
+typed in manuscript,about 50 days compared with,about 50 days compared with,derived,75-day minus adjusted RMDT,1,49.80400000000001
+typed in manuscript,roughly triple false alarms,roughly triple false alarms,derived,dose 7 maturity / checked nominal,1,2.947368421052632
+typed in manuscript,"in all 2,000 streams","in all 2,000 streams",derived,slower maturity p365,1,1.0
+typed in manuscript,twice that of the delay-adjusted CUSUM,twice that of the delay-adjusted CUSUM,derived,ratio of RMDT,1,2.0074541574374694
+typed in manuscript,about 120 days to converge,about 120 days to converge,derived,estimate at day 120 minus truth,1,0.009745539959433724

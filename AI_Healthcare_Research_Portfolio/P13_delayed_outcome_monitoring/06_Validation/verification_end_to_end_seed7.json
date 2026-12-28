@@ -1,0 +1,37 @@
+{
+ "oracle_cusum": {
+  "independent": 55.35333333333333,
+  "se": 0.9402153242201671,
+  "results": 54.535,
+  "z": 0.8703680021510782,
+  "passed": true
+ },
+ "complete_cusum": {
+  "independent": 85.07333333333334,
+  "se": 1.229516503793934,
+  "results": 84.9785,
+  "z": 0.07713058998452849,
+  "passed": true
+ },
+ "maturity_cusum": {
+  "independent": 101.63416666666667,
+  "se": 1.0821241939699218,
+  "results": 101.5065,
+  "z": 0.1179778322840257,
+  "passed": true
+ },
+ "adjusted_cusum": {
+  "independent": 82.705,
+  "se": 1.0523692011370378,
+  "results": 82.107,
+  "z": 0.5682416392972036,
+  "passed": true
+ },
+ "maturity-adjusted": {
+  "independent": 18.929166666666667,
+  "se": 0.6067644007884175,
+  "results": 19.3995,
+  "z": -0.7751498484785707,
+  "passed": true
+ }
+}

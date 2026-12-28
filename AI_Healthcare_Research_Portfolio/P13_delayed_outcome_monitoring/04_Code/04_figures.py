@@ -6,7 +6,7 @@ plt.rcParams.update({"font.family":"DejaVu Sans","font.size":8,"axes.spines.top"
 ST=["oracle","complete","maturity","adjusted"]; LB={"oracle":"Oracle (no delay)","complete":"Complete-case","maturity":"Maturity window","adjusted":"Delay-adjusted"}
 C={"oracle":"#555555","complete":"#E69F00","maturity":"#0072B2","adjusted":"#009E73"}; MK={"oracle":"D","complete":"s","maturity":"o","adjusted":"^"}
 def save(f,n):
-    for e in("pdf","png"): f.savefig(f"{H}/../07_Figures/{n}.{e}",dpi=300,bbox_inches="tight")
+    for e in("pdf","svg","png","tiff"): f.savefig(f"{H}/../07_Figures/{n}.{e}",dpi=300,bbox_inches="tight",**({"pil_kwargs":{"compression":"tiff_lzw"}} if e=="tiff" else {}))
     plt.close(f)
 # 1 decomposition
 f,ax=plt.subplots(1,3,figsize=(7,2.5),sharey=True,sharex=True)

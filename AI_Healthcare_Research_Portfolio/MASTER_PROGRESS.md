@@ -1,7 +1,7 @@
 # Master progress
-Updated 2026-12-28 02:34 UTC. Regenerate with `python shared/build_master.py` after editing `shared/status.json`.
+Updated 2026-12-28 02:55 UTC. Regenerate with `python shared/build_master.py` after editing `shared/status.json`.
 
-**Summary:** 5 AWAITING AUTHOR REVIEW; 5 NOT STARTED; 4 BLOCKED; 3 ANALYSIS RUNNING; 2 RETIRED; 1 MERGED. No manuscript is submission-ready. Every drafted paper needs the author's own verification first.
+**Summary:** 6 AWAITING AUTHOR REVIEW; 5 NOT STARTED; 4 BLOCKED; 2 RETIRED; 2 ANALYSIS RUNNING; 1 MERGED. No manuscript is submission-ready. Every drafted paper needs the author's own verification first.
 
 | Project | Title | Status | Main result or reason | Next action |
 |---|---|---|---|---|
@@ -17,7 +17,7 @@ Updated 2026-12-28 02:34 UTC. Regenerate with `python shared/build_master.py` af
 | P10 | Temporal fidelity of synthetic NHANES | NOT STARTED | Low priority: crowded field; survey-weighted contrasts are the only distinct part | Decide whether it is worth doing |
 | P11 | Transportability of alert suppression | MERGED | Combined with P12: same data, model and simulator | See P12 |
 | P12 | Capacity-constrained evaluation | ANALYSIS RUNNING | In progress | Finish |
-| P13 | Monitoring with delayed, incomplete outcomes | ANALYSIS RUNNING | Protocol committed; analysis in progress | Finish |
+| P13 | Monitoring with delayed, incomplete outcomes | AWAITING AUTHOR REVIEW | Allowing for late outcomes found deterioration in 49 days against 68 for waiting; every label-based method gave false alarms under some change in reporting, and learning the delay did not fix it | Author review |
 | P14 | Patient-level concentration of AI abstention | AWAITING AUTHOR REVIEW | 7.3% of patients with repeat ECGs were referred every time, against 3.2% expected by chance; capping referrals left more errors unseen | Author review |
 | P15 | Patient- vs encounter-level readmission models | NOT STARTED | Screened; established theory and an old, heavily used dataset | Protocol, or fold into another paper |
 | P16 | First-error localisation in medical calculations | BLOCKED | Needs paid or authorised access to several language models | Author to authorise a model budget; items and scoring can then be built |
@@ -33,3 +33,4 @@ Updated 2026-12-28 02:34 UTC. Regenerate with `python shared/build_master.py` af
 - 2026-12-28 01:35 UTC: P04 blocked for lack of long recordings
 - 2026-12-28 01:50 UTC: P20 completed to draft, human check pending
 - 2026-12-28 02:40 UTC: P02 completed to draft; primary result inconclusive
+- 2026-12-28 02:50 UTC: P13 completed to draft; post hoc remedy did not solve the main failure

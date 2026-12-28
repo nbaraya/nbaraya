@@ -27,7 +27,7 @@ def maturity_M(proc, lag=5.0):
     return int(max(np.searchsorted(np.cumsum(f),.95) for f in delay_pmfs(proc,lag)))
 
 def simulate(pool, n, lam, seed, proc="event_first", OR=1.0, ramp=0, prev=1.0, casemix=0.0, feed=0.0,
-             vol=1.0, lag2=None, asc2=None, chunk=None, return_patients=False, misspec=True, M=None):
+             vol=1.0, lag2=None, asc2=None, chunk=None, return_patients=False, misspec=True, M=None, hook=None):
     """returns running maximum of each monitor over days TAU..TAU+HOR-1: array (n, len(MON), HOR)"""
     rng=np.random.default_rng(seed); y0,p0=pool["y"].astype(np.int8),pool["p"]
     m=len(p0); cdf=lambda w: np.cumsum(w)/np.sum(w)
@@ -61,6 +61,7 @@ def simulate(pool, n, lam, seed, proc="event_first", OR=1.0, ramp=0, prev=1.0, c
         else: D=30+L+np.where(y==1,G(np.full(q,20.),np.full(q,10.)),0)
         D=np.minimum(D,AMAX).astype(np.int64); D[rng.random(q)>=np.where(y==1,a1,.95)]=NEVER
         if return_patients: return cell,day,y,p,D,ns
+        if hook: out.append(hook(ns,cell,day,y,p,D)); continue
         out.append(monitors(ns,cell,day,y,p,D,M,variants,F1asc))
     return np.concatenate(out)
 

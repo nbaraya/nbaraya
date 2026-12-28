@@ -1,13 +1,10 @@
-# P13: delayed-outcome monitoring
-Run in order (TMP = scratch folder laid out as in `03_Data/DATA_PROVENANCE.md`; single core, about 2 h):
-```
-for s in 0 1 2 3 4 5; do python 04_Code/01_models.py TMP $s; done
-for p in A D B C E; do python 04_Code/02_simulate.py TMP $p; done
-python 04_Code/02b_posthoc_long_window.py TMP     # post hoc
-python 04_Code/02c_posthoc_dose.py TMP            # post hoc
-python 04_Code/03_analyse.py TMP
-python 04_Code/04_figures.py TMP
-python 04_Code/05_tables.py
-python 06_Validation/verify.py TMP
-```
-numpy, pandas, scipy, scikit-learn, lightgbm, matplotlib. Seeds are derived from scenario names. Status: AWAITING AUTHOR REVIEW.
+# P13. Monitoring clinical AI when outcomes arrive late
+Builds simulated patient streams from real held-out patients and compares ways of detecting a deteriorating risk model when labels are delayed or missing.
+
+- **Read first:** `AUTHOR_BRIEF.md`, then `09_Manuscript/manuscript.docx`
+- **Check:** `AUTHOR_REVIEW_CHECKLIST.md`, `VALIDATION_REPORT.md`, `12_Peer_Review/internal_review.md`
+- **Rerun:** `P13_TMP=/scratch/dir sh run_all.sh`
+- **Reuse:** `04_Code/simlib.py` (streams and charts); change the delay assumptions at the top of `simulate`
+- **Trace a number:** `NUMERICAL_AUDIT.csv`
+
+To change the manuscript, edit the template inside `04_Code/06_manuscript.py`, run it, then run `python ../shared/build_package.py .` from this folder. The supplement section at the end of `package.src.md` is written by the same script.

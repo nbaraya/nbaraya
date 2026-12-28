@@ -1,14 +1,11 @@
-# For the author to check before submission
-- [ ] Read refs 8-10 (Biswas, Gandy, Steiner & Jones) and arXiv 2611.34991 in full; most references were read as abstracts only (see references.json).
-- [ ] Agree that the assumed delays (lag 5 d, 10%/5% never recorded) are plausible for 30-day readmission.
-- [ ] Rerun `06_Validation/verify.py`; trace the abstract's numbers to `05_Results/results.json`.
-- [ ] Confirm data licences, ethics statement, funding, conflicts, contributions, public code location.
-- [ ] Check the target journal's AI-disclosure and fee policies.
-
-## Plain answers
-1. **Question:** how long does a failing risk model go unnoticed when outcomes arrive late, and what breaks each way of coping?
-2. **Known before:** partial follow-up beats waiting; immature labels look like drift.
-3. **New here:** alarm limits matched under stable reporting stop being matched when volume, turnaround or capture changes; more patients do not shorten the wait for labels.
-4. **Main result:** see abstract.
-5. **What could invalidate it:** real delay patterns unlike the assumed ones; a delay model that adapts could be much more robust.
-6. **Likely objections:** no real timestamps; adjusted chart given true delays; primary result expected.
+# What you need to check yourself
+- [ ] Read the manuscript in full and explain "label cost" and "matched false alarms" without notes.
+- [ ] Ask a hospital quality or informatics lead whether the assumed delays are plausible: lag 5 days, 10% of events and 5% of non-events never recorded.
+- [ ] Read Steiner & Jones 2010, Gandy 2010 and Yin 2026 in full. Most references were read only as abstracts (`references.json`).
+- [ ] Rerun `06_Validation/verify.py`.
+- [ ] Trace ten numbers through `NUMERICAL_AUDIT.csv`.
+- [ ] Check every reference against its DOI or arXiv page. Several are preprints; see whether they have been published.
+- [ ] Confirm the licences of both datasets.
+- [ ] Consider asking for time-stamped outcome data from one hospital before submission. It is the largest possible improvement.
+- [ ] Ask WashU's IRB office whether de-identified public data needs a determination.
+- [ ] Complete funding, interests, contributions, ORCID and code link.

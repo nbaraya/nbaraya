@@ -20,7 +20,7 @@ P={
 "9":dict(status="NOT STARTED",result="Screened; only the equivalence measure is distinct",next="Protocol"),
 "15":dict(status="NOT STARTED",result="Screened; established theory and an old, heavily used dataset",next="Protocol, or fold into another paper"),
 "8":dict(status="ANALYSIS RUNNING",result="Protocol committed; simulation in progress",next="Finish"),
-"13":dict(status="ANALYSIS RUNNING",result="Protocol committed; analysis in progress",next="Finish"),
+"13":dict(done,folder="P13_delayed_outcome_monitoring",result="Allowing for late outcomes found deterioration in 49 days against 68 for waiting; every label-based method gave false alarms under some change in reporting, and learning the delay did not fix it",limits="All timing is simulated; no real label dates",journal="Journal of Biomedical Informatics",fees="Not confirmed; subscription route probable",targets=["JAMIA","Journal of Biomedical Informatics","Artificial Intelligence in Medicine"]),
 "12":dict(status="ANALYSIS RUNNING",result="In progress",next="Finish"),"2":dict(done,folder="P02_signal_quality_selection",result="Main comparison inconclusive (-0.8 bpm, 95% CI -2.8 to 1.2). Filtering halved error per reading but removed active periods, lowering the session average by 5.8 bpm on average (lower in all 15 people); weighting by movement removed most of that",limits="15 and 8 participants; simple heart-rate methods; exercise data uninformative",journal="Physiological Measurement",fees="Not confirmed; subscription route probable",targets=["Physiological Measurement","Biomedical Signal Processing and Control","International Journal of Medical Informatics"]),"20":dict(done,folder="P20_registry_effect_reconstruction",result="Fixed rules rebuilt a treatment effect for 57.5% of 6,929 trials; 72% matched the sponsor's estimate where one was comparable",limits="No human reference standard yet; only 350 trials had a comparable estimate",human="Author must complete the 60-trial blinded form before opening the key; the paper cannot be submitted without it",journal="Research Synthesis Methods",fees="Possible: now fully open access; waivers available on request",targets=["Research Synthesis Methods","Journal of Clinical Epidemiology","Clinical Trials"])}
 P["4"]=dict(status="BLOCKED",result="The main public glucose datasets hold about 2 to 10 days per patient, so 30-, 14- and 7-day histories cannot be compared",next="Find an open dataset with months of data per patient")
 P["5"]=dict(status="NOT STARTED",result="No longer merged with P04, which lacks data; sensor outages can be studied in short recordings",next="Protocol")
@@ -34,7 +34,8 @@ AUTHOR="""# What only you can do
 7. **Confirm journal rules and fees** on the journal's site (see `PUBLICATION_STRATEGY.md`).
 8. **Decide on a language-model budget** for P16, P18 and P19. Nothing has been spent.
 9. **P02: read Singh and Kaur (doi 10.1109/lsens.2026.3760465) in full.** It uses the same data; only the abstract was read.
-10. **Consider co-authors**: a cardiologist for P01 and P14, a quality-measurement expert for P07, a statistician for P08 and P13.
+10. **P13: judge whether the assumed reporting delays are realistic**, ideally with time-stamped outcomes from a hospital.
+11. **Consider co-authors**: a cardiologist for P01 and P14, a quality-measurement expert for P07, a statistician for P08 and P13.
 """
 BLOCK="""# Blockers
 | Project | Blocker | What would unblock it |
@@ -70,6 +71,6 @@ RESUME="""# How to resume
 5. To change status, edit `shared/make_status.py`, run it, then run `python shared/build_master.py`.
 6. Commit a protocol before looking at results.
 """
-LOG=["2026-12-28 00:20 to 00:40 UTC: all 20 questions screened; protocols for P01, P07, P08, P13 and P14 committed before their results","2026-12-28 to 01:25 UTC: P01, P07 and P14 completed to draft","2026-12-28 01:32 UTC: P07 extended with a post hoc test of logic coverage","2026-12-28 01:35 UTC: P04 blocked for lack of long recordings","2026-12-28 01:50 UTC: P20 completed to draft, human check pending","2026-12-28 02:40 UTC: P02 completed to draft; primary result inconclusive"]
+LOG=["2026-12-28 00:20 to 00:40 UTC: all 20 questions screened; protocols for P01, P07, P08, P13 and P14 committed before their results","2026-12-28 to 01:25 UTC: P01, P07 and P14 completed to draft","2026-12-28 01:32 UTC: P07 extended with a post hoc test of logic coverage","2026-12-28 01:35 UTC: P04 blocked for lack of long recordings","2026-12-28 01:50 UTC: P20 completed to draft, human check pending","2026-12-28 02:40 UTC: P02 completed to draft; primary result inconclusive","2026-12-28 02:50 UTC: P13 completed to draft; post hoc remedy did not solve the main failure"]
 exec(open(H+"/status_updates.py").read()) if os.path.exists(H+"/status_updates.py") else None
 json.dump(dict(projects=P,log=LOG if "LOG" in globals() else [],author_actions=AUTHOR,blockers=BLOCK,datasets=DATA,resume=RESUME),open(H+"/status.json","w"),indent=1)

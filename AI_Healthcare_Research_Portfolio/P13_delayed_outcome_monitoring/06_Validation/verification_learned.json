@@ -1,0 +1,14 @@
+{
+ "learned_reimplementation": {
+  "passed": true,
+  "max_abs_diff": 2.86102294921875e-06
+ },
+ "truncation_corrected": {
+  "passed": true,
+  "max_error": 0.003979093936354761,
+  "naive_max_error": 0.09908441350267216
+ },
+ "uses_only_past_labels": {
+  "passed": true
+ }
+}
