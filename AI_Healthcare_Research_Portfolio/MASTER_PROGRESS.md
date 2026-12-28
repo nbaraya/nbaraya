@@ -1,7 +1,7 @@
 # Master progress
-Updated 2026-12-28 02:55 UTC. Regenerate with `python shared/build_master.py` after editing `shared/status.json`.
+Updated 2026-12-28 03:00 UTC. Regenerate with `python shared/build_master.py` after editing `shared/status.json`.
 
-**Summary:** 6 AWAITING AUTHOR REVIEW; 5 NOT STARTED; 4 BLOCKED; 2 RETIRED; 2 ANALYSIS RUNNING; 1 MERGED. No manuscript is submission-ready. Every drafted paper needs the author's own verification first.
+**Summary:** 7 AWAITING AUTHOR REVIEW; 5 NOT STARTED; 4 BLOCKED; 2 RETIRED; 1 ANALYSIS RUNNING; 1 MERGED. No manuscript is submission-ready. Every drafted paper needs the author's own verification first.
 
 | Project | Title | Status | Main result or reason | Next action |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Updated 2026-12-28 02:55 UTC. Regenerate with `python shared/build_master.py` af
 | P09 | Real-data equivalent of synthetic examples | NOT STARTED | Screened; only the equivalence measure is distinct | Protocol |
 | P10 | Temporal fidelity of synthetic NHANES | NOT STARTED | Low priority: crowded field; survey-weighted contrasts are the only distinct part | Decide whether it is worth doing |
 | P11 | Transportability of alert suppression | MERGED | Combined with P12: same data, model and simulator | See P12 |
-| P12 | Capacity-constrained evaluation | ANALYSIS RUNNING | In progress | Finish |
+| P12 | Capacity-constrained evaluation | AWAITING AUTHOR REVIEW | A sepsis alert tuned to 20 alerts per 100 patient-days gave 12 or 59 after moving between hospitals; resetting the threshold locally restored the workload but not the lost accuracy | Author review |
 | P13 | Monitoring with delayed, incomplete outcomes | AWAITING AUTHOR REVIEW | Allowing for late outcomes found deterioration in 49 days against 68 for waiting; every label-based method gave false alarms under some change in reporting, and learning the delay did not fix it | Author review |
 | P14 | Patient-level concentration of AI abstention | AWAITING AUTHOR REVIEW | 7.3% of patients with repeat ECGs were referred every time, against 3.2% expected by chance; capping referrals left more errors unseen | Author review |
 | P15 | Patient- vs encounter-level readmission models | NOT STARTED | Screened; established theory and an old, heavily used dataset | Protocol, or fold into another paper |
@@ -34,3 +34,4 @@ Updated 2026-12-28 02:55 UTC. Regenerate with `python shared/build_master.py` af
 - 2026-12-28 01:50 UTC: P20 completed to draft, human check pending
 - 2026-12-28 02:40 UTC: P02 completed to draft; primary result inconclusive
 - 2026-12-28 02:50 UTC: P13 completed to draft; post hoc remedy did not solve the main failure
+- 2026-12-28 03:15 UTC: P12 completed to draft. Lapse: the protocols of P02, P05, P12 and P20 were committed only after some results existed; their order rests on file records, and each paper must say so

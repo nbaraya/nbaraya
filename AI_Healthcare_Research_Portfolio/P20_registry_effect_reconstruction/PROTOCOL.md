@@ -1,5 +1,5 @@
 # P20 analysis protocol, v1.0 (2026-12-28T01:36Z)
-Internal protocol, not publicly preregistered.
+Internal protocol, not publicly preregistered. Its timing rests on our own file record, because it entered version control together with the results.
 
 ## Seen before writing
 Literature. The snapshot was downloaded and split by a hash of the trial number **before** any record was read. Rules were written and revised twice while reading the development set (3,644 two-arm trials, 1,265 eligible), including its results: 58.5% reconstructable, 49 of 70 posted crude estimates matched, 23.0% listed the comparator first. For the evaluation set only the number of two-arm trials (20,446) is known; no record or result has been inspected.

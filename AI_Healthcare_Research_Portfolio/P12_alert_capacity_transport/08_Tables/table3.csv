@@ -1,0 +1,7 @@
+Rule,A to B,B to A
+Every hour,10.9,15.2
+1 h cooldown,18.9,21.3
+4 h cooldown,35.3,28.9
+12 h cooldown,43.3,37.3
+24 h cooldown,34.9,29.5
+Only if risk rises,27.3,23.2

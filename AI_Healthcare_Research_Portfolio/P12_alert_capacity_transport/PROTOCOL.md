@@ -57,3 +57,20 @@ Arms 2 and 3 against arm 4; workload of every arm; every rule as the source rule
 
 ## Limits stated in advance
 Two US systems, historical ICU records, one label definition based partly on clinician action; records cut shortly after onset; no clinician response observed, so nothing here measures benefit of treatment.
+
+## Addendum v1.1 (2026-12-28, after results were seen)
+The locked v1.0 text is kept in `02_Protocol/PROTOCOL_v1.0.md`; the hash in `protocol_lock.json` refers to that file. The primary outcome, comparison, budget and window are unchanged.
+
+**Correction.** A helper in the feature code failed on records shorter than the lag when called on a single patient (found by the leakage check). It does not affect the full-data run, where the code path is never reached.
+
+**Weakness found in the primary outcome.** Independent review of each alert gives a patient with many alerts in the window many chances, so under heavy overload the outcome favours rules that alert more often. In the B to A direction this led the "rule re-tuned" arm to choose hourly alerts at about 20 times the budget. The outcome was not changed. Analyses 2 and 3 below address it.
+
+**Post hoc analyses**
+1. Workload at the unchanged threshold for cooldowns from 0 h to one alert per stay.
+2. Rule re-tuning restricted to rules that keep the budget locally (otherwise the rule with least workload).
+3. Harsher budget penalty: all of a patient's alerts reviewed, or none, with probability B/W.
+4. Mean predicted against labelled hourly risk, and workload by time in the ICU.
+5. A model without ICU hour, hours since measurement or laboratory counts.
+6. Queue with a 12 h instead of a 4 h pause after each review.
+
+**Timing of the commit.** `RESEARCH_INTEGRITY.md` asks for the protocol to be in git before the definitive run. That did not happen here: v1.0 was hashed at 01:41 UTC on 2026-12-28, before scoring, but first entered git at 02:32 UTC (commit 6db4556), when the A to B results already existed. The order of events therefore rests on a hash and time stamp written by the analysis program itself and not on the git history.

@@ -34,7 +34,7 @@ We examined this for binary outcomes in two-arm trials, the simplest case. We we
 
 ### Design and data
 
-This is a cross-sectional study of registry records. The protocol was written and dated before the evaluation results were produced. It is an internal document and was not publicly registered.
+This is a cross-sectional study of registry records. The protocol was written and dated before the evaluation results were produced. It is an internal document and was not publicly registered. Its timing rests on our own file record, because it entered version control together with the results.
 
 We downloaded every completed, interventional, randomized, parallel-group trial with posted results from the ClinicalTrials.gov interface (version 2) on 28 December 2026 (data of 22 December 2026; 34,535 records) and kept the 24,090 with exactly two registered arms. A hash of the trial number assigned about 15% to a development set (3,644) and the rest to the evaluation set (20,446). Rules were written and revised by reading development trials only, then frozen. Evaluation trials were not inspected until the frozen rules had been run.
 

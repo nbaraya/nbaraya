@@ -68,7 +68,7 @@ We tested two remedies. Retained windows were weighted so that activities, or fi
 
 The participant was the unit. We report means over participants with 95% t intervals, exact sign-flip permutation tests, and every participant's result. With eight people this test cannot give a P value below 0.008. Only one contrast was primary, and other P values are not corrected for multiple comparisons.
 
-Code was developed on three participants (two from the daily-activity data, one from the exercise data). From them we knew before writing the protocol that poor windows were concentrated in active periods; we had not calculated any session-mean or selection error. The protocol fixed the index, method and level before the full analysis. It is an internal document and was not publicly registered. Post hoc analyses are identified as such. Separately written code recalculated the main results from the extracted signals.
+Code was developed on three participants (two from the daily-activity data, one from the exercise data). From them we knew before writing the protocol that poor windows were concentrated in active periods; we had not calculated any session-mean or selection error. The protocol fixed the index, method and level before the full analysis. It is an internal document and was not publicly registered. Its timing rests on our own file record, because it entered version control only after the first results existed. Post hoc analyses are identified as such. Separately written code recalculated the main results from the extracted signals.
 
 ## Results
 

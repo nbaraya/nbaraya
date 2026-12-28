@@ -1,5 +1,5 @@
 # Submission checklist: NOT YET SUBMISSION-READY
-Automatic facts: abstract 234 words; body 3159 words including tables and legends; 3 tables; 3 figures.
+Automatic facts: abstract 234 words; body 3176 words including tables and legends; 3 tables; 3 figures.
 
 - [ ] AUTHOR_REVIEW_CHECKLIST.md completed
 - [ ] Every [AUTHOR ...] placeholder in the manuscript, title page and cover letter resolved

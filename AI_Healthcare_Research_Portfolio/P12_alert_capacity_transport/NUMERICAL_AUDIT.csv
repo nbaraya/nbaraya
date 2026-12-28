@@ -1,0 +1,162 @@
+location,context,reported,source_file,source_path,raw_value
+line 19,"Results.** Moved unchanged from A to B, the policy produced ",12.0,05_Results/transfer,AtoB/arms/unchanged/workload,11.988763846439234
+line 19,"/workload|f1}} alerts per 100 patient-days, and from B to A ",59.2,05_Results/transfer,BtoA/arms/unchanged/workload,59.15986293836457
+line 19,get-adjusted timely detection from full local re-tuning was ,−4.7,05_Results/transfer,AtoB/primary/adjusted/est,-0.0472727272727273
+line 19,s # percentage points (95% CI ,−7.5 to −1.9,05_Results/transfer,AtoB/primary/adjusted/ci,"[-0.07462952143198597, -0.019301397953761946]"
+line 19,rcentage points (95% CI #) and ,−14.6,05_Results/transfer,BtoA/primary/adjusted/est,-0.14590002720252995
+line 19,justed/ci|p1}}) and # points (,−18.5 to −10.4,05_Results/transfer,BtoA/primary/adjusted/ci,"[-0.18500762698950116, -0.10385220963166072]"
+line 39,omputing in Cardiology Challenge 2019 [@reyna; @physionet]: ,"20,336",05_Results/cohort,A/patients,20336
+line 39,ients|i}} intensive care records from hospital system A and ,"20,000",05_Results/cohort,B/patients,20000
+line 47,n the training patients. It predicted the hourly label from ,103,05_Results/models,A_lgb/features,103
+line 71,. ## Results ### Patients and models Sepsis was recorded in ,8.8,05_Results/cohort,A/prevalence,0.08802124311565697
+line 71,recorded in #% of patients in hospital A and ,5.7,05_Results/cohort,B/prevalence,0.0571
+line 71,is from other hours with an area under the curve (AUROC) of ,0.82,05_Results/models,auroc_test/A_lgb_on_A,0.8170301423080426
+line 71, the curve (AUROC) of # at home and ,0.73,05_Results/models,auroc_test/A_lgb_on_B,0.7266899227115342
+line 71,"and # after moving from A to B, and ",0.83,05_Results/models,auroc_test/B_lgb_on_B,0.8318272136075905
+line 71,"after moving from A to B, and # and ",0.75,05_Results/models,auroc_test/B_lgb_on_A,0.7520823643111194
+line 71,"als. At home, both policies kept to the budget and detected ",44,05_Results/transfer,AtoB/home/adjusted,0.4409282700421941
+line 71,o the budget and detected #% (A) and ,53,05_Results/transfer,BtoA/home/adjusted,0.5309090909090909
+line 77,** | | Hospital A | Hospital B | |---|---|---| | Patients | ,"20,336",05_Results/cohort,A/patients,20336
+line 77,A | Hospital B | |---|---|---| | Patients | # | ,"20,000",05_Results/cohort,B/patients,20000
+line 78,:A/patients|i}} | # | | Patient-days recorded | ,"32,926",05_Results/cohort,A/patient_days,32925.625
+line 78,atients|i}} | | Patient-days recorded | # | ,"31,750",05_Results/cohort,B/patient_days,31749.791666666668
+line 79,"atient_days|i}} | # | | Median age, years | ",65,05_Results/cohort,A/age_median,64.67
+line 79,"patient_days|i}} | | Median age, years | # | ",62,05_Results/cohort,B/age_median,62.0
+line 80,"# | # | | Male, % | ",58,05_Results/cohort,A/male,0.5819236821400472
+line 80,"0}} | # | | Male, % | # | ",54,05_Results/cohort,B/male,0.5366
+line 81,cohort:A/male|p0}} | # | | Median hours recorded | ,39,05_Results/cohort,A/hours_median,39.0
+line 81,/male|p0}} | | Median hours recorded | # | ,38,05_Results/cohort,B/hours_median,38.0
+line 82,"/hours_median|f0}} | # | | Sepsis, n (%) | ","1,790",05_Results/cohort,A/septic,1790
+line 82,"cohort:B/hours_median|f0}} | | Sepsis, n (%) | # (",8.8,05_Results/cohort,A/prevalence,0.08802124311565697
+line 82," Sepsis, n (%) | # (#) | ","1,142",05_Results/cohort,B/septic,1142
+line 82,rt:A/septic|i}} (#) | # (,5.7,05_Results/cohort,B/prevalence,0.0571
+line 83,"evalence|p1}}) | | Sepsis label positive in first hour, n | ",203,05_Results/cohort,A/onset_unknown,203
+line 83,"psis label positive in first hour, n | # | ",223,05_Results/cohort,B/onset_unknown,223
+line 84,"set_unknown|i}} | # | | Test patients, n | ","6,101",05_Results/cohort,A/split/test/patients,6101
+line 84,"known|i}} | | Test patients, n | # | ","6,000",05_Results/cohort,B/split/test/patients,6000
+line 85,"patients|i}} | | Test patients with known sepsis onset, n | ",474,05_Results/cohort,A/split/test/onset_known,474
+line 85," with known sepsis onset, n | # | ",275,05_Results/cohort,B/split/test/onset_known,275
+line 89,re 1). From A to B the unchanged policy alerted too little: ,12.0,05_Results/transfer,AtoB/arms/unchanged/workload,11.988763846439234
+line 89,om B to A it alerted about three times as often as planned: ,59.2,05_Results/transfer,BtoA/arms/unchanged/workload,59.15986293836457
+line 91,"ned, the difference in budget-adjusted timely detection was ",−4.7,05_Results/transfer,AtoB/primary/adjusted/est,-0.0472727272727273
+line 91,ary/adjusted/est|p1}} percentage points from A to B (95% CI ,−7.5 to −1.9,05_Results/transfer,AtoB/primary/adjusted/ci,"[-0.07462952143198597, -0.019301397953761946]"
+line 91,nts from A to B (95% CI #) and ,−14.6,05_Results/transfer,BtoA/primary/adjusted/est,-0.14590002720252995
+line 91,}}) and # points from B to A (,−18.5 to −10.4,05_Results/transfer,BtoA/primary/adjusted/ci,"[-0.18500762698950116, -0.10385220963166072]"
+line 91, In five other divisions of the patients the difference was ,−5.7,05_Results/transfer,seeds/AtoB/diff_max,-0.057166522310157064
+line 91,he patients the difference was # to ,−12.3,05_Results/transfer,seeds/AtoB/diff_min,-0.12313432835820898
+line 91,ax|p1}} to # points from A to B and ,−13.1,05_Results/transfer,seeds/BtoA/diff_max,-0.13134573032515723
+line 91,in|p1}} points from A to B and # to ,−17.2,05_Results/transfer,seeds/BtoA/diff_min,-0.17203865053684758
+line 93,"mited capacity. Had staff reviewed all of the extra alerts, ",67,05_Results/transfer,BtoA/arms/unchanged/raw,0.6729957805907173
+line 100,|---|---|---| | **A to B** | | | | | | | Unchanged | 12 h | ,12.0,05_Results/transfer,AtoB/arms/unchanged/workload,11.988763846439234
+line 100,| | Unchanged | 12 h | # | ,38.5,05_Results/transfer,AtoB/arms/unchanged/raw,0.38545454545454544
+line 100,s/unchanged/workload|f1}} | # | ,38.5,05_Results/transfer,AtoB/arms/unchanged/adjusted,0.38545454545454544
+line 100,ms/unchanged/raw|p1}} | # (,33.2 to 44.3,05_Results/transfer,AtoB/arms/unchanged/adjusted_ci,"[0.33202386226976394, 0.4433097424337852]"
+line 100,ged/adjusted|p1}} (#) | ,10.7,05_Results/transfer,AtoB/arms/unchanged/alerts_per_timely,10.669811320754716
+line 101,nged/alerts_per_timely|f1}} | | Threshold re-tuned | 12 h | ,18.7,05_Results/transfer,AtoB/arms/threshold/workload,18.65625496881791
+line 101,hold re-tuned | 12 h | # | ,43.3,05_Results/transfer,AtoB/arms/threshold/raw,0.43272727272727274
+line 101,s/threshold/workload|f1}} | # | ,43.3,05_Results/transfer,AtoB/arms/threshold/adjusted,0.43272727272727274
+line 101,ms/threshold/raw|p1}} | # (,37.6 to 48.8,05_Results/transfer,AtoB/arms/threshold/adjusted_ci,"[0.3763713328622648, 0.4883073153742173]"
+line 101,old/adjusted|p1}} (#) | ,14.8,05_Results/transfer,AtoB/arms/threshold/alerts_per_timely,14.789915966386555
+line 102,threshold/alerts_per_timely|f1}} | | Rule re-tuned | 12 h | ,12.0,05_Results/transfer,AtoB/arms/rule/workload,11.988763846439234
+line 102, | | Rule re-tuned | 12 h | # | ,38.5,05_Results/transfer,AtoB/arms/rule/raw,0.38545454545454544
+line 102,r:AtoB/arms/rule/workload|f1}} | # | ,38.5,05_Results/transfer,AtoB/arms/rule/adjusted,0.38545454545454544
+line 102,er:AtoB/arms/rule/raw|p1}} | # (,33.2 to 44.3,05_Results/transfer,AtoB/arms/rule/adjusted_ci,"[0.33202386226976394, 0.4433097424337852]"
+line 102,rms/rule/adjusted|p1}} (#) | ,10.7,05_Results/transfer,AtoB/arms/rule/alerts_per_timely,10.669811320754716
+line 103,arms/rule/alerts_per_timely|f1}} | | Both re-tuned | 12 h | ,18.7,05_Results/transfer,AtoB/arms/both/workload,18.65625496881791
+line 103, | | Both re-tuned | 12 h | # | ,43.3,05_Results/transfer,AtoB/arms/both/raw,0.43272727272727274
+line 103,r:AtoB/arms/both/workload|f1}} | # | ,43.3,05_Results/transfer,AtoB/arms/both/adjusted,0.43272727272727274
+line 103,er:AtoB/arms/both/raw|p1}} | # (,37.6 to 48.8,05_Results/transfer,AtoB/arms/both/adjusted_ci,"[0.3763713328622648, 0.4883073153742173]"
+line 103,rms/both/adjusted|p1}} (#) | ,14.8,05_Results/transfer,AtoB/arms/both/alerts_per_timely,14.789915966386555
+line 104,/alerts_per_timely|f1}} | | Local model and policy | 12 h | ,18.5,05_Results/transfer,AtoB/local_model/workload,18.486652650919563
+line 104,model and policy | 12 h | # | ,53.1,05_Results/transfer,AtoB/local_model/raw,0.5309090909090909
+line 104,oB/local_model/workload|f1}} | # | ,53.1,05_Results/transfer,AtoB/local_model/adjusted,0.5309090909090909
+line 104,toB/local_model/raw|p1}} | # (,47.4 to 59.1,05_Results/transfer,AtoB/local_model/adjusted_ci,"[0.4740223396006978, 0.5905969634230502]"
+line 104,_model/adjusted|p1}} (#) | ,11.9,05_Results/transfer,AtoB/local_model/alerts_per_timely,11.945205479452055
+line 106,timely|f1}} | | **B to A** | | | | | | | Unchanged | 12 h | ,59.2,05_Results/transfer,BtoA/arms/unchanged/workload,59.15986293836457
+line 106,| | Unchanged | 12 h | # | ,67.3,05_Results/transfer,BtoA/arms/unchanged/raw,0.6729957805907173
+line 106,s/unchanged/workload|f1}} | # | ,22.8,05_Results/transfer,BtoA/arms/unchanged/adjusted,0.22751769431645738
+line 106,ms/unchanged/raw|p1}} | # (,21.3 to 24.2,05_Results/transfer,BtoA/arms/unchanged/adjusted_ci,"[0.21329504225888368, 0.24223735400598378]"
+line 106,ged/adjusted|p1}} (#) | ,18.3,05_Results/transfer,BtoA/arms/unchanged/alerts_per_timely,18.266457680250785
+line 107,nged/alerts_per_timely|f1}} | | Threshold re-tuned | 12 h | ,18.5,05_Results/transfer,BtoA/arms/threshold/workload,18.498244426583188
+line 107,hold re-tuned | 12 h | # | ,37.3,05_Results/transfer,BtoA/arms/threshold/raw,0.37341772151898733
+line 107,s/threshold/workload|f1}} | # | ,37.3,05_Results/transfer,BtoA/arms/threshold/adjusted,0.37341772151898733
+line 107,ms/threshold/raw|p1}} | # (,32.9 to 41.5,05_Results/transfer,BtoA/arms/threshold/adjusted_ci,"[0.3291633064516129, 0.4149835862662791]"
+line 107,old/adjusted|p1}} (#) | ,10.3,05_Results/transfer,BtoA/arms/threshold/alerts_per_timely,10.293785310734464
+line 108,reshold/alerts_per_timely|f1}} | | Rule re-tuned | Hourly | ,411.0,05_Results/transfer,BtoA/arms/rule/workload,410.9920047379331
+line 108, | Rule re-tuned | Hourly | # | ,70.7,05_Results/transfer,BtoA/arms/rule/raw,0.7067510548523207
+line 108,r:BtoA/arms/rule/workload|f1}} | # | ,24.8,05_Results/transfer,BtoA/arms/rule/adjusted,0.2480359597033707
+line 108,er:BtoA/arms/rule/raw|p1}} | # (,23.1 to 26.5,05_Results/transfer,BtoA/arms/rule/adjusted_ci,"[0.23065013148806135, 0.2652308045246027]"
+line 108,rms/rule/adjusted|p1}} (#) | ,120.8,05_Results/transfer,BtoA/arms/rule/alerts_per_timely,120.83880597014925
+line 109,arms/rule/alerts_per_timely|f1}} | | Both re-tuned | 12 h | ,18.5,05_Results/transfer,BtoA/arms/both/workload,18.498244426583188
+line 109, | | Both re-tuned | 12 h | # | ,37.3,05_Results/transfer,BtoA/arms/both/raw,0.37341772151898733
+line 109,r:BtoA/arms/both/workload|f1}} | # | ,37.3,05_Results/transfer,BtoA/arms/both/adjusted,0.37341772151898733
+line 109,er:BtoA/arms/both/raw|p1}} | # (,32.9 to 41.5,05_Results/transfer,BtoA/arms/both/adjusted_ci,"[0.3291633064516129, 0.4149835862662791]"
+line 109,rms/both/adjusted|p1}} (#) | ,10.3,05_Results/transfer,BtoA/arms/both/alerts_per_timely,10.293785310734464
+line 110,/alerts_per_timely|f1}} | | Local model and policy | 12 h | ,18.3,05_Results/transfer,BtoA/local_model/workload,18.325648293075
+line 110,model and policy | 12 h | # | ,44.7,05_Results/transfer,BtoA/local_model/raw,0.4472573839662447
+line 110,oA/local_model/workload|f1}} | # | ,44.7,05_Results/transfer,BtoA/local_model/adjusted,0.4472573839662447
+line 110,toA/local_model/raw|p1}} | # (,40.0 to 49.1,05_Results/transfer,BtoA/local_model/adjusted_ci,"[0.40043728906278975, 0.49064641961549177]"
+line 110,_model/adjusted|p1}} (#) | ,8.5,05_Results/transfer,BtoA/local_model/alerts_per_timely,8.514150943396226
+line 116," it changed nothing. From B to A it chose hourly alerts, at ",411,05_Results/transfer,BtoA/arms/rule/workload,410.9920047379331
+line 116, the unchanged B threshold. Even one alert per stay came to ,28.9,05_Results/posthoc,BtoA/workload_by_cooldown/1000000,28.884470578281654
+line 116,"eviewed or none, left the primary difference from B to A at ",−14.6,05_Results/posthoc,BtoA/patient_block_diff/est,-0.14590002720252998
+line 116,nce from B to A at # points (,−18.5 to −10.4,05_Results/posthoc,BtoA/patient_block_diff/ci,"[-0.18500762698950118, -0.10385220963166072]"
+line 118,". With hourly alerts, re-tuning only the threshold detected ",11,05_Results/factorial,direction=AtoB&source_rule=hourly&arm=threshold/adjusted,"""0.10909090909090909"""
+line 118,ource_rule=hourly&arm=threshold/adjusted|p0}}% (A to B) and ,15,05_Results/factorial,direction=BtoA&source_rule=hourly&arm=threshold/adjusted,"""0.1518987341772152"""
+line 118,"rm=threshold/adjusted|p0}}% (B to A) within budget, against ",43,05_Results/transfer,AtoB/arms/both/adjusted,0.43272727272727274
+line 118,") within budget, against #% and ",37,05_Results/transfer,BtoA/arms/both/adjusted,0.37341772151898733
+line 124,.** | Rule | A to B | B to A | |---|---|---| | Every hour | ,10.9,05_Results/factorial,direction=AtoB&source_rule=hourly&arm=threshold/adjusted,"""0.10909090909090909"""
+line 124,ction=AtoB&source_rule=hourly&arm=threshold/adjusted|p1}} | ,15.2,05_Results/factorial,direction=BtoA&source_rule=hourly&arm=threshold/adjusted,"""0.1518987341772152"""
+line 125,_rule=hourly&arm=threshold/adjusted|p1}} | | 1 h cooldown | ,18.9,05_Results/factorial,direction=AtoB&source_rule=cool1&arm=threshold/adjusted,"""0.1890909090909091"""
+line 125,ection=AtoB&source_rule=cool1&arm=threshold/adjusted|p1}} | ,21.3,05_Results/factorial,direction=BtoA&source_rule=cool1&arm=threshold/adjusted,"""0.21308016877637131"""
+line 126,e_rule=cool1&arm=threshold/adjusted|p1}} | | 4 h cooldown | ,35.3,05_Results/factorial,direction=AtoB&source_rule=cool4&arm=threshold/adjusted,"""0.3527272727272727"""
+line 126,ection=AtoB&source_rule=cool4&arm=threshold/adjusted|p1}} | ,28.9,05_Results/factorial,direction=BtoA&source_rule=cool4&arm=threshold/adjusted,"""0.2890295358649789"""
+line 127,_rule=cool4&arm=threshold/adjusted|p1}} | | 12 h cooldown | ,43.3,05_Results/factorial,direction=AtoB&source_rule=cool12&arm=threshold/adjusted,"""0.43272727272727274"""
+line 127,ction=AtoB&source_rule=cool12&arm=threshold/adjusted|p1}} | ,37.3,05_Results/factorial,direction=BtoA&source_rule=cool12&arm=threshold/adjusted,"""0.37341772151898733"""
+line 128,rule=cool12&arm=threshold/adjusted|p1}} | | 24 h cooldown | ,34.9,05_Results/factorial,direction=AtoB&source_rule=cool24&arm=threshold/adjusted,"""0.3490909090909091"""
+line 128,ction=AtoB&source_rule=cool24&arm=threshold/adjusted|p1}} | ,29.5,05_Results/factorial,direction=BtoA&source_rule=cool24&arm=threshold/adjusted,"""0.29535864978902954"""
+line 129,cool24&arm=threshold/adjusted|p1}} | | Only if risk rises | ,27.3,05_Results/factorial,direction=AtoB&source_rule=rise&arm=threshold/adjusted,"""0.2727272727272727"""
+line 129,rection=AtoB&source_rule=rise&arm=threshold/adjusted|p1}} | ,23.2,05_Results/factorial,direction=BtoA&source_rule=rise&arm=threshold/adjusted,"""0.2320675105485232"""
+line 135,ned threshold still overshot the budget by more than 10% in ,44,05_Results/local_n,direction=AtoB&n=100&arm=threshold/over,"""0.445"""
+line 135, #% (A to B) and ,32,05_Results/local_n,direction=BtoA&n=100&arm=threshold/over,"""0.32"""
+line 135,p0}}% (B to A) of samples (Figure 2). With 500 it did so in ,12,05_Results/local_n,direction=AtoB&n=500&arm=threshold/over,"""0.115"""
+line 135,did so in #% and ,4,05_Results/local_n,direction=BtoA&n=500&arm=threshold/over,"""0.04"""
+line 141, model trained and tuned in the receiving hospital detected ,9.8,05_Results/transfer,AtoB/local_model_vs_both/adjusted/est,0.09818181818181815
+line 141,etected # (95% CI ,4.2 to 15.8,05_Results/transfer,AtoB/local_model_vs_both/adjusted/ci,"[0.04230633802816897, 0.15751879699248114]"
+line 141,1}} (95% CI #) and ,7.4,05_Results/transfer,BtoA/local_model_vs_both/adjusted/est,0.07383966244725737
+line 141,d/ci|p1}}) and # (,3.2 to 11.4,05_Results/transfer,BtoA/local_model_vs_both/adjusted/ci,"[0.03231974921630092, 0.11417576785823355]"
+line 143,rst alert of the stay fell within 12 hours of onset in only ,9,05_Results/transfer,AtoB/strict_first/both/in_window,0.09454545454545454
+line 143,f onset in only #% and ,11,05_Results/transfer,BtoA/strict_first/both/in_window,0.10970464135021098
+line 143,oA/strict_first/both/in_window|p0}}% of sepsis patients; in ,41,05_Results/transfer,AtoB/strict_first/both/earlier,0.41454545454545455
+line 143,psis patients; in #% and ,37,05_Results/transfer,BtoA/strict_first/both/earlier,0.37130801687763715
+line 147,he result was the same with logistic regression (difference ,−4.4,05_Results/sensitivity,direction=AtoB&analysis=logit&arm=both/diff,"""-0.04363636363636364"""
+line 147,ce # and ,−7.6,05_Results/sensitivity,direction=BtoA&analysis=logit&arm=both/diff,"""-0.07633144643578285"""
+line 147,"points), without features that record when tests were done (",−9.1,05_Results/sensitivity,direction=AtoB&analysis=notiming&arm=both/diff,"""-0.09090909090909088"""
+line 147,# and ,−13.1,05_Results/sensitivity,direction=BtoA&analysis=notiming&arm=both/diff,"""-0.13105000397474476"""
+line 147,"trated in long stays: at home, hospital A's policy produced ",9,05_Results/posthoc,AtoB/workload_by_hour/0-24/home,9.337168276231806
+line 147,4/home|i}} alerts per 100 patient-days in the first day and ,165,05_Results/posthoc,AtoB/workload_by_hour/72-336/home,165.3878231859883
+line 147,"cted less, but the workload shifted in the same directions (",7.6,05_Results/noclock,AtoB/arms/unchanged/workload,7.621504160556861
+line 147, the same directions (# and ,70.1,05_Results/noclock,BtoA/arms/unchanged/workload,70.13494648673802
+line 151,ference (Figure 3). Reviewing the highest score first found ,5.1,05_Results/queue,direction=AtoB&capacity=1.0&scenario=S2&order=highest/per100,"""5.0621527777777775"""
+line 151,city=1.0&scenario=S2&order=highest/per100|f1}} (A to B) and ,7.5,05_Results/queue,direction=BtoA&capacity=1.0&scenario=S2&order=highest/per100,"""7.4520833333333325"""
+line 151,) sepsis patients in time per 100 slots; random order found ,5.1,05_Results/queue,direction=AtoB&capacity=1.0&scenario=S2&order=random/per100,"""5.084375"""
+line 151,=AtoB&capacity=1.0&scenario=S2&order=random/per100|f1}} and ,7.6,05_Results/queue,direction=BtoA&capacity=1.0&scenario=S2&order=random/per100,"""7.630902777777778"""
+line 151,rio=S2&order=random/per100|f1}}. Highest-score review spent ,68,05_Results/queue,direction=BtoA&capacity=1.0&scenario=S2&order=highest/repeat,"""0.684088433138191"""
+line 153,"ved threshold flooded the queue. From B to A, an average of ",45,05_Results/queue,direction=BtoA&capacity=1.0&scenario=S1&order=random/queue,"""44.73166666666667"""
+line 153, waiting under random order. Highest score first then found ,7.5,05_Results/queue,direction=BtoA&capacity=1.0&scenario=S1&order=highest/per100,"""7.472569444444445"""
+line 153,"io=S1&order=highest/per100|f1}} per 100 slots, longest wait ",4.4,05_Results/queue,direction=BtoA&capacity=1.0&scenario=S1&order=wait/per100,"""4.378472222222222"""
+line 153,".0&scenario=S1&order=wait/per100|f1}}, never-reviewed first ",3.6,05_Results/queue,direction=BtoA&capacity=1.0&scenario=S1&order=never/per100,"""3.639583333333333"""
+line 153,ty=1.0&scenario=S1&order=never/per100|f1}} and random order ,4.3,05_Results/queue,direction=BtoA&capacity=1.0&scenario=S1&order=random/per100,"""4.338541666666667"""
+line 153,&order=random/per100|f1}}. The highest score beat random by ,3.1,05_Results/queue,direction=BtoA&capacity=1.0&scenario=S1&order=highest/vs_random,"""3.1340277777777783"""
+line 153,BtoA&capacity=1.0&scenario=S1&order=highest/vs_random|f1}} (,1.7,05_Results/queue,direction=BtoA&capacity=1.0&scenario=S1&order=highest/vr_lo,"""1.6649305555555558"""
+line 153,n=BtoA&capacity=1.0&scenario=S1&order=highest/vr_lo|f1}} to ,4.7,05_Results/queue,direction=BtoA&capacity=1.0&scenario=S1&order=highest/vr_hi,"""4.654513888888889"""
+line 153,"aff had time to spare: from A to B at double capacity, only ",59,05_Results/queue,direction=AtoB&capacity=2.0&scenario=S1&order=highest/used_share,"""0.5894236111111111"""
+line 153,an the highest score in any setting. The oracle found up to ,24.1,05_Results/queue,direction=BtoA&capacity=1.0&scenario=S3&order=oracle/per100,"""24.069444444444443"""
+line 155,"2 hours improved highest-score review with no threshold, by ",1.5,05_Results/queue_lockout,direction=AtoB&scenario=S3&order=highest/diff,"""1.5006944444444446"""
+line 155,y # (,0.8,05_Results/queue_lockout,direction=AtoB&scenario=S3&order=highest/diff_lo,"""0.833333333333333"""
+line 155,ut:direction=AtoB&scenario=S3&order=highest/diff_lo|f1}} to ,2.4,05_Results/queue_lockout,direction=AtoB&scenario=S3&order=highest/diff_hi,"""2.364583333333332"""
+line 155,:direction=AtoB&scenario=S3&order=highest/diff_hi|f1}}) and ,2.0,05_Results/queue_lockout,direction=BtoA&scenario=S3&order=highest/diff,"""2.0076388888888888"""
+line 155,d # (,0.9,05_Results/queue_lockout,direction=BtoA&scenario=S3&order=highest/diff_lo,"""0.9322916666666667"""
+line 155,ut:direction=BtoA&scenario=S3&order=highest/diff_lo|f1}} to ,3.0,05_Results/queue_lockout,direction=BtoA&scenario=S3&order=highest/diff_hi,"""3.022569444444444"""
+line 165,verage hourly risk (*post hoc*; predicted to labelled ratio ,1.4,05_Results/posthoc,AtoB/risk_away/ratio,1.384172205449961
+line 165,to labelled ratio # from A to B and ,1.8,05_Results/posthoc,BtoA/risk_away/ratio,1.7862620390670332

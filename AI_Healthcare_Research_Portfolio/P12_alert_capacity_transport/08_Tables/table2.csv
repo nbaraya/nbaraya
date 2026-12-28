@@ -1,0 +1,13 @@
+Policy,Rule,Alerts per 100 patient-days,"Timely, all alerts reviewed, %","Timely, budget-adjusted, % (95% CI)",Alerts per patient detected in time
+**A to B**,,,,,
+Unchanged,12 h,12.0,38.5,38.5 (33.2 to 44.3),10.7
+Threshold re-tuned,12 h,18.7,43.3,43.3 (37.6 to 48.8),14.8
+Rule re-tuned,12 h,12.0,38.5,38.5 (33.2 to 44.3),10.7
+Both re-tuned,12 h,18.7,43.3,43.3 (37.6 to 48.8),14.8
+Local model and policy,12 h,18.5,53.1,53.1 (47.4 to 59.1),11.9
+**B to A**,,,,,
+Unchanged,12 h,59.2,67.3,22.8 (21.3 to 24.2),18.3
+Threshold re-tuned,12 h,18.5,37.3,37.3 (32.9 to 41.5),10.3
+Rule re-tuned,Hourly,411.0,70.7,24.8 (23.1 to 26.5),120.8
+Both re-tuned,12 h,18.5,37.3,37.3 (32.9 to 41.5),10.3
+Local model and policy,12 h,18.3,44.7,44.7 (40.0 to 49.1),8.5

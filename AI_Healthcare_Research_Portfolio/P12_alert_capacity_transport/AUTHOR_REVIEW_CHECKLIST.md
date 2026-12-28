@@ -1,0 +1,13 @@
+# What you need to check yourself
+- [ ] Read the manuscript in full and be able to explain budget-adjusted timely detection without notes.
+- [ ] As a clinician: is 12 hours before onset up to onset a sensible "timely"? The best cooldown depends on it.
+- [ ] Is 20 reviews per 100 patient-days realistic for a unit you know?
+- [ ] Open five records with sepsis and find the onset by hand.
+- [ ] Read Jin 2026, Moor 2023, Reyna 2020 and Tuttle 2026 in full, and locate ARBITER (IEEE Internet of Things Journal 2026).
+- [ ] Read the licence file of the dataset.
+- [ ] Rerun at least `03_policies.py` and `06_Validation/independent_check.py`.
+- [ ] Trace ten numbers through `NUMERICAL_AUDIT.csv`.
+- [ ] Decide whether you agree with how the A to B result (just under the preset 5 points) is described.
+- [ ] Check every reference against its DOI.
+- [ ] Obtain an institutional determination on human-subjects review.
+- [ ] Complete funding, interests, contributions, ORCID and code link.

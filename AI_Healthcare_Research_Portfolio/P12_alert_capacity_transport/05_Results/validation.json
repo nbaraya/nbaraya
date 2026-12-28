@@ -1,0 +1,83 @@
+{
+ "known": {
+  "hourly": true,
+  "cool1": true,
+  "cool4": true,
+  "cool12": true,
+  "rise": true,
+  "onset": true,
+  "summary": true,
+  "thinning": true
+ },
+ "transfer": {
+  "AtoB": {
+   "unchanged": {
+    "workload": 11.988763846439234,
+    "raw": 0.38545454545454544,
+    "adjusted": 0.38545454545454544,
+    "eligible": 275,
+    "max_abs_diff": 0.0
+   },
+   "threshold": {
+    "workload": 18.656254968817905,
+    "raw": 0.43272727272727274,
+    "adjusted": 0.43272727272727274,
+    "eligible": 275,
+    "max_abs_diff": 3.552713678800501e-15
+   },
+   "rule": {
+    "workload": 11.988763846439234,
+    "raw": 0.38545454545454544,
+    "adjusted": 0.38545454545454544,
+    "eligible": 275,
+    "max_abs_diff": 0.0
+   },
+   "both": {
+    "workload": 18.656254968817905,
+    "raw": 0.43272727272727274,
+    "adjusted": 0.43272727272727274,
+    "eligible": 275,
+    "max_abs_diff": 3.552713678800501e-15
+   },
+   "primary": -0.0472727272727273,
+   "length_mismatches": 0,
+   "null_shuffled_onsets": 0.028909090909090905,
+   "broken_label_as_onset": 0.3781818181818182
+  },
+  "BtoA": {
+   "unchanged": {
+    "workload": 59.15986293836456,
+    "raw": 0.6729957805907173,
+    "adjusted": 0.22751769431645824,
+    "eligible": 474,
+    "max_abs_diff": 7.105427357601002e-15
+   },
+   "threshold": {
+    "workload": 18.498244426583188,
+    "raw": 0.37341772151898733,
+    "adjusted": 0.37341772151898733,
+    "eligible": 474,
+    "max_abs_diff": 0.0
+   },
+   "rule": {
+    "workload": 410.99200473793303,
+    "raw": 0.7067510548523207,
+    "adjusted": 0.24803595970337028,
+    "eligible": 474,
+    "max_abs_diff": 5.684341886080802e-14
+   },
+   "both": {
+    "workload": 18.498244426583188,
+    "raw": 0.37341772151898733,
+    "adjusted": 0.37341772151898733,
+    "eligible": 474,
+    "max_abs_diff": 0.0
+   },
+   "primary": -0.1459000272025291,
+   "length_mismatches": 0,
+   "null_shuffled_onsets": 0.030696202531645567,
+   "broken_label_as_onset": 0.3270042194092827
+  }
+ },
+ "worst_abs_diff": 5.684341886080802e-14
+}

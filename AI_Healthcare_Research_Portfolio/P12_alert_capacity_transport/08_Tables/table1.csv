@@ -1,0 +1,10 @@
+,Hospital A,Hospital B
+Patients,"20,336","20,000"
+Patient-days recorded,"32,926","31,750"
+"Median age, years",65,62
+"Male, %",58,54
+Median hours recorded,39,38
+"Sepsis, n (%)","1,790 (8.8)","1,142 (5.7)"
+"Sepsis label positive in first hour, n",203,223
+"Test patients, n","6,101","6,000"
+"Test patients with known sepsis onset, n",474,275

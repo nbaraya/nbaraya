@@ -7,6 +7,7 @@
 | P01 ECG measurement-algorithm substitution | JAMIA | Computers in Biology and Medicine | Journal of Electrocardiology |
 | P02 Signal-quality filtering and selection bias | Physiological Measurement | Biomedical Signal Processing and Control | International Journal of Medical Informatics |
 | P07 Test suites for quality-measure software | JAMIA | Applied Clinical Informatics | International Journal of Medical Informatics |
+| P12 Capacity-constrained evaluation | JAMIA | Journal of Biomedical Informatics | International Journal of Medical Informatics |
 | P13 Monitoring with delayed, incomplete outcomes | JAMIA | Journal of Biomedical Informatics | Artificial Intelligence in Medicine |
 | P14 Patient-level concentration of AI abstention | JAMIA | Artificial Intelligence in Medicine | International Journal of Medical Informatics |
 | P20 Reconstructing trial effects from the registry | Research Synthesis Methods | Journal of Clinical Epidemiology | Clinical Trials |
