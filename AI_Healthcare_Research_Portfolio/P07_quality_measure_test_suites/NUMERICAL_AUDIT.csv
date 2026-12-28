@@ -13,98 +13,104 @@ line 19,0}}%. All # random patients together detected ,81,05_Results/results,sys
 line 19, together detected #% and ,59,05_Results/results,heldout/detection/Afull/est,0.5909090909090909
 line 19,"a tolerance of 1 percentage point, that population revealed ",50,05_Results/results,systematic/aggregate/synthea/0.01,0.49899396378269617
 line 19,lation revealed #% and ,26,05_Results/results,heldout/aggregate/synthea/0.01,0.2636363636363636
-line 43,"00 randomly generated patients per measure, and both passed ",67,05_Results/known,cases,67
-line 47,ng others. None was chosen by hand. *Realistic faults* were ,112,05_Results/results,heldout/faults,112
-line 53,atients *Random patients* came from Synthea (Massachusetts; ,"10,500",05_Results/population,living,10500
-line 53,m Synthea (Massachusetts; # living patients and ,"12,109",05_Results/population,patients,12109
-line 71,c*. ## Results ### Matched test sizes The program generated ,551,05_Results/results,systematic/faults,551
-line 71, program generated # systematic faults; ,27,05_Results/results,systematic/trivial,27
-line 71,"i}} systematic faults; # did not load, ",27,05_Results/results,systematic/unwitnessed,27
-line 71,"# changed no patient's result, and ",497,05_Results/results,systematic/verified,497
-line 71,c/verified|i}} were verified. Constructed patients detected ,97.2,05_Results/results,systematic/detection/C/est,0.971830985915493
-line 71,s detected #% of them (95% CI ,95.6 to 98.4,05_Results/results,systematic/detection/C/ci,"[0.9557344064386318, 0.9839537223340038]"
-line 71,c/detection/C/ci|p1}}) and equal numbers of random patients ,50.5,05_Results/results,systematic/detection/A/est,0.505362367678671
-line 71,umbers of random patients #% (,46.8 to 54.3,05_Results/results,systematic/detection/A/ci,"[0.46778242718852253, 0.5425173667973467]"
-line 71,"est|p1}}% (#), a difference of ",46.6,05_Results/results,systematic/C-A/est,0.4664686182368219
-line 71, a difference of # percentage points (,42.4 to 50.5,05_Results/results,systematic/C-A/ci,"[0.42448431290543454, 0.5050050012986015]"
-line 71,cting random patients to those eligible raised detection to ,58.2,05_Results/results,systematic/detection/B/est,0.581506925218486
-line 71,on to #%. The hybrid detected ,92.9,05_Results/results,systematic/detection/D/est,0.9293146363986006
-line 73,sure (Figure 2). The gap was wider for realistic faults. Of ,112,05_Results/results,heldout/faults,112
-line 73," gap was wider for realistic faults. Of #, ",110,05_Results/results,heldout/verified,110
-line 73,t/verified|i}} were verified. Constructed patients detected ,91.8,05_Results/results,heldout/detection/C/est,0.9181818181818182
-line 73,onstructed patients detected #% (,86.4 to 96.4,05_Results/results,heldout/detection/C/ci,"[0.8636363636363636, 0.9636363636363636]"
-line 73,"/C/est|p1}}% (#), random patients ",24.5,05_Results/results,heldout/detection/A/est,0.245232466884015
-line 73,"/C/ci|p1}}), random patients #% (",18.1 to 31.1,05_Results/results,heldout/detection/A/ci,"[0.18107346721674655, 0.31091129539532775]"
-line 73,"(#), and random eligible patients ",37.3,05_Results/results,heldout/detection/B/est,0.37250241138008444
-line 73,ng them as missed lowers the constructed patients' score to ,90.2,05_Results/results,heldout/C_all_including_unwitnessed/C,0.9017857142857143
-line 73,ults that resembled systematic ones made little difference (,91.0,05_Results/results,heldout/without_near_single_token/C,0.91
-line 73,ifference (#% versus ,24.9,05_Results/results,heldout/without_near_single_token/A,0.24949875720453993
-line 79,"m patients helped, with diminishing returns (Figure 1). All ","12,109",05_Results/population,patients,12109
-line 79,iminishing returns (Figure 1). All # detected ,80.9,05_Results/results,systematic/detection/Afull/est,0.8088531187122736
-line 79,cted #% of systematic and ,59.1,05_Results/results,heldout/detection/Afull/est,0.5909090909090909
-line 79,"atients, picked at random from the full set, detected more: ",88.9,05_Results/systematic_curves,n=50/C,"""0.888525889289744"""
-line 79,"rom the full set, detected more: #% and ",78.6,05_Results/heldout_curves,n=50/C,"""0.7861228006135726"""
-line 79,0/C|p1}}% on average. The complete constructed sets exposed ,91,05_Results/results,systematic/found_by/boundary_only_vs_full_synthea,91
-line 79,e whole Synthea population did not; the reverse was true of ,10,05_Results/results,systematic/found_by/full_synthea_only,10
-line 81,form where the measures make distinctions. Every one of its ,774,05_Results/population,M6/denominator,774
-line 81,"}} patients assessed for statin adherence was adherent, and ",1.9,05_Results/population,M1/rate,0.018518518518518517
-line 87," 1 percentage point, the entire Synthea population revealed ",49.9,05_Results/results,systematic/aggregate/synthea/0.01,0.49899396378269617
-line 87,d #% of systematic and ,26.4,05_Results/results,heldout/aggregate/synthea/0.01,0.2636363636363636
-line 87,eldout/aggregate/synthea/0.01|p1}}% of realistic faults. Of ,65,05_Results/results,heldout/masked_by_rate/exposed_at_patient_level,65
-line 87,"istic faults that gave some Synthea patient a wrong result, ",36,05_Results/results,heldout/masked_by_rate/rate_changes_le_1pp,36
-line 87,te_changes_le_1pp|i}} moved the rate by 1 point or less and ,8,05_Results/results,heldout/masked_by_rate/rate_identical,8
-line 87,ical|i}} did not move it at all. One fault wrongly admitted ,"1,266",05_Results/heldout_aggregate,id=93&pool=synthea/n_wrong,"""1266"""
-line 99,---|---|---|---|---|---|---|---| | Poor glycaemic control | ,96,05_Results/systematic_by_measure,measure=M1/suite,"""96"""
-line 99,or glycaemic control | # | ,73,05_Results/systematic_by_measure,measure=M1/n,"""73"""
-line 99,ure:measure=M1/suite|i}} | # | ,97,05_Results/systematic_by_measure,measure=M1/C,"""0.9726027397260274"""
-line 99,easure:measure=M1/n|i}} | # | ,47,05_Results/systematic_by_measure,measure=M1/A,"""0.4708312988220285"""
-line 99,asure:measure=M1/C|p0}} | # | ,77,05_Results/systematic_by_measure,measure=M1/Afull,"""0.7671232876712328"""
-line 99,e:measure=M1/A|p0}} | # | ,19,05_Results/heldout_by_measure,measure=M1/n,"""19"""
-line 99,asure:measure=M1/Afull|p0}} | # | ,95,05_Results/heldout_by_measure,measure=M1/C,"""0.9473684210526315"""
-line 99,y_measure:measure=M1/n|i}} | # | ,12,05_Results/heldout_by_measure,measure=M1/A,"""0.11958144757994506"""
-line 99,_measure:measure=M1/C|p0}} | # | ,53,05_Results/heldout_by_measure,measure=M1/Afull,"""0.5263157894736842"""
-line 100,_measure:measure=M1/Afull|p0}} | | Blood pressure control | ,179,05_Results/systematic_by_measure,measure=M2/suite,"""179"""
-line 100,ood pressure control | # | ,112,05_Results/systematic_by_measure,measure=M2/n,"""112"""
-line 100,ure:measure=M2/suite|i}} | # | ,100,05_Results/systematic_by_measure,measure=M2/C,"""1.0"""
-line 100,easure:measure=M2/n|i}} | # | ,61,05_Results/systematic_by_measure,measure=M2/A,"""0.6102168803576072"""
-line 100,asure:measure=M2/C|p0}} | # | ,87,05_Results/systematic_by_measure,measure=M2/Afull,"""0.8660714285714286"""
-line 100,e:measure=M2/A|p0}} | # | ,18,05_Results/heldout_by_measure,measure=M2/n,"""18"""
-line 100,asure:measure=M2/Afull|p0}} | # | ,100,05_Results/heldout_by_measure,measure=M2/C,"""1.0"""
-line 100,y_measure:measure=M2/n|i}} | # | ,22,05_Results/heldout_by_measure,measure=M2/A,"""0.2184040275825476"""
-line 100,_measure:measure=M2/C|p0}} | # | ,50,05_Results/heldout_by_measure,measure=M2/Afull,"""0.5"""
-line 101,0}} | # | | Statin therapy | ,214,05_Results/systematic_by_measure,measure=M3/suite,"""214"""
-line 101,} | | Statin therapy | # | ,70,05_Results/systematic_by_measure,measure=M3/n,"""70"""
-line 101,ure:measure=M3/suite|i}} | # | ,99,05_Results/systematic_by_measure,measure=M3/C,"""0.9857142857142858"""
-line 101,easure:measure=M3/n|i}} | # | ,59,05_Results/systematic_by_measure,measure=M3/A,"""0.5910869340686025"""
-line 101,asure:measure=M3/C|p0}} | # | ,81,05_Results/systematic_by_measure,measure=M3/Afull,"""0.8142857142857143"""
-line 101,e:measure=M3/A|p0}} | # | ,16,05_Results/heldout_by_measure,measure=M3/n,"""16"""
-line 101,asure:measure=M3/Afull|p0}} | # | ,94,05_Results/heldout_by_measure,measure=M3/C,"""0.9375"""
-line 101,y_measure:measure=M3/n|i}} | # | ,47,05_Results/heldout_by_measure,measure=M3/A,"""0.47137549042302973"""
-line 101,_measure:measure=M3/C|p0}} | # | ,69,05_Results/heldout_by_measure,measure=M3/Afull,"""0.6875"""
-line 102,ure:measure=M3/Afull|p0}} | | Colorectal cancer screening | ,92,05_Results/systematic_by_measure,measure=M4/suite,"""92"""
-line 102,tal cancer screening | # | ,74,05_Results/systematic_by_measure,measure=M4/n,"""74"""
-line 102,ure:measure=M4/suite|i}} | # | ,99,05_Results/systematic_by_measure,measure=M4/C,"""0.9864864864864865"""
-line 102,easure:measure=M4/n|i}} | # | ,60,05_Results/systematic_by_measure,measure=M4/A,"""0.5957863352526791"""
-line 102,asure:measure=M4/C|p0}} | # | ,80,05_Results/systematic_by_measure,measure=M4/Afull,"""0.7972972972972973"""
-line 102,e:measure=M4/A|p0}} | # | ,17,05_Results/heldout_by_measure,measure=M4/n,"""17"""
-line 102,asure:measure=M4/Afull|p0}} | # | ,94,05_Results/heldout_by_measure,measure=M4/C,"""0.9411764705882353"""
-line 102,y_measure:measure=M4/n|i}} | # | ,38,05_Results/heldout_by_measure,measure=M4/A,"""0.3849935476605424"""
-line 102,_measure:measure=M4/C|p0}} | # | ,65,05_Results/heldout_by_measure,measure=M4/Afull,"""0.6470588235294118"""
-line 103,| # | | 30-day readmission | ,41,05_Results/systematic_by_measure,measure=M5/suite,"""41"""
-line 103,| 30-day readmission | # | ,91,05_Results/systematic_by_measure,measure=M5/n,"""91"""
-line 103,ure:measure=M5/suite|i}} | # | ,95,05_Results/systematic_by_measure,measure=M5/C,"""0.945054945054945"""
-line 103,easure:measure=M5/n|i}} | # | ,34,05_Results/systematic_by_measure,measure=M5/A,"""0.3402349066194917"""
-line 103,asure:measure=M5/C|p0}} | # | ,86,05_Results/systematic_by_measure,measure=M5/Afull,"""0.8571428571428571"""
-line 103,e:measure=M5/A|p0}} | # | ,21,05_Results/heldout_by_measure,measure=M5/n,"""21"""
-line 103,asure:measure=M5/Afull|p0}} | # | ,95,05_Results/heldout_by_measure,measure=M5/C,"""0.9523809523809523"""
-line 103,y_measure:measure=M5/n|i}} | # | ,9,05_Results/heldout_by_measure,measure=M5/A,"""0.09235144741074634"""
-line 103,_measure:measure=M5/C|p0}} | # | ,67,05_Results/heldout_by_measure,measure=M5/Afull,"""0.6666666666666666"""
-line 104,} | # | | Statin adherence | ,76,05_Results/systematic_by_measure,measure=M6/suite,"""76"""
-line 104,| | Statin adherence | # | ,77,05_Results/systematic_by_measure,measure=M6/n,"""77"""
-line 104,ure:measure=M6/suite|i}} | # | ,94,05_Results/systematic_by_measure,measure=M6/C,"""0.935064935064935"""
-line 104,easure:measure=M6/n|i}} | # | ,42,05_Results/systematic_by_measure,measure=M6/A,"""0.41590221592682164"""
-line 104,asure:measure=M6/C|p0}} | # | ,71,05_Results/systematic_by_measure,measure=M6/Afull,"""0.7142857142857143"""
-line 104,e:measure=M6/A|p0}} | # | ,19,05_Results/heldout_by_measure,measure=M6/n,"""19"""
-line 104,asure:measure=M6/Afull|p0}} | # | ,74,05_Results/heldout_by_measure,measure=M6/C,"""0.7368421052631579"""
-line 104,y_measure:measure=M6/n|i}} | # | ,25,05_Results/heldout_by_measure,measure=M6/A,"""0.2497880423217617"""
-line 104,_measure:measure=M6/C|p0}} | # | ,53,05_Results/heldout_by_measure,measure=M6/Afull,"""0.5263157894736842"""
+line 45,"00 randomly generated patients per measure, and both passed ",67,05_Results/known,cases,67
+line 49,ng others. None was chosen by hand. *Realistic faults* were ,112,05_Results/results,heldout/faults,112
+line 55,atients *Random patients* came from Synthea (Massachusetts; ,"10,500",05_Results/population,living,10500
+line 55,m Synthea (Massachusetts; # living patients and ,"12,109",05_Results/population,patients,12109
+line 73,re. ## Results ### Matched test sizes The program generated ,551,05_Results/results,systematic/faults,551
+line 73, program generated # systematic faults; ,27,05_Results/results,systematic/trivial,27
+line 73,"i}} systematic faults; # did not load, ",27,05_Results/results,systematic/unwitnessed,27
+line 73,"# changed no patient's result, and ",497,05_Results/results,systematic/verified,497
+line 73,c/verified|i}} were verified. Constructed patients detected ,97.2,05_Results/results,systematic/detection/C/est,0.971830985915493
+line 73,s detected #% of them (95% CI ,95.6 to 98.4,05_Results/results,systematic/detection/C/ci,"[0.9557344064386318, 0.9839537223340038]"
+line 73,c/detection/C/ci|p1}}) and equal numbers of random patients ,50.5,05_Results/results,systematic/detection/A/est,0.505362367678671
+line 73,umbers of random patients #% (,46.8 to 54.3,05_Results/results,systematic/detection/A/ci,"[0.46778242718852253, 0.5425173667973467]"
+line 73,"est|p1}}% (#), a difference of ",46.6,05_Results/results,systematic/C-A/est,0.4664686182368219
+line 73, a difference of # percentage points (,42.4 to 50.5,05_Results/results,systematic/C-A/ci,"[0.42448431290543454, 0.5050050012986015]"
+line 73,cting random patients to those eligible raised detection to ,58.2,05_Results/results,systematic/detection/B/est,0.581506925218486
+line 73,on to #%. The hybrid detected ,92.9,05_Results/results,systematic/detection/D/est,0.9293146363986006
+line 75,sure (Figure 2). The gap was wider for realistic faults. Of ,112,05_Results/results,heldout/faults,112
+line 75," gap was wider for realistic faults. Of #, ",110,05_Results/results,heldout/verified,110
+line 75,t/verified|i}} were verified. Constructed patients detected ,91.8,05_Results/results,heldout/detection/C/est,0.9181818181818182
+line 75,onstructed patients detected #% (,86.4 to 96.4,05_Results/results,heldout/detection/C/ci,"[0.8636363636363636, 0.9636363636363636]"
+line 75,"/C/est|p1}}% (#), random patients ",24.5,05_Results/results,heldout/detection/A/est,0.245232466884015
+line 75,"/C/ci|p1}}), random patients #% (",18.1 to 31.1,05_Results/results,heldout/detection/A/ci,"[0.18107346721674655, 0.31091129539532775]"
+line 75,"(#), and random eligible patients ",37.3,05_Results/results,heldout/detection/B/est,0.37250241138008444
+line 75,ng them as missed lowers the constructed patients' score to ,90.2,05_Results/results,heldout/C_all_including_unwitnessed/C,0.9017857142857143
+line 75,ults that resembled systematic ones made little difference (,91.0,05_Results/results,heldout/without_near_single_token/C,0.91
+line 75,ifference (#% versus ,24.9,05_Results/results,heldout/without_near_single_token/A,0.24949875720453993
+line 81,"m patients helped, with diminishing returns (Figure 1). All ","12,109",05_Results/population,patients,12109
+line 81,iminishing returns (Figure 1). All # detected ,80.9,05_Results/results,systematic/detection/Afull/est,0.8088531187122736
+line 81,cted #% of systematic and ,59.1,05_Results/results,heldout/detection/Afull/est,0.5909090909090909
+line 81,"atients, picked at random from the full set, detected more: ",88.9,05_Results/systematic_curves,n=50/C,"""0.888525889289744"""
+line 81,"rom the full set, detected more: #% and ",78.6,05_Results/heldout_curves,n=50/C,"""0.7861228006135726"""
+line 81,0/C|p1}}% on average. The complete constructed sets exposed ,91,05_Results/results,systematic/found_by/boundary_only_vs_full_synthea,91
+line 81,e whole Synthea population did not; the reverse was true of ,10,05_Results/results,systematic/found_by/full_synthea_only,10
+line 83,form where the measures make distinctions. Every one of its ,774,05_Results/population,M6/denominator,774
+line 83,"}} patients assessed for statin adherence was adherent, and ",1.9,05_Results/population,M1/rate,0.018518518518518517
+line 89," 1 percentage point, the entire Synthea population revealed ",49.9,05_Results/results,systematic/aggregate/synthea/0.01,0.49899396378269617
+line 89,d #% of systematic and ,26.4,05_Results/results,heldout/aggregate/synthea/0.01,0.2636363636363636
+line 89,eldout/aggregate/synthea/0.01|p1}}% of realistic faults. Of ,65,05_Results/results,heldout/masked_by_rate/exposed_at_patient_level,65
+line 89,"istic faults that gave some Synthea patient a wrong result, ",36,05_Results/results,heldout/masked_by_rate/rate_changes_le_1pp,36
+line 89,te_changes_le_1pp|i}} moved the rate by 1 point or less and ,8,05_Results/results,heldout/masked_by_rate/rate_identical,8
+line 89,ical|i}} did not move it at all. One fault wrongly admitted ,"1,266",05_Results/heldout_aggregate,id=93&pool=synthea/n_wrong,"""1266"""
+line 95, Complete coverage of the elementary conditions needed only ,8,05_Results/coverage,size_range/size100/0,8.05
+line 95,entary conditions needed only # to ,17,05_Results/coverage,size_range/size100/1,16.835
+line 95,1|f0}} patients per measure on average. These sets detected ,69.1,05_Results/coverage,detection/systematic/cov100,0.6911468812877264
+line 95,tected #% of systematic and ,48.2,05_Results/coverage,detection/heldout/cov100,0.4820454545454546
+line 95,at exercised every condition. Stopping at 95% coverage gave ,65.4,05_Results/coverage,detection/systematic/cov95,0.6542354124748491
+line 95, at 95% coverage gave #% and ,42.7,05_Results/coverage,detection/heldout/cov95,0.42704545454545456
+line 105,---|---|---|---|---|---|---|---| | Poor glycaemic control | ,96,05_Results/systematic_by_measure,measure=M1/suite,"""96"""
+line 105,or glycaemic control | # | ,73,05_Results/systematic_by_measure,measure=M1/n,"""73"""
+line 105,ure:measure=M1/suite|i}} | # | ,97,05_Results/systematic_by_measure,measure=M1/C,"""0.9726027397260274"""
+line 105,easure:measure=M1/n|i}} | # | ,47,05_Results/systematic_by_measure,measure=M1/A,"""0.4708312988220285"""
+line 105,asure:measure=M1/C|p0}} | # | ,77,05_Results/systematic_by_measure,measure=M1/Afull,"""0.7671232876712328"""
+line 105,e:measure=M1/A|p0}} | # | ,19,05_Results/heldout_by_measure,measure=M1/n,"""19"""
+line 105,asure:measure=M1/Afull|p0}} | # | ,95,05_Results/heldout_by_measure,measure=M1/C,"""0.9473684210526315"""
+line 105,y_measure:measure=M1/n|i}} | # | ,12,05_Results/heldout_by_measure,measure=M1/A,"""0.11958144757994506"""
+line 105,_measure:measure=M1/C|p0}} | # | ,53,05_Results/heldout_by_measure,measure=M1/Afull,"""0.5263157894736842"""
+line 106,_measure:measure=M1/Afull|p0}} | | Blood pressure control | ,179,05_Results/systematic_by_measure,measure=M2/suite,"""179"""
+line 106,ood pressure control | # | ,112,05_Results/systematic_by_measure,measure=M2/n,"""112"""
+line 106,ure:measure=M2/suite|i}} | # | ,100,05_Results/systematic_by_measure,measure=M2/C,"""1.0"""
+line 106,easure:measure=M2/n|i}} | # | ,61,05_Results/systematic_by_measure,measure=M2/A,"""0.6102168803576072"""
+line 106,asure:measure=M2/C|p0}} | # | ,87,05_Results/systematic_by_measure,measure=M2/Afull,"""0.8660714285714286"""
+line 106,e:measure=M2/A|p0}} | # | ,18,05_Results/heldout_by_measure,measure=M2/n,"""18"""
+line 106,asure:measure=M2/Afull|p0}} | # | ,100,05_Results/heldout_by_measure,measure=M2/C,"""1.0"""
+line 106,y_measure:measure=M2/n|i}} | # | ,22,05_Results/heldout_by_measure,measure=M2/A,"""0.2184040275825476"""
+line 106,_measure:measure=M2/C|p0}} | # | ,50,05_Results/heldout_by_measure,measure=M2/Afull,"""0.5"""
+line 107,0}} | # | | Statin therapy | ,214,05_Results/systematic_by_measure,measure=M3/suite,"""214"""
+line 107,} | | Statin therapy | # | ,70,05_Results/systematic_by_measure,measure=M3/n,"""70"""
+line 107,ure:measure=M3/suite|i}} | # | ,99,05_Results/systematic_by_measure,measure=M3/C,"""0.9857142857142858"""
+line 107,easure:measure=M3/n|i}} | # | ,59,05_Results/systematic_by_measure,measure=M3/A,"""0.5910869340686025"""
+line 107,asure:measure=M3/C|p0}} | # | ,81,05_Results/systematic_by_measure,measure=M3/Afull,"""0.8142857142857143"""
+line 107,e:measure=M3/A|p0}} | # | ,16,05_Results/heldout_by_measure,measure=M3/n,"""16"""
+line 107,asure:measure=M3/Afull|p0}} | # | ,94,05_Results/heldout_by_measure,measure=M3/C,"""0.9375"""
+line 107,y_measure:measure=M3/n|i}} | # | ,47,05_Results/heldout_by_measure,measure=M3/A,"""0.47137549042302973"""
+line 107,_measure:measure=M3/C|p0}} | # | ,69,05_Results/heldout_by_measure,measure=M3/Afull,"""0.6875"""
+line 108,ure:measure=M3/Afull|p0}} | | Colorectal cancer screening | ,92,05_Results/systematic_by_measure,measure=M4/suite,"""92"""
+line 108,tal cancer screening | # | ,74,05_Results/systematic_by_measure,measure=M4/n,"""74"""
+line 108,ure:measure=M4/suite|i}} | # | ,99,05_Results/systematic_by_measure,measure=M4/C,"""0.9864864864864865"""
+line 108,easure:measure=M4/n|i}} | # | ,60,05_Results/systematic_by_measure,measure=M4/A,"""0.5957863352526791"""
+line 108,asure:measure=M4/C|p0}} | # | ,80,05_Results/systematic_by_measure,measure=M4/Afull,"""0.7972972972972973"""
+line 108,e:measure=M4/A|p0}} | # | ,17,05_Results/heldout_by_measure,measure=M4/n,"""17"""
+line 108,asure:measure=M4/Afull|p0}} | # | ,94,05_Results/heldout_by_measure,measure=M4/C,"""0.9411764705882353"""
+line 108,y_measure:measure=M4/n|i}} | # | ,38,05_Results/heldout_by_measure,measure=M4/A,"""0.3849935476605424"""
+line 108,_measure:measure=M4/C|p0}} | # | ,65,05_Results/heldout_by_measure,measure=M4/Afull,"""0.6470588235294118"""
+line 109,| # | | 30-day readmission | ,41,05_Results/systematic_by_measure,measure=M5/suite,"""41"""
+line 109,| 30-day readmission | # | ,91,05_Results/systematic_by_measure,measure=M5/n,"""91"""
+line 109,ure:measure=M5/suite|i}} | # | ,95,05_Results/systematic_by_measure,measure=M5/C,"""0.945054945054945"""
+line 109,easure:measure=M5/n|i}} | # | ,34,05_Results/systematic_by_measure,measure=M5/A,"""0.3402349066194917"""
+line 109,asure:measure=M5/C|p0}} | # | ,86,05_Results/systematic_by_measure,measure=M5/Afull,"""0.8571428571428571"""
+line 109,e:measure=M5/A|p0}} | # | ,21,05_Results/heldout_by_measure,measure=M5/n,"""21"""
+line 109,asure:measure=M5/Afull|p0}} | # | ,95,05_Results/heldout_by_measure,measure=M5/C,"""0.9523809523809523"""
+line 109,y_measure:measure=M5/n|i}} | # | ,9,05_Results/heldout_by_measure,measure=M5/A,"""0.09235144741074634"""
+line 109,_measure:measure=M5/C|p0}} | # | ,67,05_Results/heldout_by_measure,measure=M5/Afull,"""0.6666666666666666"""
+line 110,} | # | | Statin adherence | ,76,05_Results/systematic_by_measure,measure=M6/suite,"""76"""
+line 110,| | Statin adherence | # | ,77,05_Results/systematic_by_measure,measure=M6/n,"""77"""
+line 110,ure:measure=M6/suite|i}} | # | ,94,05_Results/systematic_by_measure,measure=M6/C,"""0.935064935064935"""
+line 110,easure:measure=M6/n|i}} | # | ,42,05_Results/systematic_by_measure,measure=M6/A,"""0.41590221592682164"""
+line 110,asure:measure=M6/C|p0}} | # | ,71,05_Results/systematic_by_measure,measure=M6/Afull,"""0.7142857142857143"""
+line 110,e:measure=M6/A|p0}} | # | ,19,05_Results/heldout_by_measure,measure=M6/n,"""19"""
+line 110,asure:measure=M6/Afull|p0}} | # | ,74,05_Results/heldout_by_measure,measure=M6/C,"""0.7368421052631579"""
+line 110,y_measure:measure=M6/n|i}} | # | ,25,05_Results/heldout_by_measure,measure=M6/A,"""0.2497880423217617"""
+line 110,_measure:measure=M6/C|p0}} | # | ,53,05_Results/heldout_by_measure,measure=M6/Afull,"""0.5263157894736842"""

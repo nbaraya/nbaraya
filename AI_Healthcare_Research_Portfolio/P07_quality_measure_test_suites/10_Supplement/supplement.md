@@ -13,7 +13,17 @@
 ## S2. Unwitnessed systematic faults
 Of 27, 20 alter how a 29 February birthday is handled in measures whose age is taken on 31 December, where it makes no difference. The remainder are listed in `systematic_unwitnessed.csv`.
 
-## S3. Data files
+## S3. Logic coverage (post hoc)
+| Measure | Elementary condition outcomes | Reached by Synthea, % | Reached by constructed patients, % | Patients needed for full coverage, mean |
+|---|---|---|---|---|
+| Poor glycaemic control | 41 | 88 | 95 | 13.1 |
+| Blood pressure control | 65 | 94 | 100 | 16.8 |
+| Statin therapy | 41 | 90 | 98 | 13.6 |
+| Colorectal screening | 41 | 88 | 98 | 13.4 |
+| 30-day readmission | 22 | 100 | 100 | 8.1 |
+| Statin adherence | 39 | 87 | 95 | 13.7 |
+
+## S4. Data files
 By operator: `systematic_by_operator.csv`. By error type: `heldout_by_category.csv`. By fault: `systematic_faults.csv`, `heldout_faults.csv`. Detection by test size: `systematic_curves.csv`, `heldout_curves.csv`.
 
 The specification of all six measures is in `04_Code/SPECIFICATION.md`.

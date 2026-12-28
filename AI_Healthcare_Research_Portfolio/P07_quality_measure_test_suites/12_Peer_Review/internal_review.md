@@ -9,7 +9,7 @@ Written by the AI system in the role of critical reviewers. It does not replace 
 | 4 | Statistician | Faults are not a random sample | Moderate | Intervals are described as variation among faults of these kinds |
 | 5 | Methods | "Verified" depends on finding a revealing patient, possibly favouring constructed patients | Moderate | Every verified fault was witnessed by another pool too; counting unwitnessed faults as missed gives 92% versus 48% |
 | 6 | Synthea developer | Synthea was not built for this | Moderate | Stated in the discussion |
-| 7 | Informatician | Certification tools already use designed patients | Major | **Not resolved.** The author must review Cypress and similar tools |
+| 7 | Informatician | Certification tools already use designed patients | Major | **Partly resolved.** The introduction now describes Cypress, and a post hoc analysis tests its stated criterion: full condition coverage found 48% of realistic faults. The Cypress patients themselves were not tested |
 | 8 | Editor | Is it clinically important? | Moderate | Framed around misclassified patients hidden by unchanged rates |
 
-**Recommendation:** strongest of the portfolio's designs because the correct answer is known. Resolve item 7 before submission.
+**Recommendation:** strongest of the portfolio's designs because the correct answer is known. Finish item 7 before submission.

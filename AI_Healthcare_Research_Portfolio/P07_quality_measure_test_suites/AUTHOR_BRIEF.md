@@ -7,7 +7,7 @@
 5. **Data.** 12,109 Synthea patients and 41 to 214 constructed patients per measure. No real patients.
 6. **Analyses.** We planted 497 systematic and 110 realistic faults in six measures and counted how many each test set exposed.
 7. **Why these.** When you plant the fault yourself, you know the right answer.
-8. **Findings.** Constructed patients found 97% and 92%. The same number of random patients found 51% and 25%. All 12,109 random patients found 81% and 59%. Checking only the overall rate hid many more.
+8. **Findings.** Constructed patients found 97% and 92%. The same number of random patients found 51% and 25%. All 12,109 random patients found 81% and 59%. Checking only the overall rate hid many more. Sets that exercised every condition in the code still missed half of the realistic faults.
 9. **Main limitations.** The faults are artificial, the measures simplified, and one AI system designed most of the study.
 10. **What could invalidate it.** If real-world faults are mainly in data mapping and code lists and not in logic, this kind of testing would miss them too.
 11. **Independently reproduced.** Measure results by a second implementation; detection rates by separate code. Not by a person.

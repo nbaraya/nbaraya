@@ -1,0 +1,86 @@
+{
+ "by_measure": {
+  "M1": {
+   "conditions": 41,
+   "synthea": 0.8780487804878049,
+   "boundary": 0.9512195121951219,
+   "size95": 11.73,
+   "size100": 13.08,
+   "size_synthea": 9.865
+  },
+  "M2": {
+   "conditions": 65,
+   "synthea": 0.9384615384615385,
+   "boundary": 1.0,
+   "size95": 14.925,
+   "size100": 16.835,
+   "size_synthea": 14.7
+  },
+  "M3": {
+   "conditions": 41,
+   "synthea": 0.9024390243902439,
+   "boundary": 0.975609756097561,
+   "size95": 12.035,
+   "size100": 13.6,
+   "size_synthea": 10.35
+  },
+  "M4": {
+   "conditions": 41,
+   "synthea": 0.8780487804878049,
+   "boundary": 0.975609756097561,
+   "size95": 11.425,
+   "size100": 13.445,
+   "size_synthea": 9.825
+  },
+  "M5": {
+   "conditions": 22,
+   "synthea": 1.0,
+   "boundary": 1.0,
+   "size95": 7.115,
+   "size100": 8.05,
+   "size_synthea": 9.39
+  },
+  "M6": {
+   "conditions": 39,
+   "synthea": 0.8717948717948718,
+   "boundary": 0.9487179487179487,
+   "size95": 12.615,
+   "size100": 13.705,
+   "size_synthea": 9.35
+  }
+ },
+ "coverage": {
+  "synthea": 0.9076305220883534,
+  "boundary": 0.9759036144578314
+ },
+ "detection": {
+  "systematic": {
+   "cov95": 0.6542354124748491,
+   "cov100": 0.6911468812877264,
+   "synthea_max": 0.6039336016096579
+  },
+  "heldout": {
+   "cov95": 0.42704545454545456,
+   "cov100": 0.4820454545454546,
+   "synthea_max": 0.35695454545454547
+  }
+ },
+ "n": {
+  "systematic": 497,
+  "heldout": 110
+ },
+ "size_range": {
+  "size95": [
+   7.115,
+   14.925
+  ],
+  "size100": [
+   8.05,
+   16.835
+  ],
+  "size_synthea": [
+   9.35,
+   14.7
+  ]
+ }
+}

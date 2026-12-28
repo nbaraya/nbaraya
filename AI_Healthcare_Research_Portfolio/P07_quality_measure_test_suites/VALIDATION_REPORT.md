@@ -22,4 +22,4 @@
 
 **Undefined inputs.** The specification does not cover reversed dates, inpatient stays with no end, or missing laboratory values; the implementations differ or fail on these. See `06_Validation/spec_ambiguities.md`.
 
-**Not checked independently:** rate-only comparison, eligible-only and hybrid strategies, confidence intervals, figures.
+**Not checked independently:** rate-only comparison, eligible-only and hybrid strategies, logic coverage, confidence intervals, figures.

@@ -1,0 +1,22 @@
+{
+ "1": "If the ECG is unchanged but its measurement software is replaced, how often does a frozen model change its decision?",
+ "2": "Does filtering wearable data for quality make it less representative of the person's activities?",
+ "3": "Can glucose models that forecast equally well disagree about the effect of an intervention?",
+ "4": "When should a personalised model discard old patient history?",
+ "5": "How long do forecasts stay unreliable after a sensor outage?",
+ "6": "Does the same synthetic patient get different research eligibility in FHIR and CSV?",
+ "7": "Do small constructed patient sets find more software faults than large random synthetic populations?",
+ "8": "Do large synthetic datasets create false statistical certainty, and which corrections work?",
+ "9": "How many real labelled patients is a synthetic training set worth?",
+ "10": "Can synthetic data reproduce population health trends?",
+ "11": "Do alert suppression settings transfer between hospitals?",
+ "12": "Does an alert model keep to its workload and still reach patients in time after transfer, with limited reviewers?",
+ "13": "How long can a model deteriorate before monitoring notices when outcomes arrive late or not at all?",
+ "14": "Does uncertain AI keep referring the same patients?",
+ "15": "Does encounter-level training favour frequently admitted patients?",
+ "16": "Can language models find the first error in a worked medical calculation?",
+ "17": "Can AI tutors give the next hint without revealing the answer?",
+ "18": "Can students score well by repeating case facts?",
+ "19": "Can language models turn trial eligibility criteria into correct queries?",
+ "20": "Can trial effects be reconstructed from registry results?"
+}

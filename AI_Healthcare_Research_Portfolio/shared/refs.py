@@ -23,8 +23,9 @@ def one(l):
 def text(i, r):
     a = ", ".join(r["authors"][:6]) + (", et al" if len(r["authors"])>6 else "")
     v = f";{r['volume']}" if r["volume"] else ""; p = f":{r['pages']}" if r["pages"] and r["journal"]!="arXiv" else ""
+    if r["doi_or_arxiv"].startswith("http"): return f"{i}. {a}. {r['title']}. {r['journal']}. {r['doi_or_arxiv']}"
     link = f"https://doi.org/{r['doi_or_arxiv']}" if not r["doi_or_arxiv"].startswith("arXiv") else r["doi_or_arxiv"]
-    return f"{i}. {a}. {r['title'].rstrip('.')}. {r['journal']}. {r['year']}{v}{p}. {link}"
+    return f"{i}. {a}. {r['title'].rstrip('.')}{'' if r['title'].endswith('?') else '.'} {r['journal']}. {r['year']}{v}{p}. {link}"
 if __name__ == "__main__":
     L = [l for l in open(sys.argv[1]) if l.strip()]
     with ThreadPoolExecutor(5) as ex: R = list(ex.map(one, L))

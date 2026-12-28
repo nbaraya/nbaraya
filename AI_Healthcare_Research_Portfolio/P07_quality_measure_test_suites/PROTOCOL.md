@@ -42,3 +42,4 @@ Artificial faults are not a sample of real defects; six simplified measures; sam
 1. Detection by random draws is computed exactly (hypergeometric) and not from 500 simulated draws. The independent check used 500 draws and agreed.
 2. The description of what constructed patients missed is post hoc.
 3. Two held-out faults were not exposed by any study pool, although their author had shown that they change results. They are excluded under the protocol's definition of "verified" and reported as misses in a sensitivity analysis.
+4. Condition-coverage analysis (`04_Code/coverage.py`) added post hoc, after learning that US certification test patients target 95% of logic pathways.

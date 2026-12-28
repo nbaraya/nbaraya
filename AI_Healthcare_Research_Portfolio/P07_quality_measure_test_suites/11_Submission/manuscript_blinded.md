@@ -26,9 +26,11 @@ These calculations are often wrong. Compared with manual review of records in on
 
 One way to test the software is to run it on patients whose correct results are known. Real records are private and have no answer key, so synthetic patients are attractive, and generators such as Synthea can produce them in any number [4]. It is natural to assume that a larger and more realistic population makes a better test. There is reason to doubt it. A validation of Synthea against published quality rates found that it represents typical care well but does not model departures from it [5]. Faults in software tend to show themselves in exactly the cases that typical care does not produce.
 
-Software engineering offers a method for settling the question. In mutation testing, small faults are deliberately introduced and a test set is scored by the share it exposes [6,7]; scores on such faults correlate with detection of real ones [8]. It also offers an alternative to random cases: boundary-value testing, which places cases at the limits stated in the specification [9,10]. Mutation methods have been used to assess tests for cancer-registry rules [11,12]. We found no study that applies them to quality measures or that asks whether realistic synthetic populations are good tests.
+Designed patients are the other option. In the United States, certification of electronic measures uses the Cypress tool, whose test patients are "developed to cover at least 95% of possible eCQM logic pathways", although the set "has not been designed to be an exhaustive test" [6]. Covering a pathway means that some patient passes through it. It does not mean that a fault there would change that patient's result, and in general software coverage is an unreliable guide to fault detection [7].
 
-We therefore compared the faults exposed by small constructed patient sets and by random synthetic patients, and asked how much is lost when testers compare only the overall rate.
+Software engineering offers a method for settling the question. In mutation testing, small faults are deliberately introduced and a test set is scored by the share it exposes [8,9]; scores on such faults correlate with detection of real ones [10]. It also offers an alternative to random cases: boundary-value testing, which places cases at the limits stated in the specification [11,12]. Mutation methods have been used to assess tests for cancer-registry rules [13,14]. We found no study that applies them to quality measures, asks whether realistic synthetic populations are good tests, or tests the coverage standard.
+
+We therefore compared the faults exposed by small constructed patient sets and by random synthetic patients, and asked how much is lost when testers compare only the overall rate or rely on coverage of the logic.
 
 ## Materials and Methods
 
@@ -58,7 +60,7 @@ A fault was detected if at least one test patient received a result different fr
 
 We also mimicked the common practice of checking only the overall rate: a fault was detected if the rate in the whole Synthea population differed from the correct rate by more than a tolerance of 0, 0.1, 1 or 5 percentage points.
 
-The protocol was written and version-controlled before any fault was evaluated, but was not publicly registered. One detail changed: the protocol specified 500 random draws, and the exact calculation replaced them. A separately written check, using the second implementation for expected results and 500 simulated draws, reproduced the main results. Inspection of missed faults was *post hoc*.
+The protocol was written and version-controlled before any fault was evaluated, but was not publicly registered. One detail changed: the protocol specified 500 random draws, and the exact calculation replaced them. A separately written check, using the second implementation for expected results and 500 simulated draws, reproduced the main results. Two analyses were *post hoc*: inspection of missed faults, and a test of logic coverage. For the latter we recorded, for each patient, which elementary conditions in the reference code were true and which false. We then added patients in random order, keeping each one that covered something new, until every condition had been both true and false where any patient could make it so. We built 200 such sets per measure from the Synthea and randomly assembled patients combined, and scored them on the same faults. This is our own approximation of a coverage standard and not the Cypress procedure.
 
 ## Results
 
@@ -84,6 +86,10 @@ Checking the measure's rate in place of each patient's result hid many faults (F
 
 ![**Figure 3. Faults revealed by the whole Synthea population, by method of comparison.** Orange, any patient with a wrong result; blue, measure rate differing from the correct rate by more than the stated tolerance.](../07_Figures/figure3.png)
 
+### Covering the logic was not enough (*post hoc*)
+
+Complete coverage of the elementary conditions needed only 8 to 17 patients per measure on average. These sets detected 69.1% of systematic and 48.2% of realistic faults, so about half of the realistic faults survived a test that exercised every condition. Stopping at 95% coverage gave 65.4% and 42.7%. Similar numbers of constructed patients did about as well (Figure 1). The point is not that coverage selects poor patients but that reaching the target is no sign that testing is complete.
+
 ### What constructed patients missed
 
 They missed 14 systematic and nine realistic verified faults. In six of the 14, the faulty program had stopped checking the type of a record, so that, for example, any laboratory result was treated as HbA1c. Our constructed patients carried only records relevant to the measure and could not expose this. Other misses involved combinations of conditions that the one-factor-at-a-time design did not create, such as an ineligible patient who also met an exclusion, and prescriptions carried over from the previous year.
@@ -103,15 +109,15 @@ They missed 14 systematic and nine realistic verified faults. In six of the 14, 
 
 Fewer than 220 patients per measure, built from its own rules, exposed more faults than 12,109 realistic ones. The advantage was largest for the faults that most resemble human error, where equal numbers of random patients found one in four.
 
-The reason is where the patients lie. A rule fails at its edges: the day after the year ends, a value exactly at the limit, two results on one day. Random patients reach those points only by chance, and a generator that models usual care makes some of them impossible. Adding more such patients repeats what has already been tested. This is familiar in software engineering, although random testing is sometimes competitive there when inputs spread widely across the possible range [10,13]. Our pool of randomly assembled records, spread deliberately near the limits, also did better than Synthea, which suggests that the weakness lies in realism and not in randomness.
+The reason is where the patients lie. A rule fails at its edges: the day after the year ends, a value exactly at the limit, two results on one day. Random patients reach those points only by chance, and a generator that models usual care makes some of them impossible. Adding more such patients repeats what has already been tested. This is familiar in software engineering, although random testing is sometimes competitive there when inputs spread widely across the possible range [12,15]. Our pool of randomly assembled records, spread deliberately near the limits, also did better than Synthea, which suggests that the weakness lies in realism and not in randomness.
 
 This does not make synthetic populations useless. They test whether software copes with volume, file formats and the clutter of whole records, and that clutter is what our constructed patients lacked. Synthea was built to supply realistic records, not to break software, and its documented lack of care deviations [5] is consistent with our findings.
 
-Three practical suggestions follow. First, build test patients from the specification, one limit at a time, and include irrelevant records as distractors. Second, compare results patient by patient; agreement of rates, even to within 1 point, can conceal large numbers of misclassified patients. Third, report the fault-detection rate of a test set. "Tested on 10,000 synthetic patients" says little about what the test could have found. The generator, fault set and scoring code are available for reuse.
+Three practical suggestions follow. First, build test patients from the specification, one limit at a time, and include irrelevant records as distractors. Second, compare results patient by patient; agreement of rates, even to within 1 point, can conceal large numbers of misclassified patients. Third, report the fault-detection rate of a test set. Neither "tested on 10,000 synthetic patients" nor "covers all logic pathways" says what the test could have found. The generator, fault set and scoring code are available for reuse.
 
 ### Limitations
 
-The faults are artificial. Mutation scores correlate with real fault detection in general software [8], but we did not study faults from working hospital systems and cannot estimate how common they are. The six measures are simplified, written in one language, and use a small vocabulary; certified measures involve code sets and data mappings, where other faults arise. One AI system, under the author's direction, wrote the specification, reference code and constructed-patient generator, so an oversight could be shared among them. Realistic faults came from a separate agent of the same kind, not from practising developers. Verification depends on finding a revealing patient, so a few real faults may have been discarded as harmless. We tested one generator and one configuration; a generator that modelled deviations in care might do better.
+The faults are artificial. Mutation scores correlate with real fault detection in general software [10], but we did not study faults from working hospital systems and cannot estimate how common they are. The six measures are simplified, written in one language, and use a small vocabulary; certified measures involve code sets and data mappings, where other faults arise. We did not evaluate the Cypress test patients themselves, which may detect more or fewer faults than our coverage-based sets. One AI system, under the author's direction, wrote the specification, reference code and constructed-patient generator, so an oversight could be shared among them. Realistic faults came from a separate agent of the same kind, not from practising developers. Verification depends on finding a revealing patient, so a few real faults may have been discarded as harmless. We tested one generator and one configuration; a generator that modelled deviations in care might do better.
 
 ## Conclusion
 
@@ -157,18 +163,22 @@ An AI system (Claude, Anthropic) searched the literature, wrote the specificatio
 
 5. Chen J, Chun D, Patel M, Chiang E, James J. The validity of synthetic clinical data: a validation study of a leading synthetic data generator (Synthea) using clinical quality measures. BMC Medical Informatics and Decision Making. 2019;19:44. https://doi.org/10.1186/s12911-019-0793-0
 
-6. DeMillo R, Lipton R, Sayward F. Hints on Test Data Selection: Help for the Practicing Programmer. Computer. 1978;11:34-41. https://doi.org/10.1109/c-m.1978.218136
+6. Office of the National Coordinator for Health Information Technology. Cypress: resources (test data and testing procedure). Web page, accessed 28 December 2026. https://cypress.healthit.gov/cypress/resources.html
 
-7. Jia Y, Harman M. An Analysis and Survey of the Development of Mutation Testing. IEEE Transactions on Software Engineering. 2011;37:649-678. https://doi.org/10.1109/tse.2010.62
+7. Inozemtseva L, Holmes R. Coverage is not strongly correlated with test suite effectiveness. Proceedings of the 36th International Conference on Software Engineering. 2014:435-445. https://doi.org/10.1145/2568225.2568271
 
-8. Just R, Jalali D, Inozemtseva L, Ernst MD, Holmes R, Fraser G. Are mutants a valid substitute for real faults in software testing?. Proceedings of the 22nd ACM SIGSOFT International Symposium on Foundations of Software Engineering. 2014:654-665. https://doi.org/10.1145/2635868.2635929
+8. DeMillo R, Lipton R, Sayward F. Hints on Test Data Selection: Help for the Practicing Programmer. Computer. 1978;11:34-41. https://doi.org/10.1109/c-m.1978.218136
 
-9. Reid S. An empirical analysis of equivalence partitioning, boundary value analysis and random testing. Proceedings Fourth International Software Metrics Symposium. 1997:64-73. https://doi.org/10.1109/metric.1997.637166
+9. Jia Y, Harman M. An Analysis and Survey of the Development of Mutation Testing. IEEE Transactions on Software Engineering. 2011;37:649-678. https://doi.org/10.1109/tse.2010.62
 
-10. Weyuker E, Jeng B. Analyzing partition testing strategies. IEEE Transactions on Software Engineering. 1991;17:703-711. https://doi.org/10.1109/32.83906
+10. Just R, Jalali D, Inozemtseva L, Ernst MD, Holmes R, Fraser G. Are mutants a valid substitute for real faults in software testing? Proceedings of the 22nd ACM SIGSOFT International Symposium on Foundations of Software Engineering. 2014:654-665. https://doi.org/10.1145/2635868.2635929
 
-11. Laaber C, Ali S, Schwitalla T, Nygård JF. Testing Medical Rules Web Services in Practice. arXiv. 2024. arXiv:2412.11731
+11. Reid S. An empirical analysis of equivalence partitioning, boundary value analysis and random testing. Proceedings Fourth International Software Metrics Symposium. 1997:64-73. https://doi.org/10.1109/metric.1997.637166
 
-12. Laaber C, Yue T, Ali S, Schwitalla T, Nygård JF. Automated Test Generation for Medical Rules Web Services: A Case Study at the Cancer Registry of Norway. Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering. 2023:1937-1948. https://doi.org/10.1145/3611643.3613882
+12. Weyuker E, Jeng B. Analyzing partition testing strategies. IEEE Transactions on Software Engineering. 1991;17:703-711. https://doi.org/10.1109/32.83906
 
-13. Arcuri A, Iqbal MZ, Briand L. Formal analysis of the effectiveness and predictability of random testing. Proceedings of the 19th international symposium on Software testing and analysis. 2010:219-230. https://doi.org/10.1145/1831708.1831736
+13. Laaber C, Ali S, Schwitalla T, Nygård JF. Testing Medical Rules Web Services in Practice. arXiv. 2024. arXiv:2412.11731
+
+14. Laaber C, Yue T, Ali S, Schwitalla T, Nygård JF. Automated Test Generation for Medical Rules Web Services: A Case Study at the Cancer Registry of Norway. Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering. 2023:1937-1948. https://doi.org/10.1145/3611643.3613882
+
+15. Arcuri A, Iqbal MZ, Briand L. Formal analysis of the effectiveness and predictability of random testing. Proceedings of the 19th international symposium on Software testing and analysis. 2010:219-230. https://doi.org/10.1145/1831708.1831736

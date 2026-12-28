@@ -281,5 +281,19 @@
   "doi_or_arxiv": "10.1093/jamiaopen/ooac067",
   "verified": true,
   "read": "abstract"
+ },
+ {
+  "key": "cypress",
+  "authors": [
+   "Office of the National Coordinator for Health Information Technology"
+  ],
+  "title": "Cypress: resources (test data and testing procedure)",
+  "journal": "Web page, accessed 28 December 2026",
+  "year": "",
+  "volume": "",
+  "pages": "",
+  "doi_or_arxiv": "https://cypress.healthit.gov/cypress/resources.html",
+  "verified": true,
+  "read": "page read"
  }
 ]

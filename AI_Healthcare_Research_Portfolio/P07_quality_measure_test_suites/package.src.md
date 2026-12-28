@@ -23,15 +23,15 @@ Updated 2026-12-28. Not submission-ready.
 # Novelty assessment
 **Decision: PROCEED.**
 
-**Already known.** Boundary-value testing often beats random testing, and mutation testing is decades old. Both have been applied in health informatics to cancer-registry rules (Laaber 2023, 2024). Synthea does not model departures from good care (Chen 2019).
+**Already known.** Boundary-value testing often beats random testing, and mutation testing is decades old. Both have been applied in health informatics to cancer-registry rules (Laaber 2023, 2024). Synthea does not model departures from good care (Chen 2019). US certification already uses designed patients, chosen for coverage of the logic (Cypress).
 
 **Not found.** Mutation testing of quality-measure logic, or any measurement of how well realistic synthetic populations expose software faults compared with constructed patients.
 
-**Defensible contribution.** (1) A direct comparison at matched size. (2) Evidence that rate-only comparison hides faults. (3) A reusable set of measures, faults and scoring code.
+**Defensible contribution.** (1) A direct comparison at matched size. (2) Evidence that rate-only comparison hides faults. (3) Evidence that covering all of the logic does not mean faults are found. (4) A reusable set of measures, faults and scoring code.
 
 **Do not claim.** That boundary testing is new, or that these detection rates apply to certified measures or hospital software.
 
-**Search limits.** Structured queries to a bibliographic index, PubMed, arXiv and Crossref on 2026-12-28. Certification test tools such as Cypress, and grey literature from measure developers, were not reviewed. **Do this before submission**, because reviewers from that community will ask.
+**Search limits.** Structured queries to a bibliographic index, PubMed, arXiv and Crossref on 2026-12-28. ONC's Cypress resources page was read: its designed patients target at least 95% of logic pathways and are not meant to be exhaustive. The Cypress user guide, its test patients and measure developers' grey literature were not reviewed. **Do this before submission.**
 === DATA_PROVENANCE.md
 # Data provenance
 | | |
@@ -112,14 +112,14 @@ Checks: `06_Validation/known_answers.py`, `compare_implementations.py`, `check_d
 
 **Undefined inputs.** The specification does not cover reversed dates, inpatient stays with no end, or missing laboratory values; the implementations differ or fail on these. See `06_Validation/spec_ambiguities.md`.
 
-**Not checked independently:** rate-only comparison, eligible-only and hybrid strategies, confidence intervals, figures.
+**Not checked independently:** rate-only comparison, eligible-only and hybrid strategies, logic coverage, confidence intervals, figures.
 === AUTHOR_REVIEW_CHECKLIST.md
 # What you need to check yourself
 - [ ] Read the manuscript in full and be able to explain mutation testing without notes.
 - [ ] Read `04_Code/SPECIFICATION.md` as a clinician. Are the six measures sensible?
 - [ ] Work five cases in `06_Validation/known_answers.py` by hand.
 - [ ] Read 20 of the realistic faults in `04_Code/heldout_faults.py`. Would a developer plausibly make them?
-- [ ] Review the Cypress certification tool and measure developers' test decks. This prior art was not covered.
+- [ ] Read the Cypress user guide and look at one measure's test patients. Only the resources page was read.
 - [ ] Read Chen 2019, Laaber 2023 and 2024, and Just 2014 in full.
 - [ ] Rerun at least `experiment.py` and `analyse.py`.
 - [ ] Trace ten numbers through `NUMERICAL_AUDIT.csv`.
@@ -136,7 +136,7 @@ Checks: `06_Validation/known_answers.py`, `compare_implementations.py`, `check_d
 5. **Data.** {{population:patients|i}} Synthea patients and 41 to 214 constructed patients per measure. No real patients.
 6. **Analyses.** We planted {{results:systematic/verified|i}} systematic and {{results:heldout/verified|i}} realistic faults in six measures and counted how many each test set exposed.
 7. **Why these.** When you plant the fault yourself, you know the right answer.
-8. **Findings.** Constructed patients found {{results:systematic/detection/C/est|p0}}% and {{results:heldout/detection/C/est|p0}}%. The same number of random patients found {{results:systematic/detection/A/est|p0}}% and {{results:heldout/detection/A/est|p0}}%. All {{population:patients|i}} random patients found {{results:systematic/detection/Afull/est|p0}}% and {{results:heldout/detection/Afull/est|p0}}%. Checking only the overall rate hid many more.
+8. **Findings.** Constructed patients found {{results:systematic/detection/C/est|p0}}% and {{results:heldout/detection/C/est|p0}}%. The same number of random patients found {{results:systematic/detection/A/est|p0}}% and {{results:heldout/detection/A/est|p0}}%. All {{population:patients|i}} random patients found {{results:systematic/detection/Afull/est|p0}}% and {{results:heldout/detection/Afull/est|p0}}%. Checking only the overall rate hid many more. Sets that exercised every condition in the code still missed half of the realistic faults.
 9. **Main limitations.** The faults are artificial, the measures simplified, and one AI system designed most of the study.
 10. **What could invalidate it.** If real-world faults are mainly in data mapping and code lists and not in logic, this kind of testing would miss them too.
 11. **Independently reproduced.** Measure results by a second implementation; detection rates by separate code. Not by a person.
@@ -156,10 +156,10 @@ Written by the AI system in the role of critical reviewers. It does not replace 
 | 4 | Statistician | Faults are not a random sample | Moderate | Intervals are described as variation among faults of these kinds |
 | 5 | Methods | "Verified" depends on finding a revealing patient, possibly favouring constructed patients | Moderate | Every verified fault was witnessed by another pool too; counting unwitnessed faults as missed gives {{results:systematic/C_all_including_unwitnessed/C|p0}}% versus {{results:systematic/C_all_including_unwitnessed/A|p0}}% |
 | 6 | Synthea developer | Synthea was not built for this | Moderate | Stated in the discussion |
-| 7 | Informatician | Certification tools already use designed patients | Major | **Not resolved.** The author must review Cypress and similar tools |
+| 7 | Informatician | Certification tools already use designed patients | Major | **Partly resolved.** The introduction now describes Cypress, and a post hoc analysis tests its stated criterion: full condition coverage found {{coverage:detection/heldout/cov100|p0}}% of realistic faults. The Cypress patients themselves were not tested |
 | 8 | Editor | Is it clinically important? | Moderate | Framed around misclassified patients hidden by unchanged rates |
 
-**Recommendation:** strongest of the portfolio's designs because the correct answer is known. Resolve item 7 before submission.
+**Recommendation:** strongest of the portfolio's designs because the correct answer is known. Finish item 7 before submission.
 === 10_Supplement/supplement.md
 # Supplement
 
@@ -176,7 +176,17 @@ Written by the AI system in the role of critical reviewers. It does not replace 
 ## S2. Unwitnessed systematic faults
 Of {{results:systematic/unwitnessed|i}}, 20 alter how a 29 February birthday is handled in measures whose age is taken on 31 December, where it makes no difference. The remainder are listed in `systematic_unwitnessed.csv`.
 
-## S3. Data files
+## S3. Logic coverage (post hoc)
+| Measure | Elementary condition outcomes | Reached by Synthea, % | Reached by constructed patients, % | Patients needed for full coverage, mean |
+|---|---|---|---|---|
+| Poor glycaemic control | {{coverage:by_measure/M1/conditions|i}} | {{coverage:by_measure/M1/synthea|p0}} | {{coverage:by_measure/M1/boundary|p0}} | {{coverage:by_measure/M1/size100|f1}} |
+| Blood pressure control | {{coverage:by_measure/M2/conditions|i}} | {{coverage:by_measure/M2/synthea|p0}} | {{coverage:by_measure/M2/boundary|p0}} | {{coverage:by_measure/M2/size100|f1}} |
+| Statin therapy | {{coverage:by_measure/M3/conditions|i}} | {{coverage:by_measure/M3/synthea|p0}} | {{coverage:by_measure/M3/boundary|p0}} | {{coverage:by_measure/M3/size100|f1}} |
+| Colorectal screening | {{coverage:by_measure/M4/conditions|i}} | {{coverage:by_measure/M4/synthea|p0}} | {{coverage:by_measure/M4/boundary|p0}} | {{coverage:by_measure/M4/size100|f1}} |
+| 30-day readmission | {{coverage:by_measure/M5/conditions|i}} | {{coverage:by_measure/M5/synthea|p0}} | {{coverage:by_measure/M5/boundary|p0}} | {{coverage:by_measure/M5/size100|f1}} |
+| Statin adherence | {{coverage:by_measure/M6/conditions|i}} | {{coverage:by_measure/M6/synthea|p0}} | {{coverage:by_measure/M6/boundary|p0}} | {{coverage:by_measure/M6/size100|f1}} |
+
+## S4. Data files
 By operator: `systematic_by_operator.csv`. By error type: `heldout_by_category.csv`. By fault: `systematic_faults.csv`, `heldout_faults.csv`. Detection by test size: `systematic_curves.csv`, `heldout_curves.csv`.
 
 The specification of all six measures is in `04_Code/SPECIFICATION.md`.
