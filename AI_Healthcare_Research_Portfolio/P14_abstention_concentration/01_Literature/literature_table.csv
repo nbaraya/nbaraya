@@ -1,0 +1,14 @@
+key,what_it_did,unit_followed,repeat_records_same_person,chance_comparator,relation_to_P14
+bommasani2022,"Formalised outcome homogenisation: the same people failed by every decision-maker, normalised by a base rate",person across models,no (one record; several models/tasks),yes (product of failure rates),Supplies the all-negative vs chance idea; not abstention and not repeat recordings
+toups2023,"Systemic failure of deployed ML APIs on the same inputs; includes dermatology",input across models,no,yes,Same construct for errors rather than referral
+bommasani2026,"Job applicants rejected from all positions screened by one vendor",applicant across applications,yes (repeat applications),yes,Closest in structure; hiring not medicine; rejection not uncertainty referral
+bilionis2026,"Model updating in type 1 diabetes CGM; reports share of children with >10% of weeks abstained by subgroup",person across weeks,yes,no,Closest medical work; no chance benchmark case-mix conditioning error link or patient-aware policy found in the text examined
+jones2020,"Selective classification can widen accuracy gaps between groups",group,no,no,Group rather than individual distribution of abstention
+cresswell2024,"Conformal set size and disparate impact in human decisions",group,no,no,Set size as a burden; group level
+madras2017,"Learning to defer with fairness",group,no,no,Foundational deferral
+alves2024,"Learning to defer under reviewer workload constraints",reviewer,no,no,Distributes work across reviewers not across patients
+leibig2017,"Uncertainty referral in diabetic retinopathy images",image/patient-eye,not analysed,no,Canonical medical uncertainty referral
+barandas2024,"Uncertainty methods and rejection for multi-label ECG including PTB-XL",ECG,not analysed,no,Same data; per-ECG evaluation
+barbierato2026,"Selective prediction for ECG classification",ECG,not analysed in abstract,no,Same modality; per-ECG evaluation
+jabbour2025,"259-clinician study: abstention raises missed diagnoses",vignette,no,no,Shows referral is not free
+lemay2022,"Test-retest repeatability of medical deep learning",patient,yes,no,Repeatability of prediction not of referral
