@@ -64,6 +64,7 @@ Raw data are not redistributed. Each project's `DATA_PROVENANCE.md` has versions
 | [PhysioNet 2019](https://physionet.org/content/challenge-2019/1.0.0/) | 1.0.0 | P12 | Open | Labels are shifted six hours early |
 | [PPG-DaLiA](https://archive.ics.uci.edu/dataset/495/ppg+dalia) | UCI | P02 | Open, CC BY 4.0 | 15 participants |
 | [Wrist PPG During Exercise](https://physionet.org/content/wrist/1.0.0/) | 1.0.0 | P02 | Open | Very few participants |
+| [Hall 2018](https://doi.org/10.1371/journal.pbio.2005143), [Colás 2019](https://doi.org/10.1371/journal.pone.0225817), [BIG IDEAs](https://physionet.org/content/big-ideas-glycemic-wearable/1.1.2/), [D1NAMO](https://doi.org/10.5281/zenodo.5651217) | See P05 | P05 | Open; CC BY, CC BY, ODC-BY, CC BY-SA 4.0 | Glucose recordings of about 2 to 8 days; few people with diabetes |
 | [UCI diabetes hospitalisations](https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008) | UCI | P13; planned P09, P15 | Open, CC BY 4.0 | 1999 to 2008; heavily reused |
 """
 RESUME="""# How to resume
@@ -74,7 +75,7 @@ RESUME="""# How to resume
 5. To change status, edit `shared/make_status.py`, run it, then run `python shared/build_master.py`.
 6. Commit a protocol before looking at results.
 """
-LOG=["2026-12-28 00:20 to 00:40 UTC: all 20 questions screened; protocols for P01, P07, P08, P13 and P14 committed before their results","2026-12-28 to 01:25 UTC: P01, P07 and P14 completed to draft","2026-12-28 01:32 UTC: P07 extended with a post hoc test of logic coverage","2026-12-28 01:35 UTC: P04 blocked for lack of long recordings","2026-12-28 01:50 UTC: P20 completed to draft, human check pending","2026-12-28 02:40 UTC: P02 completed to draft; primary result inconclusive","2026-12-28 02:50 UTC: P13 completed to draft; post hoc remedy did not solve the main failure","2026-12-28 03:00 UTC: P12 completed to draft. Lapse: the protocols of P02, P05, P12 and P20 were committed only after some results existed; their order rests on file records, and each paper must say so","2026-12-28 03:15 UTC: P05 completed to draft; P15 started"]
+LOG=["2026-12-28 00:20 to 00:40 UTC: all 20 questions screened; protocols for P01, P07, P08, P13 and P14 committed before their results","2026-12-28 to 01:25 UTC: P01, P07 and P14 completed to draft","2026-12-28 01:32 UTC: P07 extended with a post hoc test of logic coverage","2026-12-28 01:35 UTC: P04 blocked for lack of long recordings","2026-12-28 01:50 UTC: P20 completed to draft, human check pending","2026-12-28 02:40 UTC: P02 completed to draft; primary result inconclusive","2026-12-28 02:50 UTC: P13 completed to draft; post hoc remedy did not solve the main failure","2026-12-28 03:00 UTC: P12 completed to draft. Lapse: the protocols of P02, P05, P12 and P20 were committed only after some results existed; their order rests on file records, and each paper must say so","2026-12-28 03:12 UTC: P05 completed to draft; P15 started"]
 for k in ("2","20"): P[k]["protocol"]="Written before results by our own record; entered version control after results existed"
 exec(open(H+"/status_updates.py").read()) if os.path.exists(H+"/status_updates.py") else None
 json.dump(dict(projects=P,log=LOG if "LOG" in globals() else [],author_actions=AUTHOR,blockers=BLOCK,datasets=DATA,resume=RESUME),open(H+"/status.json","w"),indent=1)

@@ -12,4 +12,5 @@ Raw data are not redistributed. Each project's `DATA_PROVENANCE.md` has versions
 | [PhysioNet 2019](https://physionet.org/content/challenge-2019/1.0.0/) | 1.0.0 | P12 | Open | Labels are shifted six hours early |
 | [PPG-DaLiA](https://archive.ics.uci.edu/dataset/495/ppg+dalia) | UCI | P02 | Open, CC BY 4.0 | 15 participants |
 | [Wrist PPG During Exercise](https://physionet.org/content/wrist/1.0.0/) | 1.0.0 | P02 | Open | Very few participants |
+| [Hall 2018](https://doi.org/10.1371/journal.pbio.2005143), [Colás 2019](https://doi.org/10.1371/journal.pone.0225817), [BIG IDEAs](https://physionet.org/content/big-ideas-glycemic-wearable/1.1.2/), [D1NAMO](https://doi.org/10.5281/zenodo.5651217) | See P05 | P05 | Open; CC BY, CC BY, ODC-BY, CC BY-SA 4.0 | Glucose recordings of about 2 to 8 days; few people with diabetes |
 | [UCI diabetes hospitalisations](https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008) | UCI | P13; planned P09, P15 | Open, CC BY 4.0 | 1999 to 2008; heavily reused |
