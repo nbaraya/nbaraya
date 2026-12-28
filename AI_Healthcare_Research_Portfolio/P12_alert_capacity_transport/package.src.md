@@ -74,7 +74,7 @@ Needs pandoc, internet access and about 3 GB of memory. Set `WORK` to choose the
 | 06, 07, 08 | Post hoc results |
 | 09_figures.py | Figures 1 to 3 |
 
-The steps were run one by one; `run_all.sh` as a single command from an empty folder has not been tested. `02_models.py` writes the hash only if none exists.
+`run_all.sh` was run as a single command on 2026-12-28 from a fresh copy with a newly installed environment and the saved results deleted. All result values matched (relative tolerance 1e-6) except one: the test AUROC of the hospital B logistic model on hospital A differed in the sixth decimal (0.693601 and 0.693603). The cause was not established. The manuscript text was identical. It ran on the same computer, by the same AI system. The rerun wrote a new `protocol_lock.json`, because the old one had been deleted; the saved lock file matches `02_Protocol/PROTOCOL_v1.0.md`. `02_models.py` writes the hash only if none exists.
 === VALIDATION_REPORT.md
 # Validation report
 **Who checked.** The same AI system that did the study, with separately written programs. This is not verification by a second person, nor by a separate agent.

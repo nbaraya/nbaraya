@@ -49,7 +49,7 @@ BLOCK="""# Blockers
 | P18 | Same, plus cases that a clinician must write or check | Budget and clinical review |
 | P20 | No human reference standard | The author completes the 60-trial form |
 | All | Elsevier, Wiley and BMC author pages block automated reading | The author checks rules and fees |
-| P08, P09, P12, P13 | Full rerun from a clean copy in progress; the other seven drafts reproduced every saved value | Finish the four reruns |
+| P08, P09, P13 | Full rerun from a clean copy in progress; the other eight drafts reproduced (P12 with one sixth-decimal difference) | Finish the three reruns |
 """
 DATA="""# Dataset inventory
 Raw data are not redistributed. Each project's `DATA_PROVENANCE.md` has versions, hashes and exclusions.
