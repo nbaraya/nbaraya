@@ -13,7 +13,8 @@
   "pages": "67-97",
   "doi_or_arxiv": "10.29012/jpc.v7i3.407",
   "verified": true,
-  "read": "full"
+  "read": "abstract",
+  "read_note": "main text read in part (arXiv version, estimator derivations)"
  },
  {
   "key": "decruyenaere2024",
@@ -33,7 +34,8 @@
   "pages": null,
   "doi_or_arxiv": "arXiv:2312.07837",
   "verified": true,
-  "read": "full"
+  "read": "full",
+  "read_note": "full main text, appendices not read"
  },
  {
   "key": "decruyenaere2024b",
@@ -53,7 +55,8 @@
   "pages": null,
   "doi_or_arxiv": "arXiv:2411.04216",
   "verified": true,
-  "read": "full"
+  "read": "abstract",
+  "read_note": "main text read in part (through first case study)"
  },
  {
   "key": "vanbreugel2023",
@@ -69,7 +72,8 @@
   "pages": null,
   "doi_or_arxiv": "arXiv:2305.09235",
   "verified": true,
-  "read": "full"
+  "read": "abstract",
+  "read_note": "main text read in part"
  },
  {
   "key": "tan2026",
@@ -84,7 +88,8 @@
   "pages": null,
   "doi_or_arxiv": "arXiv:2606.13629",
   "verified": true,
-  "read": "full"
+  "read": "abstract",
+  "read_note": "main text read in part (method and theorems 1-3)"
  },
  {
   "key": "keret2025",
@@ -99,7 +104,8 @@
   "pages": null,
   "doi_or_arxiv": "arXiv:2503.21968",
   "verified": true,
-  "read": "full"
+  "read": "abstract",
+  "read_note": "main text read in part (method, theory)"
  },
  {
   "key": "elemam2024",
@@ -116,7 +122,8 @@
   "pages": "6978",
   "doi_or_arxiv": "10.1038/s41598-024-57207-7",
   "verified": true,
-  "read": "full"
+  "read": "abstract",
+  "read_note": "main text read in part (methods and amplification results)"
  },
  {
   "key": "huang2025",

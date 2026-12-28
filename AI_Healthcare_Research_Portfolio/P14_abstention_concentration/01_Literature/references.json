@@ -1,0 +1,438 @@
+[
+ {
+  "key": "wagner2020",
+  "authors": [
+   "Wagner P",
+   "Strodthoff N",
+   "Bousseljot RD",
+   "Kreiseler D",
+   "Lunze FI",
+   "Samek W",
+   "Schaeffter T"
+  ],
+  "title": "PTB-XL, a large publicly available electrocardiography dataset",
+  "journal": "Scientific Data",
+  "year": 2020,
+  "volume": "7",
+  "pages": "154",
+  "doi_or_arxiv": "10.1038/s41597-020-0495-6",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "strodthoff2023",
+  "authors": [
+   "Strodthoff N",
+   "Mehari T",
+   "Nagel C",
+   "Aston PJ",
+   "Sundar A",
+   "Graff C",
+   "Kanters JK",
+   "Haverkamp W",
+   "Dössel O",
+   "Loewe A",
+   "Bär M",
+   "Schaeffter T"
+  ],
+  "title": "PTB-XL+, a comprehensive electrocardiographic feature dataset",
+  "journal": "Scientific Data",
+  "year": 2023,
+  "volume": "10",
+  "pages": "279",
+  "doi_or_arxiv": "10.1038/s41597-023-02153-8",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "strodthoff2021",
+  "authors": [
+   "Strodthoff N",
+   "Wagner P",
+   "Schaeffter T",
+   "Samek W"
+  ],
+  "title": "Deep Learning for ECG Analysis: Benchmarks and Insights from PTB-XL",
+  "journal": "IEEE Journal of Biomedical and Health Informatics",
+  "year": 2021,
+  "volume": "25",
+  "pages": "1519-1528",
+  "doi_or_arxiv": "10.1109/JBHI.2020.3022989",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "barandas2024",
+  "authors": [
+   "Barandas M",
+   "Famiglini L",
+   "Campagner A",
+   "Folgado D",
+   "Simão R",
+   "Cabitza F",
+   "Gamboa H"
+  ],
+  "title": "Evaluation of uncertainty quantification methods in multi-label classification: A case study with automatic diagnosis of electrocardiogram",
+  "journal": "Information Fusion",
+  "year": 2024,
+  "volume": "101",
+  "pages": "101978",
+  "doi_or_arxiv": "10.1016/j.inffus.2023.101978",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "hendrickx2024",
+  "authors": [
+   "Hendrickx K",
+   "Perini L",
+   "Van der Plas D",
+   "Meert W",
+   "Davis J"
+  ],
+  "title": "Machine learning with a reject option: a survey",
+  "journal": "Machine Learning",
+  "year": 2024,
+  "volume": "113",
+  "pages": "3073-3110",
+  "doi_or_arxiv": "10.1007/s10994-024-06534-x",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "leibig2017",
+  "authors": [
+   "Leibig C",
+   "Allken V",
+   "Ayhan MS",
+   "Berens P",
+   "Wahl S"
+  ],
+  "title": "Leveraging uncertainty information from deep neural networks for disease detection",
+  "journal": "Scientific Reports",
+  "year": 2017,
+  "volume": "7",
+  "pages": "17816",
+  "doi_or_arxiv": "10.1038/s41598-017-17876-z",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "angelopoulos2023",
+  "authors": [
+   "Angelopoulos AN",
+   "Bates S"
+  ],
+  "title": "Conformal Prediction: A Gentle Introduction",
+  "journal": "Foundations and Trends® in Machine Learning",
+  "year": 2023,
+  "volume": "16",
+  "pages": "494-591",
+  "doi_or_arxiv": "10.1561/2200000101",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "bommasani2022",
+  "authors": [
+   "Bommasani R",
+   "Creel KA",
+   "Kumar A",
+   "Jurafsky D",
+   "Liang P"
+  ],
+  "title": "Picking on the Same Person: Does Algorithmic Monoculture Lead to Outcome Homogenization?",
+  "journal": "Advances in Neural Information Processing Systems 35",
+  "year": 2022,
+  "volume": null,
+  "pages": "3663-3678",
+  "doi_or_arxiv": "10.52202/068431-0265",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "creel2022",
+  "authors": [
+   "Creel K",
+   "Hellman D"
+  ],
+  "title": "The Algorithmic Leviathan: Arbitrariness, Fairness, and Opportunity in Algorithmic Decision-Making Systems",
+  "journal": "Canadian Journal of Philosophy",
+  "year": 2022,
+  "volume": "52",
+  "pages": "26-43",
+  "doi_or_arxiv": "10.1017/can.2022.3",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "barbierato2026",
+  "authors": [
+   "Barbierato E"
+  ],
+  "title": "Beyond Accuracy: Uncertainty-Aware Selective Prediction for ECG Classification",
+  "journal": "Machine Learning and Knowledge Extraction",
+  "year": 2026,
+  "volume": "8",
+  "pages": "443",
+  "doi_or_arxiv": "10.3390/make8120443",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "kompa2021",
+  "authors": [
+   "Kompa B",
+   "Snoek J",
+   "Beam AL"
+  ],
+  "title": "Second opinion needed: communicating uncertainty in medical machine learning",
+  "journal": "npj Digital Medicine",
+  "year": 2021,
+  "volume": "4",
+  "pages": "4",
+  "doi_or_arxiv": "10.1038/s41746-020-00367-3",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "presacan2026",
+  "authors": [
+   "Presacan O",
+   "Nik A",
+   "Ojha J",
+   "Thambawita V",
+   "Ionescu B",
+   "Riegler MA"
+  ],
+  "title": "When silence is safer: a review and decision-theoretic framework for LLM abstention in healthcare",
+  "journal": "npj Digital Medicine",
+  "year": 2026,
+  "volume": "9",
+  "pages": "749",
+  "doi_or_arxiv": "10.1038/s41746-026-02882-1",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "lemay2022",
+  "authors": [
+   "Lemay A",
+   "Hoebel K",
+   "Bridge CP",
+   "Befano B",
+   "De Sanjosé S",
+   "Egemen D",
+   "Rodriguez AC",
+   "Schiffman M",
+   "Campbell JP",
+   "Kalpathy-Cramer J"
+  ],
+  "title": "Improving the repeatability of deep learning models with Monte Carlo dropout",
+  "journal": "npj Digital Medicine",
+  "year": 2022,
+  "volume": "5",
+  "pages": "174",
+  "doi_or_arxiv": "10.1038/s41746-022-00709-3",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "dunn2022",
+  "authors": [
+   "Dunn R",
+   "Wasserman L",
+   "Ramdas A"
+  ],
+  "title": "Distribution-Free Prediction Sets for Two-Layer Hierarchical Models",
+  "journal": "Journal of the American Statistical Association",
+  "year": 2022,
+  "volume": "118",
+  "pages": "2491-2502",
+  "doi_or_arxiv": "10.1080/01621459.2022.2060112",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "jones2020",
+  "authors": [
+   "Erik Jones",
+   "Shiori Sagawa",
+   "Pang Wei Koh",
+   "Ananya Kumar",
+   "Percy Liang"
+  ],
+  "title": "Selective Classification Can Magnify Disparities Across Groups",
+  "journal": "arXiv",
+  "year": 2020,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:2010.14134",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "toups2023",
+  "authors": [
+   "Connor Toups",
+   "Rishi Bommasani",
+   "Kathleen A. Creel",
+   "Sarah H. Bana",
+   "Dan Jurafsky",
+   "Percy Liang"
+  ],
+  "title": "Ecosystem-level Analysis of Deployed Machine Learning Reveals Homogeneous Outcomes",
+  "journal": "arXiv",
+  "year": 2023,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:2307.05862",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "bommasani2026",
+  "authors": [
+   "Rishi Bommasani",
+   "Sarah H. Bana",
+   "Kathleen A. Creel",
+   "Dan Jurafsky",
+   "Percy Liang"
+  ],
+  "title": "Algorithmic Monocultures in Hiring",
+  "journal": "arXiv",
+  "year": 2026,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:2605.27371",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "bilionis2026",
+  "authors": [
+   "Ioannis Bilionis",
+   "Ricardo C. Berrios",
+   "Luis Fernandez-Luque",
+   "Carlos Castillo"
+  ],
+  "title": "An empirical evaluation of the risks of AI model updates using clinical data: stability, arbitrariness, and fairness",
+  "journal": "arXiv",
+  "year": 2026,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:2604.23954",
+  "verified": true,
+  "read": "full"
+ },
+ {
+  "key": "jabbour2025",
+  "authors": [
+   "Sarah Jabbour",
+   "David Fouhey",
+   "Nikola Banovic",
+   "Stephanie D. Shepard",
+   "Ella Kazerooni",
+   "Michael W. Sjoding",
+   "Jenna Wiens"
+  ],
+  "title": "Selective Prediction Reduces the Negative Effects of Automation Bias Overall but Increases False Negatives",
+  "journal": "arXiv",
+  "year": 2025,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:2508.07617",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "cresswell2024",
+  "authors": [
+   "Jesse C. Cresswell",
+   "Bhargava Kumar",
+   "Yi Sui",
+   "Mouloud Belbahri"
+  ],
+  "title": "Conformal Prediction Sets Can Cause Disparate Impact",
+  "journal": "arXiv",
+  "year": 2024,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:2410.01888",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "madras2017",
+  "authors": [
+   "David Madras",
+   "Toniann Pitassi",
+   "Richard Zemel"
+  ],
+  "title": "Predict Responsibly: Improving Fairness and Accuracy by Learning to Defer",
+  "journal": "arXiv",
+  "year": 2017,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:1711.06664",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "alves2024",
+  "authors": [
+   "Jean V. Alves",
+   "Diogo Leitão",
+   "Sérgio Jesus",
+   "Marco O. P. Sampaio",
+   "Javier Liébana",
+   "Pedro Saleiro",
+   "Mário A. T. Figueiredo",
+   "Pedro Bizarro"
+  ],
+  "title": "Cost-Sensitive Learning to Defer to Multiple Experts with Workload Constraints",
+  "journal": "arXiv",
+  "year": 2024,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:2403.06906",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "lopez2026",
+  "authors": [
+   "L. Julián Lechuga López",
+   "Farah E. Shamout",
+   "Tim G. J. Rudner"
+  ],
+  "title": "An Empirical Analysis of Calibration and Selective Prediction in Multimodal Clinical Condition Classification",
+  "journal": "arXiv",
+  "year": 2026,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:2603.02719",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "lockfisch2025",
+  "authors": [
+   "Sarah Lockfisch",
+   "Kristian Schwethelm",
+   "Martin Menten",
+   "Rickmer Braren",
+   "Daniel Rueckert",
+   "Alexander Ziller",
+   "Georgios Kaissis"
+  ],
+  "title": "On Arbitrary Predictions from Equally Valid Models",
+  "journal": "arXiv",
+  "year": 2025,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:2507.19408",
+  "verified": true,
+  "read": "abstract"
+ }
+]

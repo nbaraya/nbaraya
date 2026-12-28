@@ -36,3 +36,10 @@ One primary contrast. All else is descriptive with intervals and no claims of si
 
 ## Known limitations
 One recording archive and era; three algorithms; versions fixed by PTB-XL+; PTB-XL labels were partly informed by automated statements; no patient outcomes.
+
+## Deviations and additions (2026-12-28, after results were seen)
+1. **Harmonised-definition analysis added** after independent verification showed that `P_Amp`/`T_Amp` can denote different phases of a biphasic wave in the two commercial programs, and that Uni-G reports a PR interval in ECGs where 12SL reports none. The primary analysis is unchanged and still reported first.
+2. Conventional criteria are now computed only where both programs reported the measurement. The first version counted a missing value as "not met", which inflated discordance (PR 7.1% to 4.3%; QTc >=460 ms 8.7% to 8.4%; >=500 ms 2.9% to 2.7%).
+3. Post hoc: refit comparator for "any of five labels", flips by distance from threshold, interval for the joint-training effect.
+4. Two failed runs (memory; scoring of NaN rows) produced no results; fixes did not alter the analysis.
+5. Rotation check uses 2 refits per fold, not 20, for compute reasons.

@@ -1,0 +1,202 @@
+[
+ {
+  "no": 1,
+  "title": "ECG measurement-algorithm substitution",
+  "decision": "PROCEED",
+  "rank": 1,
+  "potential": "High",
+  "feasibility": "High",
+  "data": "PTB-XL, PTB-XL+ (open)",
+  "reason": "Agreement between ECG programs is well studied; its effect on a frozen model's decisions was not found. Luijken 2019/2020 (10.1002/sim.8183, 10.1016/j.jclinepi.2019.11.001) establish the general principle and must be credited."
+ },
+ {
+  "no": 7,
+  "title": "Test suites for quality-measure software",
+  "decision": "PROCEED",
+  "rank": 2,
+  "potential": "High",
+  "feasibility": "High",
+  "data": "Synthea (open source)",
+  "reason": "Mutation testing has been applied to cancer-registry rules (Laaber 2023; arXiv 2412.11731), not found for quality measures or for comparing synthetic populations with constructed patients."
+ },
+ {
+  "no": 8,
+  "title": "Inference from enlarged synthetic datasets",
+  "decision": "MODIFY",
+  "rank": 3,
+  "potential": "Medium",
+  "feasibility": "High",
+  "data": "NHANES-calibrated simulation",
+  "reason": "Core failure already shown (arXiv 2312.07837, 2411.04216). Only an extension on remedies and their limits is defensible."
+ },
+ {
+  "no": 13,
+  "title": "Monitoring with delayed, incomplete outcomes",
+  "decision": "PROCEED",
+  "rank": 4,
+  "potential": "High",
+  "feasibility": "High",
+  "data": "UCI diabetes, PhysioNet 2012 (open)",
+  "reason": "Recent preprints address delayed ground truth in general risk systems; clinical outcome-dependent delay at matched false-alarm rate appears open."
+ },
+ {
+  "no": 14,
+  "title": "Patient-level concentration of AI abstention",
+  "decision": "PROCEED",
+  "rank": 5,
+  "potential": "Medium-high",
+  "feasibility": "High",
+  "data": "PTB-XL (open)",
+  "reason": "Selective prediction for ECG exists at recording level; concentration within patients was not found."
+ },
+ {
+  "no": 12,
+  "title": "Capacity-constrained evaluation",
+  "decision": "MERGE with P11",
+  "rank": 6,
+  "potential": "High",
+  "feasibility": "Medium",
+  "data": "PhysioNet 2019 (open)",
+  "reason": "Simulation-based evaluation under capacity exists; a joint study of alert suppression, review capacity and hospital transfer is stronger than two papers."
+ },
+ {
+  "no": 11,
+  "title": "Transportability of alert suppression",
+  "decision": "MERGE into P12",
+  "rank": 6,
+  "potential": "High",
+  "feasibility": "Medium",
+  "data": "PhysioNet 2019 (open)",
+  "reason": "Same data, model and simulator as P12."
+ },
+ {
+  "no": 9,
+  "title": "Real-data equivalent of synthetic examples",
+  "decision": "MODIFY",
+  "rank": 7,
+  "potential": "Medium",
+  "feasibility": "High",
+  "data": "UCI diabetes, PhysioNet 2012",
+  "reason": "Augmentation benefit is heavily studied and recent work asks how much to add. The equivalence metric is the only distinct part."
+ },
+ {
+  "no": 16,
+  "title": "First-error localisation in medical calculations",
+  "decision": "MODIFY",
+  "rank": 8,
+  "potential": "Medium",
+  "feasibility": "Needs model access",
+  "data": "Original items",
+  "reason": "Step-level error detection exists in mathematics and medical physics, and MedCalc-Bench work already attributes errors to steps. Compensating errors and false accusations remain distinct."
+ },
+ {
+  "no": 19,
+  "title": "Eligibility criteria to executable queries",
+  "decision": "MODIFY",
+  "rank": 9,
+  "potential": "Medium-high",
+  "feasibility": "Needs model access",
+  "data": "Original items",
+  "reason": "Crowded area; boundary-case correctness as the endpoint is distinct and could reuse P07's test machinery."
+ },
+ {
+  "no": 2,
+  "title": "Signal-quality filtering and selection bias",
+  "decision": "PROCEED",
+  "rank": 10,
+  "potential": "Medium-high",
+  "feasibility": "High",
+  "data": "PPG-DaLiA, Wrist PPG (open; n=15 and 8)",
+  "reason": "No direct equivalent found; very few participants is the main limit."
+ },
+ {
+  "no": 6,
+  "title": "Phenotype discordance, FHIR vs CSV",
+  "decision": "PROCEED, low priority",
+  "rank": 11,
+  "potential": "Medium",
+  "feasibility": "High",
+  "data": "Synthea",
+  "reason": "Risk that findings only describe Synthea's exporters."
+ },
+ {
+  "no": 4,
+  "title": "Historical memory in personal glucose models",
+  "decision": "MERGE with P05",
+  "rank": 12,
+  "potential": "Medium",
+  "feasibility": "High",
+  "data": "GlucoBench datasets",
+  "reason": "Personalisation and adaptation widely studied; combine with P05 as one paper on data recency and gaps."
+ },
+ {
+  "no": 5,
+  "title": "Recovery after sensor interruption",
+  "decision": "MERGE into P04",
+  "rank": 12,
+  "potential": "Medium",
+  "feasibility": "High",
+  "data": "Open CGM datasets",
+  "reason": "Little direct prior work, but thin alone."
+ },
+ {
+  "no": 10,
+  "title": "Temporal fidelity of synthetic NHANES",
+  "decision": "PROCEED, low priority",
+  "rank": 13,
+  "potential": "Medium",
+  "feasibility": "Medium",
+  "data": "NHANES (open)",
+  "reason": "Fidelity benchmarks are abundant; survey-weighted between-cycle contrasts were not found."
+ },
+ {
+  "no": 3,
+  "title": "Counterfactual disagreement in glucose twins",
+  "decision": "MODIFY or RETIRE",
+  "rank": 14,
+  "potential": "Reduced",
+  "feasibility": "High",
+  "data": "simglucose",
+  "reason": "Largely answered in May 2026: Namazi & Shakeri (arXiv 2605.00645) show strong forecasters failing on paired simulator counterfactuals. Only disagreement within a predictively equivalent set remains."
+ },
+ {
+  "no": 15,
+  "title": "Patient- vs encounter-level readmission models",
+  "decision": "MODIFY",
+  "rank": 15,
+  "potential": "Medium-low",
+  "feasibility": "High",
+  "data": "UCI diabetes",
+  "reason": "Informative cluster size in risk prediction is established; dataset is old and heavily used."
+ },
+ {
+  "no": 20,
+  "title": "Reconstructing trial effects from the registry",
+  "decision": "MODIFY",
+  "rank": 16,
+  "potential": "Medium",
+  "feasibility": "Needs author reference sample",
+  "data": "ClinicalTrials.gov",
+  "reason": "Several 2024-2026 extraction studies. Registry data are already structured, so a rule-based audit of what is reconstructable is the distinct angle."
+ },
+ {
+  "no": 18,
+  "title": "Gaming of automated reasoning assessment",
+  "decision": "PROCEED, needs author",
+  "rank": 17,
+  "potential": "Medium",
+  "feasibility": "Needs model access and clinical review",
+  "data": "Original items",
+  "reason": "Length and keyword bias in automated scoring is known in general; clinical cases need author validation."
+ },
+ {
+  "no": 17,
+  "title": "Answer leakage in AI tutoring",
+  "decision": "RETIRE (leading option)",
+  "rank": 18,
+  "potential": "Low",
+  "feasibility": "Needs model access",
+  "data": "Original items",
+  "reason": "At least three 2026 papers directly measure answer leakage by LLM tutors."
+ }
+]

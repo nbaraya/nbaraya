@@ -26,3 +26,14 @@ Detection curves by number of patients; number of random patients needed to equa
 
 ## Limitations stated in advance
 Artificial faults are not a sample of real defects; six simplified measures; same overall author for specification and boundary generator; Synthea-specific.
+
+## Addendum v1.1 (2026-12-28, before any fault was evaluated)
+- Mutants in shared helper functions are counted once for every measure that calls the helper, because each measure would be validated separately.
+- "Trivial" means the faulty code fails to load. An exception on a given patient counts as detection by that patient.
+- An extra descriptive comparator, E, draws from the witness-search generator (random records with dates and values concentrated near calendar and clinical limits, not derived from the measure logic). It shares its generator with witness search, so it is favoured by construction and supports no primary claim.
+- The boundary suite varies one declared factor at a time from two base patients (numerator met, not met). Suite size is whatever this produces; it is not tuned.
+- Synthea commit 42693e9, Massachusetts, end date 2026-01-01, seeds 20261-20263 (clinician seeds 991-993), full history.
+
+## Addendum v1.2 (2026-12-28, still before any fault was evaluated)
+- The second implementation agreed with the reference on 3,000 and then 50,000 random patients per measure. Inputs the specification leaves undefined (reversed dates, open inpatient stays, null laboratory values) are outside scope.
+- The held-out corpus has 112 faults. Ten are close to single-token edits (H01 age anchors in M1-M4 and M6, M1-H15, M4-H02, M5-H11, M5-H16, M6-H07); held-out results are repeated without them.

@@ -1,0 +1,58 @@
+{
+ "reimplementation_event_first": {
+  "passed": true,
+  "max_abs_diff": 9.498951811792722e-07,
+  "M": 43
+ },
+ "reimplementation_same_delay": {
+  "passed": true,
+  "max_abs_diff": 9.498951811792722e-07,
+  "M": 36
+ },
+ "reimplementation_event_late": {
+  "passed": true,
+  "max_abs_diff": 9.498951811792722e-07,
+  "M": 75
+ },
+ "event_rate_post_change": {
+  "passed": true,
+  "observed": 0.12861748089977396,
+  "expected": 0.12831778894885726
+ },
+ "never_arrive": {
+  "passed": true
+ },
+ "mean_delays": {
+  "passed": true,
+  "event": 20.486862791878483,
+  "nonevent": 34.99327359453487
+ },
+ "no_delay_all_strategies_equal_oracle": {
+  "passed": true,
+  "oe": 10.0
+ },
+ "known_OE_10": {
+  "passed": true
+ },
+ "known_cusum_all_events": {
+  "passed": true,
+  "value": 183.68759155273438,
+  "expected": 183.68759612844718
+ },
+ "no_events_never_alarm": {
+  "passed": true
+ },
+ "broken_future_labels_detected": {
+  "passed": true
+ },
+ "broken_inverted_predictions_change_result": {
+  "passed": true
+ },
+ "same_delay_likelihood_equals_complete_case": {
+  "passed": true
+ },
+ "likelihood_ratio_mean_one": {
+  "passed": true,
+  "max_dev": 0
+ }
+}
