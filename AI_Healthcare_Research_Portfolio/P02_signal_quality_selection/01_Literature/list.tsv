@@ -1,0 +1,21 @@
+reiss	10.3390/s19143079	Deep PPG	partial full text (dataset, results tables)
+jarchi	10.3390/data2010001	Wrist PPG Signals Recorded during Physical Exercise	abstract
+orphanidou	10.1109/jbhi.2014.2338351	Signal	abstract
+elgendi16	10.3390/bioengineering3040021	Optimal Signal Quality Index	abstract
+elgendi13	10.1371/journal.pone.0076585	Systolic Peak Detection	abstract
+li	10.1088/0967-3334/33/9/1491	Dynamic time warping	abstract
+moscato	10.3390/s22155831	Wrist Photoplethysmography Signal Quality	abstract
+bent	10.1038/s41746-020-0226-6	sources of inaccuracy	abstract
+nelson	10.1038/s41746-020-0297-4	Guidelines for wrist-worn	partial full text (data handling)
+interlive	10.1136/bjsports-2020-103148	Recommendations for determining the validity	partial full text (data handling)
+letter	10.1109/lsens.2026.3760465	Accuracy-Based Signal Quality	abstract
+clinical	10.1016/j.bspc.2025.108688	Assessing the impact of signal quality	abstract
+hrvmiss	10.3390/s22155774	Effects of Missing Data on Heart Rate Variability Metrics	abstract
+hrvwatch	10.2196/53645	Effects of Missing Data on Heart Rate Variability	abstract
+gaps	10.3233/shti210352	Quantifying Missingness	abstract
+dataloss	10.3390/s21165357	Real-Time Quality Index	abstract
+wu	10.1101/2024.02.26.24303386	Reconsider photoplethysmogram	abstract
+ipw	10.1177/0962280210395740	inverse probability weighting	abstract
+rubin	10.1093/biomet/63.3.581	Inference and missing data	record only
+physionet	10.1161/01.cir.101.23.e215	PhysioBank	record only
+spama	10.3390/s16010010	Time-Varying Spectral Filtering	abstract

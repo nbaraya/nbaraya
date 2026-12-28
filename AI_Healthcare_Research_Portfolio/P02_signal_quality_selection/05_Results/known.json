@@ -1,0 +1,121 @@
+{
+ "tests": [
+  {
+   "test": "clean pulse at 75 bpm, sub estimate",
+   "value": 75.0,
+   "passed": true
+  },
+  {
+   "test": "clean pulse at 75 bpm, spec estimate",
+   "value": 75.0,
+   "passed": true
+  },
+  {
+   "test": "clean pulse at 75 bpm, track estimate",
+   "value": 75.0,
+   "passed": true
+  },
+  {
+   "test": "clean pulse at 75 bpm, beat estimate",
+   "value": 75.294,
+   "passed": true
+  },
+  {
+   "test": "clean pulse, template score",
+   "value": 0.997,
+   "passed": true
+  },
+  {
+   "test": "white noise, template score",
+   "value": -1.359,
+   "passed": true
+  },
+  {
+   "test": "motion at 110 bpm stronger than pulse at 75: plain peak follows motion",
+   "value": 110.156,
+   "passed": true
+  },
+  {
+   "test": "same signal: motion subtraction recovers pulse",
+   "value": 75.0,
+   "passed": true
+  },
+  {
+   "test": "ECG window rate from beats at 80 bpm",
+   "value": 80.0,
+   "passed": true
+  },
+  {
+   "test": "toy: selection error = 60-80",
+   "value": -20.0,
+   "passed": true
+  },
+  {
+   "test": "toy: measurement error = +1",
+   "value": 1.0,
+   "passed": true
+  },
+  {
+   "test": "toy: total = 61-80",
+   "value": -19.0,
+   "passed": true
+  },
+  {
+   "test": "toy: all of it between activities",
+   "value": -20.0,
+   "passed": true
+  },
+  {
+   "test": "toy: exact random deletion |T| (mean over 6 pairs)",
+   "value": 7.629,
+   "passed": true
+  },
+  {
+   "test": "toy: balanced retention gives zero selection",
+   "value": 0.0,
+   "passed": true
+  },
+  {
+   "test": "null index (random numbers), mean selection error over 20 draws",
+   "value": -0.011,
+   "passed": true
+  },
+  {
+   "test": "null index, mean primary contrast",
+   "value": -0.021,
+   "passed": true
+  },
+  {
+   "test": "broken index that rejects high heart rates: selection strongly negative",
+   "value": -13.26,
+   "passed": true
+  },
+  {
+   "test": "index shuffled within person: selection vanishes",
+   "value": 0.105,
+   "passed": true
+  },
+  {
+   "test": "identity S + M = T, largest gap",
+   "value": 0.0,
+   "passed": true
+  },
+  {
+   "test": "identity between + within = S, largest gap",
+   "value": 0.0,
+   "passed": true
+  },
+  {
+   "test": "broken alignment (reference moved by half a session): error rises",
+   "value": 10.01,
+   "passed": true
+  },
+  {
+   "test": "sign-flip p for 15 equal positive values = 2/2^15",
+   "value": 2.0,
+   "passed": true
+  }
+ ],
+ "passed": 23,
+ "total": 23
+}

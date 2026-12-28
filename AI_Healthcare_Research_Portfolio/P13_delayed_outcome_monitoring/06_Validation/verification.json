@@ -54,5 +54,120 @@
  "likelihood_ratio_mean_one": {
   "passed": true,
   "max_dev": 0
+ },
+ "rmdt_oracle_cusum": {
+  "passed": true,
+  "verify": 23.963,
+  "results": 23.963
+ },
+ "rmdt_complete_cusum": {
+  "passed": true,
+  "verify": 51.4105,
+  "results": 51.4105
+ },
+ "rmdt_maturity_cusum": {
+  "passed": true,
+  "verify": 68.003,
+  "results": 68.003
+ },
+ "rmdt_adjusted_cusum": {
+  "passed": true,
+  "verify": 49.4355,
+  "results": 49.4355
+ },
+ "rmdt_adj_nolag_cusum": {
+  "passed": true,
+  "verify": 51.2075,
+  "results": 51.2075
+ },
+ "rmdt_adj_fullasc_cusum": {
+  "passed": true,
+  "verify": 50.238,
+  "results": 50.238
+ },
+ "rmdt_oracle_oe": {
+  "passed": true,
+  "verify": 31.2975,
+  "results": 31.2975
+ },
+ "rmdt_complete_oe": {
+  "passed": true,
+  "verify": 51.802,
+  "results": 51.802
+ },
+ "rmdt_maturity_oe": {
+  "passed": true,
+  "verify": 75.499,
+  "results": 75.499
+ },
+ "rmdt_adjusted_oe": {
+  "passed": true,
+  "verify": 49.449,
+  "results": 49.449
+ },
+ "primary_contrast": {
+  "passed": true,
+  "verify": 18.5675,
+  "results": 18.5675
+ },
+ "fap_vol_up_complete_cusum": {
+  "passed": true,
+  "verify": 0.318,
+  "results": 0.318
+ },
+ "fap_vol_up_maturity_cusum": {
+  "passed": true,
+  "verify": 0.114,
+  "results": 0.114
+ },
+ "fap_vol_up_adjusted_cusum": {
+  "passed": true,
+  "verify": 0.117,
+  "results": 0.117
+ },
+ "fap_faster_complete_cusum": {
+  "passed": true,
+  "verify": 0.1185,
+  "results": 0.1185
+ },
+ "fap_faster_maturity_cusum": {
+  "passed": true,
+  "verify": 0.0455,
+  "results": 0.0455
+ },
+ "fap_faster_adjusted_cusum": {
+  "passed": true,
+  "verify": 0.116,
+  "results": 0.116
+ },
+ "fap_asc_up_complete_cusum": {
+  "passed": true,
+  "verify": 0.504,
+  "results": 0.504
+ },
+ "fap_asc_up_maturity_cusum": {
+  "passed": true,
+  "verify": 0.5805,
+  "results": 0.5805
+ },
+ "fap_asc_up_adjusted_cusum": {
+  "passed": true,
+  "verify": 0.544,
+  "results": 0.544
+ },
+ "fap_slower_complete_cusum": {
+  "passed": true,
+  "verify": 0.175,
+  "results": 0.175
+ },
+ "fap_slower_maturity_cusum": {
+  "passed": true,
+  "verify": 1.0,
+  "results": 1.0
+ },
+ "fap_slower_adjusted_cusum": {
+  "passed": true,
+  "verify": 0.3855,
+  "results": 0.3855
  }
 }

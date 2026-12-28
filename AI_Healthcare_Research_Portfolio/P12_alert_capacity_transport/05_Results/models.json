@@ -1,0 +1,166 @@
+{
+ "A_lgb": {
+  "tuning": [
+   {
+    "num_leaves": 15,
+    "min_data_in_leaf": 200,
+    "auc": 0.812745144981888,
+    "trees": 206
+   },
+   {
+    "num_leaves": 31,
+    "min_data_in_leaf": 200,
+    "auc": 0.8142483079275756,
+    "trees": 191
+   },
+   {
+    "num_leaves": 31,
+    "min_data_in_leaf": 1000,
+    "auc": 0.8139716538670132,
+    "trees": 166
+   },
+   {
+    "num_leaves": 63,
+    "min_data_in_leaf": 1000,
+    "auc": 0.8130082371060784,
+    "trees": 100
+   }
+  ],
+  "features": 103
+ },
+ "top_A": {
+  "ICULOS": 0.0874,
+  "labs_total_n": 0.0567,
+  "Lactate_since": 0.0342,
+  "Age": 0.0317,
+  "HospAdmTime": 0.0303,
+  "FiO2_since": 0.0268,
+  "PTT": 0.025,
+  "WBC": 0.0246,
+  "Hgb": 0.0205,
+  "Platelets": 0.0204,
+  "bun_cr": 0.0202,
+  "Creatinine": 0.0198
+ },
+ "auroc_test": {
+  "A_lgb_on_A": 0.8170301423080426,
+  "A_lgb_on_B": 0.7266899227115342,
+  "A_logit_on_A": 0.7229076534791343,
+  "A_logit_on_B": 0.7072338521639905,
+  "A_notiming_on_A": 0.8064947623714663,
+  "A_notiming_on_B": 0.7526620013689105,
+  "B_lgb_on_A": 0.7520823643111194,
+  "B_lgb_on_B": 0.8318272136075905,
+  "B_logit_on_A": 0.6936008960018958,
+  "B_logit_on_B": 0.7223215806944574,
+  "B_notiming_on_A": 0.7465137666073061,
+  "B_notiming_on_B": 0.822317500197055
+ },
+ "A_logit": {
+  "iterations": 20
+ },
+ "A_notiming": {
+  "tuning": [
+   {
+    "num_leaves": 15,
+    "min_data_in_leaf": 200,
+    "auc": 0.7860322306060601,
+    "trees": 125
+   },
+   {
+    "num_leaves": 31,
+    "min_data_in_leaf": 200,
+    "auc": 0.7863202143797529,
+    "trees": 107
+   },
+   {
+    "num_leaves": 31,
+    "min_data_in_leaf": 1000,
+    "auc": 0.7910598649902828,
+    "trees": 158
+   },
+   {
+    "num_leaves": 63,
+    "min_data_in_leaf": 1000,
+    "auc": 0.7916405734831031,
+    "trees": 104
+   }
+  ],
+  "features": 68
+ },
+ "B_lgb": {
+  "tuning": [
+   {
+    "num_leaves": 15,
+    "min_data_in_leaf": 200,
+    "auc": 0.842068350491674,
+    "trees": 74
+   },
+   {
+    "num_leaves": 31,
+    "min_data_in_leaf": 200,
+    "auc": 0.8477085836366749,
+    "trees": 123
+   },
+   {
+    "num_leaves": 31,
+    "min_data_in_leaf": 1000,
+    "auc": 0.84738469173298,
+    "trees": 63
+   },
+   {
+    "num_leaves": 63,
+    "min_data_in_leaf": 1000,
+    "auc": 0.8469442074782078,
+    "trees": 68
+   }
+  ],
+  "features": 103
+ },
+ "top_B": {
+  "ICULOS": 0.0789,
+  "labs_total_n": 0.0607,
+  "HospAdmTime": 0.0488,
+  "WBC": 0.0385,
+  "Creatinine": 0.0269,
+  "Temp_min6": 0.0239,
+  "Age": 0.0239,
+  "PaCO2_since": 0.0231,
+  "Platelets": 0.0231,
+  "bun_cr": 0.0214,
+  "pH_since": 0.0207,
+  "BUN": 0.0199
+ },
+ "B_logit": {
+  "iterations": 17
+ },
+ "B_notiming": {
+  "tuning": [
+   {
+    "num_leaves": 15,
+    "min_data_in_leaf": 200,
+    "auc": 0.8393794015547963,
+    "trees": 38
+   },
+   {
+    "num_leaves": 31,
+    "min_data_in_leaf": 200,
+    "auc": 0.8397914300105952,
+    "trees": 95
+   },
+   {
+    "num_leaves": 31,
+    "min_data_in_leaf": 1000,
+    "auc": 0.8410808340219001,
+    "trees": 87
+   },
+   {
+    "num_leaves": 63,
+    "min_data_in_leaf": 1000,
+    "auc": 0.8384983536429527,
+    "trees": 58
+   }
+  ],
+  "features": 68
+ }
+}

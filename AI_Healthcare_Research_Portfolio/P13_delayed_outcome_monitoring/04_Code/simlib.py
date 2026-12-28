@@ -27,12 +27,12 @@ def maturity_M(proc, lag=5.0):
     return int(max(np.searchsorted(np.cumsum(f),.95) for f in delay_pmfs(proc,lag)))
 
 def simulate(pool, n, lam, seed, proc="event_first", OR=1.0, ramp=0, prev=1.0, casemix=0.0, feed=0.0,
-             vol=1.0, lag2=None, asc2=None, chunk=None, return_patients=False, misspec=True):
+             vol=1.0, lag2=None, asc2=None, chunk=None, return_patients=False, misspec=True, M=None):
     """returns running maximum of each monitor over days TAU..TAU+HOR-1: array (n, len(MON), HOR)"""
     rng=np.random.default_rng(seed); y0,p0=pool["y"].astype(np.int8),pool["p"]
     m=len(p0); cdf=lambda w: np.cumsum(w)/np.sum(w)
     w2=np.exp(casemix*logit(p0))*np.where(y0==1,prev,1.0); c2=cdf(w2); weighted=(casemix!=0 or prev!=1)
-    f1,f0=delay_pmfs(proc,5.0); M=maturity_M(proc)
+    f1,f0=delay_pmfs(proc,5.0); M=M or maturity_M(proc)
     def surv(f1,f0,a1,a0): return 1-a1*np.cumsum(f1), 1-a0*np.cumsum(f0)
     g1,g0=delay_pmfs(proc,0.0)
     variants=[surv(f1,f0,.90,.95),surv(g1,g0,.90,.95),surv(f1,f0,1.,1.)]

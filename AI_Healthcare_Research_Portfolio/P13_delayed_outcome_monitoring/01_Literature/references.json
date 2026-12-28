@@ -2,7 +2,10 @@
  {
   "key": "steiner2000",
   "authors": [
-   "Steiner SH"
+   "Steiner SH",
+   "Cook RJ",
+   "Farewell VT",
+   "Treasure T"
   ],
   "title": "Monitoring surgical performance using risk-adjusted cumulative sum charts",
   "journal": "Biostatistics",
@@ -11,7 +14,8 @@
   "pages": "441-452",
   "doi_or_arxiv": "10.1093/biostatistics/1.4.441",
   "verified": true,
-  "read": "abstract"
+  "read": "abstract",
+  "note": "authors completed from PubMed 12933566 (Crossref lists the first only)"
  },
  {
   "key": "biswas2008",
@@ -41,13 +45,14 @@
   "pages": "444-454",
   "doi_or_arxiv": "10.1002/sim.3788",
   "verified": true,
-  "read": "full"
+  "read": "abstract",
+  "note": "author PDF also read in part: introduction, Table II, efficiency and discussion sections"
  },
  {
   "key": "gandy2010",
   "authors": [
    "Gandy A",
-   "Kvaloy JT",
+   "Kvaløy JT",
    "Bottle A",
    "Zhou F"
   ],
@@ -237,10 +242,11 @@
   "journal": "Circulation",
   "year": 2000,
   "volume": "101",
-  "pages": null,
+  "pages": "e215-e220",
   "doi_or_arxiv": "10.1161/01.cir.101.23.e215",
   "verified": true,
-  "read": "abstract"
+  "read": "abstract",
+  "note": "end page from PubMed 10851218"
  },
  {
   "key": "morris2019",

@@ -1,0 +1,12 @@
+{
+ "A": {
+  "records": 200,
+  "differ_when_future_removed": 0,
+  "differ_when_deliberately_broken": 200
+ },
+ "B": {
+  "records": 200,
+  "differ_when_future_removed": 0,
+  "differ_when_deliberately_broken": 200
+ }
+}

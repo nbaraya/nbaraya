@@ -1,0 +1,66 @@
+{
+ "A_lgb": {
+  "tuning": [
+   {
+    "num_leaves": 15,
+    "min_data_in_leaf": 200,
+    "auc": 0.7963448814981771,
+    "trees": 84
+   },
+   {
+    "num_leaves": 31,
+    "min_data_in_leaf": 200,
+    "auc": 0.7996340010153469,
+    "trees": 107
+   },
+   {
+    "num_leaves": 31,
+    "min_data_in_leaf": 1000,
+    "auc": 0.8004960529381993,
+    "trees": 85
+   },
+   {
+    "num_leaves": 63,
+    "min_data_in_leaf": 1000,
+    "auc": 0.8044243292830144,
+    "trees": 84
+   }
+  ],
+  "features": 103
+ },
+ "auroc_test": {
+  "A_lgb_on_A": 0.8205097854413906,
+  "A_lgb_on_B": 0.7724775077436159,
+  "B_lgb_on_A": 0.7605121674842442,
+  "B_lgb_on_B": 0.8659401764178982
+ },
+ "B_lgb": {
+  "tuning": [
+   {
+    "num_leaves": 15,
+    "min_data_in_leaf": 200,
+    "auc": 0.8281981925050875,
+    "trees": 97
+   },
+   {
+    "num_leaves": 31,
+    "min_data_in_leaf": 200,
+    "auc": 0.8297452074240931,
+    "trees": 79
+   },
+   {
+    "num_leaves": 31,
+    "min_data_in_leaf": 1000,
+    "auc": 0.8374403661065107,
+    "trees": 47
+   },
+   {
+    "num_leaves": 63,
+    "min_data_in_leaf": 1000,
+    "auc": 0.8459042727358052,
+    "trees": 48
+   }
+  ],
+  "features": 103
+ }
+}

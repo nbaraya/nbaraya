@@ -1,0 +1,389 @@
+[
+ {
+  "key": "reiss",
+  "authors": [
+   "Reiss A",
+   "Indlekofer I",
+   "Schmidt P",
+   "Van Laerhoven K"
+  ],
+  "title": "Deep PPG: Large-Scale Heart Rate Estimation with Convolutional Neural Networks",
+  "journal": "Sensors",
+  "year": 2019,
+  "volume": "19",
+  "pages": "3079",
+  "doi_or_arxiv": "10.3390/s19143079",
+  "verified": true,
+  "read": "partial full text (dataset, results tables)"
+ },
+ {
+  "key": "jarchi",
+  "authors": [
+   "Jarchi D",
+   "Casson A"
+  ],
+  "title": "Description of a Database Containing Wrist PPG Signals Recorded during Physical Exercise with Both Accelerometer and Gyroscope Measures of Motion",
+  "journal": "Data",
+  "year": 2016,
+  "volume": "2",
+  "pages": "1",
+  "doi_or_arxiv": "10.3390/data2010001",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "orphanidou",
+  "authors": [
+   "Orphanidou C",
+   "Bonnici T",
+   "Charlton P",
+   "Clifton D",
+   "Vallance D",
+   "Tarassenko L"
+  ],
+  "title": "Signal Quality Indices for the Electrocardiogram and Photoplethysmogram: Derivation and Applications to Wireless Monitoring",
+  "journal": "IEEE Journal of Biomedical and Health Informatics",
+  "year": 2014,
+  "volume": "",
+  "pages": "1-1",
+  "doi_or_arxiv": "10.1109/jbhi.2014.2338351",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "elgendi16",
+  "authors": [
+   "Elgendi M"
+  ],
+  "title": "Optimal Signal Quality Index for Photoplethysmogram Signals",
+  "journal": "Bioengineering",
+  "year": 2016,
+  "volume": "3",
+  "pages": "21",
+  "doi_or_arxiv": "10.3390/bioengineering3040021",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "elgendi13",
+  "authors": [
+   "Elgendi M",
+   "Norton I",
+   "Brearley M",
+   "Abbott D",
+   "Schuurmans D"
+  ],
+  "title": "Systolic Peak Detection in Acceleration Photoplethysmograms Measured from Emergency Responders in Tropical Conditions",
+  "journal": "PLoS ONE",
+  "year": 2013,
+  "volume": "8",
+  "pages": "e76585",
+  "doi_or_arxiv": "10.1371/journal.pone.0076585",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "li",
+  "authors": [
+   "Li Q",
+   "Clifford GD"
+  ],
+  "title": "Dynamic time warping and machine learning for signal quality assessment of pulsatile signals",
+  "journal": "Physiological Measurement",
+  "year": 2012,
+  "volume": "33",
+  "pages": "1491-1501",
+  "doi_or_arxiv": "10.1088/0967-3334/33/9/1491",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "moscato",
+  "authors": [
+   "Moscato S",
+   "Lo Giudice S",
+   "Massaro G",
+   "Chiari L"
+  ],
+  "title": "Wrist Photoplethysmography Signal Quality Assessment for Reliable Heart Rate Estimate and Morphological Analysis",
+  "journal": "Sensors",
+  "year": 2022,
+  "volume": "22",
+  "pages": "5831",
+  "doi_or_arxiv": "10.3390/s22155831",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "bent",
+  "authors": [
+   "Bent B",
+   "Goldstein BA",
+   "Kibbe WA",
+   "Dunn JP"
+  ],
+  "title": "Investigating sources of inaccuracy in wearable optical heart rate sensors",
+  "journal": "npj Digital Medicine",
+  "year": 2020,
+  "volume": "3",
+  "pages": "18",
+  "doi_or_arxiv": "10.1038/s41746-020-0226-6",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "nelson",
+  "authors": [
+   "Nelson BW",
+   "Low CA",
+   "Jacobson N",
+   "Areán P",
+   "Torous J",
+   "Allen NB"
+  ],
+  "title": "Guidelines for wrist-worn consumer wearable assessment of heart rate in biobehavioral research",
+  "journal": "npj Digital Medicine",
+  "year": 2020,
+  "volume": "3",
+  "pages": "90",
+  "doi_or_arxiv": "10.1038/s41746-020-0297-4",
+  "verified": true,
+  "read": "partial full text (data handling)"
+ },
+ {
+  "key": "interlive",
+  "authors": [
+   "Mühlen JM",
+   "Stang J",
+   "Lykke Skovgaard E",
+   "Judice PB",
+   "Molina-Garcia P",
+   "Johnston W",
+   "Sardinha LB",
+   "Ortega FB",
+   "Caulfield B",
+   "Bloch W",
+   "Cheng S",
+   "Ekelund U",
+   "Brønd JC",
+   "Grøntved A",
+   "Schumann M"
+  ],
+  "title": "Recommendations for determining the validity of consumer wearable heart rate devices: expert statement and checklist of the INTERLIVE Network",
+  "journal": "British Journal of Sports Medicine",
+  "year": 2021,
+  "volume": "55",
+  "pages": "767-779",
+  "doi_or_arxiv": "10.1136/bjsports-2020-103148",
+  "verified": true,
+  "read": "partial full text (data handling)"
+ },
+ {
+  "key": "letter",
+  "authors": [
+   "Singh S",
+   "Kaur A"
+  ],
+  "title": "Accuracy-Based Signal Quality Assessment for Wrist-Worn PPG Heart-Rate Sensors in Daily Life",
+  "journal": "IEEE Sensors Letters",
+  "year": 2027,
+  "volume": "11",
+  "pages": "7000304-7000304",
+  "doi_or_arxiv": "10.1109/lsens.2026.3760465",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "clinical",
+  "authors": [
+   "Zhao Y",
+   "Lahdenoja O",
+   "Sandelin J",
+   "Seifizarei S",
+   "Anzanpour A",
+   "Lehto J",
+   "Nuotio J",
+   "Jaakkola J",
+   "Relander A",
+   "Vasankari T",
+   "Airaksinen J",
+   "Kiviniemi T",
+   "Kaisti M",
+   "Koivisto T"
+  ],
+  "title": "Assessing the impact of signal quality on heart rate detection from long-term clinical wrist PPG under varying cardiac rhythms",
+  "journal": "Biomedical Signal Processing and Control",
+  "year": 2026,
+  "volume": "112",
+  "pages": "108688",
+  "doi_or_arxiv": "10.1016/j.bspc.2025.108688",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "hrvmiss",
+  "authors": [
+   "Cajal D",
+   "Hernando D",
+   "Lázaro J",
+   "Laguna P",
+   "Gil E",
+   "Bailón R"
+  ],
+  "title": "Effects of Missing Data on Heart Rate Variability Metrics",
+  "journal": "Sensors",
+  "year": 2022,
+  "volume": "22",
+  "pages": "5774",
+  "doi_or_arxiv": "10.3390/s22155774",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "hrvwatch",
+  "authors": [
+   "Davis-Wilson H",
+   "Hegarty-Craver M",
+   "Gaur P",
+   "Boyce M",
+   "Holt JR",
+   "Preble E",
+   "Eckhoff R",
+   "Li L",
+   "Walls H",
+   "Dausch D",
+   "Temple D"
+  ],
+  "title": "Effects of Missing Data on Heart Rate Variability Measured From A Smartwatch: Exploratory Observational Study",
+  "journal": "JMIR Formative Research",
+  "year": 2025,
+  "volume": "9",
+  "pages": "e53645",
+  "doi_or_arxiv": "10.2196/53645",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "gaps",
+  "authors": [
+   "Collins T",
+   "Woolley SI",
+   "Oniani S",
+   "Pandyan A"
+  ],
+  "title": "Quantifying Missingness in Wearable Heart Rate Recordings",
+  "journal": "Studies in Health Technology and Informatics",
+  "year": 2021,
+  "volume": "",
+  "pages": "",
+  "doi_or_arxiv": "10.3233/shti210352",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "dataloss",
+  "authors": [
+   "Vila G",
+   "Godin C",
+   "Charbonnier S",
+   "Campagne A"
+  ],
+  "title": "Real-Time Quality Index to Control Data Loss in Real-Life Cardiac Monitoring Applications",
+  "journal": "Sensors",
+  "year": 2021,
+  "volume": "21",
+  "pages": "5357",
+  "doi_or_arxiv": "10.3390/s21165357",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "wu",
+  "authors": [
+   "Su YW",
+   "Hao CC",
+   "Liu GR",
+   "Sheu YC",
+   "Wu HT"
+  ],
+  "title": "Reconsider photoplethysmogram signal quality assessment in the free living environment",
+  "journal": "",
+  "year": 2024,
+  "volume": "",
+  "pages": "",
+  "doi_or_arxiv": "10.1101/2024.02.26.24303386",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "ipw",
+  "authors": [
+   "Seaman SR",
+   "White IR"
+  ],
+  "title": "Review of inverse probability weighting for dealing with missing data",
+  "journal": "Statistical Methods in Medical Research",
+  "year": 2011,
+  "volume": "22",
+  "pages": "278-295",
+  "doi_or_arxiv": "10.1177/0962280210395740",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "rubin",
+  "authors": [
+   "RUBIN DB"
+  ],
+  "title": "Inference and missing data",
+  "journal": "Biometrika",
+  "year": 1976,
+  "volume": "63",
+  "pages": "581-592",
+  "doi_or_arxiv": "10.1093/biomet/63.3.581",
+  "verified": true,
+  "read": "record only"
+ },
+ {
+  "key": "physionet",
+  "authors": [
+   "Goldberger AL",
+   "Amaral LAN",
+   "Glass L",
+   "Hausdorff JM",
+   "Ivanov PC",
+   "Mark RG",
+   "Mietus JE",
+   "Moody GB",
+   "Peng CK",
+   "Stanley HE"
+  ],
+  "title": "PhysioBank, PhysioToolkit, and PhysioNet",
+  "journal": "Circulation",
+  "year": 2000,
+  "volume": "101",
+  "pages": "",
+  "doi_or_arxiv": "10.1161/01.cir.101.23.e215",
+  "verified": true,
+  "read": "record only"
+ },
+ {
+  "key": "spama",
+  "authors": [
+   "Salehizadeh S",
+   "Dao D",
+   "Bolkhovsky J",
+   "Cho C",
+   "Mendelson Y",
+   "Chon K"
+  ],
+  "title": "A Novel Time-Varying Spectral Filtering Algorithm for Reconstruction of Motion Artifact Corrupted Heart Rate Signals During Intense Physical Activities Using a Wearable Photoplethysmogram Sensor",
+  "journal": "Sensors",
+  "year": 2015,
+  "volume": "16",
+  "pages": "10",
+  "doi_or_arxiv": "10.3390/s16010010",
+  "verified": true,
+  "read": "abstract"
+ }
+]

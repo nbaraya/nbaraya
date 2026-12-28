@@ -1,0 +1,61 @@
+change,model,labels,chart,oracle,complete,maturity,adjusted,maturity75_posthoc
+none,diabetes,event_first,cusum,9.7 (8.2 to 11.3),9.7 (8.1 to 11.2),11.4 (9.8 to 13.2),9.7 (8.1 to 11.1),10.7 (9.2 to 12.7)
+none,diabetes,event_first,oe,11.3 (9.8 to 12.9),10.2 (8.3 to 12.0),9.8 (8.2 to 11.8),10.8 (9.0 to 12.7),11.1 (8.9 to 12.6)
+none,diabetes,same_delay,cusum,10.1 (8.5 to 12.1),8.8 (7.5 to 10.3),9.7 (8.3 to 11.4),10.3 (8.8 to 11.6),
+none,diabetes,same_delay,oe,9.9 (8.4 to 11.4),9.1 (7.8 to 10.8),10.0 (8.5 to 11.8),9.4 (8.1 to 10.8),
+none,diabetes,event_late,cusum,9.3 (7.9 to 11.1),10.1 (8.2 to 12.1),9.4 (8.1 to 11.2),10.1 (8.5 to 11.8),
+none,diabetes,event_late,oe,9.4 (8.1 to 11.4),10.9 (9.4 to 12.4),10.0 (8.4 to 11.5),11.5 (9.8 to 13.1),
+none,icu,event_first,cusum,11.7 (10.2 to 13.3),9.9 (8.5 to 11.5),10.3 (8.8 to 12.1),10.2 (8.7 to 12.0),
+none,icu,event_first,oe,10.1 (8.6 to 11.8),9.7 (8.4 to 11.4),9.5 (8.0 to 10.9),9.6 (7.9 to 11.4),
+casemix,diabetes,event_first,cusum,5.3 (4.3 to 6.5),8.6 (7.2 to 10.0),6.9 (5.5 to 8.2),6.5 (5.2 to 7.8),
+casemix,diabetes,event_first,oe,2.2 (1.6 to 2.9),2.7 (2.0 to 3.5),4.0 (2.9 to 5.0),3.2 (2.5 to 4.2),
+casemix,icu,event_first,cusum,26.9 (24.4 to 28.9),29.6 (26.8 to 32.6),22.1 (20.0 to 24.6),23.5 (20.9 to 26.1),
+casemix,icu,event_first,oe,0.1 (0.0 to 0.2),0.4 (0.1 to 0.7),1.5 (0.9 to 2.1),0.7 (0.3 to 1.0),
+vol_up,diabetes,event_first,cusum,11.4 (9.7 to 13.5),31.8 (28.9 to 34.2),11.4 (9.6 to 13.1),11.7 (9.9 to 13.5),10.3 (8.6 to 12.3)
+vol_up,diabetes,event_first,oe,2.7 (1.9 to 3.4),11.3 (9.6 to 12.8),3.2 (2.4 to 4.1),2.1 (1.5 to 3.0),4.4 (3.1 to 5.3)
+vol_up,diabetes,same_delay,cusum,13.2 (10.6 to 15.5),12.1 (10.4 to 14.3),12.4 (10.7 to 14.3),14.3 (12.4 to 16.1),
+vol_up,diabetes,same_delay,oe,2.2 (1.5 to 2.9),2.1 (1.5 to 2.9),3.4 (2.5 to 4.5),1.9 (1.3 to 2.6),
+vol_up,diabetes,event_late,cusum,13.0 (11.2 to 14.9),11.6 (9.6 to 13.7),10.9 (9.3 to 13.0),12.4 (10.5 to 14.2),
+vol_up,diabetes,event_late,oe,2.7 (1.9 to 3.5),2.5 (1.8 to 3.2),4.7 (3.5 to 5.6),2.9 (2.1 to 3.7),
+vol_up,icu,event_first,cusum,16.2 (14.0 to 18.0),20.1 (17.8 to 22.4),14.4 (12.2 to 16.3),12.8 (10.6 to 15.0),
+vol_up,icu,event_first,oe,2.6 (2.0 to 3.5),4.5 (3.6 to 5.4),3.5 (2.6 to 4.5),1.9 (1.3 to 2.8),
+vol_down,diabetes,event_first,cusum,7.6 (6.3 to 9.0),6.6 (5.2 to 8.0),7.1 (5.9 to 8.5),6.8 (5.2 to 8.2),7.8 (6.6 to 9.4)
+vol_down,diabetes,event_first,oe,28.0 (25.6 to 30.2),30.2 (27.2 to 33.7),24.9 (22.5 to 27.1),30.5 (28.0 to 33.1),24.1 (21.3 to 26.0)
+vol_down,diabetes,same_delay,cusum,9.2 (7.4 to 10.7),7.5 (6.2 to 9.3),8.5 (7.1 to 10.2),8.0 (6.9 to 9.5),
+vol_down,diabetes,same_delay,oe,29.1 (27.0 to 31.5),30.8 (28.4 to 33.5),26.6 (24.2 to 29.3),31.8 (29.2 to 34.2),
+vol_down,diabetes,event_late,cusum,9.0 (7.5 to 10.5),30.9 (27.8 to 33.7),9.2 (7.8 to 10.8),7.5 (6.4 to 9.1),
+vol_down,diabetes,event_late,oe,26.3 (24.0 to 29.4),39.3 (36.5 to 41.8),23.2 (21.2 to 25.3),37.8 (35.2 to 40.5),
+vol_down,icu,event_first,cusum,8.6 (7.0 to 9.9),7.2 (5.9 to 8.5),8.1 (6.3 to 9.4),7.6 (6.3 to 9.4),
+vol_down,icu,event_first,oe,29.2 (27.1 to 31.8),33.6 (30.6 to 36.4),27.8 (25.2 to 30.0),31.1 (28.0 to 34.7),
+faster,diabetes,event_first,cusum,8.5 (7.1 to 10.1),11.8 (10.0 to 13.9),4.5 (3.5 to 5.7),11.6 (9.8 to 13.7),9.8 (8.1 to 11.5)
+faster,diabetes,event_first,oe,8.1 (6.8 to 9.6),3.6 (2.7 to 4.5),3.8 (2.9 to 4.8),63.3 (60.4 to 66.6),9.8 (8.0 to 11.5)
+faster,diabetes,same_delay,cusum,10.4 (8.8 to 12.1),9.2 (7.8 to 10.7),9.8 (8.4 to 11.6),8.8 (7.4 to 10.3),
+faster,diabetes,same_delay,oe,11.3 (9.6 to 13.0),5.8 (4.6 to 6.9),9.7 (8.2 to 11.1),66.0 (62.8 to 69.0),
+faster,diabetes,event_late,cusum,10.2 (8.3 to 11.7),13.8 (11.2 to 15.8),13.4 (11.8 to 15.5),4.9 (3.8 to 6.2),
+faster,diabetes,event_late,oe,10.0 (8.3 to 11.8),43.5 (40.4 to 46.5),17.6 (15.3 to 19.8),98.8 (98.2 to 99.3),
+faster,icu,event_first,cusum,11.6 (9.8 to 13.2),11.6 (9.8 to 13.4),6.9 (5.5 to 8.2),11.7 (9.8 to 13.9),
+faster,icu,event_first,oe,10.3 (8.6 to 12.1),4.1 (3.1 to 5.1),5.8 (4.6 to 7.4),52.1 (48.8 to 56.0),
+slower,diabetes,event_first,cusum,9.8 (8.3 to 11.3),17.5 (15.6 to 19.6),100.0 (100.0 to 100.0),38.6 (35.3 to 41.9),12.1 (10.4 to 14.3)
+slower,diabetes,event_first,oe,10.8 (9.3 to 12.4),97.8 (97.0 to 98.4),100.0 (100.0 to 100.0),0.5 (0.2 to 0.8),15.2 (13.1 to 16.8)
+slower,diabetes,same_delay,cusum,10.4 (8.5 to 12.5),8.9 (7.5 to 10.5),9.0 (7.6 to 10.3),18.5 (16.2 to 20.3),
+slower,diabetes,same_delay,oe,10.4 (8.5 to 11.8),25.6 (23.4 to 28.0),22.3 (20.2 to 25.1),0.7 (0.4 to 1.1),
+slower,diabetes,event_late,cusum,9.4 (7.8 to 11.1),34.0 (30.9 to 37.4),2.8 (2.1 to 3.5),100.0 (100.0 to 100.0),
+slower,diabetes,event_late,oe,8.8 (7.5 to 10.5),11.2 (9.8 to 12.7),2.7 (1.9 to 3.4),1.8 (1.2 to 2.4),
+slower,icu,event_first,cusum,10.2 (8.3 to 11.5),9.8 (8.2 to 11.6),99.5 (99.1 to 99.8),13.6 (11.6 to 15.6),
+slower,icu,event_first,oe,9.2 (7.8 to 10.6),75.8 (72.8 to 78.5),99.7 (99.5 to 99.9),0.4 (0.1 to 0.7),
+asc_up,diabetes,event_first,cusum,9.7 (8.0 to 11.1),50.4 (47.2 to 53.5),58.1 (54.5 to 61.1),54.4 (50.9 to 57.5),47.4 (44.4 to 51.1)
+asc_up,diabetes,event_first,oe,10.4 (8.6 to 12.0),56.8 (52.8 to 60.8),67.3 (63.6 to 70.0),71.6 (68.9 to 74.2),64.8 (60.4 to 67.2)
+asc_up,diabetes,same_delay,cusum,10.8 (9.1 to 12.6),53.6 (50.5 to 56.8),52.2 (49.5 to 55.2),57.7 (54.9 to 60.6),
+asc_up,diabetes,same_delay,oe,10.8 (9.1 to 12.3),61.2 (58.7 to 63.9),67.2 (64.1 to 70.6),70.3 (67.6 to 72.8),
+asc_up,diabetes,event_late,cusum,9.2 (7.6 to 11.0),49.5 (46.4 to 53.4),39.5 (36.4 to 42.8),46.8 (43.9 to 49.7),
+asc_up,diabetes,event_late,oe,9.0 (7.7 to 10.6),32.2 (28.9 to 35.2),62.5 (59.1 to 65.2),32.6 (30.1 to 36.0),
+asc_up,icu,event_first,cusum,10.4 (8.8 to 12.0),39.3 (36.4 to 42.3),43.9 (40.8 to 46.9),38.4 (35.1 to 41.8),
+asc_up,icu,event_first,oe,10.0 (8.6 to 11.6),24.9 (22.2 to 27.5),32.0 (29.0 to 34.9),52.2 (48.4 to 56.4),
+asc_down,diabetes,event_first,cusum,9.4 (7.7 to 10.8),1.2 (0.8 to 1.7),1.7 (1.1 to 2.4),0.9 (0.5 to 1.3),2.4 (1.7 to 3.1)
+asc_down,diabetes,event_first,oe,10.9 (9.3 to 12.5),0.5 (0.2 to 0.9),1.8 (1.1 to 2.3),0.7 (0.3 to 1.0),2.4 (1.7 to 3.1)
+asc_down,diabetes,same_delay,cusum,11.3 (9.4 to 13.1),0.7 (0.4 to 1.1),1.1 (0.6 to 1.6),1.0 (0.6 to 1.5),
+asc_down,diabetes,same_delay,oe,11.2 (9.4 to 12.6),1.0 (0.6 to 1.6),2.1 (1.5 to 2.9),0.9 (0.5 to 1.3),
+asc_down,diabetes,event_late,cusum,8.5 (7.0 to 10.2),1.9 (1.4 to 2.8),1.9 (1.3 to 2.6),2.3 (1.6 to 3.0),
+asc_down,diabetes,event_late,oe,8.7 (7.2 to 10.5),2.4 (1.7 to 3.0),2.9 (2.1 to 3.7),2.1 (1.5 to 2.9),
+asc_down,icu,event_first,cusum,9.4 (7.8 to 10.7),2.9 (2.2 to 3.7),1.9 (1.2 to 2.5),1.1 (0.7 to 1.7),
+asc_down,icu,event_first,oe,9.9 (8.4 to 11.8),1.7 (1.1 to 2.4),1.8 (1.1 to 2.5),0.6 (0.3 to 1.0),

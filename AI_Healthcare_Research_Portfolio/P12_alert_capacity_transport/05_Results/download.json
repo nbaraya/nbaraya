@@ -1,0 +1,16 @@
+{
+ "A": {
+  "files": 20336,
+  "md5_ok": 20336,
+  "failed": [],
+  "bytes": 131388704,
+  "manifest_sha256": "2be24ef7ad0675477131e8a3e15aa142fa08ce5d4eb2d6a087d0a392f727ea84"
+ },
+ "B": {
+  "files": 20000,
+  "md5_ok": 20000,
+  "failed": [],
+  "bytes": 123668780,
+  "manifest_sha256": "5eee2855e89d86d898226de7049b3d74def58f908ae9fc0d08cabadad1323e1d"
+ }
+}

@@ -60,3 +60,8 @@ One primary contrast. The rest is descriptive with Monte Carlo intervals.
 
 ## Known limitations
 Resampled streams lack seasonality, clustering, repeat patients and clinician response; label process assumed; reference delay model is exactly right by construction (hence misspecification tests); two old public datasets; excess-event direction only.
+
+## Deviations and additions
+1. **2026-12-28, after part A and the ICU results were seen (post hoc).** The 43-day maturity chart raised false alarms in ~100% of streams when labels slowed. We added one exploratory analysis: the same streams with a 75-day maturity window, long enough for ≥95% of labels under the slower process. It is labelled post hoc wherever reported. No prespecified outcome, scenario or limit was changed.
+2. The "outcome-independent delay assumed" misspecification was not run as a separate chart. If S1 = S0 a pending patient contributes log 1 = 0, so that chart is algebraically the complete-case CUSUM (checked numerically in 06_Validation); the complete-case rows report it (the small effect of unequal missingness aside).
+3. **2026-12-28, post hoc.** Dose-response for slower labels (mean lag 7 and 10 days, 2,000 streams each, no deterioration), added during internal review to see whether the 43-day window fails only under a tripled lag. Analytic label-capture fractions were computed to explain the mechanism.

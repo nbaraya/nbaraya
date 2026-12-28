@@ -1,0 +1,51 @@
+{
+ "captured_by_day_43_among_arriving": {
+  "1": {
+   "event": 0.9999999998114915,
+   "nonevent": 0.9999999955758178,
+   "nonevent_by_75": 1.0
+  },
+  "5": {
+   "event": 0.9943699281114613,
+   "nonevent": 0.9582735629650039,
+   "nonevent_by_75": 0.9999965291884628
+  },
+  "7": {
+   "event": 0.9777472733131363,
+   "nonevent": 0.8801571272571108,
+   "nonevent_by_75": 0.9998306785908428
+  },
+  "10": {
+   "event": 0.9330609246481139,
+   "nonevent": 0.7446777341138335,
+   "nonevent_by_75": 0.9970236209656875
+  },
+  "15": {
+   "event": 0.8318137573453654,
+   "nonevent": 0.5565095526614159,
+   "nonevent_by_75": 0.9738336906354199
+  }
+ },
+ "p365": {
+  "7": {
+   "oracle_cusum": 0.096,
+   "complete_cusum": 0.096,
+   "maturity_cusum": 0.336,
+   "adjusted_cusum": 0.0965,
+   "oracle_oe": 0.1145,
+   "complete_oe": 0.2405,
+   "maturity_oe": 0.4545,
+   "adjusted_oe": 0.026
+  },
+  "10": {
+   "oracle_cusum": 0.087,
+   "complete_cusum": 0.1245,
+   "maturity_cusum": 0.9255,
+   "adjusted_cusum": 0.1345,
+   "oracle_oe": 0.098,
+   "complete_oe": 0.601,
+   "maturity_oe": 0.9875,
+   "adjusted_oe": 0.006
+  }
+ }
+}
