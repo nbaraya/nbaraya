@@ -12,4 +12,4 @@
 11. **P12: read Jin and Lee 2026 (doi 10.3390/app16062735) in full**, and judge the 12-hour window and alert budget clinically.
 12. **P05: judge how a missing forecast should be scored**, because the main conclusion depends on it.
 13. **P15: decide whether it stands alone.** Its novelty is modest; the flagging result could instead be folded into P12.
-14. **Consider co-authors**: a cardiologist for P01 and P14, a quality-measurement expert for P07, a statistician for P08 and P13.
+14. **Consider co-authors**: a cardiologist for P01 and P14, a quality-measurement expert for P07, a survey or general statistician for P08, P10 and P13.

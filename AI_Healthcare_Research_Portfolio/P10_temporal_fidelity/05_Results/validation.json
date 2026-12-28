@@ -1,0 +1,74 @@
+{
+ "n": [
+  5101,
+  4635
+ ],
+ "real_contrast": {
+  "check": 0.11963302952508403,
+  "saved": 0.119633,
+  "ok": true
+ },
+ "design_se": {
+  "jackknife": 0.07062309260587844,
+  "bootstrap": 0.06842867767752701,
+  "ratio": 1.0320686443583302,
+  "ok": true
+ },
+ "real_distortion_sep": {
+  "check_mean": 0.02842965324965594,
+  "check_sd": 0.08205102700255656,
+  "saved_mean": 0.006345930817999997,
+  "saved_sd": 0.08638968723109818,
+  "ok": true
+ },
+ "real_distortion_cond": {
+  "check_mean": 0.018755539240280082,
+  "check_sd": 0.08894499278007996,
+  "saved_mean": 0.0011815598599999985,
+  "saved_sd": 0.08376795711013368,
+  "ok": true
+ },
+ "transmission_sep": {
+  "check": 1.0494213788809592,
+  "check_interval": [
+   0.9478663089814604,
+   1.1462390326473202
+  ],
+  "saved": 1.033331026979227,
+  "ok": true
+ },
+ "transmission_cond": {
+  "check": 0.712542380539859,
+  "check_interval": [
+   0.6204069768302727,
+   0.8040287616113038
+  ],
+  "saved": 0.7101108452918575,
+  "ok": true
+ },
+ "quantile_uniform": {
+  "check": 5.75,
+  "truth": 5.75,
+  "ok": true
+ },
+ "population_change_at_0.2": 0.1995171369649169,
+ "perfect_generator": {
+  "transmission": 0.999078876427249,
+  "interval": [
+   0.9298426739238027,
+   1.0689533406349727
+  ],
+  "expected": 1.0,
+  "ok": true
+ },
+ "cycle_blind_generator": {
+  "transmission": 0.005611299515858025,
+  "interval": [
+   -0.05084920654911995,
+   0.061658803538870016
+  ],
+  "expected": 0.0,
+  "ok": true
+ },
+ "all_ok": true
+}

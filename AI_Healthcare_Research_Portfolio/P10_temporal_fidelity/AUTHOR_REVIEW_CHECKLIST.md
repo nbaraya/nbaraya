@@ -1,0 +1,12 @@
+# What you need to check yourself
+- [ ] Read the manuscript in full and be able to explain transmission, distortion, and separate versus conditioned generators without notes.
+- [ ] Decide whether you agree that 2013-2014 and 2017-2018 are comparable for HbA1c, and that 2021-2023 should be excluded. Read the CDC documentation pages.
+- [ ] As a clinician: is a 0.2-point change in the 90th percentile a sensible benchmark? It was chosen by the AI system.
+- [ ] Read Mathur 2024, the RANDS report 2025, Kapar 2026 and Thomas 2022 in full. Check that none already reports a between-cycle contrast.
+- [ ] Read the addenda in `PROTOCOL.md`, especially the two corrected faults, and decide whether you are satisfied with how they were handled.
+- [ ] Rerun `06_Validation/verify.py` and at least one part of `run.py`.
+- [ ] Trace ten numbers through `NUMERICAL_AUDIT.csv`.
+- [ ] Check every reference against its DOI.
+- [ ] Ask a survey statistician to look at the bootstrap and at training on a weighted draw.
+- [ ] Obtain an institutional determination on human-subjects review.
+- [ ] Complete funding, interests, contributions, ORCID and code link.

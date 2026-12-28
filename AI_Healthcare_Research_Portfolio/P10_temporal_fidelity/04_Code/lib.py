@@ -56,7 +56,7 @@ def raowu(d, rng, B):
 # ---------------------------------------------------------------- generators: fit(frame, columns) -> sample(n, rng, given)
 class Cart:
     """Sequential trees: each variable given all earlier ones; draws are observed values from the leaf (minimum leaf 5)."""
-    def __init__(s, order=None, leaf=5, force=()): s.order, s.leaf, s.force = order, leaf, force
+    def __init__(s, order=None, leaf=5, force=(), blind=()): s.order, s.leaf, s.force, s.blind = order, leaf, force, blind
     def X(s, d, cols):
         o = []
         for c in cols:
@@ -69,6 +69,7 @@ class Cart:
         D = {c: d[c].values for c in s.cols}; s.first = D[s.cols[0]]; s.p0 = None if sw is None else sw / sw.sum()
         for i, c in enumerate(s.cols[1:], 1):
             X = s.X(D, s.cols[:i]); y = D[c]
+            if c in s.blind: X[:, 0] = 0          # this variable only: cycle withheld
             if c in s.force:           # this variable only: one tree per cycle (cycle is column 0)
                 s.m.append([Cart(leaf=s.leaf).leaves(X[X[:, 0] == k], y[X[:, 0] == k], c, rng, None if sw is None else sw[X[:, 0] == k]) for k in (0, 1)]); continue
             s.m.append(s.leaves(X, y, c, rng, sw))
@@ -84,6 +85,7 @@ class Cart:
         else: S[s.cols[0]] = rng.choice(s.first, n, p=s.p0)
         for i, c in enumerate(s.cols[1:], 1):
             X = s.X(S, s.cols[:i])
+            if c in s.blind: X[:, 0] = 0
             if isinstance(s.m[i - 1], list):
                 S[c] = np.empty(n)
                 for k in (0, 1): r = X[:, 0] == k; S[c][r] = s.draw(s.m[i - 1][k], X[r], rng)
@@ -100,7 +102,7 @@ class Copula:
         from scipy.stats import norm
         s.c = [c for c in cols if c != "t"]; s.has = "t" in cols; n = len(d); Z = []
         for c in s.c:
-            r = (pd.Series(d[c].values).rank(method="first", ascending=True).values if c not in CAT else (np.argsort(np.argsort(d[c].values + rng.random(n) * .5)) + 1)); Z.append(norm.ppf((r - .5) / n))
+            r = np.empty(n); r[np.lexsort((rng.random(n), d[c].values))] = np.arange(1, n + 1); Z.append(norm.ppf((r - .5) / n))      # ties broken at random
         s.sorted = [np.sort(d[c].values) for c in s.c]; Z = np.column_stack(Z); s.mu = np.zeros((2, len(s.c)))
         if s.has:      # latent mean differs linearly by cycle; margins are shared, as in an ordinary copula with cycle as a column
             t = d["t"].values; s.mu = np.array([Z[t == k].mean(0) for k in (0, 1)]); Z = Z - s.mu[t.astype(int)]

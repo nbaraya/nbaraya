@@ -19,3 +19,9 @@ Written 2026-12-28, before the analysis. **Decision: MODIFY, then PROCEED.** Nov
 **Do not claim.** That synthetic data in general lose trends; that survey-weighted synthesis is new; that shrinkage towards no difference is a new statistical phenomenon.
 
 **What would make it trivial.** If every generator returned the trend in full, or if the loss were visible in any routine check. Both are tested.
+
+## Added after the analysis (2026-12-28)
+- **One further near neighbour** had been seen in the first search but not listed above: arXiv 2603.26913 scores CTGAN and TVAE on preservation of pre-intervention slopes in SHARE panel data. It does not impose a known trend or compare with sampling error in the parts we searched. It is cited.
+- **Was it trivial?** No. Loss occurred in two of three generator types and depended on settings, and usual fidelity measures did not show it.
+- **What the results support as new:** (1) one synthetic copy can add more error to a modest trend than the survey's sampling; (2) the share of a known trend that survives, by design; (3) loss occurs mainly for change that other recorded variables do not carry, seen also in the documented 2005-2008 HbA1c shift; (4) a one-variable repair.
+- **Final decision:** PROCEED as a stand-alone paper. No merger with P08.

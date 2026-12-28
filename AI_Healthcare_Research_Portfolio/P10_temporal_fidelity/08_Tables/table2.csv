@@ -1,0 +1,12 @@
+Generator,Design,0.1 point,0.2 point,0.4 point
+"**Trees, weighted draw (primary)**",Separate,0.98 (0.79 to 1.18),1.03 (0.93 to 1.13),1.02 (0.98 to 1.07)
+,Conditioned,0.63 (0.45 to 0.80),0.71 (0.62 to 0.80),0.79 (0.74 to 0.85)
+"Trees, HbA1c split by cycle",Conditioned,0.97 (0.77 to 1.17),1.01 (0.91 to 1.11),1.01 (0.96 to 1.07)
+"Trees, weighted fit",Separate,1.06 (0.98 to 1.13),1.03 (0.99 to 1.07),1.02 (1.00 to 1.03)
+,Conditioned,0.58 (0.50 to 0.65),0.63 (0.59 to 0.68),0.78 (0.75 to 0.81)
+"Trees, minimum leaf 50",Separate,1.05 (0.87 to 1.23),1.04 (0.95 to 1.14),0.99 (0.94 to 1.04)
+,Conditioned,0.36 (0.19 to 0.53),0.42 (0.34 to 0.51),0.60 (0.54 to 0.65)
+Adversarial forest,Separate,1.03 (0.86 to 1.21),0.95 (0.86 to 1.03),1.02 (0.98 to 1.07)
+,Conditioned,0.83 (0.66 to 1.00),0.90 (0.81 to 0.98),0.88 (0.83 to 0.92)
+Gaussian copula,Separate,0.97 (0.80 to 1.13),1.03 (0.95 to 1.11),1.01 (0.97 to 1.06)
+,Conditioned,0.39 (0.29 to 0.49),0.41 (0.35 to 0.48),0.44 (0.41 to 0.48)

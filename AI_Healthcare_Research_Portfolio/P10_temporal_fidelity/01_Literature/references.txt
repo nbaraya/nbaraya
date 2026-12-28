@@ -1,0 +1,23 @@
+1. Thomas JA, Foraker RE, Zamstein N, Morrow JD, Payne PRO, Wilcox AB, et al. Demonstrating an approach for evaluating synthetic geospatial and temporal epidemiologic data utility: results from analyzing >1.8 million SARS-CoV-2 tests in the United States National COVID Cohort Collaborative (N3C). Journal of the American Medical Informatics Association. 2022;29:1350-1365. https://doi.org/10.1093/jamia/ocac045
+2. Mathur S, Si Y, Reiter JP. Fully Synthetic Data for Complex Surveys. arXiv. 2023. arXiv:2309.09115
+3. Zhang G, Oganyan A, Cai B. Creating synthetic data for complex surveys using the Research and Development Survey - a comparison study. National Center for Health Statistics. 2025. https://doi.org/10.15620/cdc/174586
+4. Almomani A, Chang W, Hwang Y, Kim YM, Kim HJ. Synthetic Data Generation With Incomplete Survey Data Under Informative Sampling. arXiv. 2026. arXiv:2605.31440
+5. Das A, Dipto FA, Anto MS, Rehkopf D, Vala A, Pias TS. CoMedBench: A Multi-Source Benchmark of Synthetic Medical Data Fidelity and Downstream Utility. arXiv. 2026. arXiv:2608.12805
+6. Kuo NI, Gallego B, Jorm L. Synthetic but Not Realistic: The Evaluation Challenge in Generative Modelling for Structured Electronic Medical Records. arXiv. 2026. arXiv:2606.08903
+7. Lee JH, Lee KH. Tail-Aware Prerelease Evaluation Protocol for Synthetic Clinical Data: Methodological Study Across Two Cohorts. JMIR Medical Informatics. 2026;14:e106992. https://doi.org/10.2196/106992
+8. Kapar J, Günther K, Vallis LA, Berger K, Binder N, Brenner H, et al. Can synthetic data reproduce real-world findings in epidemiology? A replication study using adversarial random forests. International Journal of Epidemiology. 2026;55:dyag164. https://doi.org/10.1093/ije/dyag164
+9. Perkonoja K, Auranen K, Virta J. Methods for generating and evaluating synthetic longitudinal patient data: a systematic review. arXiv. 2023. arXiv:2309.12380
+10. Perkonoja K, Movahedi P, Airola A, Auranen K, Virta J. Evaluation metrics for temporal preservation in synthetic longitudinal patient data. arXiv. 2026. arXiv:2602.10643
+11. Petrakos NZ, Moodie EEM, Savy N. A Framework for Generating Realistic Synthetic Tabular Data in a Randomized Controlled Trial Setting. Statistics in Medicine. 2025;44:e70227. https://doi.org/10.1002/sim.70227
+12. Künzel SR, Sekhon JS, Bickel PJ, Yu B. Metalearners for estimating heterogeneous treatment effects using machine learning. Proceedings of the National Academy of Sciences. 2019;116:4156-4165. https://doi.org/10.1073/pnas.1804597116
+13. Grassi P, Molinari R, Seghieri C, Vignoli D. Synthesizing the Counterfactual: A CTGAN-Augmented Causal Evaluation of Palliative Care on Spousal Depression. arXiv. 2026. arXiv:2603.26913
+14. Claudel SE, Verma A. Trends in Prevalence of Diabetes, Pre‐Diabetes, and Cardiometabolic Risk Factor Control Among U.S. Adults, 2013–2023. Diabetes, Obesity and Metabolism. 2026;28:8581-8594. https://doi.org/10.1111/dom.71059
+15. Nowok B, Raab GM, Dibben C. synthpop: Bespoke Creation of Synthetic Data in R. Journal of Statistical Software. 2016;74. https://doi.org/10.18637/jss.v074.i11
+16. Watson DS, Blesch K, Kapar J, Wright MN. Adversarial random forests for density estimation and generative modeling. arXiv. 2022. arXiv:2205.09435
+17. Xu L, Skoularidou M, Cuesta-Infante A, Veeramachaneni K. Modeling Tabular data using Conditional GAN. arXiv. 2019. arXiv:1907.00503
+18. Rao JNK, Wu CFJ. Resampling Inference with Complex Survey Data. Journal of the American Statistical Association. 1988;83:231-241. https://doi.org/10.1080/01621459.1988.10478591
+19. Klein RJ, Schoenborn CA. Age Adjustment Using the 2000 Projected U.S. Population. National Center for Health Statistics. 2001. https://doi.org/10.1037/e583772012-001
+20. Yan C, Yan Y, Wan Z, Zhang Z, Omberg L, Guinney J, et al. A Multifaceted benchmarking of synthetic electronic health record generation models. Nature Communications. 2022;13:7609. https://doi.org/10.1038/s41467-022-35295-1
+21. Drechsler J, Haensch AC. 30 Years of Synthetic Data. Statistical Science. 2024;39:221-242. https://doi.org/10.1214/24-sts927
+22. Raab GM, Nowok B, Dibben C. Practical Data Synthesis for Large Samples. Journal of Privacy and Confidentiality. 2018;7:67-97. https://doi.org/10.29012/jpc.v7i3.407
+23. National Center for Health Statistics. Updated advisory for NHANES hemoglobin A1c (glycohemoglobin) data (revised March 2012). Centers for Disease Control and Prevention. https://www.cdc.gov/nchs/data/nhanes/A1c_webnotice.pdf

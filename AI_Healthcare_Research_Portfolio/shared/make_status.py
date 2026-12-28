@@ -15,7 +15,7 @@ P={
 "11":dict(status="MERGED",result="Combined with P12: same data, model and simulator",next="See P12"),
 "5":dict(status="MERGED",result="Combined with P04: thin alone",next="See P04"),
 "6":dict(status="RETIRED",folder="P06_fhir_csv_phenotypes",result="Already answered on real records: Patterson 2026 (10.1093/jamia/ocag095) compared FHIR and OMOP for 29,512 people. In our trial of 568 synthetic patients no eligibility result changed, and every smaller difference came from three quirks of the export program",next="None. Reopen only with real records held in both formats"),
-"10":dict(status="LITERATURE REVIEW",result="Low priority: crowded field; survey-weighted contrasts are the only distinct part",next="Decide whether it is worth doing"),
+"10":dict(done,folder="P10_temporal_fidelity",result="One synthetic copy added error of 1.27 (separate) or 1.22 (conditioned) survey standard errors to a real HbA1c change; generators given survey round as one column kept 71% of an imposed trend, separate ones all of it",limits="One outcome, ten variables; imposed trend acts on HbA1c alone; shrinkage itself is known from other fields; two coding faults found and corrected after first results",validation="Main results recomputed by the same AI agent with separate code; several secondary analyses not checked separately; not by a person",journal="JAMIA",fees="None expected on the subscription route",targets=["JAMIA","Journal of Biomedical Informatics","Statistics in Medicine"]),
 "4":dict(status="NOT STARTED",result="Screened; viable as one paper with P05",next="Check access and licences of glucose datasets"),
 "9":dict(done,folder="P09_real_data_equivalent",result="Adding 2,500 synthetic patients to 500 real ones did not dependably replace real patients (two results no useful gain, two inconclusive); at one tenth of the weight they were worth about 50 to 180 real patients",limits="Two old public datasets; no neural generator; the low-weight gain was a secondary result",journal="Journal of Biomedical Informatics",fees="JAMIA: open-access charge is optional; others not confirmed",targets=["JAMIA","Journal of Biomedical Informatics","Statistics in Medicine"]),
 "15":dict(status="NOT STARTED",result="Screened; established theory and an old, heavily used dataset",next="Protocol, or fold into another paper"),
@@ -39,7 +39,7 @@ AUTHOR="""# What only you can do
 11. **P12: read Jin and Lee 2026 (doi 10.3390/app16062735) in full**, and judge the 12-hour window and alert budget clinically.
 12. **P05: judge how a missing forecast should be scored**, because the main conclusion depends on it.
 13. **P15: decide whether it stands alone.** Its novelty is modest; the flagging result could instead be folded into P12.
-14. **Consider co-authors**: a cardiologist for P01 and P14, a quality-measurement expert for P07, a statistician for P08 and P13.
+14. **Consider co-authors**: a cardiologist for P01 and P14, a quality-measurement expert for P07, a survey or general statistician for P08, P10 and P13.
 """
 BLOCK="""# Blockers
 | Project | Blocker | What would unblock it |
@@ -49,7 +49,8 @@ BLOCK="""# Blockers
 | P18 | Same, plus cases that a clinician must write or check | Budget and clinical review |
 | P20 | No human reference standard | The author completes the 60-trial form |
 | All | Elsevier, Wiley and BMC author pages block automated reading | The author checks rules and fees |
-| All 11 drafts | Clean single-command reruns reproduced the results, but on the same computer and by the same AI system (P12 with one sixth-decimal difference; P07 reused its Synthea records) | Rerun at least one study on your own computer |
+| P10 | Clean single-command rerun in progress | Finish the rerun |
+| The other 11 drafts | Clean single-command reruns reproduced the results, but on the same computer and by the same AI system (P12 with one sixth-decimal difference; P07 reused its Synthea records) | Rerun at least one study on your own computer |
 """
 DATA="""# Dataset inventory
 Raw data are not redistributed. Each project's `DATA_PROVENANCE.md` has versions, hashes and exclusions.
@@ -60,7 +61,7 @@ Raw data are not redistributed. Each project's `DATA_PROVENANCE.md` has versions
 | [PTB-XL+](https://physionet.org/content/ptb-xl-plus/1.0.1/) | 1.0.1 | P01 | Open, CC BY 4.0 | Algorithms differ in which features they report |
 | [Synthea](https://github.com/synthetichealth/synthea) | See P07 | P07 | Apache 2.0 | Synthetic; not evidence about real patients |
 | [ClinicalTrials.gov](https://clinicaltrials.gov/data-api/api) | Data of 2026-12-22 | P20 | Public | Changes daily; sponsor-entered |
-| [NHANES](https://wwwn.cdc.gov/nchs/nhanes/) | See P08 | P08 | Public | Complex survey design |
+| [NHANES](https://wwwn.cdc.gov/nchs/nhanes/) | See P08 and P10 | P08, P10 | Public | Complex survey design; HbA1c laboratory and instrument changed between some cycles |
 | [PhysioNet 2012](https://physionet.org/content/challenge-2012/1.0.0/) | 1.0.0 | P13 | Open | Record numbers do not give time order |
 | [PhysioNet 2019](https://physionet.org/content/challenge-2019/1.0.0/) | 1.0.0 | P12 | Open | Labels are shifted six hours early |
 | [PPG-DaLiA](https://archive.ics.uci.edu/dataset/495/ppg+dalia) | UCI | P02 | Open, CC BY 4.0 | 15 participants |
@@ -76,7 +77,7 @@ RESUME="""# How to resume
 5. To change status, edit `shared/make_status.py`, run it, then run `python shared/build_master.py`.
 6. Commit a protocol before looking at results.
 """
-LOG=["2026-12-28 00:20 to 00:40 UTC: all 20 questions screened; protocols for P01, P07, P08, P13 and P14 committed before their results","2026-12-28 to 01:25 UTC: P01, P07 and P14 completed to draft","2026-12-28 01:32 UTC: P07 extended with a post hoc test of logic coverage","2026-12-28 01:35 UTC: P04 blocked for lack of long recordings","2026-12-28 01:50 UTC: P20 completed to draft, human check pending","2026-12-28 02:40 UTC: P02 completed to draft; primary result inconclusive","2026-12-28 02:50 UTC: P13 completed to draft; post hoc remedy did not solve the main failure","2026-12-28 03:00 UTC: P12 completed to draft. Lapse: the protocols of P02, P05, P12 and P20 were committed only after some results existed; their order rests on file records, and each paper must say so","2026-12-28 03:12 UTC: P05 completed to draft; P15 started","2026-12-28 03:45 UTC: P08 completed to draft","2026-12-28 04:10 UTC: P15 completed to draft","2026-12-28 04:29 UTC: usage limit reached; agents stopped, resumed 16:49 UTC","2026-12-28 16:52 UTC: P09 completed to draft; P01, P05, P15 reran identically from a clean copy; P01 download script and P14 thread setting fixed; P06 and P10 assessments started","2026-12-28 17:03 UTC: P06 retired after novelty check and trial run"]
+LOG=["2026-12-28 00:20 to 00:40 UTC: all 20 questions screened; protocols for P01, P07, P08, P13 and P14 committed before their results","2026-12-28 to 01:25 UTC: P01, P07 and P14 completed to draft","2026-12-28 01:32 UTC: P07 extended with a post hoc test of logic coverage","2026-12-28 01:35 UTC: P04 blocked for lack of long recordings","2026-12-28 01:50 UTC: P20 completed to draft, human check pending","2026-12-28 02:40 UTC: P02 completed to draft; primary result inconclusive","2026-12-28 02:50 UTC: P13 completed to draft; post hoc remedy did not solve the main failure","2026-12-28 03:00 UTC: P12 completed to draft. Lapse: the protocols of P02, P05, P12 and P20 were committed only after some results existed; their order rests on file records, and each paper must say so","2026-12-28 03:12 UTC: P05 completed to draft; P15 started","2026-12-28 03:45 UTC: P08 completed to draft","2026-12-28 04:10 UTC: P15 completed to draft","2026-12-28 04:29 UTC: usage limit reached; agents stopped, resumed 16:49 UTC","2026-12-28 16:52 UTC: P09 completed to draft; P01, P05, P15 reran identically from a clean copy; P01 download script and P14 thread setting fixed; P06 and P10 assessments started","2026-12-28 17:03 UTC: P06 retired after novelty check and trial run","2026-12-28 20:15 UTC: clean single-command reruns of all first 11 drafts finished; no published number changed","2026-12-28 20:20 UTC: P10 completed to draft"]
 for k in ("2","20"): P[k]["protocol"]="Written before results by our own record; entered version control after results existed"
 exec(open(H+"/status_updates.py").read()) if os.path.exists(H+"/status_updates.py") else None
 json.dump(dict(projects=P,log=LOG if "LOG" in globals() else [],author_actions=AUTHOR,blockers=BLOCK,datasets=DATA,resume=RESUME),open(H+"/status.json","w"),indent=1)
