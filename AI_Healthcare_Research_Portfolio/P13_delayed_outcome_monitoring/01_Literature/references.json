@@ -1,0 +1,359 @@
+[
+ {
+  "key": "steiner2000",
+  "authors": [
+   "Steiner SH"
+  ],
+  "title": "Monitoring surgical performance using risk-adjusted cumulative sum charts",
+  "journal": "Biostatistics",
+  "year": 2000,
+  "volume": "1",
+  "pages": "441-452",
+  "doi_or_arxiv": "10.1093/biostatistics/1.4.441",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "biswas2008",
+  "authors": [
+   "Biswas P",
+   "Kalbfleisch JD"
+  ],
+  "title": "A risk‐adjusted CUSUM in continuous time based on the Cox model",
+  "journal": "Statistics in Medicine",
+  "year": 2008,
+  "volume": "27",
+  "pages": "3382-3406",
+  "doi_or_arxiv": "10.1002/sim.3216",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "steinerjones2010",
+  "authors": [
+   "Steiner SH",
+   "Jones M"
+  ],
+  "title": "Risk‐adjusted survival time monitoring with an updating exponentially weighted moving average (EWMA) control chart",
+  "journal": "Statistics in Medicine",
+  "year": 2010,
+  "volume": "29",
+  "pages": "444-454",
+  "doi_or_arxiv": "10.1002/sim.3788",
+  "verified": true,
+  "read": "full"
+ },
+ {
+  "key": "gandy2010",
+  "authors": [
+   "Gandy A",
+   "Kvaloy JT",
+   "Bottle A",
+   "Zhou F"
+  ],
+  "title": "Risk-adjusted monitoring of time to event",
+  "journal": "Biometrika",
+  "year": 2010,
+  "volume": "97",
+  "pages": "375-388",
+  "doi_or_arxiv": "10.1093/biomet/asq004",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "rasmussen2018",
+  "authors": [
+   "Rasmussen TB",
+   "Pilgaard Ulrichsen S",
+   "Nørgaard M"
+  ],
+  "title": "Use of risk-adjusted CUSUM charts to monitor 30-day mortality in Danish hospitals",
+  "journal": "Clinical Epidemiology",
+  "year": 2018,
+  "volume": "Volume 10",
+  "pages": "445-456",
+  "doi_or_arxiv": "10.2147/clep.s157162",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "noufaily2016",
+  "authors": [
+   "Noufaily A",
+   "Farrington P",
+   "Garthwaite P",
+   "Enki DG",
+   "Andrews N",
+   "Charlett A"
+  ],
+  "title": "Detection of Infectious Disease Outbreaks From Laboratory Data With Reporting Delays",
+  "journal": "Journal of the American Statistical Association",
+  "year": 2016,
+  "volume": "111",
+  "pages": "488-499",
+  "doi_or_arxiv": "10.1080/01621459.2015.1119047",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "salmon2015",
+  "authors": [
+   "Salmon M",
+   "Schumacher D",
+   "Stark K",
+   "Höhle M"
+  ],
+  "title": "Bayesian outbreak detection in the presence of reporting delays",
+  "journal": "Biometrical Journal",
+  "year": 2015,
+  "volume": "57",
+  "pages": "1051-1067",
+  "doi_or_arxiv": "10.1002/bimj.201400159",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "davis2017",
+  "authors": [
+   "Davis SE",
+   "Lasko TA",
+   "Chen G",
+   "Siew ED",
+   "Matheny ME"
+  ],
+  "title": "Calibration drift in regression and machine learning models for acute kidney injury",
+  "journal": "Journal of the American Medical Informatics Association",
+  "year": 2017,
+  "volume": "24",
+  "pages": "1052-1061",
+  "doi_or_arxiv": "10.1093/jamia/ocx030",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "davis2020",
+  "authors": [
+   "Davis SE",
+   "Greevy RA",
+   "Lasko TA",
+   "Walsh CG",
+   "Matheny ME"
+  ],
+  "title": "Detection of calibration drift in clinical prediction models to inform model updating",
+  "journal": "Journal of Biomedical Informatics",
+  "year": 2020,
+  "volume": "112",
+  "pages": "103611",
+  "doi_or_arxiv": "10.1016/j.jbi.2020.103611",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "feng2022",
+  "authors": [
+   "Feng J",
+   "Phillips RV",
+   "Malenica I",
+   "Bishara A",
+   "Hubbard AE",
+   "Celi LA",
+   "Pirracchio R"
+  ],
+  "title": "Clinical artificial intelligence quality improvement: towards continual monitoring and updating of AI algorithms in healthcare",
+  "journal": "npj Digital Medicine",
+  "year": 2022,
+  "volume": "5",
+  "pages": "66",
+  "doi_or_arxiv": "10.1038/s41746-022-00611-y",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "feng2025",
+  "authors": [
+   "Feng J",
+   "Xia F",
+   "Singh K",
+   "Pirracchio R"
+  ],
+  "title": "Not All Clinical AI Monitoring Systems Are Created Equal: Review and Recommendations",
+  "journal": "NEJM AI",
+  "year": 2025,
+  "volume": "2",
+  "pages": null,
+  "doi_or_arxiv": "10.1056/aira2400657",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "chapelle2014",
+  "authors": [
+   "Chapelle O"
+  ],
+  "title": "Modeling delayed feedback in display advertising",
+  "journal": "Proceedings of the 20th ACM SIGKDD international conference on Knowledge discovery and data mining",
+  "year": 2014,
+  "volume": null,
+  "pages": "1097-1105",
+  "doi_or_arxiv": "10.1145/2623330.2623634",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "strack2014",
+  "authors": [
+   "Strack B",
+   "DeShazo JP",
+   "Gennings C",
+   "Olmo JL",
+   "Ventura S",
+   "Cios KJ",
+   "Clore JN"
+  ],
+  "title": "Impact of HbA1c Measurement on Hospital Readmission Rates: Analysis of 70,000 Clinical Database Patient Records",
+  "journal": "BioMed Research International",
+  "year": 2014,
+  "volume": "2014",
+  "pages": "1-11",
+  "doi_or_arxiv": "10.1155/2014/781670",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "goldberger2000",
+  "authors": [
+   "Goldberger AL",
+   "Amaral LAN",
+   "Glass L",
+   "Hausdorff JM",
+   "Ivanov PC",
+   "Mark RG",
+   "Mietus JE",
+   "Moody GB",
+   "Peng C",
+   "Stanley HE"
+  ],
+  "title": "PhysioBank, PhysioToolkit, and PhysioNet",
+  "journal": "Circulation",
+  "year": 2000,
+  "volume": "101",
+  "pages": null,
+  "doi_or_arxiv": "10.1161/01.cir.101.23.e215",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "morris2019",
+  "authors": [
+   "Morris TP",
+   "White IR",
+   "Crowther MJ"
+  ],
+  "title": "Using simulation studies to evaluate statistical methods",
+  "journal": "Statistics in Medicine",
+  "year": 2019,
+  "volume": "38",
+  "pages": "2074-2102",
+  "doi_or_arxiv": "10.1002/sim.8086",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "yin2026",
+  "authors": [
+   "Aaron Ontoyin Yin",
+   "Kelvin Amoaba",
+   "Zakari Salifu",
+   "Yigit Ihlamur",
+   "Fuat Alican",
+   "Ben Griffin"
+  ],
+  "title": "Drift or Immaturity? Correcting for Maturity Matters; Learning a Young Cohort's Own Speed Rarely Helps",
+  "journal": "arXiv preprint",
+  "year": 2026,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:2611.34991",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "solozobov2026",
+  "authors": [
+   "Oleg Solozobov"
+  ],
+  "title": "Evidence Sufficiency Under Delayed Ground Truth: Proxy Monitoring for Risk Decision Systems",
+  "journal": "arXiv preprint",
+  "year": 2026,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:2604.15740",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "dong2026",
+  "authors": [
+   "Zhe Dong"
+  ],
+  "title": "When Early Offline Evaluation Rejects Better Conversion Models",
+  "journal": "arXiv preprint",
+  "year": 2026,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:2612.13650",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "fengcmi2022",
+  "authors": [
+   "Jean Feng",
+   "Alexej Gossmann",
+   "Gene Pennello",
+   "Nicholas Petrick",
+   "Berkman Sahiner",
+   "Romain Pirracchio"
+  ],
+  "title": "Monitoring machine learning (ML)-based risk prediction algorithms in the presence of confounding medical interventions",
+  "journal": "arXiv preprint",
+  "year": 2022,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:2211.09781",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "prati2026",
+  "authors": [
+   "Ronaldo C. Prati",
+   "Elaine Ribeiro de Faria"
+  ],
+  "title": "A Temporal Algebraic Framework for Data Stream Evaluation Under Delayed Labels and Distribution Shifts",
+  "journal": "arXiv preprint",
+  "year": 2026,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:2611.21914",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "franck2025",
+  "authors": [
+   "Christopher T. Franck",
+   "Anne R. Driscoll",
+   "Zoe Szajnfarber",
+   "William H. Woodall"
+  ],
+  "title": "Monitoring the calibration of probability forecasts with an application to concept drift detection involving image classification",
+  "journal": "arXiv preprint",
+  "year": 2025,
+  "volume": null,
+  "pages": null,
+  "doi_or_arxiv": "arXiv:2510.25573",
+  "verified": true,
+  "read": "abstract"
+ }
+]
