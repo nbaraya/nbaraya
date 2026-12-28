@@ -41,7 +41,7 @@ Updated 2026-12-28. Not submission-ready.
 
 Hashes and licence notes (to be confirmed by the author) are in `03_Data/DATA_PROVENANCE.md`. Raw data and patient-level predictions are not stored here.
 
-**Record numbers are not dates.** Every date, delay, missing label and deterioration in this study is simulated. In `run_all.sh`, the UCI download address was not tested; the zip used here came from a shared project download.
+**Record numbers are not dates.** Every date, delay, missing label and deterioration in this study is simulated. The original analysis used a zip from a shared project download; the clean rerun on 2026-12-28 downloaded both datasets again through `run_all.sh` and gave the same results.
 === STATISTICAL_ANALYSIS_PLAN.md
 # Statistical analysis plan
 Fixed in `PROTOCOL.md`, committed before any stream was simulated. Internal; not publicly preregistered.
@@ -71,7 +71,7 @@ P13_TMP=/scratch/dir sh run_all.sh
 | 06_manuscript.py | Manuscript, supplement, NUMERICAL_AUDIT.csv |
 | 06_Validation/*.py | Checks |
 
-Seeds come from scenario names. The steps were run one by one; `run_all.sh` has not been run as a single command from an empty folder.
+Seeds come from scenario names. `run_all.sh` was run as a single command on 2026-12-28 from a fresh copy with a newly installed environment and the saved results deleted, including the downloads and all simulations. Every result value matched (relative tolerance 1e-6), and the manuscript text was identical. It ran on the same computer, by the same AI system.
 === VALIDATION_REPORT.md
 # P13 validation report (2026-12-28)
 All checks were written and run by the same AI system that wrote the analysis. This is not a check by a second person.

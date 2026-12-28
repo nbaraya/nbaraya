@@ -14,4 +14,4 @@ P13_TMP=/scratch/dir sh run_all.sh
 | 06_manuscript.py | Manuscript, supplement, NUMERICAL_AUDIT.csv |
 | 06_Validation/*.py | Checks |
 
-Seeds come from scenario names. The steps were run one by one; `run_all.sh` has not been run as a single command from an empty folder.
+Seeds come from scenario names. `run_all.sh` was run as a single command on 2026-12-28 from a fresh copy with a newly installed environment and the saved results deleted, including the downloads and all simulations. Every result value matched (relative tolerance 1e-6), and the manuscript text was identical. It ran on the same computer, by the same AI system.

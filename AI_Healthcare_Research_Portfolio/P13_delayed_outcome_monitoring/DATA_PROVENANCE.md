@@ -6,4 +6,4 @@
 
 Hashes and licence notes (to be confirmed by the author) are in `03_Data/DATA_PROVENANCE.md`. Raw data and patient-level predictions are not stored here.
 
-**Record numbers are not dates.** Every date, delay, missing label and deterioration in this study is simulated. In `run_all.sh`, the UCI download address was not tested; the zip used here came from a shared project download.
+**Record numbers are not dates.** Every date, delay, missing label and deterioration in this study is simulated. The original analysis used a zip from a shared project download; the clean rerun on 2026-12-28 downloaded both datasets again through `run_all.sh` and gave the same results.
