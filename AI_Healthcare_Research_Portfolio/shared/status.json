@@ -111,9 +111,10 @@
    ]
   },
   "6": {
-   "status": "LITERATURE REVIEW",
-   "result": "Low priority: findings might describe only Synthea's exporters",
-   "next": "Decide whether it is worth doing"
+   "status": "RETIRED",
+   "folder": "P06_fhir_csv_phenotypes",
+   "result": "Already answered on real records: Patterson 2026 (10.1093/jamia/ocag095) compared FHIR and OMOP for 29,512 people. In our trial of 568 synthetic patients no eligibility result changed, and every smaller difference came from three quirks of the export program",
+   "next": "None. Reopen only with real records held in both formats"
   },
   "10": {
    "status": "LITERATURE REVIEW",
@@ -279,7 +280,8 @@
   "2026-12-28 03:45 UTC: P08 completed to draft",
   "2026-12-28 04:10 UTC: P15 completed to draft",
   "2026-12-28 04:29 UTC: usage limit reached; agents stopped, resumed 16:49 UTC",
-  "2026-12-28 16:52 UTC: P09 completed to draft; P01, P05, P15 reran identically from a clean copy; P01 download script and P14 thread setting fixed; P06 and P10 assessments started"
+  "2026-12-28 16:52 UTC: P09 completed to draft; P01, P05, P15 reran identically from a clean copy; P01 download script and P14 thread setting fixed; P06 and P10 assessments started",
+  "2026-12-28 17:03 UTC: P06 retired after novelty check and trial run"
  ],
  "author_actions": "# What only you can do\n1. **Read and check each paper you intend to submit**, using its `AUTHOR_REVIEW_CHECKLIST.md`. Start with `AUTHOR_BRIEF.md`, which explains the paper in plain language. No person has checked any result; every \"independent\" check was done by AI or by separate code.\n2. **P20: fill in `06_Validation/blinded_form.csv` for 60 trials before opening the key.** The paper cannot be submitted without it.\n3. **P07: read the Cypress user guide** and one measure's test patients.\n4. **Closest papers: read them in full.** Many were compared from abstracts only.\n5. **Ask the university's research office (IRB)** whether work on public de-identified data needs a determination. Nothing here claims an approval or exemption.\n6. **Fill in the statements** on ethics, funding, competing interests, contributions, ORCID and the code link. They are marked `[AUTHOR TO CONFIRM]`.\n7. **Confirm journal rules and fees** on the journal's site (see `PUBLICATION_STRATEGY.md`).\n8. **Decide on a language-model budget** for P16, P18 and P19. Nothing has been spent.\n9. **P02: read Singh and Kaur (doi 10.1109/lsens.2026.3760465) in full.** It uses the same data; only the abstract was read.\n10. **P13: judge whether the assumed reporting delays are realistic**, ideally with time-stamped outcomes from a hospital.\n11. **P12: read Jin and Lee 2026 (doi 10.3390/app16062735) in full**, and judge the 12-hour window and alert budget clinically.\n12. **P05: judge how a missing forecast should be scored**, because the main conclusion depends on it.\n13. **P15: decide whether it stands alone.** Its novelty is modest; the flagging result could instead be folded into P12.\n14. **Consider co-authors**: a cardiologist for P01 and P14, a quality-measurement expert for P07, a statistician for P08 and P13.\n",
  "blockers": "# Blockers\n| Project | Blocker | What would unblock it |\n|---|---|---|\n| P04 | Public glucose datasets are too short: about 2, 7 and 10 days per patient in three main sets ([GlucoBench paper](https://arxiv.org/abs/2410.05780)) | An open dataset with months of data per patient |\n| P16, P19 | No authorised access to several language models | A budget approved by the author |\n| P18 | Same, plus cases that a clinician must write or check | Budget and clinical review |\n| P20 | No human reference standard | The author completes the 60-trial form |\n| All | Elsevier, Wiley and BMC author pages block automated reading | The author checks rules and fees |\n| All | The single run command was not tested from an empty folder | One full rerun per project |\n",

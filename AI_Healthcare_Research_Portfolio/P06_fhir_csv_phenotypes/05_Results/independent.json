@@ -1,0 +1,91 @@
+{
+ "UTC": {
+  "fhir_time_offsets": {
+   "+00:00": 8551
+  },
+  "class_pairs": {
+   "ambulatory->AMB": 49109,
+   "emergency->EMER": 4075,
+   "home->HH": 219,
+   "hospice->HH": 76,
+   "inpatient->IMP": 695,
+   "outpatient->AMB": 11728,
+   "snf->IMP": 316,
+   "urgentcare->AMB": 2484,
+   "virtual->VR": 171,
+   "wellness->AMB": 22928
+  },
+  "encounter_dates_differing_if_first_10_characters_used": [
+   0,
+   91801
+  ],
+  "metformin_requests_with_any_end_field_in_fhir": 0,
+  "2026-01-01": {
+   "a1c_csv_ge7_fhir_lt7": 3,
+   "a1c_fhir_values": [
+    6.97,
+    6.98,
+    6.99
+   ],
+   "snf_only_patients": 1,
+   "metformin_active_blank_stop": 26,
+   "metformin_active_by_interval": 26
+  },
+  "2025-01-01": {
+   "a1c_csv_ge7_fhir_lt7": 3,
+   "a1c_fhir_values": [
+    6.97,
+    6.98,
+    6.99
+   ],
+   "snf_only_patients": 3,
+   "metformin_active_blank_stop": 9,
+   "metformin_active_by_interval": 26
+  }
+ },
+ "New_York": {
+  "fhir_time_offsets": {
+   "-04:00": 5387,
+   "-05:00": 3164
+  },
+  "class_pairs": {
+   "ambulatory->AMB": 49109,
+   "emergency->EMER": 4075,
+   "home->HH": 219,
+   "hospice->HH": 76,
+   "inpatient->IMP": 695,
+   "outpatient->AMB": 11728,
+   "snf->IMP": 316,
+   "urgentcare->AMB": 2484,
+   "virtual->VR": 171,
+   "wellness->AMB": 22928
+  },
+  "encounter_dates_differing_if_first_10_characters_used": [
+   15766,
+   91801
+  ],
+  "metformin_requests_with_any_end_field_in_fhir": 0,
+  "2026-01-01": {
+   "a1c_csv_ge7_fhir_lt7": 3,
+   "a1c_fhir_values": [
+    6.97,
+    6.98,
+    6.99
+   ],
+   "snf_only_patients": 1,
+   "metformin_active_blank_stop": 26,
+   "metformin_active_by_interval": 26
+  },
+  "2025-01-01": {
+   "a1c_csv_ge7_fhir_lt7": 3,
+   "a1c_fhir_values": [
+    6.97,
+    6.98,
+    6.99
+   ],
+   "snf_only_patients": 3,
+   "metformin_active_blank_stop": 9,
+   "metformin_active_by_interval": 26
+  }
+ }
+}

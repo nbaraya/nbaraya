@@ -1,0 +1,422 @@
+{
+ "UTC|2026-01-01": {
+  "patients": 568,
+  "naive": {
+   "n_positive": {
+    "age:csv": 374,
+    "age:fhir": 374,
+    "diabetes:csv": 49,
+    "diabetes:fhir": 49,
+    "hypertension:csv": 134,
+    "hypertension:fhir": 134,
+    "a1c:csv": 7,
+    "a1c:fhir": 4,
+    "egfr:csv": 559,
+    "egfr:fhir": 559,
+    "sbp:csv": 37,
+    "sbp:fhir": 37,
+    "metformin:csv": 26,
+    "metformin:fhir": 26,
+    "no_inpatient:csv": 556,
+    "no_inpatient:fhir": 555,
+    "outpatient:csv": 472,
+    "outpatient:fhir": 472,
+    "SCREEN_diabetes:csv": 1,
+    "SCREEN_diabetes:fhir": 1,
+    "SCREEN_hypertension:csv": 9,
+    "SCREEN_hypertension:fhir": 9
+   },
+   "disagree": {
+    "a1c": 3,
+    "no_inpatient": 1
+   }
+  },
+  "harmonised": {
+   "n_positive": {
+    "age:csv": 374,
+    "age:fhir": 374,
+    "diabetes:csv": 49,
+    "diabetes:fhir": 49,
+    "hypertension:csv": 134,
+    "hypertension:fhir": 134,
+    "a1c:csv": 7,
+    "a1c:fhir": 7,
+    "egfr:csv": 559,
+    "egfr:fhir": 559,
+    "sbp:csv": 37,
+    "sbp:fhir": 37,
+    "metformin:csv": 26,
+    "metformin:fhir": 26,
+    "no_inpatient:csv": 555,
+    "no_inpatient:fhir": 555,
+    "outpatient:csv": 472,
+    "outpatient:fhir": 472,
+    "SCREEN_diabetes:csv": 1,
+    "SCREEN_diabetes:fhir": 1,
+    "SCREEN_hypertension:csv": 9,
+    "SCREEN_hypertension:fhir": 9
+   },
+   "disagree": {}
+  },
+  "only": {
+   "utc_dates": {
+    "a1c": 3,
+    "no_inpatient": 1
+   },
+   "status_as_of_index": {
+    "a1c": 3,
+    "no_inpatient": 1
+   },
+   "resolve_medication_reference": {
+    "a1c": 3,
+    "no_inpatient": 1
+   },
+   "snf_as_inpatient": {
+    "a1c": 3
+   },
+   "round_results": {
+    "no_inpatient": 1
+   }
+  },
+  "all_but": {
+   "utc_dates": {},
+   "status_as_of_index": {},
+   "resolve_medication_reference": {},
+   "snf_as_inpatient": {
+    "no_inpatient": 1
+   },
+   "round_results": {
+    "a1c": 3
+   }
+  },
+  "metformin_requests_by_reference": 0,
+  "metformin_requests": 1645
+ },
+ "UTC|2025-01-01": {
+  "patients": 568,
+  "naive": {
+   "n_positive": {
+    "age:csv": 378,
+    "age:fhir": 378,
+    "diabetes:csv": 49,
+    "diabetes:fhir": 49,
+    "hypertension:csv": 129,
+    "hypertension:fhir": 129,
+    "a1c:csv": 7,
+    "a1c:fhir": 4,
+    "egfr:csv": 557,
+    "egfr:fhir": 557,
+    "sbp:csv": 26,
+    "sbp:fhir": 26,
+    "metformin:csv": 9,
+    "metformin:fhir": 9,
+    "no_inpatient:csv": 559,
+    "no_inpatient:fhir": 556,
+    "outpatient:csv": 462,
+    "outpatient:fhir": 462,
+    "SCREEN_diabetes:csv": 0,
+    "SCREEN_diabetes:fhir": 0,
+    "SCREEN_hypertension:csv": 4,
+    "SCREEN_hypertension:fhir": 4
+   },
+   "disagree": {
+    "no_inpatient": 3,
+    "a1c": 3
+   }
+  },
+  "harmonised": {
+   "n_positive": {
+    "age:csv": 378,
+    "age:fhir": 378,
+    "diabetes:csv": 49,
+    "diabetes:fhir": 49,
+    "hypertension:csv": 129,
+    "hypertension:fhir": 129,
+    "a1c:csv": 7,
+    "a1c:fhir": 7,
+    "egfr:csv": 557,
+    "egfr:fhir": 557,
+    "sbp:csv": 26,
+    "sbp:fhir": 26,
+    "metformin:csv": 26,
+    "metformin:fhir": 9,
+    "no_inpatient:csv": 556,
+    "no_inpatient:fhir": 556,
+    "outpatient:csv": 462,
+    "outpatient:fhir": 462,
+    "SCREEN_diabetes:csv": 2,
+    "SCREEN_diabetes:fhir": 0,
+    "SCREEN_hypertension:csv": 4,
+    "SCREEN_hypertension:fhir": 4
+   },
+   "disagree": {
+    "metformin": 17,
+    "SCREEN_diabetes": 2
+   }
+  },
+  "only": {
+   "utc_dates": {
+    "no_inpatient": 3,
+    "a1c": 3
+   },
+   "status_as_of_index": {
+    "no_inpatient": 3,
+    "metformin": 17,
+    "SCREEN_diabetes": 2,
+    "a1c": 3
+   },
+   "resolve_medication_reference": {
+    "no_inpatient": 3,
+    "a1c": 3
+   },
+   "snf_as_inpatient": {
+    "a1c": 3
+   },
+   "round_results": {
+    "no_inpatient": 3
+   }
+  },
+  "all_but": {
+   "utc_dates": {
+    "metformin": 17,
+    "SCREEN_diabetes": 2
+   },
+   "status_as_of_index": {},
+   "resolve_medication_reference": {
+    "metformin": 17,
+    "SCREEN_diabetes": 2
+   },
+   "snf_as_inpatient": {
+    "no_inpatient": 3,
+    "metformin": 17,
+    "SCREEN_diabetes": 2
+   },
+   "round_results": {
+    "metformin": 17,
+    "SCREEN_diabetes": 2,
+    "a1c": 3
+   }
+  },
+  "metformin_requests_by_reference": 0,
+  "metformin_requests": 1645
+ },
+ "New_York|2026-01-01": {
+  "patients": 568,
+  "naive": {
+   "n_positive": {
+    "age:csv": 374,
+    "age:fhir": 374,
+    "diabetes:csv": 49,
+    "diabetes:fhir": 49,
+    "hypertension:csv": 134,
+    "hypertension:fhir": 134,
+    "a1c:csv": 7,
+    "a1c:fhir": 4,
+    "egfr:csv": 559,
+    "egfr:fhir": 559,
+    "sbp:csv": 37,
+    "sbp:fhir": 37,
+    "metformin:csv": 26,
+    "metformin:fhir": 26,
+    "no_inpatient:csv": 556,
+    "no_inpatient:fhir": 555,
+    "outpatient:csv": 472,
+    "outpatient:fhir": 472,
+    "SCREEN_diabetes:csv": 1,
+    "SCREEN_diabetes:fhir": 1,
+    "SCREEN_hypertension:csv": 9,
+    "SCREEN_hypertension:fhir": 9
+   },
+   "disagree": {
+    "a1c": 3,
+    "no_inpatient": 1
+   }
+  },
+  "harmonised": {
+   "n_positive": {
+    "age:csv": 374,
+    "age:fhir": 374,
+    "diabetes:csv": 49,
+    "diabetes:fhir": 49,
+    "hypertension:csv": 134,
+    "hypertension:fhir": 134,
+    "a1c:csv": 7,
+    "a1c:fhir": 7,
+    "egfr:csv": 559,
+    "egfr:fhir": 559,
+    "sbp:csv": 37,
+    "sbp:fhir": 37,
+    "metformin:csv": 26,
+    "metformin:fhir": 26,
+    "no_inpatient:csv": 555,
+    "no_inpatient:fhir": 555,
+    "outpatient:csv": 472,
+    "outpatient:fhir": 472,
+    "SCREEN_diabetes:csv": 1,
+    "SCREEN_diabetes:fhir": 1,
+    "SCREEN_hypertension:csv": 9,
+    "SCREEN_hypertension:fhir": 9
+   },
+   "disagree": {}
+  },
+  "only": {
+   "utc_dates": {
+    "a1c": 3,
+    "no_inpatient": 1
+   },
+   "status_as_of_index": {
+    "a1c": 3,
+    "no_inpatient": 1
+   },
+   "resolve_medication_reference": {
+    "a1c": 3,
+    "no_inpatient": 1
+   },
+   "snf_as_inpatient": {
+    "a1c": 3
+   },
+   "round_results": {
+    "no_inpatient": 1
+   }
+  },
+  "all_but": {
+   "utc_dates": {},
+   "status_as_of_index": {},
+   "resolve_medication_reference": {},
+   "snf_as_inpatient": {
+    "no_inpatient": 1
+   },
+   "round_results": {
+    "a1c": 3
+   }
+  },
+  "metformin_requests_by_reference": 0,
+  "metformin_requests": 1645
+ },
+ "New_York|2025-01-01": {
+  "patients": 568,
+  "naive": {
+   "n_positive": {
+    "age:csv": 378,
+    "age:fhir": 378,
+    "diabetes:csv": 49,
+    "diabetes:fhir": 49,
+    "hypertension:csv": 129,
+    "hypertension:fhir": 129,
+    "a1c:csv": 7,
+    "a1c:fhir": 4,
+    "egfr:csv": 557,
+    "egfr:fhir": 557,
+    "sbp:csv": 26,
+    "sbp:fhir": 26,
+    "metformin:csv": 9,
+    "metformin:fhir": 9,
+    "no_inpatient:csv": 559,
+    "no_inpatient:fhir": 556,
+    "outpatient:csv": 462,
+    "outpatient:fhir": 462,
+    "SCREEN_diabetes:csv": 0,
+    "SCREEN_diabetes:fhir": 0,
+    "SCREEN_hypertension:csv": 4,
+    "SCREEN_hypertension:fhir": 4
+   },
+   "disagree": {
+    "no_inpatient": 3,
+    "a1c": 3
+   }
+  },
+  "harmonised": {
+   "n_positive": {
+    "age:csv": 378,
+    "age:fhir": 378,
+    "diabetes:csv": 49,
+    "diabetes:fhir": 49,
+    "hypertension:csv": 129,
+    "hypertension:fhir": 129,
+    "a1c:csv": 7,
+    "a1c:fhir": 7,
+    "egfr:csv": 557,
+    "egfr:fhir": 557,
+    "sbp:csv": 26,
+    "sbp:fhir": 26,
+    "metformin:csv": 26,
+    "metformin:fhir": 9,
+    "no_inpatient:csv": 556,
+    "no_inpatient:fhir": 556,
+    "outpatient:csv": 462,
+    "outpatient:fhir": 462,
+    "SCREEN_diabetes:csv": 2,
+    "SCREEN_diabetes:fhir": 0,
+    "SCREEN_hypertension:csv": 4,
+    "SCREEN_hypertension:fhir": 4
+   },
+   "disagree": {
+    "metformin": 17,
+    "SCREEN_diabetes": 2
+   }
+  },
+  "only": {
+   "utc_dates": {
+    "no_inpatient": 3,
+    "a1c": 3
+   },
+   "status_as_of_index": {
+    "no_inpatient": 3,
+    "metformin": 17,
+    "SCREEN_diabetes": 2,
+    "a1c": 3
+   },
+   "resolve_medication_reference": {
+    "no_inpatient": 3,
+    "a1c": 3
+   },
+   "snf_as_inpatient": {
+    "a1c": 3
+   },
+   "round_results": {
+    "no_inpatient": 3
+   }
+  },
+  "all_but": {
+   "utc_dates": {
+    "metformin": 17,
+    "SCREEN_diabetes": 2
+   },
+   "status_as_of_index": {},
+   "resolve_medication_reference": {
+    "metformin": 17,
+    "SCREEN_diabetes": 2
+   },
+   "snf_as_inpatient": {
+    "no_inpatient": 3,
+    "metformin": 17,
+    "SCREEN_diabetes": 2
+   },
+   "round_results": {
+    "metformin": 17,
+    "SCREEN_diabetes": 2,
+    "a1c": 3
+   }
+  },
+  "metformin_requests_by_reference": 0,
+  "metformin_requests": 1645
+ },
+ "records": {
+  "cond": [
+   183,
+   183
+  ],
+  "med": [
+   1645,
+   1645
+  ],
+  "enc": [
+   91801,
+   91801
+  ],
+  "obs": [
+   51256,
+   51256
+  ]
+ }
+}
