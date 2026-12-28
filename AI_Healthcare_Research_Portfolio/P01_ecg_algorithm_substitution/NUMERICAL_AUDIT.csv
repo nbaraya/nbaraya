@@ -1,0 +1,189 @@
+location,context,reported,source_file,source_path,raw_value
+line 17,ision when only that software changes. **Methods.** We used ,"21,795",05_Results/results,n/ecg,21795
+line 17,software changes. **Methods.** We used # ECGs from ,"18,868",05_Results/results,n/patients,18868
+line 19,n the model was refitted on resampled data. **Results.** In ,"2,198",05_Results/results,n/test,2198
+line 19,al programs lowered mean area under the ROC curve only from ,0.927,05_Results/results,variant_means/lgbm/native/auroc,0.92708
+line 19,ROC curve only from # to ,0.923,05_Results/results,variant_means/lgbm/substituted/auroc,0.92317
+line 19,}} to #. It changed ,5.5,05_Results/results,primary/substitution/est,0.05495905368516834
+line 19,"/substitution/est|p1}}% of decisions per diagnosis, against ",3.2,05_Results/results,primary/refit/est,0.03152411282984531
+line 19,"gainst #% with refitting, an excess of ",2.3,05_Results/results,primary/excess/est,0.023434940855323022
+line 19,excess of # percentage points (95% CI ,2.0 to 2.7,05_Results/results,primary/excess/ci,"[0.01994272036350063, 0.026925415248744124]"
+line 19,tage points (95% CI #); the excess was ,2.0,05_Results/harmonised,excess/est,0.02
+line 19,/excess/ci|p1}}); the excess was # points (,1.7 to 2.3,05_Results/harmonised,excess/ci,"[0.01688249425499421, 0.023241358553065798]"
+line 19,ed more strictly. At least one of five decisions changed in ,21.9,05_Results/supplementary,any_label_unig_to_12sl/substitution,0.21883530482256597
+line 19,s changed in #–,24.2,05_Results/supplementary,any_label_12sl_to_unig/substitution,0.24249317561419473
+line 19,}}–#% of ECGs (,14,05_Results/supplementary,any_label_12sl_to_unig/refit,0.1429936305732484
+line 19,tion|p1}}% of ECGs (#–,15,05_Results/supplementary,any_label_unig_to_12sl/refit,0.14781619654231118
+line 19,"unig_to_12sl/refit|p0}}% with refitting). After the change, ",43,05_Results/results,flip_correct_after_substitution/mean,0.4315850418622101
+line 19,"ew thresholds, score recalibration and feature mapping left ",5.2,05_Results/results,variant_means/lgbm/threshold re-derived/flip,0.05223
+line 19,ping left #–,5.7,05_Results/results,variant_means/lgbm/paired linear map/flip,0.05746
+line 19,"li, whose features share names but not definitions, changed ",50,05_Results/three_algorithms,model=lgbm&source=12sl&target=ecgdeli/flip,"""0.4999090081892629"""
+line 37,s]. We included every ECG with measurements from all three (,"21,795",05_Results/results,n/ecg,21795
+line 37,"every ECG with measurements from all three (# ECGs, ","18,868",05_Results/results,n/patients,18868
+line 39,the dataset's own patient-disjoint folds: 1–8 for training (,"17,414",05_Results/results,n/train,17414
+line 39,"}} ECGs), 9 for setting thresholds and fitting corrections (","2,183",05_Results/results,n/cal,2183
+line 39,"ds and fitting corrections (#), and 10 for testing (","2,198",05_Results/results,n/test,2198
+line 39,"(#), and 10 for testing (# ECGs, ","1,904",05_Results/results,n/test_patients,1904
+line 63,der the receiver operating characteristic curve (AUROC) was ,0.927,05_Results/results,variant_means/lgbm/native/auroc,0.92708
+line 63,uroc|f3}}. Exchanging the commercial programs reduced it to ,0.923,05_Results/results,variant_means/lgbm/substituted/auroc,0.92317
+line 63,ced it to # (change ,−0.0039,05_Results/results,auroc_change/est,-0.003909474962551007
+line 63,"ubstituted/auroc|f3}} (change #, 95% CI ",−0.0051 to −0.0027,05_Results/results,auroc_change/ci,"[-0.005102501578411061, -0.0027283377313307897]"
+line 63, CI #). The calibration slope moved from ,1.00,05_Results/results,variant_means/lgbm/native/slope,0.99928
+line 63,on slope moved from # to ,0.98,05_Results/results,variant_means/lgbm/substituted/slope,0.98488
+line 63,"#, specificity from ",89.8,05_Results/results,variant_means/lgbm/native/spec,0.89772
+line 63,"}, specificity from #% to ",89.1,05_Results/results,variant_means/lgbm/substituted/spec,0.89143
+line 63,"ant_means/lgbm/substituted/spec|p1}}%, and sensitivity from ",78.9,05_Results/results,variant_means/lgbm/native/sens,0.78901
+line 63,nd sensitivity from #% to ,77.8,05_Results/results,variant_means/lgbm/substituted/sens,0.77787
+line 65," customary validation standards, the model transferred. Yet ",5.5,05_Results/results,primary/substitution/est,0.05495905368516834
+line 65,tution/est|p1}}% of decisions changed per diagnosis (95% CI ,5.1 to 5.9,05_Results/results,primary/substitution/ci,"[0.05095939273892094, 0.059111997121287695]"
+line 65,"gnosis (95% CI #), compared with ",3.2,05_Results/results,primary/refit/est,0.03152411282984531
+line 65,"bstitution/ci|p1}}), compared with #% (",3.0 to 3.3,05_Results/results,primary/refit/ci,"[0.029665466656675687, 0.033484599129150645]"
+line 65,}}% (#) after refitting. The excess was ,2.3,05_Results/results,primary/excess/est,0.023434940855323022
+line 65,. The excess was # percentage points (,2.0 to 2.7,05_Results/results,primary/excess/ci,"[0.01994272036350063, 0.026925415248744124]"
+line 65,"ections (Figure 1), most of all for conduction disturbance (",8.1,05_Results/results,per_label/source=12sl&label=CD/substitution,0.08143767060964513
+line 65,ance (#% and ,6.7,05_Results/results,per_label/source=unig&label=CD/substitution,0.06733393994540492
+line 65,"l five diagnoses together, at least one decision changed in ",24.2,05_Results/supplementary,any_label_12sl_to_unig/substitution,0.24249317561419473
+line 65,ig/substitution|p1}}% of ECGs moving from 12SL to Uni-G and ,21.9,05_Results/supplementary,any_label_unig_to_12sl/substitution,0.21883530482256597
+line 65,ution|p1}}% in the other direction. Refitting alone changed ,14.3,05_Results/supplementary,any_label_12sl_to_unig/refit,0.1429936305732484
+line 65, alone changed #% and ,14.8,05_Results/supplementary,any_label_unig_to_12sl/refit,0.14781619654231118
+line 71,des the changes Changes went in both directions. On average ,2.8,05_Results/results,variant_means/lgbm/substituted/up,0.02848
+line 71,_means/lgbm/substituted/up|p1}}% of ECGs became flagged and ,2.6,05_Results/results,variant_means/lgbm/substituted/down,0.02648
+line 71,"/substituted/down|p1}}% became unflagged. After the change, ",43,05_Results/results,flip_correct_after_substitution/mean,0.4315850418622101
+line 71,ions agreed with the reference diagnosis (range over models ,26 to 61,05_Results/results,flip_correct_after_substitution/range,"[0.2631578947368421, 0.6057692307692307]"
+line 71,"s. Among ECGs correctly flagged with the original software, ",5.6,05_Results/results,variant_means/lgbm/substituted/flip_tp,0.05567
+line 71, Predicted risk shifted by at least 10 percentage points in ,12.9,05_Results/results,variant_means/lgbm/substituted/risk10,0.12875
+line 73,ost hoc*): predictions within 0.05 of the threshold made up ,4.7,05_Results/supplementary,flip_by_distance/<0.05/share,0.047315741583257506
+line 73,y:flip_by_distance/<0.05/share|p1}}% of all predictions and ,34,05_Results/supplementary,flip_by_distance/<0.05/share_of_flips,0.3394039735099338
+line 73,"by_distance/<0.05/share_of_flips|p0}}% of changes. Even so, ",15,05_Results/supplementary,flip_by_distance/>=0.20/share_of_flips,0.15314569536423842
+line 77,2). Resetting the threshold or recalibrating the score left ,5.2,05_Results/results,variant_means/lgbm/threshold re-derived/flip,0.05223
+line 77,ived/flip|p1}}% of decisions changed; quantile mapping left ,5.3,05_Results/results,variant_means/lgbm/quantile mapped/flip,0.05278
+line 77,lgbm/quantile mapped/flip|p1}}%; paired linear mapping left ,5.7,05_Results/results,variant_means/lgbm/paired linear map/flip,0.05746
+line 77,asurements disagreed with the original model just as often (,5.3,05_Results/results,variant_means/lgbm/target-native model/flip,0.05323
+line 77,programs' measurements performed best. It restored AUROC to ,0.927,05_Results/results,"variant_means/lgbm/both, target input/auroc",0.92666
+line 77,"oth, target input/auroc|f3}} and lowered the change rate to ",4.8,05_Results/results,"variant_means/lgbm/both, target input/flip",0.048
+line 77,"gbm/both, target input/flip|p1}}%, an absolute reduction of ",0.7,05_Results/supplementary,reduction_when_trained_on_both/est,0.006960873521383076
+line 77,tary:reduction_when_trained_on_both/est|p1}} points (95% CI ,0.4 to 1.0,05_Results/supplementary,reduction_when_trained_on_both/ci,"[0.004230845806446226, 0.009964047372540384]"
+line 83,as responsible. Replacing only the global intervals changed ,2.4,05_Results/results,group_substitution/Global intervals,0.02397634212920837
+line 83,"stitution/Global intervals|p1}}% of decisions, ST amplitude ",2.0,05_Results/results,group_substitution/ST amplitude,0.019517743403093722
+line 83,"itude #%, QRS amplitudes ",1.9,05_Results/results,group_substitution/QRS amplitudes,0.01942675159235669
+line 83,"itudes #%, T amplitude ",1.8,05_Results/results,group_substitution/T amplitude,0.017606915377616016
+line 83,"amplitude #%, P amplitude ",1.3,05_Results/results,group_substitution/P amplitude,0.013421292083712465
+line 83,", P amplitude #% and axes ",0.4,05_Results/results,group_substitution/P and T axes,0.0036851683348498635
+line 83,%. Changes were more frequent in patients aged 65 or older (,7.0,05_Results/results,subgroups/age>=65/substitution,0.0700381679389313
+line 83,ed 65 or older (#% versus ,4.1,05_Results/results,subgroups/age<65/substitution,0.04121739130434783
+line 83,"% in younger patients), but so were changes from refitting (",3.8,05_Results/results,subgroups/age>=65/refit,0.03800095419847328
+line 83,hanges from refitting (#% versus ,2.6,05_Results/results,subgroups/age<65/refit,0.025621739130434786
+line 83,s #%). Rates were similar in men (,5.7,05_Results/results,subgroups/male/substitution,0.057243816254416956
+line 83,milar in men (#%) and women (,5.3,05_Results/results,subgroups/female/substitution,0.0525328330206379
+line 85,rams' average measurements were close: Uni-G minus 12SL was ,2.0,05_Results/agreement,feature=QRS_Dur_Global&comparison=unig minus 12sl/bias,"""1.9879788942417986"""
+line 85,omparison=unig minus 12sl/bias|f1}} ms for QRS duration and ,0.5,05_Results/agreement,feature=QT_Int_Global&comparison=unig minus 12sl/bias,"""0.52856159669649"""
+line 85,". Scatter was wider, with 95% limits of agreement for QT of ",−34,05_Results/agreement,feature=QT_Int_Global&comparison=unig minus 12sl/loa_low,"""-33.80996583128679"""
+line 85,re=QT_Int_Global&comparison=unig minus 12sl/loa_low|f0}} to ,35,05_Results/agreement,feature=QT_Int_Global&comparison=unig minus 12sl/loa_high,"""34.86708902467977"""
+line 85," either program placed at a corrected QT of 500 ms or more, ",72,05_Results/results,criteria/QTc (Bazett) >=500 ms/of_either_positive,0.7158536585365853
+line 85,oltage criteria for hypertrophy were nearly unaffected (κ = ,0.96,05_Results/results,criteria/Sokolow-Lyon voltage >=3.5 mV/kappa,0.9592949551299795
+line 89,ention and not measurement. 12SL reported no PR interval in ,9.2,05_Results/supplementary,pr_zero_or_missing/12sl_missing,0.09222298692360634
+line 89,r either omitted them (*post hoc*). The change rate fell to ,5.1,05_Results/harmonised,substitution/est,0.05122838944494996
+line 89," The change rate fell to #%, against ",3.1,05_Results/harmonised,refit/est,0.031228389444949954
+line 89,", against #% with refitting. The excess was ",2.0,05_Results/harmonised,excess/est,0.02
+line 89,refitting. The excess was # points (95% CI ,1.7 to 2.3,05_Results/harmonised,excess/ci,"[0.01688249425499421, 0.023241358553065798]"
+line 93,"replaced by ECGDeli features with the same names and units, ",50,05_Results/three_algorithms,model=lgbm&source=12sl&target=ecgdeli/flip,"""0.4999090081892629"""
+line 93,li/flip|p0}}% of decisions changed and mean AUROC fell from ,0.922,05_Results/three_algorithms,model=lgbm&source=12sl&target=ecgdeli/auroc_native,"""0.921752197698131"""
+line 93,:model=lgbm&source=12sl&target=ecgdeli/auroc_native|f3}} to ,0.739,05_Results/three_algorithms,model=lgbm&source=12sl&target=ecgdeli/auroc_sub,"""0.7394881310141119"""
+line 93,}} (Figure 3). Models trained and used with ECGDeli reached ,0.914,05_Results/three_algorithms,model=lgbm&source=ecgdeli&target=12sl/auroc_native,"""0.9143321061574717"""
+line 93,not interchangeable. The global QRS duration was on average ,65,05_Results/agreement,feature=QRS_Dur_Global&comparison=ecgdeli minus 12sl/bias,"""65.10172057811424"""
+line 99, was less accurate but showed the same pattern (change rate ,6.2,05_Results/results,primary_logit/substitution/est,0.06223839854413103
+line 99,"rn (change rate #%, AUROC ",0.880,05_Results/results,variant_means/logit/native/auroc,0.88031
+line 99,"n/est|p1}}%, AUROC # to ",0.875,05_Results/results,variant_means/logit/substituted/auroc,0.87549
+line 99,"At a threshold giving 90% sensitivity, substitution changed ",7.4,05_Results/results,sens90/substitution/est,0.07434030937215651
+line 99,ed #% of decisions and refitting ,4.3,05_Results/results,sens90/refit/est,0.042923111919927204
+line 99,% of decisions and refitting #% (excess ,3.1,05_Results/results,sens90/excess/est,0.031417197452229303
+line 99,"ns90/refit/est|p1}}% (excess # points, ",2.8 to 3.5,05_Results/results,sens90/excess/ci,"[0.027757345705486526, 0.03505026947641732]"
+line 99,"he ten folds served in turn as the test set, the excess was ",2.3,05_Results/rotation_summary,excess_mean,0.02269466896073685
+line 99,cess was # points on average (range ,1.9 to 2.4,05_Results/rotation_summary,excess_range,"[0.01894182317911132, 0.02422988505747127]"
+line 101," Means over five diagnoses and both directions of exchange, ","2,198",05_Results/results,n/test,2198
+line 105,|---|---|---|---|---|---|---|---| | Original software | – | ,0.927,05_Results/results,variant_means/lgbm/native/auroc,0.92708
+line 105,ginal software | – | # | ,0.818,05_Results/results,variant_means/lgbm/native/ap,0.81759
+line 105,gbm/native/auroc|f3}} | # | ,0.082,05_Results/results,variant_means/lgbm/native/brier,0.08183
+line 105,gbm/native/ap|f3}} | # | ,1.00,05_Results/results,variant_means/lgbm/native/slope,0.99928
+line 105,/native/brier|f3}} | # | ,78.9,05_Results/results,variant_means/lgbm/native/sens,0.78901
+line 105,m/native/slope|f2}} | # | ,89.8,05_Results/results,variant_means/lgbm/native/spec,0.89772
+line 106,"riant_means/lgbm/native/spec|p1}} | | Replaced, no action | ",5.5,05_Results/results,variant_means/lgbm/substituted/flip,0.05496
+line 106,"ced, no action | # | ",0.923,05_Results/results,variant_means/lgbm/substituted/auroc,0.92317
+line 106,ted/flip|p1}} | # | ,0.805,05_Results/results,variant_means/lgbm/substituted/ap,0.8048
+line 106,tuted/auroc|f3}} | # | ,0.085,05_Results/results,variant_means/lgbm/substituted/brier,0.08514
+line 106,tuted/ap|f3}} | # | ,0.98,05_Results/results,variant_means/lgbm/substituted/slope,0.98488
+line 106,ed/brier|f3}} | # | ,77.8,05_Results/results,variant_means/lgbm/substituted/sens,0.77787
+line 106,ted/slope|f2}} | # | ,89.1,05_Results/results,variant_means/lgbm/substituted/spec,0.89143
+line 107,ariant_means/lgbm/substituted/spec|p1}} | | New threshold | ,5.2,05_Results/results,variant_means/lgbm/threshold re-derived/flip,0.05223
+line 107,shold | # | ,0.923,05_Results/results,variant_means/lgbm/threshold re-derived/auroc,0.92317
+line 107,p1}} | # | ,0.805,05_Results/results,variant_means/lgbm/threshold re-derived/ap,0.8048
+line 107,oc|f3}} | # | ,0.085,05_Results/results,variant_means/lgbm/threshold re-derived/brier,0.08514
+line 107,f3}} | # | ,0.98,05_Results/results,variant_means/lgbm/threshold re-derived/slope,0.98488
+line 107,f3}} | # | ,77.5,05_Results/results,variant_means/lgbm/threshold re-derived/sens,0.77485
+line 107,|f2}} | # | ,89.6,05_Results/results,variant_means/lgbm/threshold re-derived/spec,0.89594
+line 108,gbm/threshold re-derived/spec|p1}} | | Recalibrated score | ,5.2,05_Results/results,variant_means/lgbm/score recalibrated/flip,0.05223
+line 108,d score | # | ,0.923,05_Results/results,variant_means/lgbm/score recalibrated/auroc,0.92317
+line 108,p|p1}} | # | ,0.805,05_Results/results,variant_means/lgbm/score recalibrated/ap,0.8048
+line 108,uroc|f3}} | # | ,0.084,05_Results/results,variant_means/lgbm/score recalibrated/brier,0.08444
+line 108,p|f3}} | # | ,0.99,05_Results/results,variant_means/lgbm/score recalibrated/slope,0.99452
+line 108,r|f3}} | # | ,77.5,05_Results/results,variant_means/lgbm/score recalibrated/sens,0.77485
+line 108,pe|f2}} | # | ,89.6,05_Results/results,variant_means/lgbm/score recalibrated/spec,0.89594
+line 109,ns/lgbm/score recalibrated/spec|p1}} | | Quantile mapping | ,5.3,05_Results/results,variant_means/lgbm/quantile mapped/flip,0.05278
+line 109,le mapping | # | ,0.922,05_Results/results,variant_means/lgbm/quantile mapped/auroc,0.92191
+line 109,flip|p1}} | # | ,0.803,05_Results/results,variant_means/lgbm/quantile mapped/ap,0.8029
+line 109,d/auroc|f3}} | # | ,0.085,05_Results/results,variant_means/lgbm/quantile mapped/brier,0.08489
+line 109,d/ap|f3}} | # | ,0.97,05_Results/results,variant_means/lgbm/quantile mapped/slope,0.97057
+line 109,rier|f3}} | # | ,77.9,05_Results/results,variant_means/lgbm/quantile mapped/sens,0.77906
+line 109,slope|f2}} | # | ,89.5,05_Results/results,variant_means/lgbm/quantile mapped/spec,0.89525
+line 110,/lgbm/quantile mapped/spec|p1}} | | Paired linear mapping | ,5.7,05_Results/results,variant_means/lgbm/paired linear map/flip,0.05746
+line 110, mapping | # | ,0.920,05_Results/results,variant_means/lgbm/paired linear map/auroc,0.92048
+line 110,ip|p1}} | # | ,0.799,05_Results/results,variant_means/lgbm/paired linear map/ap,0.79903
+line 110,auroc|f3}} | # | ,0.087,05_Results/results,variant_means/lgbm/paired linear map/brier,0.08717
+line 110,ap|f3}} | # | ,0.97,05_Results/results,variant_means/lgbm/paired linear map/slope,0.97372
+line 110,er|f3}} | # | ,76.8,05_Results/results,variant_means/lgbm/paired linear map/sens,0.76839
+line 110,ope|f2}} | # | ,89.9,05_Results/results,variant_means/lgbm/paired linear map/spec,0.89879
+line 111,ns/lgbm/paired linear map/spec|p1}} | | Trained on both\* | ,4.8,05_Results/results,"variant_means/lgbm/both, target input/flip",0.048
+line 111, both\* | # | ,0.927,05_Results/results,"variant_means/lgbm/both, target input/auroc",0.92666
+line 111,p|p1}} | # | ,0.817,05_Results/results,"variant_means/lgbm/both, target input/ap",0.8173
+line 111,uroc|f3}} | # | ,0.082,05_Results/results,"variant_means/lgbm/both, target input/brier",0.08213
+line 111,p|f3}} | # | ,1.01,05_Results/results,"variant_means/lgbm/both, target input/slope",1.01492
+line 111,r|f3}} | # | ,78.3,05_Results/results,"variant_means/lgbm/both, target input/sens",0.78338
+line 111,pe|f2}} | # | ,89.8,05_Results/results,"variant_means/lgbm/both, target input/spec",0.89848
+line 115,"ventional ECG criteria under two commercial programs, up to ","21,795",05_Results/results,n/ecg,21795
+line 119, either | κ | |---|---|---|---|---|---|---| | QRS ≥120 ms | ,"21,795",05_Results/results,criteria/QRS duration >=120 ms/n,21795
+line 119,---| | QRS ≥120 ms | # | ,9.8,05_Results/results,criteria/QRS duration >=120 ms/pos_12sl,0.09791236522138105
+line 119,0 ms/n|i}} | # | ,10.6,05_Results/results,criteria/QRS duration >=120 ms/pos_unig,0.10630878641890341
+line 119,_12sl|p1}} | # | ,2.7,05_Results/results,criteria/QRS duration >=120 ms/discordant,0.026932782748336773
+line 119,unig|p1}} | # (,2.5 to 2.9,05_Results/results,criteria/QRS duration >=120 ms/ci,"[0.02470512298623802, 0.029337932274268275]"
+line 119,/discordant|p1}} (#) | ,23,05_Results/results,criteria/QRS duration >=120 ms/of_either_positive,0.23302897975387057
+line 119, | # | ,0.85,05_Results/results,criteria/QRS duration >=120 ms/kappa,0.8531499253293616
+line 120, # | | PR >200 ms | ,"19,785",05_Results/results,criteria/PR interval >200 ms/n,19785
+line 120,|f2}} | | PR >200 ms | # | ,9.6,05_Results/results,criteria/PR interval >200 ms/pos_12sl,0.09613343442001517
+line 120,200 ms/n|i}} | # | ,7.9,05_Results/results,criteria/PR interval >200 ms/pos_unig,0.07869598180439727
+line 120,os_12sl|p1}} | # | ,4.3,05_Results/results,criteria/PR interval >200 ms/discordant,0.04250694970937579
+line 120,s_unig|p1}} | # (,4.0 to 4.5,05_Results/results,criteria/PR interval >200 ms/ci,"[0.039713259949976806, 0.045451048627223545]"
+line 120,ms/discordant|p1}} (#) | ,39,05_Results/results,criteria/PR interval >200 ms/of_either_positive,0.3911627906976744
+line 120,}) | # | ,0.73,05_Results/results,criteria/PR interval >200 ms/kappa,0.7338304772536529
+line 121,| # | | QTc ≥460 ms | ,"21,706",05_Results/results,criteria/QTc (Bazett) >=460 ms/n,21706
+line 121,}} | | QTc ≥460 ms | # | ,17.6,05_Results/results,criteria/QTc (Bazett) >=460 ms/pos_12sl,0.1758499953929789
+line 121,0 ms/n|i}} | # | ,15.8,05_Results/results,criteria/QTc (Bazett) >=460 ms/pos_unig,0.1580208237353727
+line 121,_12sl|p1}} | # | ,8.4,05_Results/results,criteria/QTc (Bazett) >=460 ms/discordant,0.08398599465585552
+line 121,unig|p1}} | # (,8.1 to 8.8,05_Results/results,criteria/QTc (Bazett) >=460 ms/ci,"[0.08050785906847087, 0.08791627261916964]"
+line 121,/discordant|p1}} (#) | ,40,05_Results/results,criteria/QTc (Bazett) >=460 ms/of_either_positive,0.4019845644983462
+line 121, | # | ,0.70,05_Results/results,criteria/QTc (Bazett) >=460 ms/kappa,0.6982122360185188
+line 122,# | | QTc ≥500 ms | ,"21,706",05_Results/results,criteria/QTc (Bazett) >=500 ms/n,21706
+line 122,}} | | QTc ≥500 ms | # | ,3.2,05_Results/results,criteria/QTc (Bazett) >=500 ms/pos_12sl,0.0324794987561043
+line 122,0 ms/n|i}} | # | ,1.6,05_Results/results,criteria/QTc (Bazett) >=500 ms/pos_unig,0.016032433428545104
+line 122,_12sl|p1}} | # | ,2.7,05_Results/results,criteria/QTc (Bazett) >=500 ms/discordant,0.027043213857919468
+line 122,unig|p1}} | # (,2.5 to 2.9,05_Results/results,criteria/QTc (Bazett) >=500 ms/ci,"[0.024525937909339723, 0.029387266854096893]"
+line 122,/discordant|p1}} (#) | ,72,05_Results/results,criteria/QTc (Bazett) >=500 ms/of_either_positive,0.7158536585365853
+line 122, | # | ,0.43,05_Results/results,criteria/QTc (Bazett) >=500 ms/kappa,0.4303151543669154
+line 123,QTc (Bazett) >=500 ms/kappa|f2}} | | Sokolow–Lyon ≥3.5 mV | ,"21,795",05_Results/results,criteria/Sokolow-Lyon voltage >=3.5 mV/n,21795
+line 123,on ≥3.5 mV | # | ,7.2,05_Results/results,criteria/Sokolow-Lyon voltage >=3.5 mV/pos_12sl,0.0721725166322551
+line 123,}} | # | ,7.4,05_Results/results,criteria/Sokolow-Lyon voltage >=3.5 mV/pos_unig,0.0737325074558385
+line 123,}} | # | ,0.6,05_Results/results,criteria/Sokolow-Lyon voltage >=3.5 mV/discordant,0.0055058499655884375
+line 123,} | # (,0.5 to 0.6,05_Results/results,criteria/Sokolow-Lyon voltage >=3.5 mV/ci,"[0.004517978826017824, 0.006466181328225178]"
+line 123,ant|p1}} (#) | ,7,05_Results/results,criteria/Sokolow-Lyon voltage >=3.5 mV/of_either_positive,0.07272727272727272
+line 123,ria/Sokolow-Lyon voltage >=3.5 mV/of_either_positive|p0}} | ,0.96,05_Results/results,criteria/Sokolow-Lyon voltage >=3.5 mV/kappa,0.9592949551299795
+line 133, this matters depends on use. The excess over refitting was ,2.3,05_Results/results,primary/excess/est,0.023434940855323022
+line 133,"cess over refitting was # points, and ",2.0,05_Results/harmonised,excess/est,0.02

@@ -25,7 +25,7 @@ f,ax=plt.subplots(1,2,figsize=(7.2,2.6),gridspec_kw=dict(wspace=.12)); yy=np.ara
 ax[0].barh(yy,[100*M[k]["flip"] for k,_ in V],color=[OR]+[BL]*5,height=.6); ax[0].axvline(100*R["primary"]["refit"]["est"],color="k",lw=1,ls="--"); ax[0].set_yticks(yy); ax[0].set_yticklabels([v for _,v in V]); ax[0].invert_yaxis(); ax[0].set_xlabel("Decisions changed, % of ECGs")
 for i,(k,_) in enumerate(V): ax[0].text(100*M[k]["flip"]+.08,i,f"{100*M[k]['flip']:.1f}",va="center",fontsize=8)
 ax[0].text(100*R["primary"]["refit"]["est"],-.72,"refit alone",ha="center",fontsize=7.5)
-ax[1].scatter([M[k]["auroc"] for k,_ in V],yy,color=[OR]+[BL]*5,s=28); ax[1].axvline(M["native"]["auroc"],color="k",lw=1,ls="--"); ax[1].set_yticks(yy); ax[1].set_yticklabels([]); ax[1].invert_yaxis(); ax[1].set_xlim(.90,.93); ax[1].set_xlabel("Mean AUROC"); ax[1].text(M["native"]["auroc"],-.72,"original software",ha="center",fontsize=7.5); ax[1].grid(axis="x",color="#eee",lw=.6); ax[1].set_axisbelow(True)
+ax[1].scatter([M[k]["auroc"] for k,_ in V],yy,color=[OR]+[BL]*5,s=28); ax[1].axvline(M["native"]["auroc"],color="k",lw=1,ls="--"); ax[1].set_yticks(yy); ax[1].set_yticklabels([]); ax[1].invert_yaxis(); ax[1].set_xlim(.90,.93); ax[1].set_xticks([.90,.91,.92,.93]); ax[1].set_xlabel("Mean AUROC"); ax[1].text(M["native"]["auroc"],-.72,"original software",ha="center",fontsize=7.5); ax[1].grid(axis="x",color="#eee",lw=.6); ax[1].set_axisbelow(True)
 for a,l in zip(ax,"ab"): a.set_title(l,loc="left",fontweight="bold",pad=12)
 save(f,"figure2")
 # Figure 3: three-algorithm matrix

@@ -1,0 +1,12 @@
+# What you need to check yourself
+- [ ] Read the manuscript in full and be able to explain the refit control without notes.
+- [ ] Read the full text of Kligfield 2014 and 2018, Luijken 2019 and 2020, Riley 2023, and the PTB-XL+ paper. Only abstracts were read for most of these.
+- [ ] Repeat the literature search in Embase or Web of Science with a librarian if possible.
+- [ ] Run `sh run_all.sh` on your own computer and compare `05_Results/results.json`.
+- [ ] Open three rows of `06_Validation/worked_examples.csv` and find those ECGs in the raw feature files.
+- [ ] Trace ten numbers from the manuscript through `NUMERICAL_AUDIT.csv`.
+- [ ] Ask an electrophysiologist or ECG expert whether the feature matching is fair to both programs. This is the weakest point in the study.
+- [ ] Check every reference against its DOI.
+- [ ] Ask WashU's IRB office whether de-identified public data needs a determination, then complete the ethics statement.
+- [ ] Complete funding, interests, contributions, ORCID and code link.
+- [ ] Decide whether sole authorship is right if an expert contributes substantially.

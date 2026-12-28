@@ -1,0 +1,1 @@
+See ../../shared/requirements.lock (exact versions). Direct imports: numpy pandas scikit-learn lightgbm joblib scipy matplotlib
