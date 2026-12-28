@@ -1,0 +1,14 @@
+reason,detail,n,pct
+ambiguous reporting,several result rows,1035,0.1493722037812094
+arm role unclear,both arms have the same or an uninformative type,775,0.11184875162361091
+ambiguous reporting,more than two result groups,319,0.04603838937797662
+missing information,one result group,240,0.03463703276086015
+denominator,percentage not attainable with the posted denominator,184,0.026555058449992786
+time-to-event estimate,percentage from a survival analysis,168,0.024245922932602106
+denominator,units other than participants,78,0.01125703564727955
+arm role unclear,result groups not mapped to registered arms,56,0.008081974310867369
+model-based estimate,percentage from a model or imputation,37,0.00533987588396594
+missing information,an arm with nobody analysed,33,0.004762592004618271
+arm role unclear,arm type and title disagree,18,0.0025977774570645116
+arithmetic,negative value,1,0.0001443209698369173
+missing information,value absent or not a number,1,0.0001443209698369173

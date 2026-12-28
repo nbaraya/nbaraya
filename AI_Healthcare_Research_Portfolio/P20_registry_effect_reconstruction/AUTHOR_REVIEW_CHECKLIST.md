@@ -1,0 +1,13 @@
+# What you need to check yourself
+- [ ] **Complete `06_Validation/blinded_form.csv` for the 60 trials before opening the key.** The paper should not be submitted without this.
+- [ ] If possible, ask a second person to do at least 20 of them.
+- [ ] Compare with the key, report the result in the manuscript, and replace the statements that verification is pending.
+- [ ] Read the manuscript in full and `04_Code/rules.py` in outline. Be able to explain how the comparator is chosen.
+- [ ] Open ten trials from `05_Results/reviewed_disagreements.csv`. Do you agree with the cause?
+- [ ] Open five trials from `05_Results/reviewed_reversals.csv`.
+- [ ] Read Pradhan 2019 in full. It is the closest paper.
+- [ ] Repeat the literature search in at least one more database.
+- [ ] Trace ten numbers through `NUMERICAL_AUDIT.csv`.
+- [ ] Check every reference against its DOI.
+- [ ] Decide whether to archive the snapshot, and where.
+- [ ] Complete funding, interests, contributions, ethics determination, ORCID and code link.

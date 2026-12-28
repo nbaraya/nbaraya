@@ -1,0 +1,146 @@
+location,context,reported,source_file,source_path,raw_value
+line 17,"written on a random development set, frozen, and applied to ","6,929",05_Results/results,primary/n,6929
+line 19,as adjusted. **Results.** The effect was reconstructable in ,"3,984",05_Results/results,primary/k,3984
+line 19,.** The effect was reconstructable in # trials (,57.5,05_Results/results,primary/est,0.5749747438302786
+line 19,n # trials (#%; 95% CI ,56.3 to 58.7,05_Results/results,primary/ci,"[0.5632965772881724, 0.5865698239805419]"
+line 19,mary/ci|p1}}). The main obstacles were several result rows (,14.9,05_Results/failures,detail=several result rows/pct,"""0.1493722037812094"""
+line 19,s that could not be told apart as treatment and comparator (,12.3,05_Results/results,reasons/arm role unclear/est,0.1225285033915428
+line 19,t and comparator (#%). Only ,350,05_Results/results,agreement/main/n,350
+line 19,|i}} reconstructed trials had a comparable posted estimate; ,72.3,05_Results/results,agreement/main/same_direction/est,0.7228571428571429
+line 19,d estimate; #% (95% CI ,67.4 to 76.7,05_Results/results,agreement/main/same_direction/ci,"[0.6737389345480725, 0.7671364804469]"
+line 19,ent/main/same_direction/ci|p1}}) agreed within rounding. In ,7.9,05_Results/results,reversal/est,0.07924528301886792
+line 19,the first listed group as the treatment would have reversed ,22.6,05_Results/results,naive_order/wrong/est,0.22640562248995985
+line 19,"ve_order/wrong/est|p1}}% of effects, with a median error of ",13,05_Results/results,naive_order/RD_pp/median,13.120555914673561
+line 39, (version 2) on 28 December 2026 (data of 22 December 2026; ,"34,535",05_Results/flow,records,34535
+line 39,6 (data of 22 December 2026; # records) and kept the ,"24,090",05_Results/flow,two_arm,24090
+line 39,f the trial number assigned about 15% to a development set (,"3,644",05_Results/flow,development_two_arm,3644
+line 39, (#) and the rest to the evaluation set (,"20,446",05_Results/flow,evaluation_two_arm,20446
+line 71,e same eligible trials. The original program was also given ,33,05_Results/known,cases,33
+line 73," record of 30 randomly chosen trials without agreement, all ",21,05_Results/posthoc,reading/reversals_n,21
+line 79,ing. ## Results ### How often an effect could be rebuilt Of ,"20,446",05_Results/results,flow/two_arm,20446
+line 79," be rebuilt Of # two-arm evaluation trials, ","6,929",05_Results/results,primary/n,6929
+line 79,"on trials, # were eligible. Most of the others (","13,213",05_Results/results,flow/not a count or percentage of participants,13213
+line 81,"icipants, usually a mean. The effect was reconstructable in ","3,984",05_Results/results,primary/k,3984
+line 81,a mean. The effect was reconstructable in # of ,"6,929",05_Results/results,primary/n,6929
+line 81,"able in # of # trials, or ",57.5,05_Results/results,primary/est,0.5749747438302786
+line 81,"{results:primary/n|i}} trials, or #% (95% CI ",56.3 to 58.7,05_Results/results,primary/ci,"[0.5632965772881724, 0.5865698239805419]"
+line 81,"ls, or #% (95% CI #; ",55.1 to 59.8,05_Results/results,primary/cluster_ci,"[0.550725147515205, 0.5979177820717597]"
+line 81,hen organizations were resampled). The development set gave ,58.5,05_Results/flow,dev_primary/est,0.5849802371541502
+line 81,t set gave #%. A 2×2 table was available in ,69.8,05_Results/results,table_available/est,0.6975032472218213
+line 81,"ilable/est|p1}}%, and the comparator could be identified in ",82.4,05_Results/results,role_given_table/est,0.824332712600869
+line 83," several result rows or more than two groups, accounted for ",19.5,05_Results/results,reasons/ambiguous reporting/est,0.19541059315918602
+line 83,easons/ambiguous reporting/est|p1}}% of eligible trials. In ,12.3,05_Results/results,reasons/arm role unclear/est,0.1225285033915428
+line 83, may be no natural reference. Denominator problems affected ,3.8,05_Results/results,reasons/denominator/est,0.037812094097272334
+line 85,ial had an impossible count. ![**Figure 1. What happened to ,"6,929",05_Results/results,primary/n,6929
+line 87,eld for participant counts were reconstructable more often (,65.1,05_Results/subgroups,factor=Parameter type&level=COUNT_OF_PARTICIPANTS/est,"""0.6507936507936508"""
+line 87,TICIPANTS/est|p1}}%) than those posted as a general number (,51.9,05_Results/subgroups,factor=Parameter type&level=NUMBER/est,"""0.5189144736842105"""
+line 87,"f trials reporting percentages with two groups and one row, ",11.3,05_Results/results,percent_unattainable/est,0.1125254582484725
+line 87,"icipants gives the posted percentage. *Post hoc*, among the ",184,05_Results/posthoc,unattainable/started_fits/n,184
+line 87,"es, the number who started the trial explained both arms in ",4.3,05_Results/posthoc,unattainable/started_fits/est,0.043478260869565216
+line 87," When conversion succeeded, the count was unique in all but ",78,05_Results/results,not_unique/k,78
+line 87,"ceeded, the count was unique in all but # of ",923,05_Results/results,from_percent/k,923
+line 91,he posted estimate Comparable estimates were scarce. Of the ,"3,984",05_Results/results,primary/k,3984
+line 91,"tes were scarce. Of the # reconstructed trials, ",56.4,05_Results/results,posted_status/no analysis posted/est,0.5640060240963856
+line 91,est|p1}}% posted no statistical analysis of the outcome and ,14.0,05_Results/results,"posted_status/no estimate, test result only/est",0.1395582329317269
+line 91,sult only/est|p1}}% posted a test without an estimate. Only ,350,05_Results/results,agreement/main/n,350
+line 91,sted a test without an estimate. Only # (,8.8,05_Results/results,posted_status/crude or unstated/est,0.08785140562248996
+line 93,"rude or unstated/est|p1}}%) had a comparable one. Of these, ",253,05_Results/results,agreement/main/same_direction/k,253
+line 93,"arable one. Of these, # (",72.3,05_Results/results,agreement/main/same_direction/est,0.7228571428571429
+line 93,tion/k|i}} (#%; 95% CI ,67.4 to 76.7,05_Results/results,agreement/main/same_direction/ci,"[0.6737389345480725, 0.7671364804469]"
+line 93,"nt/main/same_direction/ci|p1}}) agreed within rounding, and ",78.0,05_Results/results,agreement/main/either_direction/est,0.78
+line 93,s higher for risk differences than for odds ratios. Another ,36,05_Results/results,agreement/main/classes/close/k,36
+line 93," Another # were close, and ",31,05_Results/results,agreement/main/classes/discrepant/k,31
+line 93,"}} were close, and # (",8.9,05_Results/results,agreement/main/classes/discrepant/est,0.08857142857142856
+line 93," explained by direction, outcome or measure, the median was ",0.15,05_Results/results,discrepancy/RD_pp/median,0.1457326892109485
+line 93,f2}} percentage points for risk differences and a factor of ,1.09,05_Results/results,discrepancy/ratio_fold/median,1.086512539762869
+line 93,"/ratio_fold/median|f2}} for ratios, but one in ten exceeded ",5.6,05_Results/results,discrepancy/RD_pp/p90,5.632175405025207
+line 93,n exceeded # points or a factor of ,1.7,05_Results/results,discrepancy/ratio_fold/p90,1.7127966101694914
+line 99,"n, % | |---|---|---|---| | **Comparable (main analysis)** | ",350,05_Results/results,agreement/main/n,350
+line 99,| | **Comparable (main analysis)** | # | ,72.3,05_Results/results,agreement/main/same_direction/est,0.7228571428571429
+line 99,eement/main/n|i}} | # (,67.4 to 76.7,05_Results/results,agreement/main/same_direction/ci,"[0.6737389345480725, 0.7671364804469]"
+line 99,irection/est|p1}} (#) | ,78.0,05_Results/results,agreement/main/either_direction/est,0.78
+line 100,eement/main/either_direction/est|p1}} | | Risk difference | ,215,05_Results/results,agreement/main_RD/n,215
+line 100,on/est|p1}} | | Risk difference | # | ,78.1,05_Results/results,agreement/main_RD/same_direction/est,0.7813953488372093
+line 100,/main_RD/n|i}} | # (,72.1 to 83.1,05_Results/results,agreement/main_RD/same_direction/ci,"[0.7214754043420626, 0.8314362818258692]"
+line 100,ction/est|p1}} (#) | ,84.7,05_Results/results,agreement/main_RD/either_direction/est,0.8465116279069768
+line 101,ement/main_RD/either_direction/est|p1}} | | Relative risk | ,70,05_Results/results,agreement/main_RR/n,70
+line 101,tion/est|p1}} | | Relative risk | # | ,70.0,05_Results/results,agreement/main_RR/same_direction/est,0.7
+line 101,/main_RR/n|i}} | # (,58.5 to 79.5,05_Results/results,agreement/main_RR/same_direction/ci,"[0.5845568276122731, 0.79463394742362]"
+line 101,ction/est|p1}} (#) | ,71.4,05_Results/results,agreement/main_RR/either_direction/est,0.7142857142857143
+line 102,greement/main_RR/either_direction/est|p1}} | | Odds ratio | ,65,05_Results/results,agreement/main_OR/n,65
+line 102,rection/est|p1}} | | Odds ratio | # | ,55.4,05_Results/results,agreement/main_OR/same_direction/est,0.5538461538461539
+line 102,/main_OR/n|i}} | # (,43.3 to 66.8,05_Results/results,agreement/main_OR/same_direction/ci,"[0.43337818677803974, 0.6683047252333449]"
+line 102,ction/est|p1}} (#) | ,63.1,05_Results/results,agreement/main_OR/either_direction/est,0.6307692307692307
+line 104,}} | | **By stated method** | | | | | Simple method named | ,239,05_Results/results,agreement/crude/n,239
+line 104,d** | | | | | Simple method named | # | ,74.1,05_Results/results,agreement/crude/same_direction/est,0.7405857740585774
+line 104,ment/crude/n|i}} | # (,68.2 to 79.2,05_Results/results,agreement/crude/same_direction/ci,"[0.6815209119754505, 0.7920390829219285]"
+line 104,rection/est|p1}} (#) | ,82.0,05_Results/results,agreement/crude/either_direction/est,0.8200836820083682
+line 105,ent/crude/either_direction/est|p1}} | | Method not stated | ,114,05_Results/results,agreement/unstated/n,114
+line 105,est|p1}} | | Method not stated | # | ,67.5,05_Results/results,agreement/unstated/same_direction/est,0.6754385964912281
+line 105,nstated/n|i}} | # (,58.5 to 75.4,05_Results/results,agreement/unstated/same_direction/ci,"[0.5849905731782461, 0.7544485376432131]"
+line 105,tion/est|p1}} (#) | ,69.3,05_Results/results,agreement/unstated/either_direction/est,0.6929824561403509
+line 107,"| | | | | Model or Mantel-Haenszel, adjustment not stated | ",238,05_Results/results,agreement/model/n,238
+line 107,"l-Haenszel, adjustment not stated | # | ",37.0,05_Results/results,agreement/model/same_direction/est,0.3697478991596639
+line 107,ment/model/n|i}} | # (,31.1 to 43.3,05_Results/results,agreement/model/same_direction/ci,"[0.310941188879544, 0.43269251105621437]"
+line 107,rection/est|p1}} (#) | ,42.0,05_Results/results,agreement/model/either_direction/est,0.42016806722689076
+line 108,irection/est|p1}} | | Stated to be adjusted or stratified | ,296,05_Results/results,agreement/adjusted/n,296
+line 108,d to be adjusted or stratified | # | ,28.7,05_Results/results,agreement/adjusted/same_direction/est,0.28716216216216217
+line 108,djusted/n|i}} | # (,23.9 to 34.1,05_Results/results,agreement/adjusted/same_direction/ci,"[0.2386056564396664, 0.34117226854919164]"
+line 108,tion/est|p1}} (#) | ,30.7,05_Results/results,agreement/adjusted/either_direction/est,0.30743243243243246
+line 114," dotted line, equality after swapping the arms. Five of the ",350,05_Results/results,agreement/main/n,350
+line 116,5% confidence limits matched one of the standard methods in ,64.3,05_Results/results,ci/any/est,0.6425531914893617
+line 116, matched one of the standard methods in #% of ,235,05_Results/results,ci/any/n,235
+line 116," several methods were in use, most often the Wald interval (",33.3,05_Results/results,ci/methods/Wald/est,0.3333333333333333
+line 126,e | Trials | |---|---| | Not determinable from the record | ,10,05_Results/posthoc,reviewed/not determinable from the record,10
+line 127,|i}} | | Model or design not declared in the method field | ,6,05_Results/posthoc,reviewed/model or design not declared in the method field,6
+line 128,t declared in the method field|i}} | | Direction reversed | ,5,05_Results/posthoc,reviewed/direction reversed,5
+line 129,ersed|i}} | | Posted numbers inconsistent with each other | ,3,05_Results/posthoc,reviewed/posted numbers inconsistent with each other,3
+line 130,stent with each other|i}} | | Rounding before calculation | ,2,05_Results/posthoc,reviewed/rounding,2
+line 131,ed/rounding|i}} | | Different measure or opposite outcome | ,2,05_Results/posthoc,reviewed/different measure or outcome,2
+line 132, measure or outcome|i}} | | Different analysis population | ,1,05_Results/posthoc,reviewed/different analysis population,1
+line 133,/different analysis population|i}} | | Error in our rules | ,1,05_Results/posthoc,reviewed/error in our rules,1
+line 137,"ied and was not null, it ran comparator versus treatment in ",21,05_Results/results,reversal/k,21
+line 137,"ll, it ran comparator versus treatment in # of ",265,05_Results/results,reversal/n,265
+line 137,tment in # of # trials (,7.9,05_Results/results,reversal/est,0.07924528301886792
+line 137,# trials (#%; 95% CI ,5.2 to 11.8,05_Results/results,reversal/ci,"[0.052413169946991314, 0.11810167185524885]"
+line 137,way round would misstate the risk difference by a median of ,17,05_Results/results,reversal_size/RD_pp/median,17.04781704781705
+line 137,an|f0}} percentage points and the odds ratio by a factor of ,3.9,05_Results/results,reversal_size/OR_fold/median,3.8759765625
+line 139,were taken at face value as treatment versus comparator. In ,32,05_Results/posthoc,opposite_side/k,32
+line 139,e as treatment versus comparator. In # of ,340,05_Results/posthoc,opposite_side/n,340
+line 139,{posthoc:opposite_side/k|i}} of # trials (,9.4,05_Results/posthoc,opposite_side/est,0.09411764705882353
+line 143, a poor guide (Table 3). The comparator was listed first in ,22.6,05_Results/results,naive_order/wrong/est,0.22640562248995985
+line 143,"first group as the treatment would reverse them all, and in ",8.3,05_Results/results,naive_order/wrong_significant/est,0.08258032128514056
+line 149,ted used as denominator | |---|---|---| | Trials assessed | ,"3,984",05_Results/results,naive_order/wrong/n,3984
+line 149,|---|---|---| | Trials assessed | # | ,"3,810",05_Results/results,denominator/comparable/k,3810
+line 150,"ominator/comparable/k|i}} | | Trials affected, % (95% CI) | ",22.6,05_Results/results,naive_order/wrong/est,0.22640562248995985
+line 150,"| Trials affected, % (95% CI) | # (",21.4 to 24.0,05_Results/results,naive_order/wrong/ci,"[0.21367739018126436, 0.23966095776683055]"
+line 150,ts:naive_order/wrong/est|p1}} (#) | ,49.5,05_Results/results,denominator/differ/est,0.49501312335958003
+line 150,s:naive_order/wrong/ci|p1}}) | # (,47.9 to 51.1,05_Results/results,denominator/differ/ci,"[0.4791504019028624, 0.5108858907930194]"
+line 151,"ian error in risk difference among those affected, points | ",13.1,05_Results/results,naive_order/RD_pp/median,13.120555914673561
+line 151,"ng those affected, points | # | ",1.0,05_Results/results,denominator/change_pp/median,1.0317460317460336
+line 152,"minator/change_pp/median|f1}} | | 90th percentile, points | ",71.2,05_Results/results,naive_order/RD_pp/p90,71.20655967042657
+line 152," | | 90th percentile, points | # | ",8.0,05_Results/results,denominator/change_pp/p90,7.974896124511029
+line 154,p/p90|f1}} | *The denominator errors were calculated in the ,"1,837",05_Results/results,denominator/change_pp/n,1837
+line 156,The number analysed differed from the number who started in ,49.5,05_Results/results,denominator/differ/est,0.49501312335958003
+line 156,"in #% of trials, with a median of ",6.8,05_Results/results,denominator/excluded_share/median,6.837606837606837
+line 156,started changed the risk difference by more than 1 point in ,50.6,05_Results/results,denominator/over1pp/est,0.5062602068590093
+line 156,tor/over1pp/est|p1}}% of these and by more than 5 points in ,17.5,05_Results/results,denominator/over5pp/est,0.17474142623843222
+line 156,ator/over5pp/est|p1}}%. Statistical significance changed in ,6.3,05_Results/results,denominator/significance_change/est,0.06314643440391943
+line 158,e title contained a word marking the event as favourable in ,35.1,05_Results/results,valence/favourable/est,0.3509036144578313
+line 158, #% of trials and unfavourable in ,25.0,05_Results/results,valence/unfavourable/est,0.25025100401606426
+line 158,ourable in #%. In the remaining ,36.2,05_Results/results,valence/no recognised word/est,0.36194779116465864
+line 158,ce/no recognised word/est|p1}}% with no recognized word and ,3.7,05_Results/results,valence/conflicting words/est,0.036897590361445784
+line 162,n would have to decide. ### Checks The second program found ,57.7,05_Results/independent,share,0.5771395583778323
+line 162,program found #% of trials reconstructable and ,72.0,05_Results/independent,agreement/share,0.72
+line 162,two programs gave the same reconstructable-or-not answer in ,"6,902",05_Results/independent,same_full,6902
+line 162, same reconstructable-or-not answer in # of ,"6,929",05_Results/independent,n,6929
+line 162,"me_full|i}} of # trials, and the same comparator in ","3,976",05_Results/independent,same_comparator,3976
+line 162,", and the same comparator in # of the ","3,978",05_Results/independent,both,3978
+line 162,arator|i}} of the # that both reconstructed. All ,33,05_Results/known,cases,33
+line 162,"ed. When estimates were exchanged at random between trials, ",2.4,05_Results/known,null_agreement,0.024337557603686635
+line 162,"rs were wrongly reduced by 10%, the rounding check rejected ",84,05_Results/known,denominator_corruption/x0.9/detected,0.8407367280606717
+line 164,ted|p0}}% of percentage outcomes. The AI reader agreed with ,99,05_Results/posthoc,reading/comparator/k,99
+line 164,", the result groups were not the trial arms. It judged that ",16,05_Results/posthoc,reading/exclusions/k,16
+line 168, following fixed rules could rebuild a treatment effect for ,57.5,05_Results/results,primary/est,0.5749747438302786
+line 182,th the results in view. Agreement could be assessed in only ,9,05_Results/results,posted_status/crude or unstated/est,0.08785140562248996
+line 182,"sted with few digits: among those with at least two, it was ",70.9,05_Results/posthoc,two_digits/same/est,0.708904109589041

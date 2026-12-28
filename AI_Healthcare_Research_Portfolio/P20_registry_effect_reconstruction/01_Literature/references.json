@@ -1,0 +1,265 @@
+[
+ {
+  "key": "zarin",
+  "authors": [
+   "Zarin DA",
+   "Tse T",
+   "Williams RJ",
+   "Califf RM",
+   "Ide NC"
+  ],
+  "title": "The ClinicalTrials.gov Results Database — Update and Key Issues",
+  "journal": "New England Journal of Medicine",
+  "year": 2011,
+  "volume": "364",
+  "pages": "852-860",
+  "doi_or_arxiv": "10.1056/NEJMsa1012065",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "tasneem",
+  "authors": [
+   "Tasneem A",
+   "Aberle L",
+   "Ananth H",
+   "Chakraborty S",
+   "Chiswell K",
+   "McCourt BJ",
+   "Pietrobon R"
+  ],
+  "title": "The Database for Aggregate Analysis of ClinicalTrials.gov (AACT) and Subsequent Regrouping by Clinical Specialty",
+  "journal": "PLoS ONE",
+  "year": 2012,
+  "volume": "7",
+  "pages": "e33677",
+  "doi_or_arxiv": "10.1371/journal.pone.0033677",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "pradhan",
+  "authors": [
+   "Pradhan R",
+   "Hoaglin DC",
+   "Cornell M",
+   "Liu W",
+   "Wang V",
+   "Yu H"
+  ],
+  "title": "Automatic extraction of quantitative data from ClinicalTrials.gov to conduct meta-analyses",
+  "journal": "Journal of Clinical Epidemiology",
+  "year": 2019,
+  "volume": "105",
+  "pages": "92-100",
+  "doi_or_arxiv": "10.1016/j.jclinepi.2018.08.023",
+  "verified": true,
+  "read": "abstract and open full text, read through a summarising tool"
+ },
+ {
+  "key": "hartung",
+  "authors": [
+   "Hartung DM",
+   "Zarin DA",
+   "Guise JM",
+   "McDonagh M",
+   "Paynter R",
+   "Helfand M"
+  ],
+  "title": "Reporting Discrepancies Between the ClinicalTrials.gov Results Database and Peer-Reviewed Publications",
+  "journal": "Annals of Internal Medicine",
+  "year": 2014,
+  "volume": "160",
+  "pages": "477-483",
+  "doi_or_arxiv": "10.7326/M13-0480",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "schwartz",
+  "authors": [
+   "Schwartz LM",
+   "Woloshin S",
+   "Zheng E",
+   "Tse T",
+   "Zarin DA"
+  ],
+  "title": "ClinicalTrials.gov and Drugs@FDA: A Comparison of Results Reporting for New Drug Approval Trials",
+  "journal": "Annals of Internal Medicine",
+  "year": 2016,
+  "volume": "165",
+  "pages": "421-430",
+  "doi_or_arxiv": "10.7326/M15-2658",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "mathes",
+  "authors": [
+   "Mathes T",
+   "Klaßen P",
+   "Pieper D"
+  ],
+  "title": "Frequency of data extraction errors and methods to increase data extraction quality: a methodological review",
+  "journal": "BMC Medical Research Methodology",
+  "year": 2017,
+  "volume": "17",
+  "pages": "152",
+  "doi_or_arxiv": "10.1186/s12874-017-0431-4",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "gotzsche",
+  "authors": [
+   "Gøtzsche PC",
+   "Hróbjartsson A",
+   "Marić K",
+   "Tendal B"
+  ],
+  "title": "Data Extraction Errors in Meta-analyses That Use Standardized Mean Differences",
+  "journal": "JAMA",
+  "year": 2007,
+  "volume": "298",
+  "pages": "",
+  "doi_or_arxiv": "10.1001/jama.298.4.430",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "huang",
+  "authors": [
+   "Huang Z",
+   "Tian Y",
+   "Gong P",
+   "Zhang T",
+   "Tang H"
+  ],
+  "title": "Data Extraction Errors and Diagnostic Conclusions of Meta-Analyses",
+  "journal": "JAMA Network Open",
+  "year": 2026,
+  "volume": "9",
+  "pages": "e2640850",
+  "doi_or_arxiv": "10.1001/jamanetworkopen.2026.40850",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "gartlehner",
+  "authors": [
+   "Gartlehner G",
+   "Kahwati L",
+   "Hilscher R",
+   "Thomas I",
+   "Kugley S",
+   "Crotty K",
+   "Viswanathan M",
+   "Nussbaumer‐Streit B",
+   "Booth G",
+   "Erskine N",
+   "Konet A",
+   "Chew R"
+  ],
+  "title": "Data extraction for evidence synthesis using a large language model: A proof‐of‐concept study",
+  "journal": "Research Synthesis Methods",
+  "year": 2024,
+  "volume": "15",
+  "pages": "576-589",
+  "doi_or_arxiv": "10.1002/jrsm.1710",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "fan",
+  "authors": [
+   "Fan S",
+   "Chen M",
+   "Doi SA",
+   "Ye Z",
+   "Peng Z",
+   "Tian Y",
+   "Zhang C",
+   "Furuya-Kanamori L",
+   "Lin L",
+   "Mayo-Wilson E",
+   "Murad MH",
+   "Meng X",
+   "Xu C"
+  ],
+  "title": "Evaluating data extraction error by a large language model from randomised controlled trials: a large-scale empirical study",
+  "journal": "BMJ Evidence-Based Medicine",
+  "year": 2026,
+  "volume": "31",
+  "pages": "324-331",
+  "doi_or_arxiv": "10.1136/bmjebm-2025-114044",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "yisha",
+  "authors": [
+   "Yisha Z",
+   "Zou P",
+   "Li S",
+   "Zhang L",
+   "Guo L",
+   "Gu A",
+   "Liu G",
+   "Liu T",
+   "Wang X"
+  ],
+  "title": "Assessing data extraction in randomized clinical trials with large language models",
+  "journal": "BMC Medical Research Methodology",
+  "year": 2026,
+  "volume": "26",
+  "pages": "33",
+  "doi_or_arxiv": "10.1186/s12874-025-02729-5",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "tetteh",
+  "authors": [
+   "Tetteh O",
+   "Nuamah P",
+   "Keyes A"
+  ],
+  "title": "Addressing the quality of submissions to ClinicalTrials.gov for registration and results posting: The use of a checklist",
+  "journal": "Clinical Trials",
+  "year": 2020,
+  "volume": "17",
+  "pages": "717-722",
+  "doi_or_arxiv": "10.1177/1740774520942746",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "newcombe",
+  "authors": [
+   "Newcombe RG"
+  ],
+  "title": "Interval estimation for the difference between independent proportions: comparison of eleven methods",
+  "journal": "Statistics in Medicine",
+  "year": 1998,
+  "volume": "17",
+  "pages": "873-890",
+  "doi_or_arxiv": "10.1002/(SICI)1097-0258(19980430)17:8<873::AID-SIM779>3.0.CO;2-I",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "mn",
+  "authors": [
+   "Miettinen O",
+   "Nurminen M"
+  ],
+  "title": "Comparative analysis of two rates",
+  "journal": "Statistics in Medicine",
+  "year": 1985,
+  "volume": "4",
+  "pages": "213-226",
+  "doi_or_arxiv": "10.1002/sim.4780040211",
+  "verified": true,
+  "read": "abstract"
+ }
+]

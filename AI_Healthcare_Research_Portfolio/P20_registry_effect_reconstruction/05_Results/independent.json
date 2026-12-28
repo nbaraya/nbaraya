@@ -1,0 +1,18 @@
+{
+ "n": 6929,
+ "table": 4831,
+ "full": 3999,
+ "same_table": 6927,
+ "same_full": 6902,
+ "both": 3978,
+ "same_comparator": 3976,
+ "same_counts": 3978,
+ "share": 0.5771395583778323,
+ "agreement": {
+  "n": 350,
+  "same": 252,
+  "reversed": 21,
+  "concordant": 349,
+  "share": 0.72
+ }
+}

@@ -1,0 +1,74 @@
+"""Edit this file, run it, then run build_master.py."""
+import json, os
+H=os.path.dirname(os.path.abspath(__file__)); AR="AWAITING AUTHOR REVIEW"
+human="Author must complete AUTHOR_REVIEW_CHECKLIST.md; no human has verified the work"
+done=dict(literature="Closest papers compared, mostly from abstracts",protocol="Complete; dated before results",analysis="Complete",validation="Complete by a separate AI agent or separate code; not by a person",manuscript="Drafted",human=human,next="Author review",status=AR)
+P={
+"1":dict(done,folder="P01_ecg_algorithm_substitution",result="Replacing ECG measurement software left accuracy almost unchanged but changed 5.5% of decisions per diagnosis, against 3.2% from refitting",limits="One archive (1989-1996); modest effect; feature definitions not perfectly matched",journal="JAMIA",fees="None expected on the subscription route",targets=["JAMIA","Computers in Biology and Medicine","Journal of Electrocardiology"]),
+"7":dict(done,folder="P07_quality_measure_test_suites",result="Constructed patients found 97% of systematic and 92% of realistic faults; equal numbers of random patients 51% and 25%",limits="Artificial faults; simplified measures; Cypress test patients not evaluated",journal="JAMIA",fees="None expected on the subscription route",targets=["JAMIA","Applied Clinical Informatics","International Journal of Medical Informatics"]),
+"14":dict(done,folder="P14_abstention_concentration",result="7.3% of patients with repeat ECGs were referred every time, against 3.2% expected by chance; capping referrals left more errors unseen",limits="Mostly two ECGs per patient; one archive",journal="JAMIA",fees="None expected on the subscription route",targets=["JAMIA","Artificial Intelligence in Medicine","International Journal of Medical Informatics"]),
+"17":dict(status="RETIRED",result="At least three 2026 papers already measure answer leakage by AI tutors",next="None"),
+"3":dict(status="RETIRED",result="Largely answered by Namazi and Shakeri, arXiv 2605.00645 (May 2026)",next="Revive only if limited to disagreement among equally accurate models"),
+"16":dict(status="BLOCKED",result="Needs paid or authorised access to several language models",next="Author to authorise a model budget; items and scoring can then be built"),
+"19":dict(status="BLOCKED",result="Needs paid or authorised access to several language models",next="Author to authorise a model budget; could reuse P07's test machinery"),
+"18":dict(status="BLOCKED",result="Needs language models and clinical cases checked by a clinician",next="Author to authorise a budget and write or check cases"),
+"11":dict(status="MERGED",result="Combined with P12: same data, model and simulator",next="See P12"),
+"5":dict(status="MERGED",result="Combined with P04: thin alone",next="See P04"),
+"6":dict(status="NOT STARTED",result="Low priority: findings might describe only Synthea's exporters",next="Decide whether it is worth doing"),
+"10":dict(status="NOT STARTED",result="Low priority: crowded field; survey-weighted contrasts are the only distinct part",next="Decide whether it is worth doing"),
+"4":dict(status="NOT STARTED",result="Screened; viable as one paper with P05",next="Check access and licences of glucose datasets"),
+"9":dict(status="NOT STARTED",result="Screened; only the equivalence measure is distinct",next="Protocol"),
+"15":dict(status="NOT STARTED",result="Screened; established theory and an old, heavily used dataset",next="Protocol, or fold into another paper"),
+"8":dict(status="ANALYSIS RUNNING",result="Protocol committed; simulation in progress",next="Finish"),
+"13":dict(status="ANALYSIS RUNNING",result="Protocol committed; analysis in progress",next="Finish"),
+"12":dict(status="ANALYSIS RUNNING",result="In progress",next="Finish"),"2":dict(status="ANALYSIS RUNNING",result="In progress",next="Finish"),"20":dict(done,folder="P20_registry_effect_reconstruction",result="Fixed rules rebuilt a treatment effect for 57.5% of 6,929 trials; 72% matched the sponsor's estimate where one was comparable",limits="No human reference standard yet; only 350 trials had a comparable estimate",human="Author must complete the 60-trial blinded form before opening the key; the paper cannot be submitted without it",journal="Research Synthesis Methods",fees="Possible: now fully open access; waivers available on request",targets=["Research Synthesis Methods","Journal of Clinical Epidemiology","Clinical Trials"])}
+P["4"]=dict(status="BLOCKED",result="The main public glucose datasets hold about 2 to 10 days per patient, so 30-, 14- and 7-day histories cannot be compared",next="Find an open dataset with months of data per patient")
+P["5"]=dict(status="NOT STARTED",result="No longer merged with P04, which lacks data; sensor outages can be studied in short recordings",next="Protocol")
+AUTHOR="""# What only you can do
+1. **Read and check each paper you intend to submit**, using its `AUTHOR_REVIEW_CHECKLIST.md`. Start with `AUTHOR_BRIEF.md`, which explains the paper in plain language. No person has checked any result; every "independent" check was done by AI or by separate code.
+2. **P20: fill in `06_Validation/blinded_form.csv` for 60 trials before opening the key.** The paper cannot be submitted without it.
+3. **P07: read the Cypress user guide** and one measure's test patients.
+4. **Closest papers: read them in full.** Many were compared from abstracts only.
+5. **Ask the university's research office (IRB)** whether work on public de-identified data needs a determination. Nothing here claims an approval or exemption.
+6. **Fill in the statements** on ethics, funding, competing interests, contributions, ORCID and the code link. They are marked `[AUTHOR TO CONFIRM]`.
+7. **Confirm journal rules and fees** on the journal's site (see `PUBLICATION_STRATEGY.md`).
+8. **Decide on a language-model budget** for P16, P18 and P19. Nothing has been spent.
+9. **Consider co-authors**: a cardiologist for P01 and P14, a quality-measurement expert for P07, a statistician for P08 and P13.
+"""
+BLOCK="""# Blockers
+| Project | Blocker | What would unblock it |
+|---|---|---|
+| P04 | Public glucose datasets are too short: about 2, 7 and 10 days per patient in three main sets ([GlucoBench paper](https://arxiv.org/abs/2410.05780)) | An open dataset with months of data per patient |
+| P16, P19 | No authorised access to several language models | A budget approved by the author |
+| P18 | Same, plus cases that a clinician must write or check | Budget and clinical review |
+| P20 | No human reference standard | The author completes the 60-trial form |
+| All | Elsevier, Wiley and BMC author pages block automated reading | The author checks rules and fees |
+| All | The single run command was not tested from an empty folder | One full rerun per project |
+"""
+DATA="""# Dataset inventory
+Raw data are not redistributed. Each project's `DATA_PROVENANCE.md` has versions, hashes and exclusions.
+
+| Dataset | Version | Used in | Access and licence | Main caution |
+|---|---|---|---|---|
+| [PTB-XL](https://physionet.org/content/ptb-xl/1.0.3/) | 1.0.3 | P01, P14 | Open, CC BY 4.0 | Recorded 1989 to 1996 in one archive; file dates are shifted |
+| [PTB-XL+](https://physionet.org/content/ptb-xl-plus/1.0.1/) | 1.0.1 | P01 | Open, CC BY 4.0 | Algorithms differ in which features they report |
+| [Synthea](https://github.com/synthetichealth/synthea) | See P07 | P07 | Apache 2.0 | Synthetic; not evidence about real patients |
+| [ClinicalTrials.gov](https://clinicaltrials.gov/data-api/api) | Data of 2026-12-22 | P20 | Public | Changes daily; sponsor-entered |
+| [NHANES](https://wwwn.cdc.gov/nchs/nhanes/) | See P08 | P08 | Public | Complex survey design |
+| [PhysioNet 2012](https://physionet.org/content/challenge-2012/1.0.0/) | 1.0.0 | P13 | Open | Record numbers do not give time order |
+| [PhysioNet 2019](https://physionet.org/content/challenge-2019/1.0.0/) | 1.0.0 | P12 | Open | Labels are shifted six hours early |
+| [PPG-DaLiA](https://archive.ics.uci.edu/dataset/495/ppg+dalia) | UCI | P02 | Open, CC BY 4.0 | 15 participants |
+| [Wrist PPG During Exercise](https://physionet.org/content/wrist/1.0.0/) | 1.0.0 | P02 | Open | Very few participants |
+| [UCI diabetes hospitalisations](https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008) | UCI | P13; planned P09, P15 | Open, CC BY 4.0 | 1999 to 2008; heavily reused |
+"""
+RESUME="""# How to resume
+1. Read `MASTER_PROGRESS.md`, then `RESEARCH_INTEGRITY.md` and `shared/AGENT_BRIEF.md`.
+2. Work on branch `claude/pensive-cerf-og8wny`. Do not open a pull request unless asked.
+3. Raw data and working files are not in the repository. Each project's `04_Code` downloads or rebuilds them.
+4. To change a paper, edit `09_Manuscript/manuscript.src.md` (P14: `manuscript_template.md`) and `package.src.md`, then run `python shared/build_manuscript.py FOLDER` and `python shared/build_package.py FOLDER`. Never edit the generated files.
+5. To change status, edit `shared/make_status.py`, run it, then run `python shared/build_master.py`.
+6. Commit a protocol before looking at results.
+"""
+LOG=["2026-12-28 00:20 to 00:40 UTC: all 20 questions screened; protocols for P01, P07, P08, P13 and P14 committed before their results","2026-12-28 to 01:25 UTC: P01, P07 and P14 completed to draft","2026-12-28 01:32 UTC: P07 extended with a post hoc test of logic coverage","2026-12-28 01:35 UTC: P04 blocked for lack of long recordings","2026-12-28 01:50 UTC: P20 completed to draft, human check pending"]
+exec(open(H+"/status_updates.py").read()) if os.path.exists(H+"/status_updates.py") else None
+json.dump(dict(projects=P,log=LOG if "LOG" in globals() else [],author_actions=AUTHOR,blockers=BLOCK,datasets=DATA,resume=RESUME),open(H+"/status.json","w"),indent=1)

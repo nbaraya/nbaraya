@@ -1,0 +1,31 @@
+nct,rule_class,cause,note
+NCT02157376,reversed,direction reversed,record states control minus treatment
+NCT01402427,reversed,direction reversed,positive difference posted although the treatment arm had fewer events
+NCT01189292,reversed,direction reversed,positive difference posted although the treatment arm had fewer events
+NCT00265395,reversed,direction reversed,posted as standard minus extended treatment
+NCT01253200,"close, reversed",direction reversed,control minus treatment and the size also differs
+NCT01632904,reversed,error in our rules,result groups matched to the wrong registered arms
+NCT04677959,discrepant,model or design not declared in the method field,free text mentions credible intervals from posterior distributions
+NCT04289753,discrepant,model or design not declared in the method field,clinics were randomized
+NCT00513500,close,model or design not declared in the method field,interval much wider than the counts allow
+NCT05755438,close,model or design not declared in the method field,companion analysis of the same outcome is stratified
+NCT00551642,"close, reversed",model or design not declared in the method field,Wald chi-square named; value incompatible with the counts
+NCT03280056,close,model or design not declared in the method field,interval wider than the counts allow
+NCT01729559,discrepant,different analysis population,text states a subset with at least one follow-up scan
+NCT01987817,close,rounding,difference of percentages already rounded
+NCT04077996,close,rounding,ratio of percentages already rounded
+NCT02349152,other outcome,different measure or outcome,matches the relative risk of not having the event
+NCT03976466,wrong measure label,different measure or outcome,odds ratio labelled as risk ratio
+NCT02727322,discrepant,posted numbers inconsistent with each other,estimate far from the centre of its own interval
+NCT01683331,discrepant,posted numbers inconsistent with each other,interval excludes 1 while the p value is 0.87
+NCT02034799,close,posted numbers inconsistent with each other,probable tenfold decimal slip
+NCT04053764,discrepant,not determinable from the record,no method stated
+NCT04597008,close,not determinable from the record,no method stated
+NCT00071032,close,not determinable from the record,no method stated
+NCT00387127,discrepant,not determinable from the record,Fisher test named; difference does not follow from the counts
+NCT04733157,wrong measure label,not determinable from the record,value equals the odds ratio but the interval does not; missing data mentioned
+NCT05541497,close,not determinable from the record,no method stated
+NCT05204563,close,not determinable from the record,no method stated
+NCT03628781,discrepant,not determinable from the record,p value does not fit the counts; fewer completed follow-up than are in the denominator
+NCT04626297,close,not determinable from the record,no method stated
+NCT05306938,close,not determinable from the record,no method stated

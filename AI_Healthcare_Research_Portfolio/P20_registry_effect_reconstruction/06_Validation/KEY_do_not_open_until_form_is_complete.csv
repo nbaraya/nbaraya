@@ -1,0 +1,61 @@
+item,nct,stratum,table,full,reason,detail,comp,comp_why,x0,n0,x1,n1,RD,RR,OR,valence,posted_value,posted_type,comparison_class
+1,NCT02509078,posted estimate reversed,1.0,1.0,,,1.0,arm type,288.0,501.0,289.0,505.0,0.0025730716784253538,1.0044961979155875,1.0105755641113114,unfavourable,-0.3,RD,reversed
+2,NCT03061006,"reconstructed, nothing to compare",1.0,1.0,,,1.0,arm type,0.0,32.0,0.0,31.0,0.0,,,no recognised word,,,
+3,NCT05007717,not reconstructed: denominator,0.0,0.0,denominator,units other than participants,,,,,,,,,,no recognised word,,,
+4,NCT00857272,posted estimate differs,1.0,1.0,,,1.0,arm type,114.0,147.0,117.0,146.0,-0.025859658932065988,0.9677306820163963,0.8562548562548563,favourable,-2.5,RD,close
+5,NCT02126306,"reconstructed, nothing to compare",1.0,1.0,,,0.0,arm type,10.0,10.0,13.0,13.0,0.0,,,no recognised word,,,
+6,NCT03959527,posted estimate reversed,1.0,1.0,,,1.0,arm type,460.0,506.0,229.0,238.0,-0.053093964858670795,0.9448193727669709,0.3930131004366812,favourable,5.31,RD,reversed
+7,NCT02101359,"reconstructed, nothing to compare",1.0,1.0,,,1.0,arm type,265.0,268.0,266.0,281.0,0.04218675306740327,1.0445657053080464,4.981203007518797,favourable,,,
+8,NCT01253200,posted estimate reversed,1.0,1.0,,,1.0,arm type,101.0,109.0,109.0,111.0,-0.055376477394825985,0.9436074404511405,0.23165137614678902,conflicting words,4.6,RD,"close, reversed"
+9,NCT04622332,"reconstructed, nothing to compare",1.0,1.0,,,1.0,arm type,5.0,23.0,10.0,19.0,-0.30892448512585813,0.41304347826086957,0.25,no recognised word,,,
+10,NCT05306938,posted estimate differs,1.0,1.0,,,1.0,arm type,234.0,504.0,86.0,584.0,0.31702544031311153,3.1528239202657806,5.018604651162791,no recognised word,3.18,RR,close
+11,NCT00551642,posted estimate reversed,1.0,1.0,,,1.0,arm type,258.0,395.0,262.0,400.0,-0.0018354430379746711,0.9971977968885883,0.9919206552627181,favourable,1.05,OR,"close, reversed"
+12,NCT00993668,"reconstructed, nothing to compare",1.0,1.0,,,0.0,arm type,55.0,88.0,48.0,88.0,-0.07954545454545459,0.8727272727272727,0.72,favourable,,,
+13,NCT04053764,posted estimate differs,1.0,1.0,,,1.0,arm type,10.0,30.0,6.0,28.0,0.11904761904761904,1.5555555555555556,1.8333333333333333,no recognised word,1.94,OR,discrepant
+14,NCT00475033,posted estimate agrees,1.0,1.0,,,1.0,arm type,275.0,284.0,276.0,278.0,-0.02449589624075388,0.9753265972647479,0.2214170692431562,favourable,-2.4,RD,match
+15,NCT04324359,"reconstructed, nothing to compare",1.0,1.0,,,1.0,arm type,22.0,39.0,9.0,43.0,0.3548002385211687,2.695156695156695,4.888888888888889,favourable,,,
+16,NCT03777917,posted estimate agrees,1.0,1.0,,,1.0,arm type,31.0,38.0,2.0,21.0,0.7205513784461153,8.56578947368421,42.07142857142857,favourable,72.1,RD,match
+17,NCT00446641,posted estimate differs,1.0,1.0,,,1.0,arm type,9.0,108.0,11.0,109.0,-0.017584097859327227,0.8257575757575757,0.8099173553719008,no recognised word,0.82,OR,close
+18,NCT03423238,not reconstructed: missing information,0.0,0.0,missing information,one result group,,,,,,,,,,no recognised word,,,
+19,NCT03815292,"reconstructed, nothing to compare",1.0,1.0,,,1.0,arm type,124.0,135.0,115.0,140.0,0.09708994708994712,1.118196457326892,2.450592885375494,favourable,,,
+20,NCT02348723,posted estimate agrees,1.0,1.0,,,1.0,arm type,5.0,317.0,22.0,318.0,-0.05340951927464635,0.22798967593920272,0.21561771561771562,unfavourable,-5.3,RD,match
+21,NCT03335488,posted estimate agrees,1.0,1.0,,,1.0,arm type,9.0,11.0,4.0,5.0,0.018181818181818188,1.0227272727272727,1.125,favourable,1.1,OR,match
+22,NCT02972593,not reconstructed: arm role unclear,1.0,0.0,arm role unclear,both arms have the same or an uninformative type,,both arms have the same or an uninformative type,12.0,49.0,3.0,50.0,,,,unfavourable,,,
+23,NCT03692871,not reconstructed: ambiguous reporting,0.0,0.0,ambiguous reporting,several result rows,,,,,,,,,,unfavourable,,,
+24,NCT02491671,posted estimate differs,1.0,1.0,,,1.0,arm type,33.0,118.0,24.0,118.0,0.07627118644067793,1.3749999999999998,1.5205882352941176,no recognised word,1.219,RR,discrepant
+25,NCT02633358,posted estimate differs,1.0,1.0,,,1.0,arm type,55.0,87.0,20.0,54.0,0.26181353767560667,1.7068965517241381,2.9218749999999996,favourable,0.58,RR,other outcome
+26,NCT05204576,not reconstructed: ambiguous reporting,0.0,0.0,ambiguous reporting,several result rows,,,,,,,,,,no recognised word,,,
+27,NCT02222493,posted estimate agrees,1.0,1.0,,,1.0,arm type,198.0,324.0,207.0,326.0,-0.02385821404226307,0.9624261943102523,0.9033816425120773,favourable,-2.39,RD,match
+28,NCT00448279,not reconstructed: time-to-event estimate,0.0,0.0,time-to-event estimate,percentage from a survival analysis,,,,,,,,,,conflicting words,,,
+29,NCT03287830,"reconstructed, nothing to compare",1.0,1.0,,,1.0,arm type,875.0,1044.0,843.0,1042.0,0.029101492120222616,1.0359712393704295,1.2222128633297535,favourable,,,
+30,NCT04289753,posted estimate differs,1.0,1.0,,,0.0,arm type,1675.0,5169.0,1373.0,4811.0,-0.03865955119376224,0.8806977790325032,0.8330532329625868,no recognised word,0.56,OR,discrepant
+31,NCT05773066,posted estimate agrees,1.0,1.0,,,1.0,arm type,144.0,158.0,47.0,52.0,0.0075462512171372564,1.0083490438998115,1.0942249240121582,favourable,0.8,RD,match
+32,NCT01939314,posted estimate agrees,1.0,1.0,,,1.0,arm type,20.0,41.0,19.0,46.0,0.07476139978791091,1.1810012836970474,1.3533834586466167,unfavourable,7.5,RD,match
+33,NCT03371732,not reconstructed: ambiguous reporting,0.0,0.0,ambiguous reporting,several result rows,,,,,,,,,,no recognised word,,,
+34,NCT01875731,posted estimate reversed,1.0,1.0,,,1.0,arm type,9.0,33.0,21.0,32.0,-0.3835227272727273,0.41558441558441556,0.19642857142857142,no recognised word,5.09,OR,reversed
+35,NCT04583969,not reconstructed: model-based estimate,0.0,0.0,model-based estimate,percentage from a model or imputation,,,,,,,,,,no recognised word,,,
+36,NCT00305773,not reconstructed: arm role unclear,1.0,0.0,arm role unclear,both arms have the same or an uninformative type,,both arms have the same or an uninformative type,0.0,15.0,1.0,22.0,,,,favourable,,,
+37,NCT04405999,"reconstructed, nothing to compare",1.0,1.0,,,1.0,arm type,2.0,25.0,7.0,25.0,-0.2,0.2857142857142857,0.2236024844720497,no recognised word,,,
+38,NCT02395536,posted estimate agrees,1.0,1.0,,,1.0,arm type,2.0,244.0,2.0,227.0,-0.0006138513757492602,0.930327868852459,0.9297520661157025,unfavourable,-0.001,RD,match
+39,NCT04514471,not reconstructed: denominator,0.0,0.0,denominator,percentage not attainable with the posted denominator,,,,,,,,,,no recognised word,,,
+40,NCT01955005,not reconstructed: denominator,0.0,0.0,denominator,percentage not attainable with the posted denominator,,,,,,,,,,no recognised word,,,
+41,NCT00679913,not reconstructed: arm role unclear,1.0,0.0,arm role unclear,both arms have the same or an uninformative type,,both arms have the same or an uninformative type,37.0,83.0,31.0,86.0,,,,favourable,,,
+42,NCT00408200,not reconstructed: arm role unclear,1.0,0.0,arm role unclear,both arms have the same or an uninformative type,,both arms have the same or an uninformative type,24.0,57.0,10.0,53.0,,,,unfavourable,,,
+43,NCT01536392,not reconstructed: denominator,0.0,0.0,denominator,percentage not attainable with the posted denominator,,,,,,,,,,favourable,,,
+44,NCT01770431,"reconstructed, nothing to compare",1.0,1.0,,,1.0,arm type,428.0,686.0,155.0,316.0,0.1334003764254345,1.2719646383899181,1.7231307826956739,unfavourable,,,
+45,NCT01601821,posted estimate reversed,1.0,1.0,,,0.0,arm type,12.0,105.0,14.0,104.0,0.020329670329670327,1.1778846153846154,1.2055555555555555,unfavourable,-2.0,RD,reversed
+46,NCT04415658,posted estimate differs,1.0,1.0,,,1.0,arm type,230.0,419.0,223.0,419.0,0.01670644391408116,1.031390134529148,1.0695897691413385,no recognised word,1.01,RR,close
+47,NCT00265395,posted estimate reversed,1.0,1.0,,,0.0,arm type,37.0,86.0,35.0,73.0,0.04921949665498565,1.1144020733061828,1.2197724039829303,favourable,-4.9,RD,reversed
+48,NCT05906628,posted estimate differs,1.0,1.0,,,1.0,arm type,50.0,94.0,10.0,92.0,0.42321924144310824,4.8936170212765955,9.318181818181818,favourable,42.5,RD,close
+49,NCT04835441,not reconstructed: ambiguous reporting,0.0,0.0,ambiguous reporting,several result rows,,,,,,,,,,unfavourable,,,
+50,NCT05942326,not reconstructed: missing information,0.0,0.0,missing information,one result group,,,,,,,,,,no recognised word,,,
+51,NCT00314132,not reconstructed: ambiguous reporting,0.0,0.0,ambiguous reporting,several result rows,,,,,,,,,,conflicting words,,,
+52,NCT01927419,posted estimate agrees,1.0,1.0,,,1.0,title keyword (types not distinguishing),44.0,73.0,4.0,37.0,0.4946316179192891,5.575342465753424,12.517241379310345,favourable,12.52,OR,match
+53,NCT01300052,posted estimate agrees,1.0,1.0,,,1.0,arm type,8.0,46.0,3.0,22.0,0.03754940711462451,1.2753623188405798,1.3333333333333333,favourable,3.8,RD,match
+54,NCT00769015,not reconstructed: ambiguous reporting,0.0,0.0,ambiguous reporting,several result rows,,,,,,,,,,no recognised word,,,
+55,NCT01806714,not reconstructed: time-to-event estimate,0.0,0.0,time-to-event estimate,percentage from a survival analysis,,,,,,,,,,favourable,,,
+56,NCT04236258,not reconstructed: arm role unclear,1.0,0.0,arm role unclear,both arms have the same or an uninformative type,,both arms have the same or an uninformative type,13.0,47.0,17.0,47.0,,,,unfavourable,,,
+57,NCT00377156,posted estimate reversed,1.0,1.0,,,0.0,arm type,40.0,63.0,44.0,48.0,0.28174603174603174,1.44375,6.324999999999999,unfavourable,-28.2,RD,reversed
+58,NCT00464685,"reconstructed, nothing to compare",1.0,1.0,,,1.0,arm type,35.0,126.0,30.0,127.0,0.04155730533683291,1.175925925925926,1.2435897435897436,favourable,,,
+59,NCT00662558,posted estimate differs,1.0,1.0,,,1.0,arm type,254.0,396.0,218.0,396.0,0.09090909090909094,1.1651376146788992,1.4605246155834086,conflicting words,0.091,RD,close
+60,NCT03960957,"reconstructed, nothing to compare",1.0,1.0,,,1.0,arm type,142.0,224.0,0.0,77.0,0.6339285714285714,98.80000000000003,267.7272727272727,favourable,,,

@@ -1,0 +1,11 @@
+Posted analysis,Trials,"Agrees, same direction, % (95% CI)","Agrees, either direction, %"
+**Comparable (main analysis)**,350,72.3 (67.4 to 76.7),78.0
+Risk difference,215,78.1 (72.1 to 83.1),84.7
+Relative risk,70,70.0 (58.5 to 79.5),71.4
+Odds ratio,65,55.4 (43.3 to 66.8),63.1
+**By stated method**,,,
+Simple method named,239,74.1 (68.2 to 79.2),82.0
+Method not stated,114,67.5 (58.5 to 75.4),69.3
+"**Not comparable, for information**",,,
+"Model or Mantel-Haenszel, adjustment not stated",238,37.0 (31.1 to 43.3),42.0
+Stated to be adjusted or stratified,296,28.7 (23.9 to 34.1),30.7

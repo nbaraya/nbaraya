@@ -1,0 +1,34 @@
+# Master progress
+Updated 2026-12-28 01:50 UTC. Regenerate with `python shared/build_master.py` after editing `shared/status.json`.
+
+**Summary:** 5 NOT STARTED; 4 AWAITING AUTHOR REVIEW; 4 ANALYSIS RUNNING; 4 BLOCKED; 2 RETIRED; 1 MERGED. No manuscript is submission-ready. Every drafted paper needs the author's own verification first.
+
+| Project | Title | Status | Main result or reason | Next action |
+|---|---|---|---|---|
+| P01 | ECG measurement-algorithm substitution | AWAITING AUTHOR REVIEW | Replacing ECG measurement software left accuracy almost unchanged but changed 5.5% of decisions per diagnosis, against 3.2% from refitting | Author review |
+| P02 | Signal-quality filtering and selection bias | ANALYSIS RUNNING | In progress | Finish |
+| P03 | Counterfactual disagreement in glucose twins | RETIRED | Largely answered by Namazi and Shakeri, arXiv 2605.00645 (May 2026) | Revive only if limited to disagreement among equally accurate models |
+| P04 | Historical memory in personal glucose models | BLOCKED | The main public glucose datasets hold about 2 to 10 days per patient, so 30-, 14- and 7-day histories cannot be compared | Find an open dataset with months of data per patient |
+| P05 | Recovery after sensor interruption | NOT STARTED | No longer merged with P04, which lacks data; sensor outages can be studied in short recordings | Protocol |
+| P06 | Phenotype discordance, FHIR vs CSV | NOT STARTED | Low priority: findings might describe only Synthea's exporters | Decide whether it is worth doing |
+| P07 | Test suites for quality-measure software | AWAITING AUTHOR REVIEW | Constructed patients found 97% of systematic and 92% of realistic faults; equal numbers of random patients 51% and 25% | Author review |
+| P08 | Inference from enlarged synthetic datasets | ANALYSIS RUNNING | Protocol committed; simulation in progress | Finish |
+| P09 | Real-data equivalent of synthetic examples | NOT STARTED | Screened; only the equivalence measure is distinct | Protocol |
+| P10 | Temporal fidelity of synthetic NHANES | NOT STARTED | Low priority: crowded field; survey-weighted contrasts are the only distinct part | Decide whether it is worth doing |
+| P11 | Transportability of alert suppression | MERGED | Combined with P12: same data, model and simulator | See P12 |
+| P12 | Capacity-constrained evaluation | ANALYSIS RUNNING | In progress | Finish |
+| P13 | Monitoring with delayed, incomplete outcomes | ANALYSIS RUNNING | Protocol committed; analysis in progress | Finish |
+| P14 | Patient-level concentration of AI abstention | AWAITING AUTHOR REVIEW | 7.3% of patients with repeat ECGs were referred every time, against 3.2% expected by chance; capping referrals left more errors unseen | Author review |
+| P15 | Patient- vs encounter-level readmission models | NOT STARTED | Screened; established theory and an old, heavily used dataset | Protocol, or fold into another paper |
+| P16 | First-error localisation in medical calculations | BLOCKED | Needs paid or authorised access to several language models | Author to authorise a model budget; items and scoring can then be built |
+| P17 | Answer leakage in AI tutoring | RETIRED | At least three 2026 papers already measure answer leakage by AI tutors | None |
+| P18 | Gaming of automated reasoning assessment | BLOCKED | Needs language models and clinical cases checked by a clinician | Author to authorise a budget and write or check cases |
+| P19 | Eligibility criteria to executable queries | BLOCKED | Needs paid or authorised access to several language models | Author to authorise a model budget; could reuse P07's test machinery |
+| P20 | Reconstructing trial effects from the registry | AWAITING AUTHOR REVIEW | Fixed rules rebuilt a treatment effect for 57.5% of 6,929 trials; 72% matched the sponsor's estimate where one was comparable | Author review |
+
+## Log
+- 2026-12-28 00:20 to 00:40 UTC: all 20 questions screened; protocols for P01, P07, P08, P13 and P14 committed before their results
+- 2026-12-28 to 01:25 UTC: P01, P07 and P14 completed to draft
+- 2026-12-28 01:32 UTC: P07 extended with a post hoc test of logic coverage
+- 2026-12-28 01:35 UTC: P04 blocked for lack of long recordings
+- 2026-12-28 01:50 UTC: P20 completed to draft, human check pending
