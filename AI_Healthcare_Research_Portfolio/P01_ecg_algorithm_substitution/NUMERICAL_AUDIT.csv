@@ -14,10 +14,10 @@ line 19,ed more strictly. At least one of five decisions changed in ,21.9,05_Res
 line 19,s changed in #–,24.2,05_Results/supplementary,any_label_12sl_to_unig/substitution,0.24249317561419473
 line 19,}}–#% of ECGs (,14,05_Results/supplementary,any_label_12sl_to_unig/refit,0.1429936305732484
 line 19,tion|p1}}% of ECGs (#–,15,05_Results/supplementary,any_label_unig_to_12sl/refit,0.14781619654231118
-line 19,"unig_to_12sl/refit|p0}}% with refitting). After the change, ",43,05_Results/results,flip_correct_after_substitution/mean,0.4315850418622101
+line 19,"label_unig_to_12sl/refit|p0}}% with refitting). Afterwards, ",43,05_Results/results,flip_correct_after_substitution/mean,0.4315850418622101
 line 19,"ew thresholds, score recalibration and feature mapping left ",5.2,05_Results/results,variant_means/lgbm/threshold re-derived/flip,0.05223
 line 19,ping left #–,5.7,05_Results/results,variant_means/lgbm/paired linear map/flip,0.05746
-line 19,"li, whose features share names but not definitions, changed ",50,05_Results/three_algorithms,model=lgbm&source=12sl&target=ecgdeli/flip,"""0.4999090081892629"""
+line 19,"tituting ECGDeli, whose feature definitions differ, changed ",50,05_Results/three_algorithms,model=lgbm&source=12sl&target=ecgdeli/flip,"""0.4999090081892629"""
 line 37,s]. We included every ECG with measurements from all three (,"21,795",05_Results/results,n/ecg,21795
 line 37,"every ECG with measurements from all three (# ECGs, ","18,868",05_Results/results,n/patients,18868
 line 39,the dataset's own patient-disjoint folds: 1–8 for training (,"17,414",05_Results/results,n/train,17414

@@ -6,9 +6,9 @@
 
 ## Abstract
 
-**Background.** Medical AI can refer its least certain cases to a clinician. Such policies are judged recording by recording. Whether the same patients are referred each time they are tested has received little study.
+**Background.** Medical AI can refer its least certain cases to a clinician. These policies are judged by recording; whether the same patients are referred each time they are tested has received little study.
 
-**Methods.** In the public PTB-XL archive (21,799 electrocardiograms; 18,869 patients, 2,111 with at least two), a gradient-boosting model classified recordings as normal or not in patients it had not been trained on. The least certain 20% were referred. The primary outcome was the proportion of repeat patients with every recording referred, minus the proportion expected if the same number of recordings were referred at random. We then allowed for diagnosis, age and other recorded variables, and tested three patient-aware policies.
+**Methods.** In the public PTB-XL archive (21,799 electrocardiograms; 18,869 patients, 2,111 with repeats), a gradient-boosting model classified recordings as normal or not in patients it had not been trained on. The least certain 20% were referred. The primary outcome was the proportion of repeat patients with every recording referred, minus the proportion expected if the same number of recordings were referred at random. We then adjusted for recorded characteristics and tested three patient-aware policies.
 
 **Results.** Every recording was referred in 7.3% of repeat patients against 3.2% expected by chance, an excess of 4.2 percentage points (95% CI 3.2 to 5.2). Recorded characteristics explained 10% of the excess (20% in a post hoc calculation). None of the 171 patients with four or more recordings was referred every time. The model would have misclassified 37.5% of recordings from patients always referred and 2.5% from patients never referred. Limiting patients to one referral abolished concentration but raised unreferred errors in repeat patients from 3.0% to 4.7%. Giving the model the clinician's earlier label changed neither.
 
