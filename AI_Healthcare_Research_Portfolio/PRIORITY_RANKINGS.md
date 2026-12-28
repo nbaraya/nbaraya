@@ -1,6 +1,6 @@
 # Priority rankings and novelty screen
 
-Screen run 2026-12-28 with OpenAlex, PubMed, Crossref, arXiv and web search. It was a **title- and abstract-level** screen; full novelty memos exist only for projects taken into execution. "Not found" means not found by this search.
+**These are the first screening decisions. Final outcomes are in `MASTER_PROGRESS.md`:** P10 was carried out, P06 was retired after a trial run, and P11 was merged into P12. Screen run 2026-12-28 with OpenAlex, PubMed, Crossref, arXiv and web search. It was a **title- and abstract-level** screen; full novelty memos exist only for projects taken into execution. "Not found" means not found by this search.
 
 | Rank | Project | Decision | Potential | Feasibility | Data | Reason | Closest works found |
 |---|---|---|---|---|---|---|---|

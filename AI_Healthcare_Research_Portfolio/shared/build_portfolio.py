@@ -26,7 +26,7 @@ def fmt(d):   # exact match only; a missing DOI is an error
     for k,v in by.items():
         if k==d: return f"{v[0]} ({v[1]}, {k})"
     raise SystemExit(f"DOI not in saved search results: {d}")
-o=["# Priority rankings and novelty screen","","Screen run 2026-12-28 with OpenAlex, PubMed, Crossref, arXiv and web search. It was a **title- and abstract-level** screen; full novelty memos exist only for projects taken into execution. \"Not found\" means not found by this search.","","| Rank | Project | Decision | Potential | Feasibility | Data | Reason | Closest works found |","|---|---|---|---|---|---|---|---|"]
+o=["# Priority rankings and novelty screen","","**These are the first screening decisions. Final outcomes are in `MASTER_PROGRESS.md`:** P10 was carried out, P06 was retired after a trial run, and P11 was merged into P12. Screen run 2026-12-28 with OpenAlex, PubMed, Crossref, arXiv and web search. It was a **title- and abstract-level** screen; full novelty memos exist only for projects taken into execution. \"Not found\" means not found by this search.","","| Rank | Project | Decision | Potential | Feasibility | Data | Reason | Closest works found |","|---|---|---|---|---|---|---|---|"]
 for r in sorted(R,key=lambda r:r[3]): o.append(f"| {r[3]} | P{r[0]:02d} {r[1]} | **{r[2]}** | {r[4]} | {r[5]} | {r[6]} | {r[7]} | {'; '.join(x for x in map(fmt,r[8]) if x)} |")
 open("PRIORITY_RANKINGS.md","w").write("\n".join(o)+"\n")
 json.dump([dict(no=r[0],title=r[1],decision=r[2],rank=r[3],potential=r[4],feasibility=r[5],data=r[6],reason=r[7]) for r in R],open("shared/screen_decisions.json","w"),indent=1)
