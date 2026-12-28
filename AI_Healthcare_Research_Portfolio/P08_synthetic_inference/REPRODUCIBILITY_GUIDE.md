@@ -17,4 +17,4 @@ Set `WORK` to choose the working folder. Conditions already saved there are skip
 | figures.py | Figures 1 to 3 and `08_Tables/full_*.csv` |
 | ../06_Validation/verify.py, verify_failures.py | verification.json, verify_failures.json |
 
-`run_all.sh` was run in a separate copy of this folder from the saved simulation files; every file in `05_Results` and `08_Tables` was identical. The simulation step was repeated for two of the 16 conditions (logistic regression and Chow-Liu tree, 5,000 people) and gave identical estimates. The other conditions and the download were not repeated.
+`run_all.sh` was run as a single command on 2026-12-28 from a fresh copy with a newly installed environment and the saved results deleted, including all simulations. Every result value matched (relative tolerance 1e-6) apart from recorded run times, and the manuscript text was identical. It ran on the same computer, by the same AI system.

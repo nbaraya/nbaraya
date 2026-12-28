@@ -17,4 +17,4 @@ Set `WORK` to choose the working folder. Finished draws are skipped, so the run 
 | 04_figures.py | Figures 1 to 3 |
 | ../06_Validation/independent.py, known_answers.py | independent.json, known.json |
 
-Each step was run, but `run_all.sh` as a whole was not rerun from an empty folder. Predictions per draw are in temporary storage only and must be regenerated. `equiv.py`, `gen.py` and scripts 01 to 03 match the hashes in the protocol.
+`run_all.sh` was run as a single command on 2026-12-28 from a fresh copy with a newly installed environment and the saved results deleted, including all model fits. Every result value matched (relative tolerance 1e-6) apart from recorded run times, and the manuscript text was identical. It ran on the same computer, by the same AI system. Predictions per draw are in temporary storage only and must be regenerated. `equiv.py`, `gen.py` and scripts 01 to 03 match the hashes in the protocol.
