@@ -116,6 +116,8 @@ def stats(w):
             if k=='margin' and rt==RATE:
                 e=(w[rep]*prodp(q5)[rep]).sum()/W;o[f'{t}|S5_all_recorded|exp']=e;o[f'{t}|S5_all_recorded|resid']=a-e;o[f'{t}|S5_all_recorded|explained']=1-(a-e)/(a-b)
                 R=r
+                rs1=o[f'{t}|S1_recording_count|resid']   # post hoc: share of the within-repeat-patient excess explained
+                for nm in LN[1:]+['S5_all_recorded']: o[f'{t}|{nm}|explained_vs_S1']=1-o[f'{t}|{nm}|resid']/rs1
     r=R; al=allref(r); nr=nref(r)
     o['referral_rate_repeat']=(we*r)[rep[pix]].sum()/we[rep[pix]].sum(); o['referral_rate_single']=(we*r)[~rep[pix]].sum()/we[~rep[pix]].sum()
     for nm,m in {'n=2':n==2,'n=3':n==3,'n>=4':n>=4,'female':sexp==1,'male':sexp==0,'age<65':agep<65,'age>=65':agep>=65,'span>30d':span>30,'span>365d':span>365}.items():
@@ -194,13 +196,22 @@ def sens(keep):
     """recompute primary on a subset of ECGs"""
     dd=d[keep]; s=S['margin'][keep]; g=pd.Series(refer(s,RATE,np.ones(len(dd)))).groupby(dd.patient_id.values).agg(['sum','size'])
     N,K=len(dd),round(RATE*len(dd)); g=g[g['size']>=2]; ob=(g['sum']==g['size']).mean(); ex=hyper(N,K,g['size'].values).mean()
-    return dict(ecgs=N,repeat_patients=len(g),obs=float(ob),exp=float(ex),excess=float(ob-ex))
+    v=(g['sum']==g['size']).values.astype(float)-hyper(N,K,g['size'].values); rg=np.random.default_rng(7)   # threshold fixed here
+    bs=[v[rg.integers(0,len(v),len(v))].mean() for _ in range(2000)]
+    return dict(ecgs=N,repeat_patients=len(g),obs=float(ob),exp=float(ex),excess=float(ob-ex),lo=float(np.quantile(bs,.025)),hi=float(np.quantile(bs,.975)))
 keep24=np.ones(len(d),bool); lt=None; lpid=None
 for i,(q,tt) in enumerate(zip(pix,t)):
     if q!=lpid: lpid,lt=q,tt
     elif tt-lt<86400: keep24[i]=False
     else: lt=tt
 res['sensitivity']=dict(at_least_24h_apart=sens(keep24),drop_no_superclass=sens((d.pattern!='none').values),human_validated_only=sens(d.validated_by_human.astype(bool).values))
+from scipy.stats import spearmanr
+res['descriptive_posthoc']=dict(spearman_margin_first_two=float(spearmanr(S['margin'][i0],S['margin'][i1])[0]),
+    S5_mean_pred_repeat=float(q5[rep[pix]].mean()),S5_observed_repeat=float(r0[rep[pix]].mean()),
+    policy_B_predictions_changed=int((POL['A'][0]!=POL['B'][0]).sum()),policy_B_referrals_changed=int((POL['A'][1]!=POL['B'][1]).sum()),
+    policy_B_patients_always_status_changed=int((allref(POL['A'][1])!=allref(POL['B'][1])).sum()),
+    always_referred_no_error=int((allref(r0)&rep&(errn==0)).sum()),all_wrong_and_always_referred=int((allref(r0)&rep&(errn==n)).sum()),
+    referred_ecgs_in_repeat=int(r0[rep[pix]].sum()),referred_ecgs_in_always=int(r0[(rep&allref(r0))[pix]].sum()))
 if __name__=='__main__':
     rng=np.random.default_rng(2026); B=[]
     for b in range(NB): B.append(full(np.bincount(rng.integers(0,NP,NP),minlength=NP).astype(float)))

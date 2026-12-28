@@ -8,7 +8,7 @@
 6. **Analyses.** Models for five diagnoses trained on one program and applied, frozen, to the other. Changed decisions, accuracy, calibration and five possible fixes.
 7. **Why these.** The same recordings are used twice, so nothing but the software differs. The refit control shows how much change is ordinary model noise.
 8. **Findings.** Accuracy barely moved (AUROC 0.927 to 0.923), yet 5.5% of decisions changed, against 3.2% from refitting. Usual fixes did not help much. Matching ECGDeli features by name alone changed half of all decisions.
-9. **Main limitations.** One archive from 1984 to 2001. Diagnoses, not outcomes. The excess over refitting is modest, 2.3 points, or 2.0 under stricter definitions, which is at the smallest size we called meaningful.
+9. **Main limitations.** One archive from 1989 to 1996. Diagnoses, not outcomes. The excess over refitting is modest, 2.3 points, or 2.0 under stricter definitions, which is at the smallest size we called meaningful.
 10. **What could invalidate it.** If the leftover disagreement comes from mismatched definitions and not measurement, the message changes from "software matters" to "definitions matter".
 11. **Independently reproduced.** Cohort, primary result, conventional criteria and the ECGDeli result, by a separate AI agent. No person has reproduced it.
 12. **You must verify.** See AUTHOR_REVIEW_CHECKLIST.md, above all the feature matching.

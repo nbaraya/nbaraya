@@ -1,0 +1,104 @@
+location,context,reported,source_file,source_path,raw_value
+line 17,ies. **Results.** Every recording was referred in ,7.3,05_Results/results.json,margin|0.2|obs,
+line 17, referred in #% of repeat patients against ,3.2,05_Results/results.json,margin|0.2|exp,
+line 17,"gainst #% expected by chance, an excess of ",4.2,05_Results/results.json,margin|0.2|excess,
+line 17,n excess of # percentage points (95% CI ,3.2 to 5.2,05_Results/results.json,margin|0.2|excess:ci,
+line 17,|excess:ci}}). Recorded characteristics explained ,10,05_Results/results.json,margin|0.2|S5_all_recorded|explained:0,
+line 17, #% of the excess (,20,05_Results/results.json,margin|0.2|S5_all_recorded|explained_vs_S1:0,
+line 17,ed every time. The model would have misclassified ,37.5,05_Results/results.json,group|always|error,
+line 17,% of recordings from patients always referred and ,2.5,05_Results/results.json,group|never|error,
+line 17, raised unreferred errors in repeat patients from ,3.0,05_Results/results.json,policy|A|resid_error_repeat,
+line 17,in repeat patients from #% to ,4.7,05_Results/results.json,policy|C|resid_error_repeat,
+line 80,ll (area under the curve 0.961) and misclassified ,10.6,05_Results/results.json,m:error,
+line 80,ve 0.961) and misclassified #% of them. Error was ,35.1,05_Results/results.json,m:error_referred,
+line 80,em. Error was #% among referred ECGs and ,4.5,05_Results/results.json,m:error_not_referred,
+line 80,udged per recording: the referred fifth contained ,65.9,05_Results/results.json,m:share_errors_referred,
+line 84," the same patients Of 2,111 repeat patients, 155 (",7.3,05_Results/results.json,margin|0.2|obs,
+line 84," Of 2,111 repeat patients, 155 (#%, 95% CI ",6.3 to 8.4,05_Results/results.json,margin|0.2|obs:ci,
+line 84,ECG referred. Random referral would have produced ,3.2,05_Results/results.json,margin|0.2|exp,
+line 84,"d #%, or about 67 patients. The excess was ",4.2,05_Results/results.json,margin|0.2|excess,
+line 84,ts. The excess was # percentage points (,3.2 to 5.2,05_Results/results.json,margin|0.2|excess:ci,
+line 84,"}} percentage points (#), a ratio of ",2.33,05_Results/results.json,margin|0.2|ratio:raw2,
+line 84,"gin|0.2|excess:ci}}), a ratio of # (",2.00 to 2.65,05_Results/results.json,margin|0.2|ratio:rawci2,
+line 88,"e excess was smaller for multi-label set size, at ",2.2,05_Results/results.json,multilabel_set_size|0.2|excess,
+line 88,"bel set size, at # points (",1.4 to 3.2,05_Results/results.json,multilabel_set_size|0.2|excess:ci,
+line 96,ferred less often than single-recording patients (,16.5,05_Results/results.json,referral_rate_repeat,
+line 96,than single-recording patients (#% v ,21.0,05_Results/results.json,referral_rate_single,
+line 96,gs therefore *lowered* the expected proportion to ,2.6,05_Results/results.json,margin|0.2|S1_recording_count|exp,
+line 96,_recording_count|exp}}% and widened the excess to ,4.7,05_Results/results.json,margin|0.2|S1_recording_count|resid,
+line 96,e excess to # points (,4.0 to 5.5,05_Results/results.json,margin|0.2|S1_recording_count|resid:ci,
+line 96,diagnostic combination and age reduced it only to ,4.3,05_Results/results.json,margin|0.2|S4_age|resid,
+line 96, age reduced it only to # points (,3.5 to 5.0,05_Results/results.json,margin|0.2|S4_age|resid:ci,
+line 98,"esid:ci}}). With all recorded variables included, ",3.8,05_Results/results.json,margin|0.2|S5_all_recorded|resid,
+line 98,"bles included, # points (",2.8 to 4.8,05_Results/results.json,margin|0.2|S5_all_recorded|resid:ci,
+line 98,"umber of recordings, recorded variables explained ",20,05_Results/results.json,margin|0.2|S5_all_recorded|explained_vs_S1:0,
+line 98,ed #% of it (,12 to 31,05_Results/results.json,margin|0.2|S5_all_recorded|explained_vs_S1:ci0,
+line 98,"y excess, the share specified in the protocol was ",10,05_Results/results.json,margin|0.2|S5_all_recorded|explained:0,
+line 98,e protocol was #% (,6 to 15,05_Results/results.json,margin|0.2|S5_all_recorded|explained:ci0,
+line 98,"ulti-label set size, where diagnosis and age left ",1.5,05_Results/results.json,multilabel_set_size|0.2|S4_age|resid,
+line 98,is and age left # of ,2.2,05_Results/results.json,multilabel_set_size|0.2|excess,
+line 102,"s first ECG was referred, the second was referred ",46.6,05_Results/results.json,pair|all|p_given_ref,
+line 102,"was referred #% of the time, against ",10.6,05_Results/results.json,pair|all|p_given_not,
+line 102,"nt at every interval, including more than a year (",43.5,05_Results/results.json,pair|>365 days|p_given_ref,
+line 102,cluding more than a year (#% v ,18.2,05_Results/results.json,pair|>365 days|p_given_not,
+line 102,hin 24 hours of an earlier one left the excess at ,4.1 points (3.0 to 5.3),05_Results/results.json,s:at_least_24h_apart,
+line 104,c categories were unchanged between the two ECGs (,54.5,05_Results/results.json,pair|same_label|p_given_ref,
+line 104,ed between the two ECGs (#% v ,7.7,05_Results/results.json,pair|same_label|p_given_not,
+line 104,"_not}}%), but was also present when they changed (",39.4,05_Results/results.json,pair|changed_label|p_given_ref,
+line 104,nt when they changed (#% v ,14.0,05_Results/results.json,pair|changed_label|p_given_not,
+line 104, gave almost the same proportion always referred (,7.1,05_Results/results.json,members|different_models_obs,
+line 104,nt_models_obs}}%) as using one member throughout (,7.0,05_Results/results.json,members|same_model_obs,
+line 106,}}%). The excess was larger in men than in women (,4.9,05_Results/results.json,sub|male|excess,
+line 106,cess was larger in men than in women (# v ,3.2,05_Results/results.json,sub|female|excess,
+line 106, and in patients under 65 than in older patients (,5.5,05_Results/results.json,sub|age<65|excess,
+line 106,ts under 65 than in older patients (# v ,2.8,05_Results/results.json,sub|age>=65|excess,
+line 106,a human gave a smaller and less certain excess of ,3.2 points (1.9 to 4.6),05_Results/results.json,s:human_validated_only,
+line 106,without a diagnostic category made no difference: ,4.2 points (3.1 to 5.3),05_Results/results.json,s:drop_no_superclass,
+line 110,odel got wrong The model would have misclassified ,37.5,05_Results/results.json,group|always|error,
+line 110,The model would have misclassified #% (,32.2 to 43.1,05_Results/results.json,group|always|error:ci,
+line 110,"rror:ci}}) of ECGs from always-referred patients, ",20.0,05_Results/results.json,group|sometimes|error,
+line 110," from always-referred patients, #% (",17.6 to 22.6,05_Results/results.json,group|sometimes|error:ci,
+line 110,mes|error:ci}}) from those sometimes referred and ,2.5,05_Results/results.json,group|never|error,
+line 110,) from those sometimes referred and #% (,1.9 to 3.1,05_Results/results.json,group|never|error:ci,
+line 110,"son looks only at referred ECGs. There, error was ",37.5,05_Results/results.json,group|always|error,
+line 110,was #% in always-referred patients and ,31.0,05_Results/results.json,group|sometimes|error_on_referred,
+line 110,"d}}% in those sometimes referred, a difference of ",6.5,05_Results/results.json,group|always_vs_sometimes|error_on_referred_diff,
+line 110,erred_diff}} points whose interval included zero (,-0.3 to 13.4,05_Results/results.json,group|always_vs_sometimes|error_on_referred_diff:ci,
+line 112,anted. In 63 of the 155 always-referred patients (,41,05_Results/results.json,group|always|patients_no_error:0,
+line 112,ve been right on every ECG. Errors clustered too: ,2.3,05_Results/results.json,allwrong|obs,
+line 112,"t patients were misclassified every time, against ",0.9,05_Results/results.json,allwrong|exp,
+line 116,"ittle Per 100 referred ECGs, clinicians would see ",94.4,05_Results/results.json,work|distinct_per100:raw1,
+line 116,"ee # distinct patients, against ",96.4,05_Results/results.json,work|distinct_per100_random:raw1,
+line 116,"iew cost half a first review, total work would be ",97.2,05_Results/results.json,work|cost0.5|obs,
+line 116,"rk would be #% of the full cost, against ",98.2,05_Results/results.json,work|cost0.5|random,
+line 120, the same as under standard referral (differences ,0.0,05_Results/results.json,policy|B-A|always,
+line 120,"tandard referral (differences # points, ",-0.6 to 0.6,05_Results/results.json,policy|B-A|always:ci,
+line 120,"# points, #, and ",0.00,05_Results/results.json,policy|B-A|resid_error_repeat:2,
+line 120,"lways:ci}}, and # points, ",-0.16 to 0.17,05_Results/results.json,policy|B-A|resid_error_repeat:ci2,
+line 122,aised unreferred error among repeat patients from ,3.0,05_Results/results.json,policy|A|resid_error_repeat,
+line 122,ng repeat patients from #% to ,4.7,05_Results/results.json,policy|C|resid_error_repeat,
+line 122,"peat}}% to #%, an increase of ",1.75,05_Results/results.json,policy|C-A|resid_error_repeat:2,
+line 122, an increase of # points (,1.34 to 2.18,05_Results/results.json,policy|C-A|resid_error_repeat:ci2,
+line 122,2}}; Figure 3b). Across all ECGs the increase was ,0.14,05_Results/results.json,policy|C-A|resid_error_all:2,
+line 122,s the increase was # points (,0.02 to 0.26,05_Results/results.json,policy|C-A|resid_error_all:ci2,
+typed in text,repeat patients,2111,05_Results/results.json or by_recording_count.csv,checked by assertion,2111
+typed in text,patients,18869,05_Results/results.json or by_recording_count.csv,checked by assertion,18869
+typed in text,ECGs,21799,05_Results/results.json or by_recording_count.csv,checked by assertion,21799
+typed in text,repeat ECGs,5041,05_Results/results.json or by_recording_count.csv,checked by assertion,5041
+typed in text,exactly two ECGs,1590,05_Results/results.json or by_recording_count.csv,checked by assertion,1590
+typed in text,referred ECGs,4360,05_Results/results.json or by_recording_count.csv,checked by assertion,4360
+typed in text,area under curve,0.961,05_Results/results.json or by_recording_count.csv,checked by assertion,0.961
+typed in text,case-mix model AUROC,0.733,05_Results/results.json or by_recording_count.csv,checked by assertion,0.733
+typed in text,always referred,155,05_Results/results.json or by_recording_count.csv,checked by assertion,155
+typed in text,expected always referred,67,05_Results/results.json or by_recording_count.csv,checked by assertion,67
+typed in text,"always referred, 4 or more ECGs",0,05_Results/results.json or by_recording_count.csv,checked by assertion,0
+typed in text,patients with 4 or more ECGs,171,05_Results/results.json or by_recording_count.csv,checked by assertion,171
+typed in text,"two ECGs, both referred",140,05_Results/results.json or by_recording_count.csv,checked by assertion,140
+typed in text,"two ECGs, both expected",64,05_Results/results.json or by_recording_count.csv,checked by assertion,64
+typed in text,"two ECGs, one referred",307,05_Results/results.json or by_recording_count.csv,checked by assertion,307
+typed in text,"two ECGs, one expected",509,05_Results/results.json or by_recording_count.csv,checked by assertion,509
+typed in text,"always referred, no error",63,05_Results/results.json or by_recording_count.csv,checked by assertion,63
+typed in text,all wrong,49,05_Results/results.json or by_recording_count.csv,checked by assertion,49
+typed in text,all wrong and always referred,25,05_Results/results.json or by_recording_count.csv,checked by assertion,25
+typed in text,predictions changed,545,05_Results/results.json or by_recording_count.csv,checked by assertion,545
+typed in text,referrals changed,64,05_Results/results.json or by_recording_count.csv,checked by assertion,64

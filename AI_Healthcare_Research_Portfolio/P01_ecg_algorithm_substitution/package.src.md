@@ -46,7 +46,7 @@ See `01_Literature/comparison_table.csv`.
 | Cite | 10.1038/s41597-020-0495-6 | 10.1038/s41597-023-02153-8 |
 | Contents used | Labels, age, sex, patient ID, fold | Features from 12SL, Uni-G and ECGDeli |
 
-Recordings date from 1984 to 2001 according to the file itself. {{results:n/ecg|i}} ECGs from {{results:n/patients|i}} patients were eligible; four of 21,799 lacked Uni-G features.
+ECGs were recorded between October 1989 and June 1996 (dataset paper). Dates in the file are shifted at random for each patient, so they run from 1984 to 2001 and are not real dates. {{results:n/ecg|i}} ECGs from {{results:n/patients|i}} patients were eligible; four of 21,799 lacked Uni-G features.
 
 SHA-256 hashes are in `04_Code/data.sha256`. The four PTB-XL+ files match PhysioNet's published hashes. Raw files are not redistributed here; `04_Code/00_fetch.sh` downloads them.
 
@@ -134,7 +134,7 @@ Worked examples of changed decisions: `06_Validation/worked_examples.csv`.
 6. **Analyses.** Models for five diagnoses trained on one program and applied, frozen, to the other. Changed decisions, accuracy, calibration and five possible fixes.
 7. **Why these.** The same recordings are used twice, so nothing but the software differs. The refit control shows how much change is ordinary model noise.
 8. **Findings.** Accuracy barely moved (AUROC {{results:variant_means/lgbm/native/auroc|f3}} to {{results:variant_means/lgbm/substituted/auroc|f3}}), yet {{results:primary/substitution/est|p1}}% of decisions changed, against {{results:primary/refit/est|p1}}% from refitting. Usual fixes did not help much. Matching ECGDeli features by name alone changed half of all decisions.
-9. **Main limitations.** One archive from 1984 to 2001. Diagnoses, not outcomes. The excess over refitting is modest, {{results:primary/excess/est|p1}} points, or {{harmonised:excess/est|p1}} under stricter definitions, which is at the smallest size we called meaningful.
+9. **Main limitations.** One archive from 1989 to 1996. Diagnoses, not outcomes. The excess over refitting is modest, {{results:primary/excess/est|p1}} points, or {{harmonised:excess/est|p1}} under stricter definitions, which is at the smallest size we called meaningful.
 10. **What could invalidate it.** If the leftover disagreement comes from mismatched definitions and not measurement, the message changes from "software matters" to "definitions matter".
 11. **Independently reproduced.** Cohort, primary result, conventional criteria and the ECGDeli result, by a separate AI agent. No person has reproduced it.
 12. **You must verify.** See AUTHOR_REVIEW_CHECKLIST.md, above all the feature matching.

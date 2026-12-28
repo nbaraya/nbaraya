@@ -96,6 +96,36 @@ for kind in 'ABC':
         else: b_=m
     s,e=run(kind,a_)
     chk(f'policy {kind} always',share(s),E[f'policy|{kind}|always']['est'],.0011); chk(f'policy {kind} residual error, repeats',sum(r['id'] in e for v in reps for r in v)/nr,E[f'policy|{kind}|resid_error_repeat']['est'],.0006)
+# S5 refitted from scratch: dictionary features, different solver
+from sklearn.feature_extraction import DictVectorizer
+from sklearn.linear_model import LogisticRegression
+db={int(r['ecg_id']):r for r in csv.DictReader(open(RAW+'/ptbxl/ptbxl_database.csv'))}
+size={k:min(len(v),4) for k,v in pts.items()}
+def feats(r):
+    z=db[r['id']]; f={'code '+c:1 for c in re.findall(r"'([A-Z0-9_/]+)':",z['scp_codes'])}
+    f|={f"n{size[r['pt']]}":1,f"a{band(r['age'])}":1,'dev '+' '.join(z['device'].split()):1,'site '+(str(min(float(z['site']),4)) if z['site'] else 'na'):1,f"k{len(r['cl'])}":1,'sex'+z['sex']:1,'hv'+z['validated_by_human']:1}
+    for q in ['baseline_drift','static_noise','burst_noise','electrodes_problems','extra_beats','pacemaker']:
+        if z[q]: f[q]=1
+    return f
+Z=DictVectorizer().fit_transform([feats(r) for r in rows]); yy=np.array([r['id'] in ref for r in rows]); ff=np.array([r['fold'] for r in rows]); ph={}
+for k in range(1,11):
+    m=LogisticRegression(C=1,solver='liblinear').fit(Z[ff!=k],yy[ff!=k]); w=np.where(ff==k)[0]
+    for i,v in zip(w,m.predict_proba(Z[w])[:,1]): ph[rows[i]['id']]=v
+chk('S5 expected, refitted',sum(math.prod(ph[r['id']] for r in v) for v in reps)/len(reps),E['margin|0.2|S5_all_recorded|exp']['est'],.002)
+# time gap >365 days
+import datetime
+dt=lambda r:datetime.datetime.fromisoformat(r['when'])
+lng=[(v[0]['id'] in ref,v[1]['id'] in ref) for v in reps if (dt(v[1])-dt(v[0])).total_seconds()>=366*86400]
+a=[y for x,y in lng if x]; b=[y for x,y in lng if not x]
+chk('gap >365 d: difference in P(2nd referred)',sum(a)/len(a)-sum(b)/len(b),E['pair|>365 days|diff']['est'],1e-9)
+# one fold retrained through the native LightGBM interface with another seed
+if os.environ.get('P14_RETRAIN'):
+    import lightgbm as lgb, pandas as pd
+    X=pd.read_csv(RAW+'/ptbxlplus/12sl_features.csv',dtype=np.float32).set_index('ecg_id').loc[[r['id'] for r in rows]].values
+    Y=np.array([r['y'] for r in rows]); b=lgb.train(dict(objective='binary',learning_rate=.05,num_leaves=15,min_data_in_leaf=50,bagging_fraction=.8,bagging_freq=1,feature_fraction=.3,num_threads=1,seed=99,verbose=-1),lgb.Dataset(X[ff!=10],Y[ff!=10]),300)
+    q=b.predict(X[ff==10]); p0=np.array([r['p'] for r in rows])[ff==10]
+    chk('fold 10 retrained: correlation of probabilities with main run',float(np.corrcoef(q,p0)[0,1]),1,.01)
+    chk('fold 10 retrained: error rate',float(((q>=.5)!=Y[ff==10]).mean()),float(((p0>=.5)!=Y[ff==10]).mean()),.01)
 # known answers
 def hyp(N,K,n): return math.comb(N-n,K-n)/math.comb(N,K)
 enum=[c for c in itertools.combinations(range(6),3)]; chk('known: enumeration N=6 K=3 n=2',sum(0 in c and 1 in c for c in enum)/len(enum),hyp(6,3,2),1e-12)

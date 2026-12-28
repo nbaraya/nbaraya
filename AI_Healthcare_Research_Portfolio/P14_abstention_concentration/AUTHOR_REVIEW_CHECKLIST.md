@@ -1,0 +1,11 @@
+# What you need to check yourself
+- [ ] Read the manuscript in full and explain the "expected by chance" calculation without notes.
+- [ ] Work one example: a patient with two ECGs and a 20% referral rate has about a 4% chance of both being referred.
+- [ ] Read Bilionis 2026 and Bommasani 2022 in full.
+- [ ] Look at ten always-referred patients' ECGs with a cardiologist. Are they truly borderline? This could add the paper's missing explanation.
+- [ ] Rerun `02_analyse.py` and compare `estimates.csv`.
+- [ ] Trace ten numbers through `NUMERICAL_AUDIT.csv`.
+- [ ] Consider replication in MIMIC-IV-ECG or another long-term archive before submission.
+- [ ] Check every reference against its DOI or arXiv page. Several are preprints; see whether they have since been published.
+- [ ] Ask WashU's IRB office whether de-identified public data needs a determination.
+- [ ] Complete funding, interests, contributions, ORCID and code link.

@@ -61,3 +61,9 @@ One primary contrast. All else is descriptive with intervals.
 
 ## Known limitations
 One archive (1989-1996); repeat patients are selected and few recordings each; feature-based rather than waveform model; reference labels partly derived from automated statements; earlier statements may have influenced later ones; no reviewer or outcome data.
+
+## Deviations and additions (2026-12-28, after seeing results)
+1. Repeat patients turned out to be referred *less* often than single-recording patients, so "share explained" relative to the primary excess is negative or near zero for S1-S4. Added (post hoc) the share explained relative to the S1 residual. The protocol-defined version is still reported.
+2. Added post hoc: Spearman correlation of the margin between first two ECGs; calibration of the S5 model in repeat patients; counts of predictions and referrals changed by policy B (because A and B had identical net counts, which was checked and is a coincidence of offsetting changes).
+3. Intervals for the three ECG-exclusion sensitivity analyses hold the threshold fixed.
+No primary definition was changed.

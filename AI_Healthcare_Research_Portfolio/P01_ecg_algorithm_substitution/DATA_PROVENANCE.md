@@ -8,7 +8,7 @@
 | Cite | 10.1038/s41597-020-0495-6 | 10.1038/s41597-023-02153-8 |
 | Contents used | Labels, age, sex, patient ID, fold | Features from 12SL, Uni-G and ECGDeli |
 
-Recordings date from 1984 to 2001 according to the file itself. 21,795 ECGs from 18,868 patients were eligible; four of 21,799 lacked Uni-G features.
+ECGs were recorded between October 1989 and June 1996 (dataset paper). Dates in the file are shifted at random for each patient, so they run from 1984 to 2001 and are not real dates. 21,795 ECGs from 18,868 patients were eligible; four of 21,799 lacked Uni-G features.
 
 SHA-256 hashes are in `04_Code/data.sha256`. The four PTB-XL+ files match PhysioNet's published hashes. Raw files are not redistributed here; `04_Code/00_fetch.sh` downloads them.
 

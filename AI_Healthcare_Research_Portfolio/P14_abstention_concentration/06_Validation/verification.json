@@ -1,0 +1,233 @@
+[
+ {
+  "check": "primary observed",
+  "independent": 0.07342491710090004,
+  "main": 0.07342491710090004,
+  "tolerance": 1e-09,
+  "status": "PASS"
+ },
+ {
+  "check": "primary expected: 1000 random allocations",
+  "independent": 0.03147323543344391,
+  "main": 0.03153296905834014,
+  "tolerance": 0.001,
+  "status": "PASS"
+ },
+ {
+  "check": "primary excess",
+  "independent": 0.04195168166745614,
+  "main": 0.041891948042559905,
+  "tolerance": 0.001,
+  "status": "PASS"
+ },
+ {
+  "check": "CI low (400 resamples, binomial expectation)",
+  "independent": 0.032681204143535744,
+  "main": 0.031738678277575774,
+  "tolerance": 0.004,
+  "status": "PASS"
+ },
+ {
+  "check": "CI high",
+  "independent": 0.052916402975709834,
+  "main": 0.05188449688368186,
+  "tolerance": 0.004,
+  "status": "PASS"
+ },
+ {
+  "check": "S1 expected by permutation",
+  "independent": 0.0261747986736144,
+  "main": 0.026169429253854255,
+  "tolerance": 0.004,
+  "status": "PASS"
+ },
+ {
+  "check": "S2 expected by permutation",
+  "independent": 0.028216485078162,
+  "main": 0.02809020358204501,
+  "tolerance": 0.006,
+  "status": "PASS"
+ },
+ {
+  "check": "S3 expected by permutation",
+  "independent": 0.03126480341070584,
+  "main": 0.03041614048338513,
+  "tolerance": 0.012,
+  "status": "PASS"
+ },
+ {
+  "check": "S4 expected by permutation",
+  "independent": 0.03199431549028897,
+  "main": 0.03076666453519641,
+  "tolerance": 0.015,
+  "status": "PASS"
+ },
+ {
+  "check": "ensemble observed",
+  "independent": 0.06726669824727617,
+  "main": 0.06726669824727617,
+  "tolerance": 1e-09,
+  "status": "PASS"
+ },
+ {
+  "check": "conformal observed",
+  "independent": 0.07153008053055424,
+  "main": 0.07153008053055424,
+  "tolerance": 0.001,
+  "status": "PASS"
+ },
+ {
+  "check": "error never",
+  "independent": 0.024793388429752067,
+  "main": 0.024793388429752067,
+  "tolerance": 1e-09,
+  "status": "PASS"
+ },
+ {
+  "check": "error sometimes",
+  "independent": 0.1998158379373849,
+  "main": 0.1998158379373849,
+  "tolerance": 1e-09,
+  "status": "PASS"
+ },
+ {
+  "check": "error always",
+  "independent": 0.37538461538461537,
+  "main": 0.37538461538461537,
+  "tolerance": 1e-09,
+  "status": "PASS"
+ },
+ {
+  "check": "all-wrong share",
+  "independent": 0.023211747986736146,
+  "main": 0.023211747986736146,
+  "tolerance": 1e-09,
+  "status": "PASS"
+ },
+ {
+  "check": "P(2nd|1st referred)",
+  "independent": 0.46612466124661245,
+  "main": 0.46612466124661245,
+  "tolerance": 1e-09,
+  "status": "PASS"
+ },
+ {
+  "check": "P(2nd|1st not)",
+  "independent": 0.10562571756601608,
+  "main": 0.10562571756601608,
+  "tolerance": 1e-09,
+  "status": "PASS"
+ },
+ {
+  "check": "policy A always",
+  "independent": 0.07342491710090004,
+  "main": 0.07342491710090004,
+  "tolerance": 0.0011,
+  "status": "PASS"
+ },
+ {
+  "check": "policy A residual error, repeats",
+  "independent": 0.029557627454870065,
+  "main": 0.029557627454870065,
+  "tolerance": 0.0006,
+  "status": "PASS"
+ },
+ {
+  "check": "policy B always",
+  "independent": 0.07342491710090004,
+  "main": 0.07342491710090004,
+  "tolerance": 0.0011,
+  "status": "PASS"
+ },
+ {
+  "check": "policy B residual error, repeats",
+  "independent": 0.029557627454870065,
+  "main": 0.029557627454870065,
+  "tolerance": 0.0006,
+  "status": "PASS"
+ },
+ {
+  "check": "policy C always",
+  "independent": 0.0,
+  "main": 0.0,
+  "tolerance": 0.0011,
+  "status": "PASS"
+ },
+ {
+  "check": "policy C residual error, repeats",
+  "independent": 0.0470144812537195,
+  "main": 0.0470144812537195,
+  "tolerance": 0.0006,
+  "status": "PASS"
+ },
+ {
+  "check": "S5 expected, refitted",
+  "independent": 0.03573935853873772,
+  "main": 0.03567831595702742,
+  "tolerance": 0.002,
+  "status": "PASS"
+ },
+ {
+  "check": "gap >365 d: difference in P(2nd referred)",
+  "independent": 0.25296442687747034,
+  "main": 0.25296442687747034,
+  "tolerance": 1e-09,
+  "status": "PASS"
+ },
+ {
+  "check": "fold 10 retrained: correlation of probabilities with main run",
+  "independent": 0.9954971458035814,
+  "main": 1,
+  "tolerance": 0.01,
+  "status": "PASS"
+ },
+ {
+  "check": "fold 10 retrained: error rate",
+  "independent": 0.12329390354868063,
+  "main": 0.12192902638762511,
+  "tolerance": 0.01,
+  "status": "PASS"
+ },
+ {
+  "check": "known: enumeration N=6 K=3 n=2",
+  "independent": 0.2,
+  "main": 0.2,
+  "tolerance": 1e-12,
+  "status": "PASS"
+ },
+ {
+  "check": "known: random score gives no excess",
+  "independent": 0.005002368545712892,
+  "main": 0,
+  "tolerance": 0.012,
+  "status": "PASS"
+ },
+ {
+  "check": "known: identical score within patient gives about the referral rate",
+  "independent": 0.20937944102321174,
+  "main": 0.2,
+  "tolerance": 0.03,
+  "status": "PASS"
+ },
+ {
+  "check": "broken: shuffled patient IDs remove the excess",
+  "independent": -0.0011558503079109848,
+  "main": 0,
+  "tolerance": 0.012,
+  "status": "PASS"
+ },
+ {
+  "check": "broken: reversed score (refer most certain) changes observed share (should differ, 1=yes)",
+  "independent": 1.0,
+  "main": 1,
+  "tolerance": 0,
+  "status": "PASS"
+ },
+ {
+  "check": "leakage: patients appearing in more than one fold",
+  "independent": 0,
+  "main": 0,
+  "tolerance": 0,
+  "status": "PASS"
+ }
+]

@@ -25,7 +25,7 @@ def docx(path): subprocess.run(["pandoc",os.path.basename(path),"-o",os.path.bas
 src=re.sub(r"\{\{(\w+:[^}]+)\}\}",tok,open(f"{p}/package.src.md").read()); parts=re.split(r"^=== (\S+)\n",src,flags=re.M)[1:]
 S=dict(zip(parts[::2],parts[1::2])); assert "{{" not in src
 for k,v in S.items(): put(k,v)
-man=open(f"{p}/09_Manuscript/manuscript.md").read(); title=re.search(r'title: "(.*?)"',man)[1]
+man=open(f"{p}/09_Manuscript/manuscript.md").read(); title=(re.search(r'title: "(.*?)"',man) or re.search(r'^# (.*)',man,flags=re.M))[1]
 put("AI_USE_LOG.md",f"""# AI use log
 Project: {title}
 
@@ -52,6 +52,7 @@ Competing interests: [AUTHOR TO CONFIRM]
 Ethics determination: [AUTHOR TO CONFIRM]
 Author contributions: [AUTHOR TO CONFIRM]"""); docx("11_Submission/title_page.md")
 b=re.sub(r"^\*\*(Author|Corresponding author).*?\n\n","",man,flags=re.M|re.S)
+b=re.sub(r"^\*\*Naman Baraya\*\*\n.*?\n\n","",b,flags=re.M|re.S)
 b=re.sub(r"\*\*Corresponding author.*?\n\n","",b); assert "Baraya" not in b and "Washington University" not in b
 put("11_Submission/manuscript_blinded.md",b.replace("../07_Figures","../07_Figures")); docx("11_Submission/manuscript_blinded.md")
 if "11_Submission/cover_letter.md" in S: docx("11_Submission/cover_letter.md")
@@ -63,7 +64,7 @@ for m in re.finditer(r"\*\*Table (\d+)\.(.*?)\n\n((?:\|[^\n]*\n)+)",man,flags=re
     csv.writer(open(f"{p}/08_Tables/table{m[1]}.csv","w")).writerows([rows[0]]+rows[2:]); n+=1
 words=lambda a,b_: len(man.split(a)[1].split(b_)[0].split())
 put("11_Submission/submission_checklist.md",f"""# Submission checklist: NOT YET SUBMISSION-READY
-Automatic facts: abstract {words('## Abstract','## Introduction')} words; body {words('## Introduction','## Data availability')} words including tables and legends; {n} tables; {man.count('![')} figures.
+Automatic facts: abstract {words('## Abstract','## Introduction')} words; body {words('## Introduction','## Data a')} words including tables and legends; {n} tables; {man.count('![')} figures.
 
 - [ ] AUTHOR_REVIEW_CHECKLIST.md completed
 - [ ] Every [AUTHOR ...] placeholder in the manuscript, title page and cover letter resolved
@@ -80,5 +81,5 @@ with zipfile.ZipFile(z,"w",zipfile.ZIP_DEFLATED) as Z:
         for x in sorted(f):
             if not x.endswith((".pkl",".pyc")): q=os.path.join(r,x); Z.write(q,os.path.relpath(q,os.path.dirname(p)))
     for x in ("build_manuscript.py","build_package.py","refs.py","requirements.lock"): Z.write(f"{here}/{x}",f"shared/{x}")
-req=["README.md","PROJECT_STATUS.md","NOVELTY_ASSESSMENT.md","PROTOCOL.md","DATA_PROVENANCE.md","STATISTICAL_ANALYSIS_PLAN.md","REPRODUCIBILITY_GUIDE.md","VALIDATION_REPORT.md","NUMERICAL_AUDIT.csv","AUTHOR_REVIEW_CHECKLIST.md","AI_USE_LOG.md","AUTHOR_BRIEF.md","requirements.txt","run_all.sh","11_Submission/cover_letter.md","11_Submission/reporting_checklist.md","12_Peer_Review/internal_review.md","10_Supplement/supplement.md","01_Literature/comparison_table.csv"]
+req=["README.md","PROJECT_STATUS.md","NOVELTY_ASSESSMENT.md","PROTOCOL.md","DATA_PROVENANCE.md","STATISTICAL_ANALYSIS_PLAN.md","REPRODUCIBILITY_GUIDE.md","VALIDATION_REPORT.md","NUMERICAL_AUDIT.csv","AUTHOR_REVIEW_CHECKLIST.md","AI_USE_LOG.md","AUTHOR_BRIEF.md","requirements.txt","run_all.sh","11_Submission/cover_letter.md","11_Submission/reporting_checklist.md","09_Manuscript/manuscript.docx","12_Peer_Review/internal_review.md","10_Supplement/supplement.md","01_Literature/comparison_table.csv"]
 print(name,"tables",n,"zip MB",round(os.path.getsize(z)/1e6,2),"MISSING:",[x for x in req if not os.path.exists(f"{p}/{x}")])
