@@ -7,4 +7,5 @@
 6. **Fill in the statements** on ethics, funding, competing interests, contributions, ORCID and the code link. They are marked `[AUTHOR TO CONFIRM]`.
 7. **Confirm journal rules and fees** on the journal's site (see `PUBLICATION_STRATEGY.md`).
 8. **Decide on a language-model budget** for P16, P18 and P19. Nothing has been spent.
-9. **Consider co-authors**: a cardiologist for P01 and P14, a quality-measurement expert for P07, a statistician for P08 and P13.
+9. **P02: read Singh and Kaur (doi 10.1109/lsens.2026.3760465) in full.** It uses the same data; only the abstract was read.
+10. **Consider co-authors**: a cardiologist for P01 and P14, a quality-measurement expert for P07, a statistician for P08 and P13.

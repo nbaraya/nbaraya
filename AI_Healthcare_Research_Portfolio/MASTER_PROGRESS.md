@@ -1,12 +1,12 @@
 # Master progress
-Updated 2026-12-28 01:50 UTC. Regenerate with `python shared/build_master.py` after editing `shared/status.json`.
+Updated 2026-12-28 02:34 UTC. Regenerate with `python shared/build_master.py` after editing `shared/status.json`.
 
-**Summary:** 5 NOT STARTED; 4 AWAITING AUTHOR REVIEW; 4 ANALYSIS RUNNING; 4 BLOCKED; 2 RETIRED; 1 MERGED. No manuscript is submission-ready. Every drafted paper needs the author's own verification first.
+**Summary:** 5 AWAITING AUTHOR REVIEW; 5 NOT STARTED; 4 BLOCKED; 3 ANALYSIS RUNNING; 2 RETIRED; 1 MERGED. No manuscript is submission-ready. Every drafted paper needs the author's own verification first.
 
 | Project | Title | Status | Main result or reason | Next action |
 |---|---|---|---|---|
 | P01 | ECG measurement-algorithm substitution | AWAITING AUTHOR REVIEW | Replacing ECG measurement software left accuracy almost unchanged but changed 5.5% of decisions per diagnosis, against 3.2% from refitting | Author review |
-| P02 | Signal-quality filtering and selection bias | ANALYSIS RUNNING | In progress | Finish |
+| P02 | Signal-quality filtering and selection bias | AWAITING AUTHOR REVIEW | Main comparison inconclusive (-0.8 bpm, 95% CI -2.8 to 1.2). Filtering halved error per reading but removed active periods, lowering the session average by 5.8 bpm on average (lower in all 15 people); weighting by movement removed most of that | Author review |
 | P03 | Counterfactual disagreement in glucose twins | RETIRED | Largely answered by Namazi and Shakeri, arXiv 2605.00645 (May 2026) | Revive only if limited to disagreement among equally accurate models |
 | P04 | Historical memory in personal glucose models | BLOCKED | The main public glucose datasets hold about 2 to 10 days per patient, so 30-, 14- and 7-day histories cannot be compared | Find an open dataset with months of data per patient |
 | P05 | Recovery after sensor interruption | NOT STARTED | No longer merged with P04, which lacks data; sensor outages can be studied in short recordings | Protocol |
@@ -32,3 +32,4 @@ Updated 2026-12-28 01:50 UTC. Regenerate with `python shared/build_master.py` af
 - 2026-12-28 01:32 UTC: P07 extended with a post hoc test of logic coverage
 - 2026-12-28 01:35 UTC: P04 blocked for lack of long recordings
 - 2026-12-28 01:50 UTC: P20 completed to draft, human check pending
+- 2026-12-28 02:40 UTC: P02 completed to draft; primary result inconclusive

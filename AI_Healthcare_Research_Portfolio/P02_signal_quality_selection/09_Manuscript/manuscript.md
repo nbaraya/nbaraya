@@ -16,7 +16,7 @@ title: "Discarding poor-quality wrist PPG makes heart-rate readings more accurat
 
 **Methods.** We reanalysed two open datasets with simultaneous ECG: 15 people during about 2.5 hours of daily activities each, and 8 people during exercise. In 8-second windows we estimated heart rate and kept the best half by a published quality index. We split the error in each person's session mean into selection error (ECG only: retained minus all windows) and measurement error (PPG minus ECG in retained windows). The primary outcome was absolute total error compared with random deletion of equally many windows.
 
-**Results.** During daily activities, filtering cut the mean error per window from 15.7 to 7.9 beats per minute (bpm). It did not clearly improve the session mean: absolute error changed by −0.8 bpm relative to random deletion (95% CI −2.8 to +1.2). Selection error was −5.8 bpm (−7.4 to −4.3) and negative in all 15 people, offsetting most of the gain in measurement. Sitting windows were kept 86% of the time and stair-climbing windows 23%. Weighting retained windows by the session's acceleration levels reduced selection error to −0.4 bpm. In the exercise data, heart-rate estimation largely failed and results were inconclusive.
+**Results.** During daily activities, filtering cut the mean error per window from 15.7 to 7.9 beats per minute (bpm). It did not clearly improve the session mean: absolute error changed by −0.8 bpm relative to random deletion (95% CI −2.8 to +1.2). Selection error was −5.8 bpm (−7.4 to −4.3) and negative in all 15 people, offsetting most of the gain in measurement. Sitting windows were kept 86% of the time and stair-climbing windows 23%. Weighting retained windows by the session's acceleration levels reduced average absolute selection error from 5.8 to 1.0 bpm. In the exercise data, heart-rate estimation largely failed and results were inconclusive.
 
 **Conclusions.** In this small sample, quality filtering removed active, high-heart-rate periods. Accuracy in retained data should be reported with coverage by activity or movement, and session averages should be reweighted or qualified.
 
@@ -113,13 +113,13 @@ The published cut-off of the primary index retained 35% of windows on average, b
 
 Retention followed activity (Figure 3a). Half of all windows were kept, but 86% of those from sitting and 71% from desk work, against 23% from walking, 23% from stairs and 23% from table soccer. One person kept no windows from the stairs. The changed mix of activities accounted for −4.4 bpm of the selection error and changes within activities for −1.5 bpm.
 
-True heart rate averaged 11.7 bpm higher in discarded than in retained windows (post hoc; 95% CI 8.6 to 14.8). Among windows with similar movement, within tenths of each person's acceleration, the difference was 0.7 bpm (−1.0 to 2.3). Movement therefore accounted for most of the selection.
+True heart rate averaged 11.7 bpm higher in discarded than in retained windows (post hoc; 95% CI 8.6 to 14.8). Among windows with similar movement, within tenths of each person's acceleration, the difference was 0.7 bpm (−1.0 to 2.3). Movement therefore appears to explain most of the selection.
 
 The share of time at or above 100 bpm, from the ECG, fell from 27% of all windows to 19% of retained ones, and fell in all 15 people. The highest retained heart rate was −3.1 bpm from the true peak on average, against −1.0 after random deletion. This difference was uncertain (−2.1 bpm, 95% CI −5.2 to +1.0) and came mostly from one person who lost 22 bpm.
 
 ### Remedies
 
-Weighting retained windows back to the session's mix of activities reduced average absolute selection error from 5.8 to 1.9 bpm. Weighting by acceleration reduced it to 1.0 bpm, with a signed mean of −0.4 bpm (95% CI −1.2 to +0.4; Figure 3b). Absolute total error fell from 10.3 to 8.0 and 6.8 bpm. Compared with no filtering, filtering plus acceleration weighting improved the session mean for all four heart-rate methods, by −1.5 bpm for beat detection to −6.1 bpm for the plain spectral peak (post hoc).
+Weighting retained windows back to the session's mix of activities reduced average absolute selection error from 5.8 to 1.9 bpm. Weighting by acceleration reduced it to 1.0 bpm, with a signed mean of −0.4 bpm (95% CI −1.2 to +0.4; Figure 3b). Absolute total error fell from 10.3 to 8.0 and 6.8 bpm. Compared with no filtering, filtering plus acceleration weighting brought the session mean closer to the truth on average for all four heart-rate methods: absolute error changed by −1.5 bpm for beat detection and up to −6.1 bpm for the plain spectral peak (post hoc).
 
 The remedy has limits. When filtering used acceleration itself, whole bands of movement had no retained windows, and 8.3 bpm of selection error remained after weighting. Weights cannot restore what was never kept.
 
@@ -131,7 +131,7 @@ Here the PPG methods largely failed: error per window averaged 46.2 bpm with the
 
 ### Sensitivity analyses
 
-Selection error in the daily-activity data ranged only from −6.8 to −5.8 bpm, and the primary contrast from −1.1 to +0.0 bpm, with overlapping windows, other window positions, a 2-second shift of the reference, and omission of transition periods or of the two development participants. PPG and ECG were best aligned within one 2-second step in every daily-activity recording. Omitting any one person left mean selection error between −6.1 to −5.4 bpm.
+Selection error in the daily-activity data ranged only from −6.8 to −5.8 bpm, and the primary contrast from −1.1 to +0.0 bpm, with overlapping windows, other window positions, a 2-second shift of the reference, and omission of transition periods or of the two development participants. PPG and ECG were best aligned within one 2-second step in every daily-activity recording. With any one person omitted, mean selection error ranged from −6.1 to −5.4 bpm.
 
 ## Discussion
 
@@ -147,7 +147,7 @@ Clinical and research users should be careful with averages, time above a thresh
 
 The samples are small: 15 and 8 people, mostly young adults without reported disease, each recorded once. The direction of selection was the same in all 15, but its size in other populations is unknown. The interval for the primary outcome is wide enough to include a worthwhile benefit. The daily-activity protocol packed varied activity into 2.5 hours, whereas a full day includes sleep and long sedentary periods, so selection over 24 hours could be smaller or larger. In the exercise data the methods performed too poorly for a fair test.
 
-Our heart-rate methods are deliberately simple. The error of the primary one is of the order reported for earlier non-learning methods on the same data, and trained networks do better [13]; commercial devices use proprietary methods and their own, usually undisclosed, filtering. A better method would reduce measurement error but, for a given index and retention, leave selection error unchanged. The published index was developed for another sensor and we used it mainly for ranking, with half of the windows retained in everyone. In use, thresholds are fixed and coverage differs between people. Signal quality itself has no agreed definition [21]. The remedies were evaluated in the data that suggested them, in one dataset, and need testing elsewhere.
+Our heart-rate methods are deliberately simple. The primary one had an error of 15.7 bpm. On the same data the dataset's authors reported 15.6 and 11.1 bpm for two non-learning methods and 7.7 bpm for a neural network [13]; commercial devices use proprietary methods and their own, usually undisclosed, filtering. A better method would reduce measurement error but, for a given index and retention, leave selection error unchanged. The published index was developed for another sensor and we used it mainly for ranking, with half of the windows retained in everyone. In use, thresholds are fixed and coverage differs between people. Signal quality itself has no agreed definition [21]. The remedies were specified in advance but could be tested properly in only one dataset, and need confirmation elsewhere.
 
 ## Conclusion
 
@@ -185,7 +185,7 @@ An AI system (Claude, Anthropic) searched the literature, wrote the protocol and
 
 1. Bent B, Goldstein BA, Kibbe WA, Dunn JP. Investigating sources of inaccuracy in wearable optical heart rate sensors. npj Digital Medicine. 2020;3:18. https://doi.org/10.1038/s41746-020-0226-6
 
-2. Orphanidou C, Bonnici T, Charlton P, Clifton D, Vallance D, Tarassenko L. Signal Quality Indices for the Electrocardiogram and Photoplethysmogram: Derivation and Applications to Wireless Monitoring. IEEE Journal of Biomedical and Health Informatics. 2014:1-1. https://doi.org/10.1109/jbhi.2014.2338351
+2. Orphanidou C, Bonnici T, Charlton P, Clifton D, Vallance D, Tarassenko L. Signal-quality indices for the electrocardiogram and photoplethysmogram: derivation and applications to wireless monitoring. IEEE Journal of Biomedical and Health Informatics. 2015;19:832-838. https://doi.org/10.1109/jbhi.2014.2338351
 
 3. Elgendi M. Optimal Signal Quality Index for Photoplethysmogram Signals. Bioengineering. 2016;3:21. https://doi.org/10.3390/bioengineering3040021
 
@@ -197,9 +197,9 @@ An AI system (Claude, Anthropic) searched the literature, wrote the protocol and
 
 7. Singh S, Kaur A. Accuracy-Based Signal Quality Assessment for Wrist-Worn PPG Heart-Rate Sensors in Daily Life. IEEE Sensors Letters. 2027;11:7000304-7000304. https://doi.org/10.1109/lsens.2026.3760465
 
-8. RUBIN DB. Inference and missing data. Biometrika. 1976;63:581-592. https://doi.org/10.1093/biomet/63.3.581
+8. Rubin DB. Inference and missing data. Biometrika. 1976;63:581-592. https://doi.org/10.1093/biomet/63.3.581
 
-9. Collins T, Woolley SI, Oniani S, Pandyan A. Quantifying Missingness in Wearable Heart Rate Recordings. Studies in Health Technology and Informatics. 2021. https://doi.org/10.3233/shti210352
+9. Collins T, Woolley SI, Oniani S, Pandyan A. Quantifying Missingness in Wearable Heart Rate Recordings. Studies in Health Technology and Informatics. 2021;281:1077-1078. https://doi.org/10.3233/shti210352
 
 10. Cajal D, Hernando D, Lázaro J, Laguna P, Gil E, Bailón R. Effects of Missing Data on Heart Rate Variability Metrics. Sensors. 2022;22:5774. https://doi.org/10.3390/s22155774
 
@@ -223,4 +223,4 @@ An AI system (Claude, Anthropic) searched the literature, wrote the protocol and
 
 20. Nelson BW, Low CA, Jacobson N, Areán P, Torous J, Allen NB. Guidelines for wrist-worn consumer wearable assessment of heart rate in biobehavioral research. npj Digital Medicine. 2020;3:90. https://doi.org/10.1038/s41746-020-0297-4
 
-21. Su YW, Hao CC, Liu GR, Sheu YC, Wu HT. Reconsider photoplethysmogram signal quality assessment in the free living environment. . 2024. https://doi.org/10.1101/2024.02.26.24303386
+21. Su YW, Hao CC, Liu GR, Sheu YC, Wu HT. Reconsider photoplethysmogram signal quality assessment in the free living environment. medRxiv. 2024. https://doi.org/10.1101/2024.02.26.24303386

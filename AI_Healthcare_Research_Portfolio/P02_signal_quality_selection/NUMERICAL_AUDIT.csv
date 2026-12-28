@@ -7,7 +7,8 @@ line 19,(95% CI #). Selection error was ,−5.8,05_Results/results,dalia/primary
 line 19,i|s1}}). Selection error was # bpm (,−7.4 to −4.3,05_Results/results,dalia/primary/S/ci,"[-7.387079652798443, -4.305969547565608]"
 line 19, most of the gain in measurement. Sitting windows were kept ,86,05_Results/results,dalia/activity/template/sitting/kept/mean,0.8630825945992175
 line 19,ting/kept/mean|p0}}% of the time and stair-climbing windows ,23,05_Results/results,dalia/activity/template/stairs/kept/mean,0.23134678427346592
-line 19,he session's acceleration levels reduced selection error to ,−0.4,05_Results/results,dalia/primary/remedy_accel/S/mean,-0.39150168606683355
+line 19,ration levels reduced average absolute selection error from ,5.8,05_Results/results,dalia/primary/absS,5.8465246001820255
+line 19,ge absolute selection error from # to ,1.0,05_Results/results,dalia/primary/remedy_accel/absS,0.9949425671220514
 line 43,share data. Our main analysis used non-overlapping windows (,"16,181",05_Results/results,dalia/windows,16181
 line 43,g windows (# in the daily-activity data and ,836,05_Results/results,wrist/windows,836
 line 77,the windows reduced the mean absolute error per window from ,15.7,05_Results/results,dalia/primary/mae_all/mean,15.653138259587783
@@ -103,8 +104,8 @@ line 122, mean of # bpm (95% CI ,−1.2 to +0.4,05_Results/results,dalia/primary
 line 122,accel/S/ci|s1}}; Figure 3b). Absolute total error fell from ,10.3,05_Results/results,dalia/primary/absT,10.295204123600522
 line 122,. Absolute total error fell from # to ,8.0,05_Results/results,dalia/primary/remedy_activity/absT,7.984234593221275
 line 122,ry/absT|f1}} to # and ,6.8,05_Results/results,dalia/primary/remedy_accel/absT,6.838401381811814
-line 122,"proved the session mean for all four heart-rate methods, by ",−1.5,05_Results/posthoc,dalia/beat/weighted_accel_vs_unfiltered/mean,-1.4791032226640917
-line 122,ted_accel_vs_unfiltered/mean|s1}} bpm for beat detection to ,−6.1,05_Results/posthoc,dalia/spec/weighted_accel_vs_unfiltered/mean,-6.062953881294143
+line 122, for all four heart-rate methods: absolute error changed by ,−1.5,05_Results/posthoc,dalia/beat/weighted_accel_vs_unfiltered/mean,-1.4791032226640917
+line 122,el_vs_unfiltered/mean|s1}} bpm for beat detection and up to ,−6.1,05_Results/posthoc,dalia/spec/weighted_accel_vs_unfiltered/mean,-6.062953881294143
 line 124,"tself, whole bands of movement had no retained windows, and ",8.3,05_Results/results,dalia/index/accel/remedy_accel/absS,8.285172231709176
 line 130,e the PPG methods largely failed: error per window averaged ,46.2,05_Results/results,wrist/primary/mae_all/mean,46.24695282922927
 line 130,t/primary/mae_all/mean|f1}} bpm with the primary method and ,31.0,05_Results/results,wrist/estimator/beat/mae_all/mean,31.04929614595151
@@ -118,4 +119,5 @@ line 134,Selection error in the daily-activity data ranged only from ,−6.8,05_
 line 134,ly from # to ,−5.8,05_Results/results,dalia/sensitivity/reference_shift_plus_2s/S/mean,-5.795923929516331
 line 134,"hift_plus_2s/S/mean|s1}} bpm, and the primary contrast from ",−1.1,05_Results/results,dalia/sensitivity/without_development/primary/mean,-1.0729694887225132
 line 134, # to ,+0.0,05_Results/results,dalia/sensitivity/without_transition/primary/mean,0.03273548777206295
-line 134,. Omitting any one person left mean selection error between ,−6.1 to −5.4,05_Results/posthoc,dalia/sub/S_leave_one_out,"[-6.119600256468849, -5.374392255721583]"
+line 134,"th any one person omitted, mean selection error ranged from ",−6.1 to −5.4,05_Results/posthoc,dalia/sub/S_leave_one_out,"[-6.119600256468849, -5.374392255721583]"
+line 150,ds are deliberately simple. The primary one had an error of ,15.7,05_Results/results,dalia/primary/mae_all/mean,15.653138259587783

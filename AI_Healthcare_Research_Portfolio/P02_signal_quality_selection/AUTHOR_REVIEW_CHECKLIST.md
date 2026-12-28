@@ -1,0 +1,13 @@
+# What you need to check yourself
+- [ ] Read the manuscript in full and be able to explain selection error, measurement error and why they add up.
+- [ ] Take two people from `05_Results/participants.csv` and confirm S + M = T by hand.
+- [ ] Read Singh and Kaur 2026 (10.1109/lsens.2026.3760465) in full; it uses the same data.
+- [ ] Read Reiss 2019, Orphanidou 2015, Nelson 2020 and Mühlen 2021 in full.
+- [ ] Decide whether 3 bpm is a sensible meaningful difference, and whether the title is fair given an inconclusive primary outcome.
+- [ ] Look at the raw PPG of one walking and one sitting period and judge whether the index makes sense.
+- [ ] Decide whether the exercise data belong in the main text or the supplement.
+- [ ] Rerun at least `03_analyse.py`.
+- [ ] Trace ten numbers through `NUMERICAL_AUDIT.csv`.
+- [ ] Consider adding a larger dataset with 24-hour ECG; this would answer the strongest objection.
+- [ ] Check every reference against its DOI.
+- [ ] Complete ethics determination, funding, interests, contributions, ORCID and code link.

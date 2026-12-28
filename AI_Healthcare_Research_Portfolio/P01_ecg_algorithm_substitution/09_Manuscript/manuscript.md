@@ -202,4 +202,4 @@ An AI system (Claude, Anthropic) searched the literature, wrote and ran the anal
 
 14. Wong A, Otles E, Donnelly JP, Krumm A, McCullough J, DeTroyer-Cooley O, et al. External Validation of a Widely Implemented Proprietary Sepsis Prediction Model in Hospitalized Patients. JAMA Internal Medicine. 2021;181:1065. https://doi.org/10.1001/jamainternmed.2021.2626
 
-15. Plagwitz L, Vogelsang T, Doldi F, Bickmann L, Fujarski M, Eckardt L, et al. The Necessity of Multiple Data Sources for ECG-Based Machine Learning Models. Studies in Health Technology and Informatics. 2023. https://doi.org/10.3233/shti230059
+15. Plagwitz L, Vogelsang T, Doldi F, Bickmann L, Fujarski M, Eckardt L, et al. The Necessity of Multiple Data Sources for ECG-Based Machine Learning Models. Studies in Health Technology and Informatics. 2023;302:33-37. https://doi.org/10.3233/shti230059

@@ -14,8 +14,8 @@
 14. Davis-Wilson H, Hegarty-Craver M, Gaur P, Boyce M, Holt JR, Preble E, et al. Effects of Missing Data on Heart Rate Variability Measured From A Smartwatch: Exploratory Observational Study. JMIR Formative Research. 2025;9:e53645. https://doi.org/10.2196/53645
 15. Collins T, Woolley SI, Oniani S, Pandyan A. Quantifying Missingness in Wearable Heart Rate Recordings. Studies in Health Technology and Informatics. 2021. https://doi.org/10.3233/shti210352
 16. Vila G, Godin C, Charbonnier S, Campagne A. Real-Time Quality Index to Control Data Loss in Real-Life Cardiac Monitoring Applications. Sensors. 2021;21:5357. https://doi.org/10.3390/s21165357
-17. Su YW, Hao CC, Liu GR, Sheu YC, Wu HT. Reconsider photoplethysmogram signal quality assessment in the free living environment. . 2024. https://doi.org/10.1101/2024.02.26.24303386
+17. Su YW, Hao CC, Liu GR, Sheu YC, Wu HT. Reconsider photoplethysmogram signal quality assessment in the free living environment. medRxiv. 2024. https://doi.org/10.1101/2024.02.26.24303386
 18. Seaman SR, White IR. Review of inverse probability weighting for dealing with missing data. Statistical Methods in Medical Research. 2011;22:278-295. https://doi.org/10.1177/0962280210395740
-19. RUBIN DB. Inference and missing data. Biometrika. 1976;63:581-592. https://doi.org/10.1093/biomet/63.3.581
+19. Rubin DB. Inference and missing data. Biometrika. 1976;63:581-592. https://doi.org/10.1093/biomet/63.3.581
 20. Goldberger AL, Amaral LAN, Glass L, Hausdorff JM, Ivanov PC, Mark RG, et al. PhysioBank, PhysioToolkit, and PhysioNet. Circulation. 2000;101. https://doi.org/10.1161/01.cir.101.23.e215
 21. Salehizadeh S, Dao D, Bolkhovsky J, Cho C, Mendelson Y, Chon K. A Novel Time-Varying Spectral Filtering Algorithm for Reconstruction of Motion Artifact Corrupted Heart Rate Signals During Intense Physical Activities Using a Wearable Photoplethysmogram Sensor. Sensors. 2015;16:10. https://doi.org/10.3390/s16010010

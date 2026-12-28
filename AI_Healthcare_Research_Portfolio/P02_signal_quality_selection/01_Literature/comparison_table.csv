@@ -1,0 +1,9 @@
+study,data,what it measured,what it did not
+"Singh & Kaur 2026 (10.1109/lsens.2026.3760465)","PPG-DaLiA, WESAD; 15 people each","Accuracy and share of recording kept for several quality checks","Shift in the person's session heart rate; comparison with random deletion"
+"Zhao 2026 (10.1016/j.bspc.2025.108688)","49 cardiac inpatients, 24 h","Heart-rate error against data usability at different thresholds","Whether retained data represent the recording"
+"Vila 2021 (10.3390/s21165357)","Empatica E4 and chest ECG, real life","Effect of missing samples on mean heart rate and variability by window","Session-level selection; split of error into selection and measurement"
+"Cajal 2022 (10.3390/s22155774)","Simulated and real gaps","Effect of missing beats on variability metrics","Quality filtering as the cause of gaps; session heart rate by activity"
+"Davis-Wilson 2025 (10.2196/53645)","Smartwatch, up to 6 months","Effect of artificially removed data on variability","Non-random removal by a quality index"
+"Collins 2021 (10.3233/shti210352)","Wrist devices","Frequency of gaps","Consequences for average heart rate"
+"Bent 2020 (10.1038/s41746-020-0226-6)","Several wearables","Error by activity and skin tone","Effect of discarding data"
+"Moscato 2022 (10.3390/s22155831)","31 people, 24 h wrist PPG","Classifiers of pulse quality, balanced over activity ranges","Representativeness of accepted pulses"

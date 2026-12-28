@@ -14,7 +14,7 @@
   "pages": "3079",
   "doi_or_arxiv": "10.3390/s19143079",
   "verified": true,
-  "read": "partial full text (dataset, results tables)"
+  "read": "partial full text (results and discussion passages; dataset readme in full)"
  },
  {
   "key": "jarchi",
@@ -41,11 +41,11 @@
    "Vallance D",
    "Tarassenko L"
   ],
-  "title": "Signal Quality Indices for the Electrocardiogram and Photoplethysmogram: Derivation and Applications to Wireless Monitoring",
+  "title": "Signal-quality indices for the electrocardiogram and photoplethysmogram: derivation and applications to wireless monitoring",
   "journal": "IEEE Journal of Biomedical and Health Informatics",
-  "year": 2014,
-  "volume": "",
-  "pages": "1-1",
+  "year": 2015,
+  "volume": "19",
+  "pages": "832-838",
   "doi_or_arxiv": "10.1109/jbhi.2014.2338351",
   "verified": true,
   "read": "abstract"
@@ -176,7 +176,7 @@
   "pages": "767-779",
   "doi_or_arxiv": "10.1136/bjsports-2020-103148",
   "verified": true,
-  "read": "partial full text (data handling)"
+  "read": "abstract; full text searched for missing-data terms only"
  },
  {
   "key": "letter",
@@ -274,8 +274,8 @@
   "title": "Quantifying Missingness in Wearable Heart Rate Recordings",
   "journal": "Studies in Health Technology and Informatics",
   "year": 2021,
-  "volume": "",
-  "pages": "",
+  "volume": "281",
+  "pages": "1077-1078",
   "doi_or_arxiv": "10.3233/shti210352",
   "verified": true,
   "read": "abstract"
@@ -307,7 +307,7 @@
    "Wu HT"
   ],
   "title": "Reconsider photoplethysmogram signal quality assessment in the free living environment",
-  "journal": "",
+  "journal": "medRxiv",
   "year": 2024,
   "volume": "",
   "pages": "",
@@ -333,7 +333,7 @@
  {
   "key": "rubin",
   "authors": [
-   "RUBIN DB"
+   "Rubin DB"
   ],
   "title": "Inference and missing data",
   "journal": "Biometrika",
