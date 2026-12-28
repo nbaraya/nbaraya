@@ -47,3 +47,18 @@ A full manuscript is written only if the controls behave and the flagging-policy
 
 ## Limits known now
 Old US data; inclusion rules of the dataset hide encounters without a diabetes diagnosis or outside 1 to 14 days; no dates, so timing cannot be verified; no hospital identifier; no test of whether flagging helps patients.
+
+## Addendum v1.1 (2026-12-28, after results were seen)
+The locked text is `02_Protocol/PROTOCOL_v1.0.md`; the hash in `protocol_lock.json` refers to it. It was committed and pushed (commit b093a1d) before any evaluation patient was scored. Primary outcome, contrast, margin, budget and exclusions are unchanged.
+
+**Details not stated in v1.0.** Main and negative-control analyses used 10 repeats; the analyses without prior-year counts and with death/hospice encounters used 5. Boosting used 100 trees, chosen in the development sample. The bootstrap was coded for all draws at once for speed; two draws per fold set are checked against the plain code at run time.
+
+**Post hoc analyses**
+1. Bootstrap that also refits the models (60 refits), because the planned interval leaves out refitting variation.
+2. How often first and repeat flags are followed by readmission, to explain the policy result.
+3. Limits of 2 and 3 flags per patient.
+4. Ranking by prior-year admissions alone, without a model.
+5. What the prior-year counts add under each flagging policy.
+6. Make-up of the simulated populations in S2 and S3.
+
+**Rule for the type of report.** The controls behaved as expected and the flagging-policy and evaluation-unit results are not in Coley 2021 or Zhao 2020, so a manuscript was written. Its novelty is modest.

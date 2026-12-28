@@ -12,6 +12,7 @@
 | P12 Capacity-constrained evaluation | JAMIA | Journal of Biomedical Informatics | International Journal of Medical Informatics |
 | P13 Monitoring with delayed, incomplete outcomes | JAMIA | Journal of Biomedical Informatics | Artificial Intelligence in Medicine |
 | P14 Patient-level concentration of AI abstention | JAMIA | Artificial Intelligence in Medicine | International Journal of Medical Informatics |
+| P15 Patient- vs encounter-level readmission models | Journal of Biomedical Informatics | International Journal of Medical Informatics | Applied Clinical Informatics |
 | P20 Reconstructing trial effects from the registry | Research Synthesis Methods | Journal of Clinical Epidemiology | Clinical Trials |
 
 ## Journals

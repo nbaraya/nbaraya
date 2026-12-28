@@ -1,0 +1,59 @@
+{
+ "all_encounters": 101766,
+ "all_patients": 71518,
+ "excluded_encounters": 2423,
+ "after_encounters": 99343,
+ "after_patients": 69990,
+ "dev_patients": 10498,
+ "encounters": 84545,
+ "patients": 59492,
+ "predictors": 102,
+ "positives": 9670,
+ "positive_patients": 7515,
+ "rate": 0.11437695901590869,
+ "patient_rate": 0.07416280197183996,
+ "multi_patients": 0.23510724130975594,
+ "multi_encounters": 0.46176592347270684,
+ "max_encounters": 40,
+ "positive_patients_two_or_more": 1297,
+ "strata": [
+  {
+   "stratum": "1",
+   "patients": 45505,
+   "encounters": 45505,
+   "positive_patients": 1947,
+   "rate": 0.042786506977255244
+  },
+  {
+   "stratum": "2",
+   "patients": 8802,
+   "encounters": 17604,
+   "positive_patients": 2534,
+   "rate": 0.15229493296977958
+  },
+  {
+   "stratum": "3-4",
+   "patients": 3877,
+   "encounters": 12758,
+   "positive_patients": 1974,
+   "rate": 0.2004232638344568
+  },
+  {
+   "stratum": "5+",
+   "patients": 1308,
+   "encounters": 8678,
+   "positive_patients": 1060,
+   "rate": 0.28635630329569023
+  }
+ ],
+ "order": {
+  "age_falls": 18,
+  "age_rises": 1567,
+  "rate_nonlast": 0.2688772811425549,
+  "rate_last_of_several": 0.06307756513444226,
+  "rate_single": 0.039565257101105124,
+  "no_label_nonlast": 0.01619941814334832,
+  "death_not_last": 13,
+  "deaths": 1652
+ }
+}

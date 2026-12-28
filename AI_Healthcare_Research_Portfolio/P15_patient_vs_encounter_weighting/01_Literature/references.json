@@ -1,0 +1,244 @@
+[
+ {
+  "key": "coley",
+  "authors": [
+   "Coley RY",
+   "Walker RL",
+   "Cruz M",
+   "Simon GE",
+   "Shortreed SM"
+  ],
+  "title": "Clinical risk prediction models and informative cluster size: Assessing the performance of a suicide risk prediction algorithm",
+  "journal": "Biometrical Journal",
+  "year": 2021,
+  "volume": "63",
+  "pages": "1375-1388",
+  "doi_or_arxiv": "10.1002/bimj.202000199",
+  "verified": true,
+  "read": "abstract; full text through an automated page summary"
+ },
+ {
+  "key": "zhao",
+  "authors": [
+   "Zhao H",
+   "Tanner S",
+   "Golden SH",
+   "Fisher SG",
+   "Rubin DJ"
+  ],
+  "title": "Common sampling and modeling approaches to analyzing readmission risk that ignore clustering produce misleading results",
+  "journal": "BMC Medical Research Methodology",
+  "year": 2020,
+  "volume": "20",
+  "pages": "281",
+  "doi_or_arxiv": "10.1186/s12874-020-01162-0",
+  "verified": true,
+  "read": "abstract; full text through an automated page summary"
+ },
+ {
+  "key": "walraven",
+  "authors": [
+   "van Walraven C",
+   "Wong J",
+   "Forster AJ",
+   "Hawken S"
+  ],
+  "title": "Predicting post‐discharge death or readmission: deterioration of model performance in population having multiple admissions per patient",
+  "journal": "Journal of Evaluation in Clinical Practice",
+  "year": 2012,
+  "volume": "19",
+  "pages": "1012-1018",
+  "doi_or_arxiv": "10.1111/jep.12012",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "pavlou",
+  "authors": [
+   "Pavlou M",
+   "Ambler G",
+   "Omar RZ"
+  ],
+  "title": "Risk prediction in multicentre studies when there is confounding by cluster or informative cluster size",
+  "journal": "BMC Medical Research Methodology",
+  "year": 2021,
+  "volume": "21",
+  "pages": "135",
+  "doi_or_arxiv": "10.1186/s12874-021-01321-x",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "hoffman",
+  "authors": [
+   "Hoffman EB",
+   "Sen PK",
+   "Weinberg CR"
+  ],
+  "title": "Within-cluster resampling",
+  "journal": "Biometrika",
+  "year": 2001,
+  "volume": "88",
+  "pages": "1121-1134",
+  "doi_or_arxiv": "10.1093/biomet/88.4.1121",
+  "verified": true,
+  "read": "record only"
+ },
+ {
+  "key": "williamson",
+  "authors": [
+   "Williamson JM",
+   "Datta S",
+   "Satten GA"
+  ],
+  "title": "Marginal Analyses of Clustered Data When Cluster Size Is Informative",
+  "journal": "Biometrics",
+  "year": 2003,
+  "volume": "59",
+  "pages": "36-42",
+  "doi_or_arxiv": "10.1111/1541-0420.00005",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "seaman",
+  "authors": [
+   "Seaman S",
+   "Pavlou M",
+   "Copas A"
+  ],
+  "title": "Review of methods for handling confounding by cluster and informative cluster size in clustered data",
+  "journal": "Statistics in Medicine",
+  "year": 2014,
+  "volume": "33",
+  "pages": "5371-5387",
+  "doi_or_arxiv": "10.1002/sim.6277",
+  "verified": true,
+  "read": "record only"
+ },
+ {
+  "key": "strack",
+  "authors": [
+   "Strack B",
+   "DeShazo JP",
+   "Gennings C",
+   "Olmo JL",
+   "Ventura S",
+   "Cios KJ",
+   "Clore JN"
+  ],
+  "title": "Impact of HbA1c Measurement on Hospital Readmission Rates: Analysis of 70,000 Clinical Database Patient Records",
+  "journal": "BioMed Research International",
+  "year": 2014,
+  "volume": "2014",
+  "pages": "1-11",
+  "doi_or_arxiv": "10.1155/2014/781670",
+  "verified": true,
+  "read": "record only; diagnosis groups follow this paper"
+ },
+ {
+  "key": "edelson",
+  "authors": [
+   "Edelson DP",
+   "Churpek MM",
+   "Carey KA",
+   "Lin Z",
+   "Huang C",
+   "Siner JM",
+   "Johnson J",
+   "Krumholz HM",
+   "Rhodes DJ"
+  ],
+  "title": "Early Warning Scores With and Without Artificial Intelligence",
+  "journal": "JAMA Network Open",
+  "year": 2024,
+  "volume": "7",
+  "pages": "e2438986",
+  "doi_or_arxiv": "10.1001/jamanetworkopen.2024.38986",
+  "verified": true,
+  "read": "full text through an automated page summary"
+ },
+ {
+  "key": "timing",
+  "authors": [
+   "Minayi E",
+   "Aydoğan Y"
+  ],
+  "title": "How Information Timing Shapes Capacity-Constrained Prioritization of 30-Day Readmission Risk in Diabetic Inpatients",
+  "journal": "Acta Infologica",
+  "year": 2026,
+  "volume": "10",
+  "pages": "1062-1090",
+  "doi_or_arxiv": "10.26650/acin.2076569",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "tuttle",
+  "authors": [
+   "Tuttle M",
+   "Maas CCHM",
+   "An J",
+   "Wessler BS",
+   "Harvey WF",
+   "Selker HP",
+   "van Klaveren D",
+   "Kent DM"
+  ],
+  "title": "Patient Versus Prediction-Level Evaluation of a Dynamic Clinical Prediction Model of Sepsis",
+  "journal": "Preprint",
+  "year": 2026,
+  "volume": "",
+  "pages": "",
+  "doi_or_arxiv": "10.64898/2026.05.26.26354141",
+  "verified": true,
+  "read": "abstract; preprint"
+ },
+ {
+  "key": "tripod",
+  "authors": [
+   "Collins GS",
+   "Moons KGM",
+   "Dhiman P",
+   "Riley RD",
+   "Beam AL",
+   "Van Calster B",
+   "Ghassemi M",
+   "Liu X",
+   "Reitsma JB",
+   "van Smeden M",
+   "Boulesteix AL",
+   "Camaradou JC",
+   "Celi LA",
+   "Denaxas S",
+   "Denniston AK",
+   "Glocker B",
+   "Golub RM",
+   "Harvey H",
+   "Heinze G",
+   "Hoffman MM",
+   "Kengne AP",
+   "Lam E",
+   "Lee N",
+   "Loder EW",
+   "Maier-Hein L",
+   "Mateen BA",
+   "McCradden MD",
+   "Oakden-Rayner L",
+   "Ordish J",
+   "Parnell R",
+   "Rose S",
+   "Singh K",
+   "Wynants L",
+   "Logullo P"
+  ],
+  "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
+  "journal": "BMJ",
+  "year": 2024,
+  "volume": "385",
+  "pages": "e078378",
+  "doi_or_arxiv": "10.1136/bmj-2023-078378",
+  "verified": true,
+  "read": "record only"
+ }
+]

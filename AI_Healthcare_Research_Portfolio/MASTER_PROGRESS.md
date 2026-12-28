@@ -1,7 +1,7 @@
 # Master progress
-Updated 2026-12-28 03:45 UTC. Regenerate with `python shared/build_master.py` after editing `shared/status.json`.
+Updated 2026-12-28 04:10 UTC. Regenerate with `python shared/build_master.py` after editing `shared/status.json`.
 
-**Summary:** 9 AWAITING AUTHOR REVIEW; 4 BLOCKED; 2 RETIRED; 2 NOT STARTED; 2 ANALYSIS RUNNING; 1 MERGED. No manuscript is submission-ready. Every drafted paper needs the author's own verification first.
+**Summary:** 10 AWAITING AUTHOR REVIEW; 4 BLOCKED; 2 RETIRED; 2 NOT STARTED; 1 ANALYSIS RUNNING; 1 MERGED. No manuscript is submission-ready. Every drafted paper needs the author's own verification first.
 
 | Project | Title | Status | Main result or reason | Next action |
 |---|---|---|---|---|
@@ -19,7 +19,7 @@ Updated 2026-12-28 03:45 UTC. Regenerate with `python shared/build_master.py` af
 | P12 | Capacity-constrained evaluation | AWAITING AUTHOR REVIEW | A sepsis alert tuned to 20 alerts per 100 patient-days gave 12 or 59 after moving between hospitals; resetting the threshold locally restored the workload but not the lost accuracy | Author review |
 | P13 | Monitoring with delayed, incomplete outcomes | AWAITING AUTHOR REVIEW | Allowing for late outcomes found deterioration in 49 days against 68 for waiting; every label-based method gave false alarms under some change in reporting, and learning the delay did not fix it | Author review |
 | P14 | Patient-level concentration of AI abstention | AWAITING AUTHOR REVIEW | 7.3% of patients with repeat ECGs were referred every time, against 3.2% expected by chance; capping referrals left more errors unseen | Author review |
-| P15 | Patient- vs encounter-level readmission models | ANALYSIS RUNNING | In progress | Finish |
+| P15 | Patient- vs encounter-level readmission models | AWAITING AUTHOR REVIEW | Weighting patients equally in training did not find more readmitted patients (difference -0.1 points, 95% CI -0.4 to 0.2); allowing one flag per patient found 2.6 points more, but fewer flags were right | Author review |
 | P16 | First-error localisation in medical calculations | BLOCKED | Needs paid or authorised access to several language models | Author to authorise a model budget; items and scoring can then be built |
 | P17 | Answer leakage in AI tutoring | RETIRED | At least three 2026 papers already measure answer leakage by AI tutors | None |
 | P18 | Gaming of automated reasoning assessment | BLOCKED | Needs language models and clinical cases checked by a clinician | Author to authorise a budget and write or check cases |
@@ -37,3 +37,4 @@ Updated 2026-12-28 03:45 UTC. Regenerate with `python shared/build_master.py` af
 - 2026-12-28 03:00 UTC: P12 completed to draft. Lapse: the protocols of P02, P05, P12 and P20 were committed only after some results existed; their order rests on file records, and each paper must say so
 - 2026-12-28 03:12 UTC: P05 completed to draft; P15 started
 - 2026-12-28 03:45 UTC: P08 completed to draft
+- 2026-12-28 04:10 UTC: P15 completed to draft

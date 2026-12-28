@@ -1,0 +1,217 @@
+location,context,reported,source_file,source_path,raw_value
+line 17,charges can be flagged. **Methods.** Retrospective study of ,"84,545",05_Results/cohort,encounters,84545
+line 17,Retrospective study of # hospital encounters of ,"59,492",05_Results/cohort,patients,59492
+line 19,ne flag per patient. **Results.** Encounter weighting found ,20.4,05_Results/yield,config=main&learner=logit&arm=encounter&policy=all&budget=10&metric=found/est,"""0.20397870924817033"""
+line 19,=found/est|p1}}% of readmitted patients and equal weighting ,20.3,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=10&metric=found/est,"""0.2025948103792415"""
+line 19,ual&policy=all&budget=10&metric=found/est|p1}}% (difference ,−0.1,05_Results/primary,primary/est,-0.0013838988689288151
+line 19,"1}}% (difference # percentage points, 95% CI ",−0.4 to 0.2,05_Results/primary,primary/ci,"[-0.003978188376608217, 0.0017919411791046677]"
+line 19,der-predicted the number of readmissions (observed/expected ,1.31,05_Results/models,config=main&learner=logit&arm=equal/oe_enc,"""1.307650214686181"""
+line 19,arm=equal/oe_enc|f2}}). Allowing one flag per patient found ,2.6,05_Results/primary,policy/est,0.026174318030605454
+line 19,lag per patient found # points more patients (,1.9 to 3.3,05_Results/primary,policy/ci,"[0.019297422948812204, 0.03341035046233919]"
+line 19,licy/ci|p1}}) but fewer flags were followed by readmission (,20.5,05_Results/yield,config=main&learner=logit&arm=encounter&policy=first&budget=10&metric=ppv/est,"""0.20457741447757294"""
+line 19,counter&policy=first&budget=10&metric=ppv/est|p1}}% against ,26.0,05_Results/yield,config=main&learner=logit&arm=encounter&policy=all&budget=10&metric=ppv/est,"""0.25977878057897164"""
+line 19,and fewer patients with five or more encounters were found (,33.6,05_Results/yield,config=main&learner=logit&arm=encounter&policy=first&budget=10&metric=found_n5plus/est,"""0.33584905660377357"""
+line 19,olicy=first&budget=10&metric=found_n5plus/est|p1}}% against ,50.1,05_Results/yield,config=main&learner=logit&arm=encounter&policy=all&budget=10&metric=found_n5plus/est,"""0.5007547169811322"""
+line 39,sed the public Diabetes 130-US hospitals dataset [@strack]: ,"101,766",05_Results/cohort,all_encounters,101766
+line 39,ataset [@strack]: # inpatient encounters of ,"71,518",05_Results/cohort,all_patients,71518
+line 41, one positive encounter a *readmitted patient*. We excluded ,"2,423",05_Results/cohort,excluded_encounters,2423
+line 41,analysis kept them. A random 15% of the remaining patients (,"10,498",05_Results/cohort,dev_patients,10498
+line 43,nsecutive encounters of the same patient the age group rose ,"1,567",05_Results/cohort,order/age_rises,1567
+line 43,atient the age group rose # times and fell ,18,05_Results/cohort,order/age_falls,18
+line 43,"}} times, and a label of ""no readmission"" was given to only ",1.6,05_Results/cohort,order/no_label_nonlast,0.01619941814334832
+line 43,"% of encounters that were followed by another one. However, ",13,05_Results/cohort,order/death_not_last,13
+line 43,"ollowed by another one. However, # of ","1,652",05_Results/cohort,order/deaths,1652
+line 47,odel was logistic regression with a slight ridge penalty on ,102,05_Results/cohort,predictors,102
+line 71,"requent attenders, who were either 7% of patients supplying ",58,05_Results/extra,simulated/S2/frequent_share_encounters,0.580159175772615
+line 71, case in which equal weighting helps. Each scenario was run ,100,05_Results/simulation,runs,100
+line 79,d post hoc. ## Results ### Patients The evaluation included ,"84,545",05_Results/cohort,encounters,84545
+line 79,tients The evaluation included # encounters of ,"59,492",05_Results/cohort,patients,59492
+line 79,":encounters|i}} encounters of # patients, of whom ","7,515",05_Results/cohort,positive_patients,7515
+line 79,tted patients (Table 1). Those with several encounters were ,23.5,05_Results/cohort,multi_patients,0.23510724130975594
+line 79,ncounters were #% of patients and supplied ,46.2,05_Results/cohort,multi_encounters,0.46176592347270684
+line 79,ounters|p1}}% of encounters. The readmission rate rose from ,4.3,05_Results/cohort,strata/stratum=1/rate,0.042786506977255244
+line 79,rata/stratum=1/rate|p1}}% in patients with one encounter to ,28.6,05_Results/cohort,strata/stratum=5+/rate,0.28635630329569023
+line 79,ta/stratum=5+/rate|p1}}% in those with five or more. It was ,11.4,05_Results/cohort,rate,0.11437695901590869
+line 79,those with five or more. It was #% per encounter but ,7.4,05_Results/cohort,patient_rate,0.07416280197183996
+line 85,"rs followed by readmission, % | |---|---|---|---|---| | 1 | ","45,505",05_Results/cohort,strata/stratum=1/patients,45505
+line 85, |---|---|---|---|---| | 1 | # | ,"45,505",05_Results/cohort,strata/stratum=1/encounters,45505
+line 85,a/stratum=1/patients|i}} | # | ,"1,947",05_Results/cohort,strata/stratum=1/positive_patients,1947
+line 85,=1/encounters|i}} | # | ,4.3,05_Results/cohort,strata/stratum=1/rate,0.042786506977255244
+line 86,1/positive_patients|i}} | # | | 2 | ,"8,802",05_Results/cohort,strata/stratum=2/patients,8802
+line 86,/stratum=1/rate|p1}} | | 2 | # | ,"17,604",05_Results/cohort,strata/stratum=2/encounters,17604
+line 86,a/stratum=2/patients|i}} | # | ,"2,534",05_Results/cohort,strata/stratum=2/positive_patients,2534
+line 86,=2/encounters|i}} | # | ,15.2,05_Results/cohort,strata/stratum=2/rate,0.15229493296977958
+line 87,itive_patients|i}} | # | | 3 to 4 | ,"3,877",05_Results/cohort,strata/stratum=3-4/patients,3877
+line 87,m=2/rate|p1}} | | 3 to 4 | # | ,"12,758",05_Results/cohort,strata/stratum=3-4/encounters,12758
+line 87,ratum=3-4/patients|i}} | # | ,"1,974",05_Results/cohort,strata/stratum=3-4/positive_patients,1974
+line 87,/encounters|i}} | # | ,20.0,05_Results/cohort,strata/stratum=3-4/rate,0.2004232638344568
+line 88,_patients|i}} | # | | 5 or more | ,"1,308",05_Results/cohort,strata/stratum=5+/patients,1308
+line 88,4/rate|p1}} | | 5 or more | # | ,"8,678",05_Results/cohort,strata/stratum=5+/encounters,8678
+line 88,stratum=5+/patients|i}} | # | ,"1,060",05_Results/cohort,strata/stratum=5+/positive_patients,1060
+line 88,+/encounters|i}} | # | ,28.6,05_Results/cohort,strata/stratum=5+/rate,0.28635630329569023
+line 89,ositive_patients|i}} | # | | All | ,"59,492",05_Results/cohort,patients,59492
+line 89,{cohort:strata/stratum=5+/rate|p1}} | | All | # | ,"84,545",05_Results/cohort,encounters,84545
+line 89,rate|p1}} | | All | # | # | ,"7,515",05_Results/cohort,positive_patients,7515
+line 89,ents|i}} | # | # | ,11.4,05_Results/cohort,rate,0.11437695901590869
+line 93,te|p1}} | ### Weights in training Encounter weighting found ,20.4,05_Results/yield,config=main&learner=logit&arm=encounter&policy=all&budget=10&metric=found/est,"""0.20397870924817033"""
+line 93,et=10&metric=found/est|p1}}% of readmitted patients (95% CI ,19.6,05_Results/yield,config=main&learner=logit&arm=encounter&policy=all&budget=10&metric=found/lo,"""0.19576058535675747"""
+line 93,&arm=encounter&policy=all&budget=10&metric=found/lo|p1}} to ,21.1,05_Results/yield,config=main&learner=logit&arm=encounter&policy=all&budget=10&metric=found/hi,"""0.21142514852591002"""
+line 93,icy=all&budget=10&metric=found/hi|p1}}) and equal weighting ,20.3,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=10&metric=found/est,"""0.2025948103792415"""
+line 93,ogit&arm=equal&policy=all&budget=10&metric=found/est|p1}}% (,19.5,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=10&metric=found/lo,"""0.19469296575694572"""
+line 93,ogit&arm=equal&policy=all&budget=10&metric=found/lo|p1}} to ,21.0,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=10&metric=found/hi,"""0.21009991949461337"""
+line 93,icy=all&budget=10&metric=found/hi|p1}}). The difference was ,−0.1,05_Results/primary,primary/est,-0.0013838988689288151
+line 93,}}). The difference was # percentage points (,−0.4 to 0.2,05_Results/primary,primary/ci,"[-0.003978188376608217, 0.0017919411791046677]"
+line 93, margin on both sides. Over the 10 divisions it ranged from ,−0.3 to 0.0,05_Results/primary,primary/rep_range,"[-0.002927478376580167, 0.00039920159680637]"
+line 93," refitted in each bootstrap sample, the interval was wider (",−0.7 to 0.5,05_Results/posthoc,refit/primary/ci,"[-0.007339709011827722, 0.004571911273970092]"
+line 93,i|p1}}) but still inside the margin. Gradient boosting gave ,−0.1,05_Results/primary,boost/primary/est,-0.0006520292747837636
+line 93,rgin. Gradient boosting gave # points (,−0.4 to 0.3,05_Results/primary,boost/primary/ci,"[-0.00382627407367242, 0.0025239085455989675]"
+line 95,"point (Figure 1a, Table 2). Capping at two encounters added ",0.5,05_Results/yield,config=main&learner=logit&arm=cap2&policy=all&budget=10&metric=found/diff_enc,"""0.005189620758483035"""
+line 95,ap2&policy=all&budget=10&metric=found/diff_enc|p1}} points (,0.3,05_Results/yield,config=main&learner=logit&arm=cap2&policy=all&budget=10&metric=found/diff_enc_lo,"""0.0027903263413531234"""
+line 95,=cap2&policy=all&budget=10&metric=found/diff_enc_lo|p1}} to ,0.8,05_Results/yield,config=main&learner=logit&arm=cap2&policy=all&budget=10&metric=found/diff_enc_hi,"""0.007593927726166721"""
+line 95,"rcept model, whose estimated patient standard deviation was ",0.41,05_Results/random_intercept,sd_mean,0.41109754737630966
+line 95,"patient standard deviation was #, added ",0.2,05_Results/yield,config=main&learner=logit&arm=random_intercept&policy=all&budget=10&metric=found/diff_enc,"""0.002142381902860949"""
+line 95,y weighting that counted each readmitted patient once added ,1.3,05_Results/yield,config=main&learner=logit&arm=positive_once&policy=all&budget=10&metric=found/diff_enc,"""0.012934131736526943"""
+line 95,nce&policy=all&budget=10&metric=found/diff_enc|p1}} points (,0.7,05_Results/yield,config=main&learner=logit&arm=positive_once&policy=all&budget=10&metric=found/diff_enc_lo,"""0.007461978634258667"""
+line 95,_once&policy=all&budget=10&metric=found/diff_enc_lo|p1}} to ,1.9,05_Results/yield,config=main&learner=logit&arm=positive_once&policy=all&budget=10&metric=found/diff_enc_hi,"""0.018749941354595446"""
+line 95,"gs over more patients, and lowered AUROC per encounter from ",0.662,05_Results/models,config=main&learner=logit&arm=encounter/auc_enc,"""0.6624421275059942"""
+line 95,from # to ,0.650,05_Results/models,config=main&learner=logit&arm=positive_once/auc_enc,"""0.6498619942541793"""
+line 95,e/auc_enc|f3}}. With one flag per patient it added nothing (,0.1,05_Results/yield,config=main&learner=logit&arm=positive_once&policy=first&budget=10&metric=found/diff_enc,"""0.0012375249500998025"""
+line 95,ive_once&policy=first&budget=10&metric=found/diff_enc|p1}}; ,−0.4,05_Results/yield,config=main&learner=logit&arm=positive_once&policy=first&budget=10&metric=found/diff_enc_lo,"""-0.0043886544500354755"""
+line 95,nce&policy=first&budget=10&metric=found/diff_enc_lo|p1}} to ,0.7,05_Results/yield,config=main&learner=logit&arm=positive_once&policy=first&budget=10&metric=found/diff_enc_hi,"""0.0065168422249300695"""
+line 103,r patient | |---|---|---|---|---|---|---|---| | Encounter | ,20.4,05_Results/yield,config=main&learner=logit&arm=encounter&policy=all&budget=10&metric=found/est,"""0.20397870924817033"""
+line 103,&arm=encounter&policy=all&budget=10&metric=found/est|p1}} | ,23.0,05_Results/yield,config=main&learner=logit&arm=encounter&policy=first&budget=10&metric=found/est,"""0.23015302727877573"""
+line 103,rm=encounter&policy=first&budget=10&metric=found/est|p1}} | ,37.5,05_Results/models,config=main&learner=logit&arm=encounter/share_repeat,"""0.37472354126426133"""
+line 103, # | ,0.662,05_Results/models,config=main&learner=logit&arm=encounter/auc_enc,"""0.6624421275059942"""
+line 103,1}} | # | ,0.675,05_Results/models,config=main&learner=logit&arm=encounter/auc_pat,"""0.6754862644576483"""
+line 103,3}} | # | ,1.00,05_Results/models,config=main&learner=logit&arm=encounter/oe_enc,"""1.0008024812482614"""
+line 103,f3}} | # | ,0.74,05_Results/models,config=main&learner=logit&arm=encounter/oe_pat,"""0.7394082674294624"""
+line 104,ig=main&learner=logit&arm=encounter/oe_pat|f2}} | | Equal | ,20.3,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=10&metric=found/est,"""0.2025948103792415"""
+line 104,ogit&arm=equal&policy=all&budget=10&metric=found/est|p1}} | ,22.9,05_Results/yield,config=main&learner=logit&arm=equal&policy=first&budget=10&metric=found/est,"""0.2288090485695276"""
+line 104,it&arm=equal&policy=first&budget=10&metric=found/est|p1}} | ,36.0,05_Results/models,config=main&learner=logit&arm=equal/share_repeat,"""0.35987932707922715"""
+line 104,}} | # | ,0.661,05_Results/models,config=main&learner=logit&arm=equal/auc_enc,"""0.6606042711619444"""
+line 104,at|p1}} | # | ,0.680,05_Results/models,config=main&learner=logit&arm=equal/auc_pat,"""0.6802376309408418"""
+line 104,nc|f3}} | # | ,1.31,05_Results/models,config=main&learner=logit&arm=equal/oe_enc,"""1.307650214686181"""
+line 104,pat|f3}} | # | ,1.00,05_Results/models,config=main&learner=logit&arm=equal/oe_pat,"""0.9996147978850237"""
+line 105,=main&learner=logit&arm=equal/oe_pat|f2}} | | Capped at 2 | ,20.9,05_Results/yield,config=main&learner=logit&arm=cap2&policy=all&budget=10&metric=found/est,"""0.20916833000665336"""
+line 105,logit&arm=cap2&policy=all&budget=10&metric=found/est|p1}} | ,23.1,05_Results/yield,config=main&learner=logit&arm=cap2&policy=first&budget=10&metric=found/est,"""0.2311111111111111"""
+line 105,git&arm=cap2&policy=first&budget=10&metric=found/est|p1}} | ,35.0,05_Results/models,config=main&learner=logit&arm=cap2/share_repeat,"""0.3496362989649075"""
+line 105,1}} | # | ,0.661,05_Results/models,config=main&learner=logit&arm=cap2/auc_enc,"""0.660511315908056"""
+line 105,eat|p1}} | # | ,0.677,05_Results/models,config=main&learner=logit&arm=cap2/auc_pat,"""0.6767074095102859"""
+line 105,enc|f3}} | # | ,1.13,05_Results/models,config=main&learner=logit&arm=cap2/oe_enc,"""1.1307717359112925"""
+line 105,_pat|f3}} | # | ,0.83,05_Results/models,config=main&learner=logit&arm=cap2/oe_pat,"""0.8292129539750887"""
+line 106,arner=logit&arm=cap2/oe_pat|f2}} | | One random encounter | ,20.2,05_Results/yield,config=main&learner=logit&arm=one_random&policy=all&budget=10&metric=found/est,"""0.2017831004657352"""
+line 106,arm=one_random&policy=all&budget=10&metric=found/est|p1}} | ,22.7,05_Results/yield,config=main&learner=logit&arm=one_random&policy=first&budget=10&metric=found/est,"""0.22707917498336658"""
+line 106,m=one_random&policy=first&budget=10&metric=found/est|p1}} | ,36.0,05_Results/models,config=main&learner=logit&arm=one_random/share_repeat,"""0.3604114236378409"""
+line 106,# | ,0.659,05_Results/models,config=main&learner=logit&arm=one_random/auc_enc,"""0.6587371312106027"""
+line 106,}} | # | ,0.678,05_Results/models,config=main&learner=logit&arm=one_random/auc_pat,"""0.6779320259217335"""
+line 106,}} | # | ,1.31,05_Results/models,config=main&learner=logit&arm=one_random/oe_enc,"""1.305104481293682"""
+line 106,3}} | # | ,1.00,05_Results/models,config=main&learner=logit&arm=one_random/oe_pat,"""0.9987561899920424"""
+line 107,&arm=one_random/oe_pat|f2}} | | Average of 20 such models | ,20.3,05_Results/yield,config=main&learner=logit&arm=resample20&policy=all&budget=10&metric=found/est,"""0.2027012641383899"""
+line 107,arm=resample20&policy=all&budget=10&metric=found/est|p1}} | ,22.9,05_Results/yield,config=main&learner=logit&arm=resample20&policy=first&budget=10&metric=found/est,"""0.22894211576846307"""
+line 107,m=resample20&policy=first&budget=10&metric=found/est|p1}} | ,36.0,05_Results/models,config=main&learner=logit&arm=resample20/share_repeat,"""0.3595599404441462"""
+line 107,# | ,0.661,05_Results/models,config=main&learner=logit&arm=resample20/auc_enc,"""0.6605419625954576"""
+line 107,}} | # | ,0.680,05_Results/models,config=main&learner=logit&arm=resample20/auc_pat,"""0.6801686425634538"""
+line 107,}} | # | ,1.31,05_Results/models,config=main&learner=logit&arm=resample20/oe_enc,"""1.3077014241191816"""
+line 107,3}} | # | ,1.00,05_Results/models,config=main&learner=logit&arm=resample20/oe_pat,"""0.9997380523622288"""
+line 108,ner=logit&arm=resample20/oe_pat|f2}} | | Random intercept | ,20.6,05_Results/yield,config=main&learner=logit&arm=random_intercept&policy=all&budget=10&metric=found/est,"""0.2061210911510313"""
+line 108,ndom_intercept&policy=all&budget=10&metric=found/est|p1}} | ,23.2,05_Results/yield,config=main&learner=logit&arm=random_intercept&policy=first&budget=10&metric=found/est,"""0.23178975382568198"""
+line 108,om_intercept&policy=first&budget=10&metric=found/est|p1}} | ,35.9,05_Results/models,config=main&learner=logit&arm=random_intercept/share_repeat,"""0.3589095007306587"""
+line 108,main&learner=logit&arm=random_intercept/share_repeat|p1}} | ,0.662,05_Results/models,config=main&learner=logit&arm=random_intercept/auc_enc,"""0.6621629599964489"""
+line 108,nfig=main&learner=logit&arm=random_intercept/auc_enc|f3}} | ,0.676,05_Results/models,config=main&learner=logit&arm=random_intercept/auc_pat,"""0.6758903720943968"""
+line 108,nfig=main&learner=logit&arm=random_intercept/auc_pat|f3}} | ,1.02,05_Results/models,config=main&learner=logit&arm=random_intercept/oe_enc,"""1.0228699980737277"""
+line 108,# | ,0.75,05_Results/models,config=main&learner=logit&arm=random_intercept/oe_pat,"""0.7475969063306558"""
+line 109,arm=random_intercept/oe_pat|f2}} | | First encounter only | ,20.4,05_Results/yield,config=main&learner=logit&arm=first&policy=all&budget=10&metric=found/est,"""0.2044976713240186"""
+line 109,ogit&arm=first&policy=all&budget=10&metric=found/est|p1}} | ,23.2,05_Results/yield,config=main&learner=logit&arm=first&policy=first&budget=10&metric=found/est,"""0.23184298070525616"""
+line 109,it&arm=first&policy=first&budget=10&metric=found/est|p1}} | ,35.0,05_Results/models,config=main&learner=logit&arm=first/share_repeat,"""0.35005022163129296"""
+line 109,}} | # | ,0.661,05_Results/models,config=main&learner=logit&arm=first/auc_enc,"""0.661154873557449"""
+line 109,at|p1}} | # | ,0.677,05_Results/models,config=main&learner=logit&arm=first/auc_pat,"""0.6769367125282958"""
+line 109,nc|f3}} | # | ,1.01,05_Results/models,config=main&learner=logit&arm=first/oe_enc,"""1.0091541636059262"""
+line 109,pat|f3}} | # | ,0.76,05_Results/models,config=main&learner=logit&arm=first/oe_pat,"""0.7561741420641507"""
+line 110,logit&arm=first/oe_pat|f2}} | | Readmitted patients once* | ,21.7,05_Results/yield,config=main&learner=logit&arm=positive_once&policy=all&budget=10&metric=found/est,"""0.21691284098469726"""
+line 110,=positive_once&policy=all&budget=10&metric=found/est|p1}} | ,23.1,05_Results/yield,config=main&learner=logit&arm=positive_once&policy=first&budget=10&metric=found/est,"""0.23139055222887558"""
+line 110,ositive_once&policy=first&budget=10&metric=found/est|p1}} | ,23.2,05_Results/models,config=main&learner=logit&arm=positive_once/share_repeat,"""0.23212481512819796"""
+line 110,ig=main&learner=logit&arm=positive_once/share_repeat|p1}} | ,0.650,05_Results/models,config=main&learner=logit&arm=positive_once/auc_enc,"""0.6498619942541793"""
+line 110,| # | ,0.671,05_Results/models,config=main&learner=logit&arm=positive_once/auc_pat,"""0.6708465035380815"""
+line 110,| # | ,1.24,05_Results/models,config=main&learner=logit&arm=positive_once/oe_enc,"""1.241717075169145"""
+line 110, | # | ,0.86,05_Results/models,config=main&learner=logit&arm=positive_once/oe_pat,"""0.8593823923997682"""
+line 116, were used. Patients with three or more encounters supplied ,25,05_Results/reference,share_encounters_n3plus,0.25354544916908156
+line 116, #% of encounters but received ,64,05_Results/models,config=main&learner=logit&arm=encounter/share_n3plus,"""0.641421709028141"""
+line 116,nter/share_n3plus|p0}}% of flags with encounter weights and ,62,05_Results/models,config=main&learner=logit&arm=equal/share_n3plus,"""0.617872099617842"""
+line 116,"n3plus|p0}}% with equal weights. Among readmitted patients, ",50.1,05_Results/yield,config=main&learner=logit&arm=encounter&policy=all&budget=10&metric=found_n5plus/est,"""0.5007547169811322"""
+line 116,"% of those with five or more encounters were found, against ",16.3,05_Results/yield,config=main&learner=logit&arm=encounter&policy=all&budget=10&metric=found_n1/est,"""0.16327683615819208"""
+line 116,wed this gap only a little: the proportion found changed by ,1.1,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=10&metric=found_n1/diff_enc,"""0.011453518233179253"""
+line 116,und_n1/diff_enc|p1}} points in patients with one encounter (,0.5,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=10&metric=found_n1/diff_enc_lo,"""0.005457816425287277"""
+line 116,al&policy=all&budget=10&metric=found_n1/diff_enc_lo|p1}} to ,1.9,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=10&metric=found_n1/diff_enc_hi,"""0.0186301816752324"""
+line 116,licy=all&budget=10&metric=found_n1/diff_enc_hi|p1}}) and by ,−1.8,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=10&metric=found_n5plus/diff_enc,"""-0.017547169811320762"""
+line 116,und_n5plus/diff_enc|p1}} points in those with five or more (,−2.8,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=10&metric=found_n5plus/diff_enc_lo,"""-0.02849260880642997"""
+line 116,olicy=all&budget=10&metric=found_n5plus/diff_enc_lo|p1}} to ,−0.8,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=10&metric=found_n5plus/diff_enc_hi,"""-0.008412491985582086"""
+line 118,"r counts explained much of the concentration. Without them, ",34,05_Results/models,config=nohist&learner=logit&arm=encounter/share_n3plus,"""0.33897159853793885"""
+line 118,"three or more encounters, and AUROC per encounter fell from ",0.662,05_Results/models,config=main&learner=logit&arm=encounter/auc_enc,"""0.6624421275059942"""
+line 118,from # to ,0.616,05_Results/models,config=nohist&learner=logit&arm=encounter/auc_enc,"""0.6163627871427474"""
+line 118,id not clearly raise the number of distinct patients found (,0.3,05_Results/extra,history/logit_all/est,0.0028210246174318
+line 118,"f distinct patients found (# points, ",−0.5 to 0.9,05_Results/extra,history/logit_all/ci,"[-0.005041385763597284, 0.00924750981976511]"
+line 118,ll/ci|p1}}; post hoc). With one flag per patient they added ,2.1,05_Results/extra,history/logit_first/est,0.021397205588822354
+line 118,g per patient they added # points (,1.4 to 2.9,05_Results/extra,history/logit_first/ci,"[0.013580093488427813, 0.0288974473569363]"
+line 118,"}). Without the counts, equal minus encounter weighting was ",0.46,05_Results/yield,config=nohist&learner=logit&arm=equal&policy=all&budget=10&metric=found/diff_enc,"""0.004550898203592812"""
+line 118,ual&policy=all&budget=10&metric=found/diff_enc|p2}} points (,−0.04,05_Results/yield,config=nohist&learner=logit&arm=equal&policy=all&budget=10&metric=found/diff_enc_lo,"""-0.0004000627827691282"""
+line 118,equal&policy=all&budget=10&metric=found/diff_enc_lo|p2}} to ,0.88,05_Results/yield,config=nohist&learner=logit&arm=equal&policy=all&budget=10&metric=found/diff_enc_hi,"""0.008841512325190296"""
+line 122,"ounter weights, allowing at most one flag per patient found ",23.0,05_Results/yield,config=main&learner=logit&arm=encounter&policy=first&budget=10&metric=found/est,"""0.23015302727877573"""
+line 122,10&metric=found/est|p1}}% of readmitted patients instead of ,20.4,05_Results/yield,config=main&learner=logit&arm=encounter&policy=all&budget=10&metric=found/est,"""0.20397870924817033"""
+line 122,"nter&policy=all&budget=10&metric=found/est|p1}}%, a gain of ",2.6,05_Results/primary,policy/est,0.026174318030605454
+line 122,"0&metric=found/est|p1}}%, a gain of # points (",1.9 to 3.3,05_Results/primary,policy/ci,"[0.019297422948812204, 0.03341035046233919]"
+line 122,"# points (#), or about ",197,05_Results/extra,counts/gain,196.69999999999982
+line 122,"y:policy/ci|p1}}), or about # more patients for ","8,454",05_Results/extra,counts/flags,8454.5
+line 122,e patients for # flags. Gradient boosting gave ,3.5,05_Results/primary,boost/policy/est,0.03453093812375249
+line 122,flags. Gradient boosting gave # points (,2.8 to 4.1,05_Results/primary,boost/policy/ci,"[0.027518060083884608, 0.0410630116718921]"
+line 122,}). Equal weighting added nothing under this policy either (,−0.1,05_Results/primary,equal_under_first/est,-0.001343978709248167
+line 122,thing under this policy either (#; ,−0.5 to 0.3,05_Results/primary,equal_under_first/ci,"[-0.004989887923449375, 0.002539554715104117]"
+line 122,_under_first/ci|p1}}) and with boosting was slightly worse (,−0.5,05_Results/primary,boost/equal_under_first/est,-0.005442448436460412
+line 122,sting was slightly worse (#; ,−0.9 to −0.2,05_Results/primary,boost/equal_under_first/ci,"[-0.009186265047636536, -0.0017823723262347531]"
+line 124,gain had a price. Fewer flags were followed by readmission (,20.5,05_Results/yield,config=main&learner=logit&arm=encounter&policy=first&budget=10&metric=ppv/est,"""0.20457741447757294"""
+line 124,counter&policy=first&budget=10&metric=ppv/est|p1}}% against ,26.0,05_Results/yield,config=main&learner=logit&arm=encounter&policy=all&budget=10&metric=ppv/est,"""0.25977878057897164"""
+line 124,"=ppv/est|p1}}%), and fewer positive encounters were caught (",17.9,05_Results/yield,config=main&learner=logit&arm=encounter&policy=first&budget=10&metric=enc_sens/est,"""0.1788624612202689"""
+line 124,er&policy=first&budget=10&metric=enc_sens/est|p1}}% against ,22.7,05_Results/yield,config=main&learner=logit&arm=encounter&policy=all&budget=10&metric=enc_sens/est,"""0.22712512926577041"""
+line 124,&metric=enc_sens/est|p1}}%). The proportion found fell from ,50.1,05_Results/yield,config=main&learner=logit&arm=encounter&policy=all&budget=10&metric=found_n5plus/est,"""0.5007547169811322"""
+line 124,unter&policy=all&budget=10&metric=found_n5plus/est|p1}}% to ,33.6,05_Results/yield,config=main&learner=logit&arm=encounter&policy=first&budget=10&metric=found_n5plus/est,"""0.33584905660377357"""
+line 124,e in all others (Figure 2a). Repeat flags were often right: ,30.3,05_Results/posthoc,flags/repeat_flags_ppv,0.3030838673021685
+line 124,"ags_ppv|p1}}% of them were followed by readmission, against ",23.4,05_Results/posthoc,flags/first_flags_ppv,0.2338264225181598
+line 124,"ion, against #% of first flags and ",17.3,05_Results/posthoc,flags/new_flags_ppv,0.17259094356239452
+line 124,"le already found. A limit of two flags lay between, finding ",22.7,05_Results/posthoc,cap_k/2/found,0.22709248170326016
+line 124,"s lay between, finding #% of patients with ",22.4,05_Results/posthoc,cap_k/2/ppv,0.2236915252232539
+line 126,also depended on the prior-year counts: without them it was ,0.8,05_Results/yield,config=nohist&learner=logit&arm=encounter&policy=first&budget=10&metric=found/diff_all,"""0.007611443779108445"""
+line 126,r&policy=first&budget=10&metric=found/diff_all|p1}} points (,0.4,05_Results/yield,config=nohist&learner=logit&arm=encounter&policy=first&budget=10&metric=found/diff_all_lo,"""0.0036452292090264626"""
+line 126,ter&policy=first&budget=10&metric=found/diff_all_lo|p1}} to ,1.1,05_Results/yield,config=nohist&learner=logit&arm=encounter&policy=first&budget=10&metric=found/diff_all_hi,"""0.011133197056071112"""
+line 126,"the order within each patient was shuffled, it disappeared (",−0.4,05_Results/yield,config=randorder&learner=logit&arm=encounter&policy=first&budget=10&metric=found/diff_all,"""-0.0043779108449767175"""
+line 126,"r&policy=first&budget=10&metric=found/diff_all|p1}} points, ",−1.0,05_Results/yield,config=randorder&learner=logit&arm=encounter&policy=first&budget=10&metric=found/diff_all_lo,"""-0.009534004835246945"""
+line 126,ter&policy=first&budget=10&metric=found/diff_all_lo|p1}} to ,0.2,05_Results/yield,config=randorder&learner=logit&arm=encounter&policy=first&budget=10&metric=found/diff_all_hi,"""0.0017075362726580703"""
+line 132,"ame model looked different by unit. With encounter weights, ",22.7,05_Results/yield,config=main&learner=logit&arm=encounter&policy=all&budget=10&metric=enc_sens/est,"""0.22712512926577041"""
+line 132,get=10&metric=enc_sens/est|p1}}% of positive encounters but ,20.4,05_Results/yield,config=main&learner=logit&arm=encounter&policy=all&budget=10&metric=found/est,"""0.20397870924817033"""
+line 132,ound/est|p1}}% of readmitted patients were found. AUROC was ,0.662,05_Results/models,config=main&learner=logit&arm=encounter/auc_enc,"""0.6624421275059942"""
+line 132,&learner=logit&arm=encounter/auc_enc|f3}} per encounter and ,0.675,05_Results/models,config=main&learner=logit&arm=encounter/auc_pat,"""0.6754862644576483"""
+line 132,edicted the right number of readmissions per encounter (O/E ,1.00,05_Results/models,config=main&learner=logit&arm=encounter/oe_enc,"""1.0008024812482614"""
+line 132,er/oe_enc|f2}}) but too many when patients counted equally (,0.74,05_Results/models,config=main&learner=logit&arm=encounter/oe_pat,"""0.7394082674294624"""
+line 132,rm=encounter/oe_pat|f2}}); equal weighting was the reverse (,1.31,05_Results/models,config=main&learner=logit&arm=equal/oe_enc,"""1.307650214686181"""
+line 132,reverse (# and ,1.00,05_Results/models,config=main&learner=logit&arm=equal/oe_pat,"""0.9996147978850237"""
+line 136,"th shuffled identities, equal minus encounter weighting was ",−0.05,05_Results/yield,config=shuffled&learner=logit&arm=equal&policy=all&budget=10&metric=found/diff_enc,"""-0.00046352499724092167"""
+line 136,ual&policy=all&budget=10&metric=found/diff_enc|p2}} points (,−0.18,05_Results/yield,config=shuffled&learner=logit&arm=equal&policy=all&budget=10&metric=found/diff_enc_lo,"""-0.0017734778850502127"""
+line 136,equal&policy=all&budget=10&metric=found/diff_enc_lo|p2}} to ,0.09,05_Results/yield,config=shuffled&learner=logit&arm=equal&policy=all&budget=10&metric=found/diff_enc_hi,"""0.0008810082118923729"""
+line 136,ound/diff_enc_hi|p2}}) and the one-flag gain also vanished (,−0.1,05_Results/yield,config=shuffled&learner=logit&arm=encounter&policy=first&budget=10&metric=found/diff_all,"""-0.0009270499944818405"""
+line 136,ncounter&policy=first&budget=10&metric=found/diff_all|p1}}; ,−0.3,05_Results/yield,config=shuffled&learner=logit&arm=encounter&policy=first&budget=10&metric=found/diff_all_lo,"""-0.0027928314748376717"""
+line 136,ter&policy=first&budget=10&metric=found/diff_all_lo|p1}} to ,0.1,05_Results/yield,config=shuffled&learner=logit&arm=encounter&policy=first&budget=10&metric=found/diff_all_hi,"""0.0013829984630696394"""
+line 136," at higher risk (Figure 3). When effects differed, it found ",3.8,05_Results/simulation,S2/first/equal/diff,0.038368212617626934
+line 136,h one flag per patient; with repeated flags it found fewer (,−1.0,05_Results/simulation,S2/all/equal/diff,-0.010235798394548521
+line 138, budgets of 5% and 20%: equal minus encounter weighting was ,0.1,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=5&metric=found/diff_enc,"""0.0005588822355289458"""
+line 138,t&arm=equal&policy=all&budget=5&metric=found/diff_enc|p1}} (,−0.2,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=5&metric=found/diff_enc_lo,"""-0.0018489123347421462"""
+line 138,=equal&policy=all&budget=5&metric=found/diff_enc_lo|p1}} to ,0.3,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=5&metric=found/diff_enc_hi,"""0.0032189800615838567"""
+line 138,qual&policy=all&budget=5&metric=found/diff_enc_hi|p1}}) and ,0.2,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=20&metric=found/diff_enc,"""0.0015302727877578083"""
+line 138,&arm=equal&policy=all&budget=20&metric=found/diff_enc|p1}} (,−0.1,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=20&metric=found/diff_enc_lo,"""-0.0013852738022263236"""
+line 138,equal&policy=all&budget=20&metric=found/diff_enc_lo|p1}} to ,0.6,05_Results/yield,config=main&learner=logit&arm=equal&policy=all&budget=20&metric=found/diff_enc_hi,"""0.005501033099636028"""
+line 138,"etric=found/diff_enc_hi|p1}}) points, and the one-flag gain ",2.7,05_Results/yield,config=main&learner=logit&arm=encounter&policy=first&budget=5&metric=found/diff_all,"""0.027451763140385898"""
+line 138,ounter&policy=first&budget=5&metric=found/diff_all|p1}} and ,2.5,05_Results/yield,config=main&learner=logit&arm=encounter&policy=first&budget=20&metric=found/diff_all,"""0.025003326679973365"""
+line 138,counters that ended in death or hospice made no difference (,0.1,05_Results/yield,config=keepdeath&learner=logit&arm=equal&policy=all&budget=10&metric=found/diff_enc,"""0.000503845133916736"""
+line 138,&arm=equal&policy=all&budget=10&metric=found/diff_enc|p1}}; ,−0.3,05_Results/yield,config=keepdeath&learner=logit&arm=equal&policy=all&budget=10&metric=found/diff_enc_lo,"""-0.0027606441616802218"""
+line 138,equal&policy=all&budget=10&metric=found/diff_enc_lo|p1}} to ,0.3,05_Results/yield,config=keepdeath&learner=logit&arm=equal&policy=all&budget=10&metric=found/diff_enc_hi,"""0.0034822373696600886"""
+line 138,_enc_hi|p1}}). Ranking by prior-year admissions alone found ,16.3,05_Results/posthoc,prior_use/all/found/est,0.16341982701264138
+line 138,"ions alone found #% of patients, ",4.1,05_Results/posthoc,prior_use/all/model_minus_prior_use/est,0.040558882235528934
+line 140, 3. Simulated data with known truth.** Mean difference over ,100,05_Results/simulation,runs,100
+line 152,"s hold the models fixed, and the refitted interval rests on ",60,05_Results/posthoc,refit/refits,60

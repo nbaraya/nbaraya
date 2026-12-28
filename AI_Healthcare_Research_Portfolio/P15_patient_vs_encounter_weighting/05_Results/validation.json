@@ -1,0 +1,117 @@
+{
+ "cohort": {
+  "encounters": 84545,
+  "patients": 59492,
+  "positive_patients": 7515,
+  "matches": true
+ },
+ "rescored": {
+  "logit_encounter_all": {
+   "recomputed": 0.20397870924817033,
+   "reported": 0.20397870924817033
+  },
+  "logit_encounter_first": {
+   "recomputed": 0.23015302727877573,
+   "reported": 0.23015302727877573
+  },
+  "logit_equal_all": {
+   "recomputed": 0.2025948103792415,
+   "reported": 0.2025948103792415
+  },
+  "logit_equal_first": {
+   "recomputed": 0.2288090485695276,
+   "reported": 0.2288090485695276
+  },
+  "boost_encounter_all": {
+   "recomputed": 0.20473719228210246,
+   "reported": 0.20473719228210246
+  },
+  "boost_encounter_first": {
+   "recomputed": 0.23926813040585496,
+   "reported": 0.23926813040585496
+  },
+  "boost_equal_all": {
+   "recomputed": 0.2040851630073187,
+   "reported": 0.2040851630073187
+  },
+  "boost_equal_first": {
+   "recomputed": 0.23382568196939452,
+   "reported": 0.23382568196939452
+  }
+ },
+ "rescored_max_abs_difference": 0.0,
+ "refit": {
+  "encounter_0": {
+   "refit": {
+    "all": 0.20119760479041915,
+    "first": 0.22847638057218894
+   },
+   "study": {
+    "all": 0.2049234863606121,
+    "first": 0.2315369261477046
+   },
+   "score_rank_correlation": 0.978184508932602
+  },
+  "equal_0": {
+   "refit": {
+    "all": 0.2006653359946773,
+    "first": 0.22554890219560877
+   },
+   "study": {
+    "all": 0.20266134397870925,
+    "first": 0.2307385229540918
+   },
+   "score_rank_correlation": 0.9826127720538763
+  },
+  "encounter_1": {
+   "refit": {
+    "all": 0.20146373918829008,
+    "first": 0.22821024617431804
+   },
+   "study": {
+    "all": 0.2045242847638057,
+    "first": 0.23100465735196274
+   },
+   "score_rank_correlation": 0.9784926323958295
+  },
+  "equal_1": {
+   "refit": {
+    "all": 0.20079840319361278,
+    "first": 0.2258150365934797
+   },
+   "study": {
+    "all": 0.20159680638722555,
+    "first": 0.2290086493679308
+   },
+   "score_rank_correlation": 0.9827444751256078
+  }
+ },
+ "known": {
+  "all_3flags": true,
+  "first_3flags": true,
+  "denominator": true,
+  "first_flag_rows": true,
+  "weights_equal": true,
+  "weights_one_random": true
+ },
+ "null_random_scores": {
+  "found": 0.12476380572188954,
+  "expected": 0.12362934734598684
+ },
+ "perfect_scores": {
+  "found_all": 0.8927478376580174,
+  "found_first": 0.9921490352628077,
+  "ceiling": 1.0
+ },
+ "broken_total_encounters_as_score": {
+  "found_all": 0.14025282767797737,
+  "found_first": 0.2471057884231537,
+  "note": "future count of encounters used as the score: must look unlike any study arm"
+ },
+ "random_intercept_recovery": {
+  "sd": 0.951250338441809,
+  "sd_true": 1.0,
+  "slope": 0.9927084652790334,
+  "slope_true": 1.0
+ }
+}

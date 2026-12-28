@@ -1,0 +1,13 @@
+# What you need to check yourself
+- [ ] Read the manuscript in full and be able to explain training weight, flagging policy and unit of evaluation without notes.
+- [ ] Decide whether the paper is worth submitting alone or should be folded into P12 or P14 (see NOVELTY_ASSESSMENT.md).
+- [ ] As a clinician: is one flag per patient, or one per period, how follow-up programmes work where you train?
+- [ ] Is 1 percentage point a sensible margin? It was chosen by the AI system.
+- [ ] Judge whether the evidence for encounter order is good enough for the policy result.
+- [ ] Read Coley 2021, Zhao 2020, van Walraven 2013 and Minayi 2026 in full.
+- [ ] Sort the raw file by patient and encounter ID and look at ten patients with several encounters.
+- [ ] Rerun at least `02_evaluate.py` and `06_Validation/independent_check.py`.
+- [ ] Trace ten numbers through `NUMERICAL_AUDIT.csv`.
+- [ ] Check every reference against its DOI.
+- [ ] Obtain an institutional determination on human-subjects review.
+- [ ] Complete funding, interests, contributions, ORCID and code link.

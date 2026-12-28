@@ -1,0 +1,9 @@
+Training,"Patients found, repeated flags, %","Patients found, one flag, %","Flags to a patient already flagged, %",AUROC per encounter,AUROC per patient,O/E per encounter,O/E per patient
+Encounter,20.4,23.0,37.5,0.662,0.675,1.00,0.74
+Equal,20.3,22.9,36.0,0.661,0.680,1.31,1.00
+Capped at 2,20.9,23.1,35.0,0.661,0.677,1.13,0.83
+One random encounter,20.2,22.7,36.0,0.659,0.678,1.31,1.00
+Average of 20 such models,20.3,22.9,36.0,0.661,0.680,1.31,1.00
+Random intercept,20.6,23.2,35.9,0.662,0.676,1.02,0.75
+First encounter only,20.4,23.2,35.0,0.661,0.677,1.01,0.76
+Readmitted patients once*,21.7,23.1,23.2,0.650,0.671,1.24,0.86
