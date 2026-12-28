@@ -1,0 +1,141 @@
+{
+ "cases": 27,
+ "passed": 27,
+ "checks": [
+  {
+   "check": "curve with known form inverted at 260",
+   "passed": true,
+   "detail": "262.4"
+  },
+  {
+   "check": "curve with known form inverted at 500",
+   "passed": true,
+   "detail": "500.0"
+  },
+  {
+   "check": "curve with known form inverted at 1500",
+   "passed": true,
+   "detail": "1507.6"
+  },
+  {
+   "check": "curve with known form inverted at 3500",
+   "passed": true,
+   "detail": "3526.0"
+  },
+  {
+   "check": "value above the curve gives an upper-side bound",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "value below the curve gives a lower-side bound",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "non-monotone curve is pooled once and stays increasing",
+   "passed": true,
+   "detail": "1"
+  },
+  {
+   "check": "flat curve yields only bounds",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "trees, outcome first: outcome rate kept",
+   "passed": true,
+   "detail": "-0.0005"
+  },
+  {
+   "check": "trees, outcome first: correlation kept",
+   "passed": true,
+   "detail": "0.627"
+  },
+  {
+   "check": "trees, outcome first: model trained on synthetic data alone is close to the real one",
+   "passed": true,
+   "detail": "-0.0006"
+  },
+  {
+   "check": "trees, outcome first: null, shuffled outcomes give AUROC 0.5 on average (100 shuffles)",
+   "passed": true,
+   "detail": "0.487, SD 0.130"
+  },
+  {
+   "check": "trees, outcome last: outcome rate kept",
+   "passed": true,
+   "detail": "0.0009"
+  },
+  {
+   "check": "trees, outcome last: correlation kept",
+   "passed": true,
+   "detail": "0.624"
+  },
+  {
+   "check": "trees, outcome last: model trained on synthetic data alone is close to the real one",
+   "passed": true,
+   "detail": "0.0002"
+  },
+  {
+   "check": "trees, outcome last: null, shuffled outcomes give AUROC 0.5 on average (100 shuffles)",
+   "passed": true,
+   "detail": "0.506, SD 0.142"
+  },
+  {
+   "check": "copula: outcome rate kept",
+   "passed": true,
+   "detail": "0.0023"
+  },
+  {
+   "check": "copula: correlation kept",
+   "passed": true,
+   "detail": "0.627"
+  },
+  {
+   "check": "copula: model trained on synthetic data alone is close to the real one",
+   "passed": true,
+   "detail": "-0.0157"
+  },
+  {
+   "check": "copula: null, shuffled outcomes give AUROC 0.5 on average (100 shuffles)",
+   "passed": true,
+   "detail": "0.503, SD 0.128"
+  },
+  {
+   "check": "SMOTE equalises classes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "SMOTE categories are valid codes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "SMOTE with one event returns nothing",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "copying every record six times changes nothing for ridge at a fixed penalty per record",
+   "passed": true,
+   "detail": "3.1086244689504383e-15"
+  },
+  {
+   "check": "intercept shift recovered",
+   "passed": true,
+   "detail": "-1.796"
+  },
+  {
+   "check": "column with no values at all does not produce NaN",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "single-class training data does not crash",
+   "passed": true,
+   "detail": ""
+  }
+ ]
+}

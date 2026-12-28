@@ -1,6 +1,6 @@
 #!/bin/sh
 # Reproduce everything: sh run_all.sh  (about 2 to 3 h on two cores; downloads 255 MB; needs about 3 GB of memory)
-set -e; cd "$(dirname "$0")/04_Code"; W="${WORK:-$PWD/../03_Data/work}"; mkdir -p "$W/raw"
+set -e; cd "$(dirname "$0")/04_Code";  export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1; W="${WORK:-$PWD/../03_Data/work}"; mkdir -p "$W/raw"
 python 00_download.py "$W"; python 01_prepare.py "$W"
 for k in 0 1 2 3 4 5; do python 02_models.py "$W" $k; done
 python 03_policies.py "$W"; python 04_queue.py "$W" AB; python 04_queue.py "$W" BA; python 05_queue_summary.py "$W"

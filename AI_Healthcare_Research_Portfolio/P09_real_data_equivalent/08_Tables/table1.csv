@@ -1,0 +1,5 @@
+"Outcome, learner","AUROC, 500 real","AUROC, plus 2,500 synthetic",Real-patient equivalent (95% CI),98.75% CI,Reading fixed in advance
+"ICU death, logistic",0.823,0.826,56 (−47 to 177),−75 to 191,Inconclusive
+"ICU death, boosting",0.817,0.813,−66 (−153 to 34),−177 to 63,No useful gain
+"Diabetes readmission, logistic",0.572,0.572,7 (−80 to 77),−106 to 92,No useful gain
+"Diabetes readmission, boosting",0.550,0.555,95 (−66 to 277),−138 to 350,Inconclusive

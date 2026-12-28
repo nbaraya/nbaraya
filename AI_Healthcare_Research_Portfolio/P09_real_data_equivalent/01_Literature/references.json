@@ -1,0 +1,500 @@
+[
+ {
+  "key": "geiping",
+  "authors": [
+   "Geiping J",
+   "Goldblum M",
+   "Somepalli G",
+   "Shwartz-Ziv R",
+   "Goldstein T",
+   "Wilson AG"
+  ],
+  "title": "How Much Data Are Augmentations Worth? An Investigation into Scaling Laws, Invariance, and Implicit Regularization",
+  "journal": "arXiv",
+  "year": 2022,
+  "volume": "",
+  "pages": "arXiv:2210.06441",
+  "doi_or_arxiv": "arXiv:2210.06441",
+  "verified": true,
+  "read": "abstract and the methods section on exchange rates"
+ },
+ {
+  "key": "scao",
+  "authors": [
+   "Scao TL",
+   "Rush AM"
+  ],
+  "title": "How Many Data Points is a Prompt Worth?",
+  "journal": "arXiv",
+  "year": 2021,
+  "volume": "",
+  "pages": "arXiv:2103.08493",
+  "doi_or_arxiv": "arXiv:2103.08493",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "liu",
+  "authors": [
+   "Liu D",
+   "Kababji SE",
+   "Mitsakakis N",
+   "Pilgram L",
+   "Walters TD",
+   "Clemons M",
+   "Pond GR",
+   "El-Hussuna A",
+   "Emam KE"
+  ],
+  "title": "Augmenting small tabular health data for training prognostic ensemble machine learning models using generative models",
+  "journal": "BMC Medical Informatics and Decision Making",
+  "year": 2025,
+  "volume": "25",
+  "pages": "435",
+  "doi_or_arxiv": "10.1186/s12911-025-03266-3",
+  "verified": true,
+  "read": "open full text, searched by section"
+ },
+ {
+  "key": "huet",
+  "authors": [
+   "Huet-Dastarac M",
+   "Dankar FK",
+   "Liu D",
+   "El Kababji S",
+   "Pilgram L",
+   "El Emam K"
+  ],
+  "title": "An Evaluation of Pretrained Generative Models for Augmenting Small Health Data: Comparative Modeling Study",
+  "journal": "Journal of Medical Internet Research",
+  "year": 2026,
+  "volume": "28",
+  "pages": "e88678-e88678",
+  "doi_or_arxiv": "10.2196/88678",
+  "verified": true,
+  "read": "abstract and parts of the open full text"
+ },
+ {
+  "key": "goorbergh",
+  "authors": [
+   "van den Goorbergh R",
+   "van Smeden M",
+   "Timmerman D",
+   "Van Calster B"
+  ],
+  "title": "The harm of class imbalance corrections for risk prediction models: illustration and simulation using logistic regression",
+  "journal": "Journal of the American Medical Informatics Association",
+  "year": 2022,
+  "volume": "29",
+  "pages": "1525-1534",
+  "doi_or_arxiv": "10.1093/jamia/ocac093",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "tipping",
+  "authors": [
+   "Andersen AK",
+   "Mehdizavareh H",
+   "Khan A",
+   "Becher T",
+   "Britsch S",
+   "Britsch M",
+   "Bøttcher M",
+   "Winther S",
+   "Rohde PD",
+   "Jensen MH",
+   "Cichosz SL"
+  ],
+  "title": "Tipping the Balance: Impact of Class Imbalance Correction on the Performance of Clinical Risk Prediction Models",
+  "journal": "arXiv",
+  "year": 2026,
+  "volume": "",
+  "pages": "arXiv:2603.00208",
+  "doi_or_arxiv": "arXiv:2603.00208",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "welvaars",
+  "authors": [
+   "Welvaars K",
+   "Oosterhoff JHF",
+   "van den Bekerom MPJ",
+   "Doornberg JN",
+   "van Haarst EP",
+   "van der Zee JA",
+   "van Andel GA",
+   "Lagerveld BW",
+   "Hovius MC",
+   "Kauer PC",
+   "Boevé LMS",
+   "van der Kuit A",
+   "Mallee W",
+   "Poolman R"
+  ],
+  "title": "Implications of resampling data to address the class imbalance problem (IRCIP): an evaluation of impact on performance between classification algorithms in medical data",
+  "journal": "JAMIA Open",
+  "year": 2023,
+  "volume": "6",
+  "pages": "ooad033",
+  "doi_or_arxiv": "10.1093/jamiaopen/ooad033",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "synaug",
+  "authors": [
+   "Ma Z",
+   "Zhang AR"
+  ],
+  "title": "Synthetic Augmentation in Imbalanced Learning: When It Helps, When It Hurts, and How Much to Add",
+  "journal": "arXiv",
+  "year": 2026,
+  "volume": "",
+  "pages": "arXiv:2601.16120",
+  "doi_or_arxiv": "arXiv:2601.16120",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "gendeep",
+  "authors": [
+   "Kua D",
+   "Song Y"
+  ],
+  "title": "Generative Data Augmentation Without External Data: An Empirical and Theoretical Study on Deep Networks",
+  "journal": "arXiv",
+  "year": 2026,
+  "volume": "",
+  "pages": "arXiv:2611.21467",
+  "doi_or_arxiv": "arXiv:2611.21467",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "jain",
+  "authors": [
+   "Jain A",
+   "Montanari A",
+   "Sasoglu E"
+  ],
+  "title": "Scaling laws for learning with real and surrogate data",
+  "journal": "arXiv",
+  "year": 2024,
+  "volume": "",
+  "pages": "arXiv:2402.04376",
+  "doi_or_arxiv": "arXiv:2402.04376",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "manousakas",
+  "authors": [
+   "Manousakas D",
+   "Aydöre S"
+  ],
+  "title": "On the Usefulness of Synthetic Tabular Data Generation",
+  "journal": "arXiv",
+  "year": 2023,
+  "volume": "",
+  "pages": "arXiv:2306.15636",
+  "doi_or_arxiv": "arXiv:2306.15636",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "breugel",
+  "authors": [
+   "Breugel Bv",
+   "Qian Z",
+   "Schaar Mvd"
+  ],
+  "title": "Synthetic data, real errors: how (not) to publish and use synthetic data",
+  "journal": "arXiv",
+  "year": 2023,
+  "volume": "",
+  "pages": "arXiv:2305.09235",
+  "doi_or_arxiv": "arXiv:2305.09235",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "brothers",
+  "authors": [
+   "Brothers T",
+   "Adhikari K",
+   "Ramazani M",
+   "Imtiaz A",
+   "Al-Mamun M"
+  ],
+  "title": "Synthetic data-augmented machine learning for 30-day readmission prediction in patients with chronic conditions: a retrospective real-world study",
+  "journal": "BMJ Open",
+  "year": 2026,
+  "volume": "16",
+  "pages": "e108273",
+  "doi_or_arxiv": "10.1136/bmjopen-2025-108273",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "perets",
+  "authors": [
+   "Perets O",
+   "Rappoport N"
+  ],
+  "title": "Subpopulation-specific synthetic electronic health records can increase mortality prediction performance",
+  "journal": "JAMIA Open",
+  "year": 2025,
+  "volume": "8",
+  "pages": "ooaf091",
+  "doi_or_arxiv": "10.1093/jamiaopen/ooaf091",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "bishop",
+  "authors": [
+   "Bishop CM"
+  ],
+  "title": "Training with Noise is Equivalent to Tikhonov Regularization",
+  "journal": "Neural Computation",
+  "year": 1995,
+  "volume": "7",
+  "pages": "108-116",
+  "doi_or_arxiv": "10.1162/neco.1995.7.1.108",
+  "verified": true,
+  "read": "record only"
+ },
+ {
+  "key": "huang",
+  "authors": [
+   "Huang D",
+   "Stein N",
+   "Rubin DB",
+   "Kou SC"
+  ],
+  "title": "Catalytic prior distributions with application to generalized linear models",
+  "journal": "Proceedings of the National Academy of Sciences",
+  "year": 2020,
+  "volume": "117",
+  "pages": "12004-12010",
+  "doi_or_arxiv": "10.1073/pnas.1920913117",
+  "verified": true,
+  "read": "record only"
+ },
+ {
+  "key": "chawla",
+  "authors": [
+   "Chawla NV",
+   "Bowyer KW",
+   "Hall LO",
+   "Kegelmeyer WP"
+  ],
+  "title": "SMOTE: Synthetic Minority Over-sampling Technique",
+  "journal": "Journal of Artificial Intelligence Research",
+  "year": 2002,
+  "volume": "16",
+  "pages": "321-357",
+  "doi_or_arxiv": "10.1613/jair.953",
+  "verified": true,
+  "read": "record only"
+ },
+ {
+  "key": "nowok",
+  "authors": [
+   "Nowok B",
+   "Raab GM",
+   "Dibben C"
+  ],
+  "title": "synthpop  : Bespoke Creation of Synthetic Data in  R",
+  "journal": "Journal of Statistical Software",
+  "year": 2016,
+  "volume": "74",
+  "pages": "",
+  "doi_or_arxiv": "10.18637/jss.v074.i11",
+  "verified": true,
+  "read": "record only"
+ },
+ {
+  "key": "strack",
+  "authors": [
+   "Strack B",
+   "DeShazo JP",
+   "Gennings C",
+   "Olmo JL",
+   "Ventura S",
+   "Cios KJ",
+   "Clore JN"
+  ],
+  "title": "Impact of HbA1c Measurement on Hospital Readmission Rates: Analysis of 70,000 Clinical Database Patient Records",
+  "journal": "BioMed Research International",
+  "year": 2014,
+  "volume": "2014",
+  "pages": "1-11",
+  "doi_or_arxiv": "10.1155/2014/781670",
+  "verified": true,
+  "read": "record only"
+ },
+ {
+  "key": "riley",
+  "authors": [
+   "Riley RD",
+   "Snell KI",
+   "Ensor J",
+   "Burke DL",
+   "Harrell Jr FE",
+   "Moons KG",
+   "Collins GS"
+  ],
+  "title": "Minimum sample size for developing a multivariable prediction model: PART II ‐ binary and time‐to‐event outcomes",
+  "journal": "Statistics in Medicine",
+  "year": 2018,
+  "volume": "38",
+  "pages": "1276-1296",
+  "doi_or_arxiv": "10.1002/sim.7992",
+  "verified": true,
+  "read": "record only"
+ },
+ {
+  "key": "ploeg",
+  "authors": [
+   "van der Ploeg T",
+   "Austin PC",
+   "Steyerberg EW"
+  ],
+  "title": "Modern modelling techniques are data hungry: a simulation study for predicting dichotomous endpoints",
+  "journal": "BMC Medical Research Methodology",
+  "year": 2014,
+  "volume": "14",
+  "pages": "137",
+  "doi_or_arxiv": "10.1186/1471-2288-14-137",
+  "verified": true,
+  "read": "record only"
+ },
+ {
+  "key": "calster",
+  "authors": [
+   "Van Calster B",
+   "McLernon DJ",
+   "van Smeden M",
+   "Wynants L",
+   "Steyerberg EW"
+  ],
+  "title": "Calibration: the Achilles heel of predictive analytics",
+  "journal": "BMC Medicine",
+  "year": 2019,
+  "volume": "17",
+  "pages": "230",
+  "doi_or_arxiv": "10.1186/s12916-019-1466-7",
+  "verified": true,
+  "read": "record only"
+ },
+ {
+  "key": "tripod",
+  "authors": [
+   "Collins GS",
+   "Moons KGM",
+   "Dhiman P",
+   "Riley RD",
+   "Beam AL",
+   "Van Calster B",
+   "Ghassemi M",
+   "Liu X",
+   "Reitsma JB",
+   "van Smeden M",
+   "Boulesteix AL",
+   "Camaradou JC",
+   "Celi LA",
+   "Denaxas S",
+   "Denniston AK",
+   "Glocker B",
+   "Golub RM",
+   "Harvey H",
+   "Heinze G",
+   "Hoffman MM",
+   "Kengne AP",
+   "Lam E",
+   "Lee N",
+   "Loder EW",
+   "Maier-Hein L",
+   "Mateen BA",
+   "McCradden MD",
+   "Oakden-Rayner L",
+   "Ordish J",
+   "Parnell R",
+   "Rose S",
+   "Singh K",
+   "Wynants L",
+   "Logullo P"
+  ],
+  "title": "TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods",
+  "journal": "BMJ",
+  "year": 2024,
+  "volume": "385",
+  "pages": "e078378",
+  "doi_or_arxiv": "10.1136/bmj-2023-078378",
+  "verified": true,
+  "read": "record only"
+ },
+ {
+  "key": "sinkovec",
+  "authors": [
+   "Šinkovec H",
+   "Heinze G",
+   "Blagus R",
+   "Geroldinger A"
+  ],
+  "title": "To tune or not to tune, a case study of ridge logistic regression in small or sparse datasets",
+  "journal": "BMC Medical Research Methodology",
+  "year": 2021,
+  "volume": "21",
+  "pages": "199",
+  "doi_or_arxiv": "10.1186/s12874-021-01374-y",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "rileypen",
+  "authors": [
+   "Riley RD",
+   "Snell KI",
+   "Martin GP",
+   "Whittle R",
+   "Archer L",
+   "Sperrin M",
+   "Collins GS"
+  ],
+  "title": "Penalization and shrinkage methods produced unreliable clinical prediction models especially when sample size was small",
+  "journal": "Journal of Clinical Epidemiology",
+  "year": 2021,
+  "volume": "132",
+  "pages": "88-96",
+  "doi_or_arxiv": "10.1016/j.jclinepi.2020.12.005",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "goldberger",
+  "authors": [
+   "Goldberger AL",
+   "Amaral LAN",
+   "Glass L",
+   "Hausdorff JM",
+   "Ivanov PC",
+   "Mark RG",
+   "Mietus JE",
+   "Moody GB",
+   "Peng CK",
+   "Stanley HE"
+  ],
+  "title": "PhysioBank, PhysioToolkit, and PhysioNet",
+  "journal": "Circulation",
+  "year": 2000,
+  "volume": "101",
+  "pages": "",
+  "doi_or_arxiv": "10.1161/01.cir.101.23.e215",
+  "verified": true,
+  "read": "record only"
+ }
+]

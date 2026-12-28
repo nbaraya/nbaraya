@@ -9,6 +9,7 @@
 | P05 Recovery after sensor interruption | IEEE Journal of Biomedical and Health Informatics | Biomedical Signal Processing and Control | Physiological Measurement |
 | P07 Test suites for quality-measure software | JAMIA | Applied Clinical Informatics | International Journal of Medical Informatics |
 | P08 Inference from enlarged synthetic datasets | Statistics in Medicine | Journal of Biomedical Informatics | International Journal of Medical Informatics |
+| P09 Real-data equivalent of synthetic examples | JAMIA | Journal of Biomedical Informatics | Statistics in Medicine |
 | P12 Capacity-constrained evaluation | JAMIA | Journal of Biomedical Informatics | International Journal of Medical Informatics |
 | P13 Monitoring with delayed, incomplete outcomes | JAMIA | Journal of Biomedical Informatics | Artificial Intelligence in Medicine |
 | P14 Patient-level concentration of AI abstention | JAMIA | Artificial Intelligence in Medicine | International Journal of Medical Informatics |

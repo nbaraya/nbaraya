@@ -1,0 +1,11 @@
+# What you need to check yourself
+- [ ] Read the manuscript in full. Be able to explain the real-patient equivalent with Figure 1 in hand.
+- [ ] Read `04_Code/equiv.py` (20 lines) and the methods table in the protocol.
+- [ ] Rerun at least five draws with `02_run.py` and compare with `per_draw.csv.gz`.
+- [ ] Decide whether you agree with the reading "no useful gain" below 100 patients.
+- [ ] Decide how prominent the low-weight result should be. It was planned, but secondary.
+- [ ] Read Geiping 2022, Liu 2025 and Huet-Dastarac 2026 in full, and check that our description of how they chose the amount of synthetic data is fair.
+- [ ] Repeat the literature search in one more database.
+- [ ] Trace ten numbers through `NUMERICAL_AUDIT.csv`.
+- [ ] Check every reference against its DOI, and the licence of both datasets.
+- [ ] Complete funding, interests, contributions, ethics determination, ORCID and code link.

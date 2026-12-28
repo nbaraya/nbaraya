@@ -111,12 +111,12 @@
    ]
   },
   "6": {
-   "status": "NOT STARTED",
+   "status": "LITERATURE REVIEW",
    "result": "Low priority: findings might describe only Synthea's exporters",
    "next": "Decide whether it is worth doing"
   },
   "10": {
-   "status": "NOT STARTED",
+   "status": "LITERATURE REVIEW",
    "result": "Low priority: crowded field; survey-weighted contrasts are the only distinct part",
    "next": "Decide whether it is worth doing"
   },
@@ -126,9 +126,24 @@
    "next": "Find an open dataset with months of data per patient"
   },
   "9": {
-   "status": "ANALYSIS RUNNING",
-   "result": "Protocol committed; main run in progress",
-   "next": "Finish"
+   "literature": "Closest papers compared, mostly from abstracts",
+   "protocol": "Complete; dated before results",
+   "analysis": "Complete",
+   "validation": "Complete by a separate AI agent or separate code; not by a person",
+   "manuscript": "Drafted",
+   "human": "Author must complete AUTHOR_REVIEW_CHECKLIST.md; no human has verified the work",
+   "next": "Author review",
+   "status": "AWAITING AUTHOR REVIEW",
+   "folder": "P09_real_data_equivalent",
+   "result": "Adding 2,500 synthetic patients to 500 real ones did not dependably replace real patients (two results no useful gain, two inconclusive); at one tenth of the weight they were worth about 50 to 180 real patients",
+   "limits": "Two old public datasets; no neural generator; the low-weight gain was a secondary result",
+   "journal": "Journal of Biomedical Informatics",
+   "fees": "JAMIA: open-access charge is optional; others not confirmed",
+   "targets": [
+    "JAMIA",
+    "Journal of Biomedical Informatics",
+    "Statistics in Medicine"
+   ]
   },
   "15": {
    "literature": "Closest papers compared, mostly from abstracts",
@@ -262,10 +277,12 @@
   "2026-12-28 03:00 UTC: P12 completed to draft. Lapse: the protocols of P02, P05, P12 and P20 were committed only after some results existed; their order rests on file records, and each paper must say so",
   "2026-12-28 03:12 UTC: P05 completed to draft; P15 started",
   "2026-12-28 03:45 UTC: P08 completed to draft",
-  "2026-12-28 04:10 UTC: P15 completed to draft"
+  "2026-12-28 04:10 UTC: P15 completed to draft",
+  "2026-12-28 04:29 UTC: usage limit reached; agents stopped, resumed 16:49 UTC",
+  "2026-12-28 16:52 UTC: P09 completed to draft; P01, P05, P15 reran identically from a clean copy; P01 download script and P14 thread setting fixed; P06 and P10 assessments started"
  ],
  "author_actions": "# What only you can do\n1. **Read and check each paper you intend to submit**, using its `AUTHOR_REVIEW_CHECKLIST.md`. Start with `AUTHOR_BRIEF.md`, which explains the paper in plain language. No person has checked any result; every \"independent\" check was done by AI or by separate code.\n2. **P20: fill in `06_Validation/blinded_form.csv` for 60 trials before opening the key.** The paper cannot be submitted without it.\n3. **P07: read the Cypress user guide** and one measure's test patients.\n4. **Closest papers: read them in full.** Many were compared from abstracts only.\n5. **Ask the university's research office (IRB)** whether work on public de-identified data needs a determination. Nothing here claims an approval or exemption.\n6. **Fill in the statements** on ethics, funding, competing interests, contributions, ORCID and the code link. They are marked `[AUTHOR TO CONFIRM]`.\n7. **Confirm journal rules and fees** on the journal's site (see `PUBLICATION_STRATEGY.md`).\n8. **Decide on a language-model budget** for P16, P18 and P19. Nothing has been spent.\n9. **P02: read Singh and Kaur (doi 10.1109/lsens.2026.3760465) in full.** It uses the same data; only the abstract was read.\n10. **P13: judge whether the assumed reporting delays are realistic**, ideally with time-stamped outcomes from a hospital.\n11. **P12: read Jin and Lee 2026 (doi 10.3390/app16062735) in full**, and judge the 12-hour window and alert budget clinically.\n12. **P05: judge how a missing forecast should be scored**, because the main conclusion depends on it.\n13. **P15: decide whether it stands alone.** Its novelty is modest; the flagging result could instead be folded into P12.\n14. **Consider co-authors**: a cardiologist for P01 and P14, a quality-measurement expert for P07, a statistician for P08 and P13.\n",
  "blockers": "# Blockers\n| Project | Blocker | What would unblock it |\n|---|---|---|\n| P04 | Public glucose datasets are too short: about 2, 7 and 10 days per patient in three main sets ([GlucoBench paper](https://arxiv.org/abs/2410.05780)) | An open dataset with months of data per patient |\n| P16, P19 | No authorised access to several language models | A budget approved by the author |\n| P18 | Same, plus cases that a clinician must write or check | Budget and clinical review |\n| P20 | No human reference standard | The author completes the 60-trial form |\n| All | Elsevier, Wiley and BMC author pages block automated reading | The author checks rules and fees |\n| All | The single run command was not tested from an empty folder | One full rerun per project |\n",
- "datasets": "# Dataset inventory\nRaw data are not redistributed. Each project's `DATA_PROVENANCE.md` has versions, hashes and exclusions.\n\n| Dataset | Version | Used in | Access and licence | Main caution |\n|---|---|---|---|---|\n| [PTB-XL](https://physionet.org/content/ptb-xl/1.0.3/) | 1.0.3 | P01, P14 | Open, CC BY 4.0 | Recorded 1989 to 1996 in one archive; file dates are shifted |\n| [PTB-XL+](https://physionet.org/content/ptb-xl-plus/1.0.1/) | 1.0.1 | P01 | Open, CC BY 4.0 | Algorithms differ in which features they report |\n| [Synthea](https://github.com/synthetichealth/synthea) | See P07 | P07 | Apache 2.0 | Synthetic; not evidence about real patients |\n| [ClinicalTrials.gov](https://clinicaltrials.gov/data-api/api) | Data of 2026-12-22 | P20 | Public | Changes daily; sponsor-entered |\n| [NHANES](https://wwwn.cdc.gov/nchs/nhanes/) | See P08 | P08 | Public | Complex survey design |\n| [PhysioNet 2012](https://physionet.org/content/challenge-2012/1.0.0/) | 1.0.0 | P13 | Open | Record numbers do not give time order |\n| [PhysioNet 2019](https://physionet.org/content/challenge-2019/1.0.0/) | 1.0.0 | P12 | Open | Labels are shifted six hours early |\n| [PPG-DaLiA](https://archive.ics.uci.edu/dataset/495/ppg+dalia) | UCI | P02 | Open, CC BY 4.0 | 15 participants |\n| [Wrist PPG During Exercise](https://physionet.org/content/wrist/1.0.0/) | 1.0.0 | P02 | Open | Very few participants |\n| [Hall 2018](https://doi.org/10.1371/journal.pbio.2005143), [Col\u00e1s 2019](https://doi.org/10.1371/journal.pone.0225817), [BIG IDEAs](https://physionet.org/content/big-ideas-glycemic-wearable/1.1.2/), [D1NAMO](https://doi.org/10.5281/zenodo.5651217) | See P05 | P05 | Open; CC BY, CC BY, ODC-BY, CC BY-SA 4.0 | Glucose recordings of about 2 to 8 days; few people with diabetes |\n| [UCI diabetes hospitalisations](https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008) | UCI | P13, P15; P09 in progress | Open, CC BY 4.0 | 1999 to 2008; heavily reused |\n",
+ "datasets": "# Dataset inventory\nRaw data are not redistributed. Each project's `DATA_PROVENANCE.md` has versions, hashes and exclusions.\n\n| Dataset | Version | Used in | Access and licence | Main caution |\n|---|---|---|---|---|\n| [PTB-XL](https://physionet.org/content/ptb-xl/1.0.3/) | 1.0.3 | P01, P14 | Open, CC BY 4.0 | Recorded 1989 to 1996 in one archive; file dates are shifted |\n| [PTB-XL+](https://physionet.org/content/ptb-xl-plus/1.0.1/) | 1.0.1 | P01 | Open, CC BY 4.0 | Algorithms differ in which features they report |\n| [Synthea](https://github.com/synthetichealth/synthea) | See P07 | P07 | Apache 2.0 | Synthetic; not evidence about real patients |\n| [ClinicalTrials.gov](https://clinicaltrials.gov/data-api/api) | Data of 2026-12-22 | P20 | Public | Changes daily; sponsor-entered |\n| [NHANES](https://wwwn.cdc.gov/nchs/nhanes/) | See P08 | P08 | Public | Complex survey design |\n| [PhysioNet 2012](https://physionet.org/content/challenge-2012/1.0.0/) | 1.0.0 | P13 | Open | Record numbers do not give time order |\n| [PhysioNet 2019](https://physionet.org/content/challenge-2019/1.0.0/) | 1.0.0 | P12 | Open | Labels are shifted six hours early |\n| [PPG-DaLiA](https://archive.ics.uci.edu/dataset/495/ppg+dalia) | UCI | P02 | Open, CC BY 4.0 | 15 participants |\n| [Wrist PPG During Exercise](https://physionet.org/content/wrist/1.0.0/) | 1.0.0 | P02 | Open | Very few participants |\n| [Hall 2018](https://doi.org/10.1371/journal.pbio.2005143), [Col\u00e1s 2019](https://doi.org/10.1371/journal.pone.0225817), [BIG IDEAs](https://physionet.org/content/big-ideas-glycemic-wearable/1.1.2/), [D1NAMO](https://doi.org/10.5281/zenodo.5651217) | See P05 | P05 | Open; CC BY, CC BY, ODC-BY, CC BY-SA 4.0 | Glucose recordings of about 2 to 8 days; few people with diabetes |\n| [UCI diabetes hospitalisations](https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008) | UCI | P09, P13, P15 | Open, CC BY 4.0 | 1999 to 2008; heavily reused |\n",
  "resume": "# How to resume\n1. Read `MASTER_PROGRESS.md`, then `RESEARCH_INTEGRITY.md` and `shared/AGENT_BRIEF.md`.\n2. Work on branch `claude/pensive-cerf-og8wny`. Do not open a pull request unless asked.\n3. Raw data and working files are not in the repository. Each project's `04_Code` downloads or rebuilds them.\n4. To change a paper, edit `09_Manuscript/manuscript.src.md` (P14: `manuscript_template.md`) and `package.src.md`, then run `python shared/build_manuscript.py FOLDER` and `python shared/build_package.py FOLDER`. Never edit the generated files.\n5. To change status, edit `shared/make_status.py`, run it, then run `python shared/build_master.py`.\n6. Commit a protocol before looking at results.\n"
 }

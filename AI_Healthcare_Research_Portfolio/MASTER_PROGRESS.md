@@ -1,7 +1,7 @@
 # Master progress
-Updated 2026-12-28 04:10 UTC. Regenerate with `python shared/build_master.py` after editing `shared/status.json`.
+Updated 2026-12-28 16:52 UTC. Regenerate with `python shared/build_master.py` after editing `shared/status.json`.
 
-**Summary:** 10 AWAITING AUTHOR REVIEW; 4 BLOCKED; 2 RETIRED; 2 NOT STARTED; 1 ANALYSIS RUNNING; 1 MERGED. No manuscript is submission-ready. Every drafted paper needs the author's own verification first.
+**Summary:** 11 AWAITING AUTHOR REVIEW; 4 BLOCKED; 2 RETIRED; 2 LITERATURE REVIEW; 1 MERGED. No manuscript is submission-ready. Every drafted paper needs the author's own verification first.
 
 | Project | Title | Status | Main result or reason | Next action |
 |---|---|---|---|---|
@@ -10,11 +10,11 @@ Updated 2026-12-28 04:10 UTC. Regenerate with `python shared/build_master.py` af
 | P03 | Counterfactual disagreement in glucose twins | RETIRED | Largely answered by Namazi and Shakeri, arXiv 2605.00645 (May 2026) | Revive only if limited to disagreement among equally accurate models |
 | P04 | Historical memory in personal glucose models | BLOCKED | The main public glucose datasets hold about 2 to 10 days per patient, so 30-, 14- and 7-day histories cannot be compared | Find an open dataset with months of data per patient |
 | P05 | Recovery after sensor interruption | AWAITING AUTHOR REVIEW | After a 60-minute sensor outage, interpolating once the sensor returned made 30-minute forecasts reliable again in 5 minutes; waiting for a full window was worse once missing forecasts were counted (difference 1.03 mg/dL-hours) | Author review |
-| P06 | Phenotype discordance, FHIR vs CSV | NOT STARTED | Low priority: findings might describe only Synthea's exporters | Decide whether it is worth doing |
+| P06 | Phenotype discordance, FHIR vs CSV | LITERATURE REVIEW | Low priority: findings might describe only Synthea's exporters | Decide whether it is worth doing |
 | P07 | Test suites for quality-measure software | AWAITING AUTHOR REVIEW | Constructed patients found 97% of systematic and 92% of realistic faults; equal numbers of random patients 51% and 25% | Author review |
 | P08 | Inference from enlarged synthetic datasets | AWAITING AUTHOR REVIEW | With 1,000 synthetic records per real person, ordinary 95% intervals held the truth 5% of the time; correcting for the real sample size restored 94%, unless the generator had lost the association (22%) | Author review |
-| P09 | Real-data equivalent of synthetic examples | ANALYSIS RUNNING | Protocol committed; main run in progress | Finish |
-| P10 | Temporal fidelity of synthetic NHANES | NOT STARTED | Low priority: crowded field; survey-weighted contrasts are the only distinct part | Decide whether it is worth doing |
+| P09 | Real-data equivalent of synthetic examples | AWAITING AUTHOR REVIEW | Adding 2,500 synthetic patients to 500 real ones did not dependably replace real patients (two results no useful gain, two inconclusive); at one tenth of the weight they were worth about 50 to 180 real patients | Author review |
+| P10 | Temporal fidelity of synthetic NHANES | LITERATURE REVIEW | Low priority: crowded field; survey-weighted contrasts are the only distinct part | Decide whether it is worth doing |
 | P11 | Transportability of alert suppression | MERGED | Combined with P12: same data, model and simulator | See P12 |
 | P12 | Capacity-constrained evaluation | AWAITING AUTHOR REVIEW | A sepsis alert tuned to 20 alerts per 100 patient-days gave 12 or 59 after moving between hospitals; resetting the threshold locally restored the workload but not the lost accuracy | Author review |
 | P13 | Monitoring with delayed, incomplete outcomes | AWAITING AUTHOR REVIEW | Allowing for late outcomes found deterioration in 49 days against 68 for waiting; every label-based method gave false alarms under some change in reporting, and learning the delay did not fix it | Author review |
@@ -38,3 +38,5 @@ Updated 2026-12-28 04:10 UTC. Regenerate with `python shared/build_master.py` af
 - 2026-12-28 03:12 UTC: P05 completed to draft; P15 started
 - 2026-12-28 03:45 UTC: P08 completed to draft
 - 2026-12-28 04:10 UTC: P15 completed to draft
+- 2026-12-28 04:29 UTC: usage limit reached; agents stopped, resumed 16:49 UTC
+- 2026-12-28 16:52 UTC: P09 completed to draft; P01, P05, P15 reran identically from a clean copy; P01 download script and P14 thread setting fixed; P06 and P10 assessments started

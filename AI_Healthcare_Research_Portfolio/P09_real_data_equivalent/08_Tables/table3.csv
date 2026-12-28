@@ -1,0 +1,21 @@
+,AUROC,"PPV at 80% sensitivity, %","Calibration slope, median","Mean predicted risk, %","After shift, %",Log loss after shift
+"**ICU death, logistic**",,,,,,
+Real only,0.823,31.0,1.07,14.1,14.1,0.330
+"Trees, 2,500",0.826,31.7,1.06,14.2,14.2,0.327
+"Trees, 2,500, weight 0.1",0.830,32.0,1.03,14.1,14.1,0.325
+"Gaussian copula, 2,500",0.791,27.5,1.43,14.4,14.3,0.352
+Class weights,0.823,31.1,1.07,36.9,14.2,0.328
+"SMOTE, parent category",0.819,30.5,0.98,36.3,14.2,0.331
+"Trees, events only",0.828,31.6,1.08,38.3,14.2,0.326
+Trees fitted to other patients,0.844,34.0,1.03,14.1,14.1,0.314
+500 further real patients,0.839,33.4,1.03,14.1,14.2,0.318
+"**Diabetes readmission, logistic**",,,,,,
+Real only,0.572,9.6,1.35,9.0,9.1,0.299
+"Trees, 2,500",0.572,9.6,1.52,9.1,9.1,0.299
+"Trees, 2,500, weight 0.1",0.577,9.7,1.38,9.1,9.1,0.298
+"Gaussian copula, 2,500",0.560,9.5,1.23,9.1,9.2,0.300
+Class weights,0.560,9.5,1.75,47.8,9.1,0.300
+"SMOTE, parent category",0.550,9.4,1.40,47.9,9.1,0.300
+"Trees, events only",0.567,9.6,1.61,48.4,9.2,0.299
+Trees fitted to other patients,0.611,10.2,1.20,9.1,9.2,0.295
+500 further real patients,0.592,10.0,1.54,8.9,9.1,0.297

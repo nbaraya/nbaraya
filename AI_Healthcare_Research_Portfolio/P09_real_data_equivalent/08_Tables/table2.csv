@@ -1,0 +1,8 @@
+,"ICU death, logistic","ICU death, boosting","Diabetes readmission, logistic","Diabetes readmission, boosting"
+"Planned arm, 40 main draws",146 (93 to 211),140 (59 to 243),67 (41 to 109),167 (70 to 333)
+"Same, weight chosen by cross-validation",82 (22 to 140),49 (−10 to 107),27 (1 to 61),190 (86 to 407)
+"***Post hoc*, 40 new draws**",,,,
+Weight 0.1,138 (80 to 231),101 (29 to 214),48 (16 to 96),181 (71 to 445)
+"Weight 0.1, synthetic outcomes shuffled",−90 (−168 to −29),−103 (−163 to −58),−50 (−98 to −13),28 (−85 to 138)
+No synthetic data: penalty or tree setting best on test patients,9 (−9 to 33),40 (6 to 93),24 (7 to 49),121 (42 to 288)
+No synthetic data: average of the two real-only models,108 (26 to 226),377 (239 to 589),−140 (−229 to −60),379 (171 to 610)

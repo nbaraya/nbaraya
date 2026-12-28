@@ -70,3 +70,14 @@ Separately written program for AUROC, curve inversion and the four primary cells
     41f4408d74e357981e13163c2f0f8df772aabf62a8d335615c5cdcbb750e5c11  03_analyse.py
     2c4310b1f2a58df48cf562fabb651baf50c8d4a67fa9d357be1a834da553d7d3  equiv.py
     4fe470704448547c1d5cc3da02c2dbb4890c42afa9dbe7d7c021d6205f8bd456  gen.py
+
+## Addendum 1 (2026-12-28T03:57Z), post hoc, written after the main results were seen
+Primary outcome and its reading unchanged. Main run: 40 draws per dataset, as planned, with the locked code.
+Why: the planned arm cart5w (synthetic records at weight 0.1) gained in all four cells at n = 500, which the "regularisation only" expectation did not predict. fresh1 fell short of +n in several diabetes cells. Added, in script 05_posthoc.py:
+1. 40 **new** draws per dataset (numbers 100 to 139, same test patients), n = 500, to see whether cart5w repeats.
+2. In the same draws, comparators without synthetic records: the average of the two tuned real-only models; and the penalty or tree setting that is best on average on the test patients (an optimistic ceiling for tuning).
+3. cart5w with shuffled synthetic outcomes at weight 0.1: is the gain mere shrinkage?
+4. cart5w added to the averaged model.
+5. fresh1 with cross-validation over all 2n real patients: is its shortfall caused by tuning on n patients only?
+6. Curve inversion with a fitted power law instead of linear interpolation.
+The LOCKED protocol remains 02_Protocol/PROTOCOL_v1.0.md.

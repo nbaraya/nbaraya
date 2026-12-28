@@ -1,0 +1,281 @@
+location,context,reported,source_file,source_path,raw_value
+line 17," care (12,000 patients) and 30-day readmission in diabetes (","69,973",05_Results/flow,diabetes/analysed,69973
+line 19," **Results.** At full weight, the equivalents (95% CI) were ",56,05_Results/equivalence,dataset=icu&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5/extra,"""56.389440503667515"""
+line 19,lr&reference=tuned&tune=tuned&n=500&method=cart5/extra|i}} (,−47,05_Results/equivalence,dataset=icu&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5/two_lo,"""-46.88274456718176"""
+line 19,reference=tuned&tune=tuned&n=500&method=cart5/two_lo|i}} to ,177,05_Results/equivalence,dataset=icu&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5/two_hi,"""176.76943888433925"""
+line 19,ference=tuned&tune=tuned&n=500&method=cart5/two_hi|i}}) and ,−66,05_Results/equivalence,dataset=icu&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5/extra,"""-66.39812795064296"""
+line 19,gb&reference=tuned&tune=tuned&n=500&method=cart5/extra|i}} (,−153,05_Results/equivalence,dataset=icu&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5/two_lo,"""-153.21431645182264"""
+line 19,reference=tuned&tune=tuned&n=500&method=cart5/two_lo|i}} to ,34,05_Results/equivalence,dataset=icu&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5/two_hi,"""33.567573813017134"""
+line 19,"uned&n=500&method=cart5/two_hi|i}}) patients for death, and ",7,05_Results/equivalence,dataset=diabetes&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5/extra,"""7.19721543944496"""
+line 19,lr&reference=tuned&tune=tuned&n=500&method=cart5/extra|i}} (,−80,05_Results/equivalence,dataset=diabetes&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5/two_lo,"""-79.5365712204453"""
+line 19,reference=tuned&tune=tuned&n=500&method=cart5/two_lo|i}} to ,77,05_Results/equivalence,dataset=diabetes&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5/two_hi,"""76.54285513059381"""
+line 19,ference=tuned&tune=tuned&n=500&method=cart5/two_hi|i}}) and ,95,05_Results/equivalence,dataset=diabetes&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5/extra,"""95.32437215649975"""
+line 19,gb&reference=tuned&tune=tuned&n=500&method=cart5/extra|i}} (,−66,05_Results/equivalence,dataset=diabetes&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5/two_lo,"""-66.47416336261318"""
+line 19,reference=tuned&tune=tuned&n=500&method=cart5/two_lo|i}} to ,277,05_Results/equivalence,dataset=diabetes&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5/two_hi,"""276.8798555637562"""
+line 19,"ive. At weight 0.1, a planned secondary analysis, they were ",67,05_Results/summary,cart5w/auc/min500,66.84843094820894
+line 19,"nned secondary analysis, they were # to ",167,05_Results/summary,cart5w/auc/max500,166.63323503436948
+line 19,s from a generator fitted to other real patients were worth ,927,05_Results/summary,external5/auc/min500,926.7438086689267
+line 19, other real patients were worth # to ,"1,539",05_Results/summary,external5/auc/max500,1539.0163404661414
+line 41,4 predictors from the first 48 hours and in-hospital death (,14.2,05_Results/flow,icu/event_rate,0.14225
+line 41,"a and b (8,000 patients) formed the pool, and set c (4,000; ",585,05_Results/flow,icu/test_events,585
+line 43,"patient, so that no patient could appear twice, and removed ","1,545",05_Results/flow,diabetes/died_or_hospice,1545
+line 43,aning for them. The outcome was readmission within 30 days (,9.0,05_Results/flow,diabetes/event_rate,0.08970602946850928
+line 43,"2 predictors. A random 20,000 patients formed the test set (","1,773",05_Results/flow,diabetes/test_events,1773
+line 43,ents formed the test set (# events) and ,"49,973",05_Results/flow,diabetes/pool,49973
+line 80,needed (Figure 1). Adding 500 real patients was measured as ,616,05_Results/equivalence,dataset=icu&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=fresh1/extra,"""615.7677678734067"""
+line 80,r&reference=tuned&tune=tuned&n=500&method=fresh1/extra|i}} (,457,05_Results/equivalence,dataset=icu&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=fresh1/two_lo,"""457.0026609135489"""
+line 80,eference=tuned&tune=tuned&n=500&method=fresh1/two_lo|i}} to ,777,05_Results/equivalence,dataset=icu&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=fresh1/two_hi,"""776.6923814664817"""
+line 80,erence=tuned&tune=tuned&n=500&method=fresh1/two_hi|i}}) and ,446,05_Results/equivalence,dataset=icu&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=fresh1/extra,"""446.0343349318996"""
+line 80,b&reference=tuned&tune=tuned&n=500&method=fresh1/extra|i}} (,346,05_Results/equivalence,dataset=icu&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=fresh1/two_lo,"""346.0944096372557"""
+line 80,eference=tuned&tune=tuned&n=500&method=fresh1/two_lo|i}} to ,611,05_Results/equivalence,dataset=icu&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=fresh1/two_hi,"""610.9708796312148"""
+line 80,"ned&n=500&method=fresh1/two_hi|i}}) patients for death, and ",359,05_Results/equivalence,dataset=diabetes&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=fresh1/extra,"""359.36430125720995"""
+line 80,r&reference=tuned&tune=tuned&n=500&method=fresh1/extra|i}} (,248,05_Results/equivalence,dataset=diabetes&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=fresh1/two_lo,"""248.1649284590393"""
+line 80,eference=tuned&tune=tuned&n=500&method=fresh1/two_lo|i}} to ,508,05_Results/equivalence,dataset=diabetes&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=fresh1/two_hi,"""508.01008317314734"""
+line 80,erence=tuned&tune=tuned&n=500&method=fresh1/two_hi|i}}) and ,417,05_Results/equivalence,dataset=diabetes&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=fresh1/extra,"""417.04561416202034"""
+line 80,b&reference=tuned&tune=tuned&n=500&method=fresh1/extra|i}} (,203,05_Results/equivalence,dataset=diabetes&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=fresh1/two_lo,"""202.54785498463195"""
+line 80,eference=tuned&tune=tuned&n=500&method=fresh1/two_lo|i}} to ,647,05_Results/equivalence,dataset=diabetes&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=fresh1/two_hi,"""647.476085072278"""
+line 80,", learner and *n*, the interval included the true number in ",14,05_Results/summary,fresh1/covered,14
+line 80,esh1/covered|i}}; the ratio of measured to true ranged from ,0.65,05_Results/summary,fresh1/ratio_min,0.6476014483584629
+line 80,io of measured to true ranged from # to ,1.29,05_Results/summary,fresh1/ratio_max,1.286414795991111
+line 82,s from a generator fitted to other real patients were worth ,927,05_Results/summary,external5/auc/min500,926.7438086689267
+line 82, other real patients were worth # to ,"1,539",05_Results/summary,external5/auc/max500,1539.0163404661414
+line 88,"r picture, except that boosted models of readmission gained ",192,05_Results/equivalence,dataset=diabetes&metric=logloss_c&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5/extra,"""191.58404800136236"""
+line 88,gb&reference=tuned&tune=tuned&n=500&method=cart5/extra|i}} (,44,05_Results/equivalence,dataset=diabetes&metric=logloss_c&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5/two_lo,"""44.03728555523662"""
+line 88,reference=tuned&tune=tuned&n=500&method=cart5/two_lo|i}} to ,389,05_Results/equivalence,dataset=diabetes&metric=logloss_c&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5/two_hi,"""389.4291896637719"""
+line 88,"sults at full weight were mixed: of 16 intervals for AUROC, ",2,05_Results/summary,cart5/auc/above0,2
+line 88,"ntervals for AUROC, # lay above zero and ",2,05_Results/summary,cart5/auc/below0,2
+line 94,"advance | |---|---|---|---|---|---| | ICU death, logistic | ",0.823,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=real/auc,"""0.8232897223160766"""
+line 94,aset=icu&learner=lr&tune=tuned&n=500&method=real/auc|f3}} | ,0.826,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cart5/auc,"""0.8259727759632591"""
+line 94,set=icu&learner=lr&tune=tuned&n=500&method=cart5/auc|f3}} | ,56,05_Results/results,primary/icu_lr/extra,56.389440503667515
+line 94,ned&n=500&method=cart5/auc|f3}} | # (,−47,05_Results/results,primary/icu_lr/two_lo,-46.88274456718176
+line 94,ults:primary/icu_lr/extra|i}} (# to ,177,05_Results/results,primary/icu_lr/two_hi,176.76943888433925
+line 94,s:primary/icu_lr/two_lo|i}} to #) | ,−75,05_Results/results,primary/icu_lr/two_bonf_lo,-74.53381779020629
+line 94,mary/icu_lr/two_hi|i}}) | # to ,191,05_Results/results,primary/icu_lr/two_bonf_hi,190.8767587766315
+line 95,"lr/two_bonf_hi|i}} | Inconclusive | | ICU death, boosting | ",0.817,05_Results/performance,dataset=icu&learner=gb&tune=tuned&n=500&method=real/auc,"""0.8170929158689042"""
+line 95,aset=icu&learner=gb&tune=tuned&n=500&method=real/auc|f3}} | ,0.813,05_Results/performance,dataset=icu&learner=gb&tune=tuned&n=500&method=cart5/auc,"""0.812546076259839"""
+line 95,set=icu&learner=gb&tune=tuned&n=500&method=cart5/auc|f3}} | ,−66,05_Results/results,primary/icu_gb/extra,-66.39812795064296
+line 95,ned&n=500&method=cart5/auc|f3}} | # (,−153,05_Results/results,primary/icu_gb/two_lo,-153.21431645182264
+line 95,ults:primary/icu_gb/extra|i}} (# to ,34,05_Results/results,primary/icu_gb/two_hi,33.567573813017134
+line 95,s:primary/icu_gb/two_lo|i}} to #) | ,−177,05_Results/results,primary/icu_gb/two_bonf_lo,-177.38317820654822
+line 95,mary/icu_gb/two_hi|i}}) | # to ,63,05_Results/results,primary/icu_gb/two_bonf_hi,62.52548914831573
+line 96,"i|i}} | No useful gain | | Diabetes readmission, logistic | ",0.572,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=real/auc,"""0.5719547355588424"""
+line 96,diabetes&learner=lr&tune=tuned&n=500&method=real/auc|f3}} | ,0.572,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cart5/auc,"""0.5724841265929068"""
+line 96,iabetes&learner=lr&tune=tuned&n=500&method=cart5/auc|f3}} | ,7,05_Results/results,primary/diabetes_lr/extra,7.19721543944496
+line 96,=500&method=cart5/auc|f3}} | # (,−80,05_Results/results,primary/diabetes_lr/two_lo,-79.5365712204453
+line 96,ry/diabetes_lr/extra|i}} (# to ,77,05_Results/results,primary/diabetes_lr/two_hi,76.54285513059381
+line 96,diabetes_lr/two_lo|i}} to #) | ,−106,05_Results/results,primary/diabetes_lr/two_bonf_lo,-105.86351096751065
+line 96,tes_lr/two_hi|i}}) | # to ,92,05_Results/results,primary/diabetes_lr/two_bonf_hi,91.98556015891506
+line 97,"i|i}} | No useful gain | | Diabetes readmission, boosting | ",0.550,05_Results/performance,dataset=diabetes&learner=gb&tune=tuned&n=500&method=real/auc,"""0.5498875557915962"""
+line 97,diabetes&learner=gb&tune=tuned&n=500&method=real/auc|f3}} | ,0.555,05_Results/performance,dataset=diabetes&learner=gb&tune=tuned&n=500&method=cart5/auc,"""0.5553040166421637"""
+line 97,iabetes&learner=gb&tune=tuned&n=500&method=cart5/auc|f3}} | ,95,05_Results/results,primary/diabetes_gb/extra,95.32437215649975
+line 97,=500&method=cart5/auc|f3}} | # (,−66,05_Results/results,primary/diabetes_gb/two_lo,-66.47416336261318
+line 97,ry/diabetes_gb/extra|i}} (# to ,277,05_Results/results,primary/diabetes_gb/two_hi,276.8798555637562
+line 97,diabetes_gb/two_lo|i}} to #) | ,−138,05_Results/results,primary/diabetes_gb/two_bonf_lo,-138.0537681040576
+line 97,tes_gb/two_hi|i}}) | # to ,350,05_Results/results,primary/diabetes_gb/two_bonf_hi,350.47121818906317
+line 103,"hetic records count as 250, the equivalent at *n* = 500 was ",67,05_Results/summary,cart5w/auc/min500,66.84843094820894
+line 103,"0, the equivalent at *n* = 500 was # to ",167,05_Results/summary,cart5w/auc/max500,166.63323503436948
+line 103,"ervals were above zero (Table 2, Figure 2). Over all sizes, ",14,05_Results/summary,cart5w/auc/above0,14
+line 103,"bove0|i}} of 16 intervals were above zero, with a median of ",27,05_Results/summary,cart5w/auc/ratio_median,0.2703282233198647
+line 103,ratio_median|p0}}% of *n*. The changes in AUROC were small: ,+0.005,05_Results/equivalence,dataset=diabetes&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5w/diff,"""0.00464811697725287"""
+line 103,reference=tuned&tune=tuned&n=500&method=cart5w/diff|s3}} to ,+0.009,05_Results/equivalence,dataset=diabetes&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5w/diff,"""0.008928149209113778"""
+line 103, at *n* = 500. Choosing the weight by cross-validation gave ,27,05_Results/summary,cartcv/auc/min500,26.94385926015468
+line 103,he weight by cross-validation gave # to ,190,05_Results/summary,cartcv/auc/max500,189.67039700415967
+line 107,"o synthetic data, was worth far more to the boosted models (",377,05_Results/posthoc,icu/gb/average/extra,377.0068175529467
+line 107,ar more to the boosted models (# and ,379,05_Results/posthoc,diabetes/gb/average/extra,378.8950187761387
+line 107,o both members of the average raised its AUROC by a further ,0.004,05_Results/posthoc,icu/cart5w_added_to_average/diff,0.004174368985496377
+line 107, by a further # (95% CI ,0.001 to 0.007,05_Results/posthoc,icu/cart5w_added_to_average/ci,"[0.0014759985664600406, 0.00700155392975997]"
+line 107, (95% CI #) for death and ,0.005,05_Results/posthoc,diabetes/cart5w_added_to_average/diff,0.005192899156594187
+line 107,) for death and # (,0.002 to 0.009,05_Results/posthoc,diabetes/cart5w_added_to_average/ci,"[0.001792210654680443, 0.008783357632421248]"
+line 113,"ting | |---|---|---|---|---| | Planned arm, 40 main draws | ",146,05_Results/equivalence,dataset=icu&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5w/extra,"""146.2019319355186"""
+line 113,r&reference=tuned&tune=tuned&n=500&method=cart5w/extra|i}} (,93,05_Results/equivalence,dataset=icu&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5w/two_lo,"""93.10119599917266"""
+line 113,eference=tuned&tune=tuned&n=500&method=cart5w/two_lo|i}} to ,211,05_Results/equivalence,dataset=icu&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5w/two_hi,"""211.00218065406102"""
+line 113,eference=tuned&tune=tuned&n=500&method=cart5w/two_hi|i}}) | ,140,05_Results/equivalence,dataset=icu&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5w/extra,"""140.36468953095834"""
+line 113,b&reference=tuned&tune=tuned&n=500&method=cart5w/extra|i}} (,59,05_Results/equivalence,dataset=icu&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5w/two_lo,"""58.70904404623457"""
+line 113,eference=tuned&tune=tuned&n=500&method=cart5w/two_lo|i}} to ,243,05_Results/equivalence,dataset=icu&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5w/two_hi,"""242.52172893866975"""
+line 113,eference=tuned&tune=tuned&n=500&method=cart5w/two_hi|i}}) | ,67,05_Results/equivalence,dataset=diabetes&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5w/extra,"""66.84843094820894"""
+line 113,r&reference=tuned&tune=tuned&n=500&method=cart5w/extra|i}} (,41,05_Results/equivalence,dataset=diabetes&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5w/two_lo,"""40.76489854999306"""
+line 113,eference=tuned&tune=tuned&n=500&method=cart5w/two_lo|i}} to ,109,05_Results/equivalence,dataset=diabetes&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5w/two_hi,"""109.29602429321892"""
+line 113,eference=tuned&tune=tuned&n=500&method=cart5w/two_hi|i}}) | ,167,05_Results/equivalence,dataset=diabetes&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5w/extra,"""166.63323503436948"""
+line 113,b&reference=tuned&tune=tuned&n=500&method=cart5w/extra|i}} (,70,05_Results/equivalence,dataset=diabetes&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5w/two_lo,"""69.93066509099481"""
+line 113,eference=tuned&tune=tuned&n=500&method=cart5w/two_lo|i}} to ,333,05_Results/equivalence,dataset=diabetes&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cart5w/two_hi,"""332.97391234842394"""
+line 114,"w/two_hi|i}}) | | Same, weight chosen by cross-validation | ",82,05_Results/equivalence,dataset=icu&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cartcv/extra,"""81.91449544476143"""
+line 114,r&reference=tuned&tune=tuned&n=500&method=cartcv/extra|i}} (,22,05_Results/equivalence,dataset=icu&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cartcv/two_lo,"""22.22880394764354"""
+line 114,eference=tuned&tune=tuned&n=500&method=cartcv/two_lo|i}} to ,140,05_Results/equivalence,dataset=icu&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cartcv/two_hi,"""140.25234807827553"""
+line 114,eference=tuned&tune=tuned&n=500&method=cartcv/two_hi|i}}) | ,49,05_Results/equivalence,dataset=icu&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cartcv/extra,"""48.79246965952018"""
+line 114,b&reference=tuned&tune=tuned&n=500&method=cartcv/extra|i}} (,−10,05_Results/equivalence,dataset=icu&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cartcv/two_lo,"""-9.833479935885691"""
+line 114,eference=tuned&tune=tuned&n=500&method=cartcv/two_lo|i}} to ,107,05_Results/equivalence,dataset=icu&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cartcv/two_hi,"""107.11746929633011"""
+line 114,eference=tuned&tune=tuned&n=500&method=cartcv/two_hi|i}}) | ,27,05_Results/equivalence,dataset=diabetes&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cartcv/extra,"""26.94385926015468"""
+line 114,r&reference=tuned&tune=tuned&n=500&method=cartcv/extra|i}} (,1,05_Results/equivalence,dataset=diabetes&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cartcv/two_lo,"""1.4909359007261287"""
+line 114,eference=tuned&tune=tuned&n=500&method=cartcv/two_lo|i}} to ,61,05_Results/equivalence,dataset=diabetes&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cartcv/two_hi,"""60.777401370586176"""
+line 114,eference=tuned&tune=tuned&n=500&method=cartcv/two_hi|i}}) | ,190,05_Results/equivalence,dataset=diabetes&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cartcv/extra,"""189.67039700415967"""
+line 114,b&reference=tuned&tune=tuned&n=500&method=cartcv/extra|i}} (,86,05_Results/equivalence,dataset=diabetes&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cartcv/two_lo,"""86.49812627271012"""
+line 114,eference=tuned&tune=tuned&n=500&method=cartcv/two_lo|i}} to ,407,05_Results/equivalence,dataset=diabetes&metric=auc&learner=gb&reference=tuned&tune=tuned&n=500&method=cartcv/two_hi,"""406.9796671392646"""
+line 116,") | | ***Post hoc*, 40 new draws** | | | | | | Weight 0.1 | ",138,05_Results/posthoc,icu/lr/cart5w/extra,138.4360600039281
+line 116,w draws** | | | | | | Weight 0.1 | # (,80 to 231,05_Results/posthoc,icu/lr/cart5w/ci,"[79.89242677215725, 230.52559371431937]"
+line 116, # (#) | ,101,05_Results/posthoc,icu/gb/cart5w/extra,101.35334761691388
+line 116,(#) | # (,29 to 214,05_Results/posthoc,icu/gb/cart5w/ci,"[28.644813622690663, 213.68910807342922]"
+line 116, # (#) | ,48,05_Results/posthoc,diabetes/lr/cart5w/extra,47.85892844988143
+line 116,sthoc:icu/gb/cart5w/ci|i}}) | # (,16 to 96,05_Results/posthoc,diabetes/lr/cart5w/ci,"[16.062157023117038, 95.98343025128622]"
+line 116,:diabetes/lr/cart5w/extra|i}} (#) | ,181,05_Results/posthoc,diabetes/gb/cart5w/extra,180.61330758240524
+line 116,:diabetes/lr/cart5w/ci|i}}) | # (,71 to 445,05_Results/posthoc,diabetes/gb/cart5w/ci,"[71.39104239137407, 445.12490687777347]"
+line 117,"art5w/ci|i}}) | | Weight 0.1, synthetic outcomes shuffled | ",−90,05_Results/posthoc,icu/lr/shuffled_w/extra,-89.89997664909691
+line 117, synthetic outcomes shuffled | # (,−168 to −29,05_Results/posthoc,icu/lr/shuffled_w/ci,"[-168.3036690651365, -28.790906742000175]"
+line 117,oc:icu/lr/shuffled_w/extra|i}} (#) | ,−103,05_Results/posthoc,icu/gb/shuffled_w/extra,-102.83586527694337
+line 117,oc:icu/lr/shuffled_w/ci|i}}) | # (,−163 to −58,05_Results/posthoc,icu/gb/shuffled_w/ci,"[-162.86395967463244, -58.31975010735107]"
+line 117,oc:icu/gb/shuffled_w/extra|i}} (#) | ,−50,05_Results/posthoc,diabetes/lr/shuffled_w/extra,-49.87798189192205
+line 117,u/gb/shuffled_w/ci|i}}) | # (,−98 to −13,05_Results/posthoc,diabetes/lr/shuffled_w/ci,"[-97.63620526671679, -12.963970595417436]"
+line 117,s/lr/shuffled_w/extra|i}} (#) | ,28,05_Results/posthoc,diabetes/gb/shuffled_w/extra,28.478913641807253
+line 117,s/lr/shuffled_w/ci|i}}) | # (,−85 to 138,05_Results/posthoc,diabetes/gb/shuffled_w/ci,"[-85.38911003031666, 138.04728726992084]"
+line 118,hetic data: penalty or tree setting best on test patients | ,9,05_Results/posthoc,icu/lr/oracle/extra,8.566214951364316
+line 118,ee setting best on test patients | # (,−9 to 33,05_Results/posthoc,icu/lr/oracle/ci,"[-9.245910032133565, 32.709715586122684]"
+line 118, # (#) | ,40,05_Results/posthoc,icu/gb/oracle/extra,40.40156151446183
+line 118,(#) | # (,6 to 93,05_Results/posthoc,icu/gb/oracle/ci,"[6.083140647021651, 93.35511415302415]"
+line 118, # (#) | ,24,05_Results/posthoc,diabetes/lr/oracle/extra,24.18434660915932
+line 118,sthoc:icu/gb/oracle/ci|i}}) | # (,7 to 49,05_Results/posthoc,diabetes/lr/oracle/ci,"[7.482009281386297, 49.47111001515111]"
+line 118,:diabetes/lr/oracle/extra|i}} (#) | ,121,05_Results/posthoc,diabetes/gb/oracle/extra,120.61650653060292
+line 118,:diabetes/lr/oracle/ci|i}}) | # (,42 to 288,05_Results/posthoc,diabetes/gb/oracle/ci,"[42.16930226742329, 288.17288289828275]"
+line 119, | No synthetic data: average of the two real-only models | ,108,05_Results/posthoc,icu/lr/average/extra,108.31729115175733
+line 119,age of the two real-only models | # (,26 to 226,05_Results/posthoc,icu/lr/average/ci,"[26.41448424302314, 225.862251572094]"
+line 119,{posthoc:icu/lr/average/extra|i}} (#) | ,377,05_Results/posthoc,icu/gb/average/extra,377.0068175529467
+line 119,{posthoc:icu/lr/average/ci|i}}) | # (,239 to 589,05_Results/posthoc,icu/gb/average/ci,"[239.4999163781706, 588.8064354106946]"
+line 119,{posthoc:icu/gb/average/extra|i}} (#) | ,−140,05_Results/posthoc,diabetes/lr/average/extra,-140.11190105674484
+line 119,hoc:icu/gb/average/ci|i}}) | # (,−229 to −60,05_Results/posthoc,diabetes/lr/average/ci,"[-228.90748688941443, -60.02599365226678]"
+line 119,iabetes/lr/average/extra|i}} (#) | ,379,05_Results/posthoc,diabetes/gb/average/extra,378.8950187761387
+line 119,iabetes/lr/average/ci|i}}) | # (,171 to 610,05_Results/posthoc,diabetes/gb/average/ci,"[171.17732232230378, 609.7548867477926]"
+line 125,"e Gaussian copula was harmful, with intervals below zero in ",14,05_Results/summary,copula5/auc/below0,14
+line 125,binations. SMOTE with majority categories was below zero in ,15,05_Results/summary,smote/auc/below0,15
+line 125,"zero in #, and with parent categories in ",12,05_Results/summary,smotep/auc/below0,12
+line 125, gave an interval above zero. Synthetic events alone did so ,1,05_Results/summary,cartbal/auc/above0,1
+line 125,"ted last, the equivalent in the logistic model of death was ",−152,05_Results/equivalence,dataset=icu&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5last/extra,"""-151.90322949023601"""
+line 125,eference=tuned&tune=tuned&n=500&method=cart5last/extra|i}} (,−227,05_Results/equivalence,dataset=icu&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5last/two_lo,"""-226.98207853909793"""
+line 125,rence=tuned&tune=tuned&n=500&method=cart5last/two_lo|i}} to ,−78,05_Results/equivalence,dataset=icu&metric=auc&learner=lr&reference=tuned&tune=tuned&n=500&method=cart5last/two_hi,"""-78.06588504637347"""
+line 127,"e intercept shift, balanced models predicted a mean risk of ",29,05_Results/summary,balanced_mean_pred/0,0.2850134613679872
+line 127,dels predicted a mean risk of #% to ,38,05_Results/summary,balanced_mean_pred/1,0.38282291052537437
+line 127,an_pred/0|p0}}% to #% for death and ,43,05_Results/summary,balanced_mean_pred/2,0.43106316965047115
+line 127,an_pred/1|p0}}% for death and #% to ,48,05_Results/summary,balanced_mean_pred/3,0.48425408257824776
+line 127,"0}}% to #% for readmission, against ",14,05_Results/flow,icu/event_rate,0.14225
+line 127,"pred/3|p0}}% for readmission, against #% and ",9,05_Results/flow,diabetes/event_rate,0.08970602946850928
+line 134,"|---| | **ICU death, logistic** | | | | | | | | Real only | ",0.823,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=real/auc,"""0.8232897223160766"""
+line 134,aset=icu&learner=lr&tune=tuned&n=500&method=real/auc|f3}} | ,31.0,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=real/ppv80,"""0.3099192014061074"""
+line 134,et=icu&learner=lr&tune=tuned&n=500&method=real/ppv80|p1}} | ,1.07,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=real/slope_median,"""1.0717248544001112"""
+line 134,learner=lr&tune=tuned&n=500&method=real/slope_median|f2}} | ,14.1,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=real/mean_pred,"""0.14054570082027448"""
+line 134,cu&learner=lr&tune=tuned&n=500&method=real/mean_pred|p1}} | ,14.1,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=real/mean_pred_c,"""0.1413734727252695"""
+line 134,&learner=lr&tune=tuned&n=500&method=real/mean_pred_c|p1}} | ,0.330,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=real/logloss_c,"""0.3299420832517151"""
+line 135,"e=tuned&n=500&method=real/logloss_c|f3}} | | Trees, 2,500 | ",0.826,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cart5/auc,"""0.8259727759632591"""
+line 135,set=icu&learner=lr&tune=tuned&n=500&method=cart5/auc|f3}} | ,31.7,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cart5/ppv80,"""0.3168744712839016"""
+line 135,t=icu&learner=lr&tune=tuned&n=500&method=cart5/ppv80|p1}} | ,1.06,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cart5/slope_median,"""1.064052608053844"""
+line 135,earner=lr&tune=tuned&n=500&method=cart5/slope_median|f2}} | ,14.2,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cart5/mean_pred,"""0.14238638925706798"""
+line 135,u&learner=lr&tune=tuned&n=500&method=cart5/mean_pred|p1}} | ,14.2,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cart5/mean_pred_c,"""0.14211915295618333"""
+line 135,learner=lr&tune=tuned&n=500&method=cart5/mean_pred_c|p1}} | ,0.327,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cart5/logloss_c,"""0.32712887107936417"""
+line 136,"&method=cart5/logloss_c|f3}} | | Trees, 2,500, weight 0.1 | ",0.830,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cart5w/auc,"""0.8297300309093867"""
+line 136,et=icu&learner=lr&tune=tuned&n=500&method=cart5w/auc|f3}} | ,32.0,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cart5w/ppv80,"""0.3200872297431025"""
+line 136,=icu&learner=lr&tune=tuned&n=500&method=cart5w/ppv80|p1}} | ,1.03,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cart5w/slope_median,"""1.0312737607250382"""
+line 136,arner=lr&tune=tuned&n=500&method=cart5w/slope_median|f2}} | ,14.1,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cart5w/mean_pred,"""0.14099119452501901"""
+line 136,&learner=lr&tune=tuned&n=500&method=cart5w/mean_pred|p1}} | ,14.1,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cart5w/mean_pred_c,"""0.14145052510929124"""
+line 136,earner=lr&tune=tuned&n=500&method=cart5w/mean_pred_c|p1}} | ,0.325,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cart5w/logloss_c,"""0.3247826851621142"""
+line 137,"0&method=cart5w/logloss_c|f3}} | | Gaussian copula, 2,500 | ",0.791,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=copula5/auc,"""0.791451533581109"""
+line 137,t=icu&learner=lr&tune=tuned&n=500&method=copula5/auc|f3}} | ,27.5,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=copula5/ppv80,"""0.27513689757591864"""
+line 137,icu&learner=lr&tune=tuned&n=500&method=copula5/ppv80|p1}} | ,1.43,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=copula5/slope_median,"""1.4313863204928081"""
+line 137,rner=lr&tune=tuned&n=500&method=copula5/slope_median|f2}} | ,14.4,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=copula5/mean_pred,"""0.14412661029511525"""
+line 137,learner=lr&tune=tuned&n=500&method=copula5/mean_pred|p1}} | ,14.3,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=copula5/mean_pred_c,"""0.14275484741765082"""
+line 137,arner=lr&tune=tuned&n=500&method=copula5/mean_pred_c|p1}} | ,0.352,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=copula5/logloss_c,"""0.35165174711258"""
+line 138,ned&n=500&method=copula5/logloss_c|f3}} | | Class weights | ,0.823,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=weight/auc,"""0.8231453992566731"""
+line 138,et=icu&learner=lr&tune=tuned&n=500&method=weight/auc|f3}} | ,31.1,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=weight/ppv80,"""0.3109286236703962"""
+line 138,=icu&learner=lr&tune=tuned&n=500&method=weight/ppv80|p1}} | ,1.07,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=weight/slope_median,"""1.0743584558726793"""
+line 138,arner=lr&tune=tuned&n=500&method=weight/slope_median|f2}} | ,36.9,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=weight/mean_pred,"""0.3691664170436152"""
+line 138,&learner=lr&tune=tuned&n=500&method=weight/mean_pred|p1}} | ,14.2,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=weight/mean_pred_c,"""0.14229653471743356"""
+line 138,earner=lr&tune=tuned&n=500&method=weight/mean_pred_c|p1}} | ,0.328,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=weight/logloss_c,"""0.328486985683358"""
+line 139,"0&method=weight/logloss_c|f3}} | | SMOTE, parent category | ",0.819,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=smotep/auc,"""0.8185665302649197"""
+line 139,et=icu&learner=lr&tune=tuned&n=500&method=smotep/auc|f3}} | ,30.5,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=smotep/ppv80,"""0.3050305506636596"""
+line 139,=icu&learner=lr&tune=tuned&n=500&method=smotep/ppv80|p1}} | ,0.98,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=smotep/slope_median,"""0.9845269254882445"""
+line 139,arner=lr&tune=tuned&n=500&method=smotep/slope_median|f2}} | ,36.3,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=smotep/mean_pred,"""0.3634444131994085"""
+line 139,&learner=lr&tune=tuned&n=500&method=smotep/mean_pred|p1}} | ,14.2,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=smotep/mean_pred_c,"""0.14221211780391088"""
+line 139,earner=lr&tune=tuned&n=500&method=smotep/mean_pred_c|p1}} | ,0.331,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=smotep/logloss_c,"""0.3310204411662418"""
+line 140,"n=500&method=smotep/logloss_c|f3}} | | Trees, events only | ",0.828,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cartbal/auc,"""0.8276686250954187"""
+line 140,t=icu&learner=lr&tune=tuned&n=500&method=cartbal/auc|f3}} | ,31.6,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cartbal/ppv80,"""0.31568078011942047"""
+line 140,icu&learner=lr&tune=tuned&n=500&method=cartbal/ppv80|p1}} | ,1.08,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cartbal/slope_median,"""1.0788378788895985"""
+line 140,rner=lr&tune=tuned&n=500&method=cartbal/slope_median|f2}} | ,38.3,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cartbal/mean_pred,"""0.38282291052537437"""
+line 140,learner=lr&tune=tuned&n=500&method=cartbal/mean_pred|p1}} | ,14.2,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cartbal/mean_pred_c,"""0.14214940831321302"""
+line 140,arner=lr&tune=tuned&n=500&method=cartbal/mean_pred_c|p1}} | ,0.326,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=cartbal/logloss_c,"""0.3259086966993369"""
+line 141,cartbal/logloss_c|f3}} | | Trees fitted to other patients | ,0.844,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=external5/auc,"""0.844047846979765"""
+line 141,icu&learner=lr&tune=tuned&n=500&method=external5/auc|f3}} | ,34.0,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=external5/ppv80,"""0.3400912706368783"""
+line 141,u&learner=lr&tune=tuned&n=500&method=external5/ppv80|p1}} | ,1.03,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=external5/slope_median,"""1.026567849332538"""
+line 141,er=lr&tune=tuned&n=500&method=external5/slope_median|f2}} | ,14.1,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=external5/mean_pred,"""0.14106764174789765"""
+line 141,arner=lr&tune=tuned&n=500&method=external5/mean_pred|p1}} | ,14.1,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=external5/mean_pred_c,"""0.14124874813585914"""
+line 141,ner=lr&tune=tuned&n=500&method=external5/mean_pred_c|p1}} | ,0.314,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=external5/logloss_c,"""0.31384912844913254"""
+line 142,od=external5/logloss_c|f3}} | | 500 further real patients | ,0.839,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=fresh1/auc,"""0.8388309431742813"""
+line 142,et=icu&learner=lr&tune=tuned&n=500&method=fresh1/auc|f3}} | ,33.4,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=fresh1/ppv80,"""0.3340945427204162"""
+line 142,=icu&learner=lr&tune=tuned&n=500&method=fresh1/ppv80|p1}} | ,1.03,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=fresh1/slope_median,"""1.0333281893134534"""
+line 142,arner=lr&tune=tuned&n=500&method=fresh1/slope_median|f2}} | ,14.1,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=fresh1/mean_pred,"""0.14147269241294222"""
+line 142,&learner=lr&tune=tuned&n=500&method=fresh1/mean_pred|p1}} | ,14.2,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=fresh1/mean_pred_c,"""0.142322795580989"""
+line 142,earner=lr&tune=tuned&n=500&method=fresh1/mean_pred_c|p1}} | ,0.318,05_Results/performance,dataset=icu&learner=lr&tune=tuned&n=500&method=fresh1/logloss_c,"""0.31835071179770086"""
+line 144,"iabetes readmission, logistic** | | | | | | | | Real only | ",0.572,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=real/auc,"""0.5719547355588424"""
+line 144,diabetes&learner=lr&tune=tuned&n=500&method=real/auc|f3}} | ,9.6,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=real/ppv80,"""0.09649265068302046"""
+line 144,abetes&learner=lr&tune=tuned&n=500&method=real/ppv80|p1}} | ,1.35,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=real/slope_median,"""1.3503305636730039"""
+line 144,learner=lr&tune=tuned&n=500&method=real/slope_median|f2}} | ,9.0,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=real/mean_pred,"""0.0903630133481308"""
+line 144,es&learner=lr&tune=tuned&n=500&method=real/mean_pred|p1}} | ,9.1,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=real/mean_pred_c,"""0.09065644207298501"""
+line 144,&learner=lr&tune=tuned&n=500&method=real/mean_pred_c|p1}} | ,0.299,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=real/logloss_c,"""0.29898010910206546"""
+line 145,"e=tuned&n=500&method=real/logloss_c|f3}} | | Trees, 2,500 | ",0.572,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cart5/auc,"""0.5724841265929068"""
+line 145,iabetes&learner=lr&tune=tuned&n=500&method=cart5/auc|f3}} | ,9.6,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cart5/ppv80,"""0.0963072665698039"""
+line 145,betes&learner=lr&tune=tuned&n=500&method=cart5/ppv80|p1}} | ,1.52,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cart5/slope_median,"""1.5191502309264417"""
+line 145,earner=lr&tune=tuned&n=500&method=cart5/slope_median|f2}} | ,9.1,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cart5/mean_pred,"""0.09095761842982446"""
+line 145,s&learner=lr&tune=tuned&n=500&method=cart5/mean_pred|p1}} | ,9.1,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cart5/mean_pred_c,"""0.0913329262421997"""
+line 145,learner=lr&tune=tuned&n=500&method=cart5/mean_pred_c|p1}} | ,0.299,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cart5/logloss_c,"""0.2986734996897069"""
+line 146,"&method=cart5/logloss_c|f3}} | | Trees, 2,500, weight 0.1 | ",0.577,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cart5w/auc,"""0.5766028525360953"""
+line 146,abetes&learner=lr&tune=tuned&n=500&method=cart5w/auc|f3}} | ,9.7,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cart5w/ppv80,"""0.09691537838386667"""
+line 146,etes&learner=lr&tune=tuned&n=500&method=cart5w/ppv80|p1}} | ,1.38,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cart5w/slope_median,"""1.3764188488723605"""
+line 146,arner=lr&tune=tuned&n=500&method=cart5w/slope_median|f2}} | ,9.1,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cart5w/mean_pred,"""0.09064594799988442"""
+line 146,&learner=lr&tune=tuned&n=500&method=cart5w/mean_pred|p1}} | ,9.1,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cart5w/mean_pred_c,"""0.09093608321177499"""
+line 146,earner=lr&tune=tuned&n=500&method=cart5w/mean_pred_c|p1}} | ,0.298,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cart5w/logloss_c,"""0.2984225281008675"""
+line 147,"0&method=cart5w/logloss_c|f3}} | | Gaussian copula, 2,500 | ",0.560,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=copula5/auc,"""0.5602519196016174"""
+line 147,betes&learner=lr&tune=tuned&n=500&method=copula5/auc|f3}} | ,9.5,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=copula5/ppv80,"""0.09518145428643049"""
+line 147,tes&learner=lr&tune=tuned&n=500&method=copula5/ppv80|p1}} | ,1.23,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=copula5/slope_median,"""1.2303225840190102"""
+line 147,rner=lr&tune=tuned&n=500&method=copula5/slope_median|f2}} | ,9.1,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=copula5/mean_pred,"""0.09147281165566322"""
+line 147,learner=lr&tune=tuned&n=500&method=copula5/mean_pred|p1}} | ,9.2,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=copula5/mean_pred_c,"""0.09158764517918468"""
+line 147,arner=lr&tune=tuned&n=500&method=copula5/mean_pred_c|p1}} | ,0.300,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=copula5/logloss_c,"""0.2995565731551545"""
+line 148,ned&n=500&method=copula5/logloss_c|f3}} | | Class weights | ,0.560,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=weight/auc,"""0.5604701477150769"""
+line 148,abetes&learner=lr&tune=tuned&n=500&method=weight/auc|f3}} | ,9.5,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=weight/ppv80,"""0.09475603567352667"""
+line 148,etes&learner=lr&tune=tuned&n=500&method=weight/ppv80|p1}} | ,1.75,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=weight/slope_median,"""1.7491180992411015"""
+line 148,arner=lr&tune=tuned&n=500&method=weight/slope_median|f2}} | ,47.8,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=weight/mean_pred,"""0.4782676703415822"""
+line 148,&learner=lr&tune=tuned&n=500&method=weight/mean_pred|p1}} | ,9.1,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=weight/mean_pred_c,"""0.09148669038745379"""
+line 148,earner=lr&tune=tuned&n=500&method=weight/mean_pred_c|p1}} | ,0.300,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=weight/logloss_c,"""0.29986116288460934"""
+line 149,"0&method=weight/logloss_c|f3}} | | SMOTE, parent category | ",0.550,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=smotep/auc,"""0.5502108591931341"""
+line 149,abetes&learner=lr&tune=tuned&n=500&method=smotep/auc|f3}} | ,9.4,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=smotep/ppv80,"""0.09414582053200185"""
+line 149,etes&learner=lr&tune=tuned&n=500&method=smotep/ppv80|p1}} | ,1.40,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=smotep/slope_median,"""1.4021440504236542"""
+line 149,arner=lr&tune=tuned&n=500&method=smotep/slope_median|f2}} | ,47.9,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=smotep/mean_pred,"""0.47901583323980096"""
+line 149,&learner=lr&tune=tuned&n=500&method=smotep/mean_pred|p1}} | ,9.1,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=smotep/mean_pred_c,"""0.0913358679649838"""
+line 149,earner=lr&tune=tuned&n=500&method=smotep/mean_pred_c|p1}} | ,0.300,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=smotep/logloss_c,"""0.3000066190144018"""
+line 150,"n=500&method=smotep/logloss_c|f3}} | | Trees, events only | ",0.567,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cartbal/auc,"""0.5674193993056977"""
+line 150,betes&learner=lr&tune=tuned&n=500&method=cartbal/auc|f3}} | ,9.6,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cartbal/ppv80,"""0.0955231280301737"""
+line 150,tes&learner=lr&tune=tuned&n=500&method=cartbal/ppv80|p1}} | ,1.61,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cartbal/slope_median,"""1.610446021845183"""
+line 150,rner=lr&tune=tuned&n=500&method=cartbal/slope_median|f2}} | ,48.4,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cartbal/mean_pred,"""0.48425408257824776"""
+line 150,learner=lr&tune=tuned&n=500&method=cartbal/mean_pred|p1}} | ,9.2,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cartbal/mean_pred_c,"""0.09162597749710681"""
+line 150,arner=lr&tune=tuned&n=500&method=cartbal/mean_pred_c|p1}} | ,0.299,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=cartbal/logloss_c,"""0.29891791461746753"""
+line 151,cartbal/logloss_c|f3}} | | Trees fitted to other patients | ,0.611,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=external5/auc,"""0.6105524470787668"""
+line 151,tes&learner=lr&tune=tuned&n=500&method=external5/auc|f3}} | ,10.2,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=external5/ppv80,"""0.10195627588896465"""
+line 151,s&learner=lr&tune=tuned&n=500&method=external5/ppv80|p1}} | ,1.20,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=external5/slope_median,"""1.2033971238313077"""
+line 151,er=lr&tune=tuned&n=500&method=external5/slope_median|f2}} | ,9.1,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=external5/mean_pred,"""0.09138064477632821"""
+line 151,arner=lr&tune=tuned&n=500&method=external5/mean_pred|p1}} | ,9.2,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=external5/mean_pred_c,"""0.0918573261757166"""
+line 151,ner=lr&tune=tuned&n=500&method=external5/mean_pred_c|p1}} | ,0.295,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=external5/logloss_c,"""0.2948395951553747"""
+line 152,od=external5/logloss_c|f3}} | | 500 further real patients | ,0.592,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=fresh1/auc,"""0.5917811071481165"""
+line 152,abetes&learner=lr&tune=tuned&n=500&method=fresh1/auc|f3}} | ,10.0,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=fresh1/ppv80,"""0.09969693507622793"""
+line 152,etes&learner=lr&tune=tuned&n=500&method=fresh1/ppv80|p1}} | ,1.54,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=fresh1/slope_median,"""1.5437659502358811"""
+line 152,arner=lr&tune=tuned&n=500&method=fresh1/slope_median|f2}} | ,8.9,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=fresh1/mean_pred,"""0.08941353297015037"""
+line 152,&learner=lr&tune=tuned&n=500&method=fresh1/mean_pred|p1}} | ,9.1,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=fresh1/mean_pred_c,"""0.09073754434252171"""
+line 152,earner=lr&tune=tuned&n=500&method=fresh1/mean_pred_c|p1}} | ,0.297,05_Results/performance,dataset=diabetes&learner=lr&tune=tuned&n=500&method=fresh1/logloss_c,"""0.29723875292983826"""
+line 158,nthetic data looked useful: at *n* = 500 the gain was worth ,142,05_Results/summary,default500/icu_lr/synthetic/extra,142.40766177391345
+line 158,he gain was worth # and ,128,05_Results/summary,default500/diabetes_lr/synthetic/extra,127.78932347706234
+line 158,"dels. Tuning the penalty, with no synthetic data, was worth ",174,05_Results/summary,default500/icu_lr/tuning/extra,174.34805026872175
+line 158,"etic data, was worth # and ",373,05_Results/summary,default500/diabetes_lr/tuning/extra,372.70633552295885
+line 164,arent gain in boosted models of readmission would have been ,0.021,05_Results/results,selection/diabetes/gb_500/best_on_test/diff,0.02052646118135857
+line 164,"tes/gb_500/best_on_test/diff|f3}} at *n* = 500, positive in ",90,05_Results/results,selection/diabetes/gb_500/best_on_test/positive,0.9
+line 164,idation among the same methods and the real-only model gave ,−0.000,05_Results/results,selection/diabetes/gb_500/chosen_by_cv/diff,-0.000193287658172836
+line 164,ve # (95% CI ,−0.006 to 0.005,05_Results/results,selection/diabetes/gb_500/chosen_by_cv/ci,"[-0.005729076397295991, 0.00502842525913486]"
+line 164,"logistic models of readmission, choice on the test set gave ",+0.009,05_Results/results,selection/diabetes/lr_500/best_on_test/diff,0.009058385041485513
+line 164,r_500/best_on_test/diff|s3}} and choice by cross-validation ,−0.014,05_Results/results,selection/diabetes/lr_500/chosen_by_cv/diff,-0.01355551709219734
+line 168,"ct AUROC bootstrap with 200 replicates, differed by at most ",20,05_Results/summary,independent_max_limit_diff,20.296976489303006
+line 168,". With its own generator and folds, it found equivalents of ",31,05_Results/independent,C/icu/extra,31.03776816117329
+line 168,"ds, it found equivalents of # (death) and ",−32,05_Results/independent,C/diabetes/extra,-32.45107127321535
+line 168,"} (readmission) for logistic regression at full weight, and ",167,05_Results/independent,C/icu/weighted_extra,166.98720467487658
+line 168,"ession at full weight, and # and ",43,05_Results/independent,C/diabetes/weighted_extra,43.136394219098406
+line 168,}} and # at weight 0.1. All ,27,05_Results/known,cases,27

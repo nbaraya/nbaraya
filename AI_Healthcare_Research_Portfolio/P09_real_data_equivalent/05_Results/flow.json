@@ -1,0 +1,27 @@
+{
+ "diabetes": {
+  "encounters": 101766,
+  "patients": 71518,
+  "died_or_hospice": 1545,
+  "analysed": 69973,
+  "columns": 22,
+  "design_columns": 54,
+  "test": 20000,
+  "test_events": 1773,
+  "pool": 49973,
+  "pool_events": 4504,
+  "event_rate": 0.08970602946850928
+ },
+ "icu": {
+  "records": 12000,
+  "patients": 12000,
+  "analysed": 12000,
+  "columns": 34,
+  "design_columns": 36,
+  "test": 4000,
+  "test_events": 585,
+  "pool": 8000,
+  "pool_events": 1122,
+  "event_rate": 0.14225
+ }
+}
