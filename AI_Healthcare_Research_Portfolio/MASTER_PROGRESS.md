@@ -1,5 +1,5 @@
 # Master progress
-Updated 2026-12-28 20:19 UTC. Regenerate with `python shared/build_master.py` after editing `shared/status.json`.
+Updated 2026-12-28 22:05 UTC. Regenerate with `python shared/build_master.py` after editing `shared/status.json`.
 
 **Summary:** 12 AWAITING AUTHOR REVIEW; 4 BLOCKED; 3 RETIRED; 1 MERGED. No manuscript is submission-ready. Every drafted paper needs the author's own verification first.
 
@@ -43,3 +43,4 @@ Updated 2026-12-28 20:19 UTC. Regenerate with `python shared/build_master.py` af
 - 2026-12-28 17:03 UTC: P06 retired after novelty check and trial run
 - 2026-12-28 20:15 UTC: clean single-command reruns of all first 11 drafts finished; no published number changed
 - 2026-12-28 20:20 UTC: P10 completed to draft
+- 2026-12-28 22:05 UTC: P10 reran identically from a clean copy; all 12 drafts now rerun with one command

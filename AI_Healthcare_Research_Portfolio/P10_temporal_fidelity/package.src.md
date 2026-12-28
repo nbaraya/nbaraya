@@ -56,7 +56,7 @@ Needs pandoc for the documents, internet access for the first step, about 1 GB o
 
 `summarise.py` turns these into `real.csv`, `known.csv`, `diagnostics.csv` and `summary.json`; `figures.py` draws the figures.
 
-**Limits.** The parts were run separately, not as one command from an empty folder. After the copula was corrected, its rows in `real_primary.csv.gz` were replaced by a rerun with the same seeds; an unaffected cell was confirmed to reproduce. Neural generators may differ slightly on other hardware.
+**Limits.** `JOBS=4 sh run_all.sh` was run as a single command on 2026-12-28 from a fresh copy with a newly installed environment and the saved results deleted, including the download. Every result value matched (relative tolerance 1e-6), and the manuscript text was identical. It ran on the same computer, by the same AI system. The original analysis was run in parts. After the copula was corrected, its rows in `real_primary.csv.gz` were replaced by a rerun with the same seeds; an unaffected cell was confirmed to reproduce. Neural generators may differ slightly on other hardware.
 === VALIDATION_REPORT.md
 # Validation report
 **Who checked.** The same AI system that did the study, with a separately written program (`06_Validation/verify.py`). This is not verification by a second person, nor by a separate agent.
