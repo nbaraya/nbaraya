@@ -1,0 +1,52 @@
+{
+ "examined_adults": 5265,
+ "complete": 4671,
+ "occupied_cells": 1136,
+ "cells": 9216,
+ "weighted_prevalence": {
+  "female": 0.5159917988921143,
+  "smoker": 0.17242113856932367,
+  "htn": 0.19195476519133434,
+  "dm": 0.10091177922262044,
+  "macro": 0.016181405733177997
+ },
+ "obese": 0.43038242343428695,
+ "files": [
+  {
+   "file": "DEMO_J.XPT",
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/DEMO_J.XPT",
+   "bytes": 3412720,
+   "sha256": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec"
+  },
+  {
+   "file": "GHB_J.XPT",
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/GHB_J.XPT",
+   "bytes": 103520,
+   "sha256": "35f07094573a0061a03ed609a5a363b34eb1b1c7065d1623b43d72e132a8a654"
+  },
+  {
+   "file": "BMX_J.XPT",
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BMX_J.XPT",
+   "bytes": 1466000,
+   "sha256": "8d675e42d8826ac98714b2c3dd4c5138a5e353fb4424f7eff5e6db4a01ce838a"
+  },
+  {
+   "file": "BPX_J.XPT",
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/BPX_J.XPT",
+   "bytes": 1466000,
+   "sha256": "f98f1d9a4c18173e715c749b4294f6f1525140d5ad5751316bb17cc038fb3423"
+  },
+  {
+   "file": "SMQ_J.XPT",
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/SMQ_J.XPT",
+   "bytes": 2305600,
+   "sha256": "73c3708e540cbf520a566508aa629c3e4ba53cad77dae9388ca36384646455f4"
+  },
+  {
+   "file": "ALB_CR_J.XPT",
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/ALB_CR_J.XPT",
+   "bytes": 509760,
+   "sha256": "0017a7b8d87d29009923e22300b4ec393b06c9bbf6147eb6b2d777aca605bcbf"
+  }
+ ]
+}
