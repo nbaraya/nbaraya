@@ -79,7 +79,7 @@ with zipfile.ZipFile(z,"w",zipfile.ZIP_DEFLATED) as Z:
     for r,d,f in os.walk(p):
         d[:]=[x for x in d if x not in("__pycache__","raw","work")]
         for x in sorted(f):
-            if not x.endswith((".pkl",".pyc")): q=os.path.join(r,x); Z.write(q,os.path.relpath(q,os.path.dirname(p)))
+            if not x.endswith((".pkl",".pyc",".jsonl.xz")): q=os.path.join(r,x); Z.write(q,os.path.relpath(q,os.path.dirname(p)))
     for x in ("build_manuscript.py","build_package.py","refs.py","requirements.lock"): Z.write(f"{here}/{x}",f"shared/{x}")
 req=["README.md","PROJECT_STATUS.md","NOVELTY_ASSESSMENT.md","PROTOCOL.md","DATA_PROVENANCE.md","STATISTICAL_ANALYSIS_PLAN.md","REPRODUCIBILITY_GUIDE.md","VALIDATION_REPORT.md","NUMERICAL_AUDIT.csv","AUTHOR_REVIEW_CHECKLIST.md","AI_USE_LOG.md","AUTHOR_BRIEF.md","requirements.txt","run_all.sh","11_Submission/cover_letter.md","11_Submission/reporting_checklist.md","09_Manuscript/manuscript.docx","12_Peer_Review/internal_review.md","10_Supplement/supplement.md","01_Literature/comparison_table.csv"]
 print(name,"tables",n,"zip MB",round(os.path.getsize(z)/1e6,2),"MISSING:",[x for x in req if not os.path.exists(f"{p}/{x}")])
