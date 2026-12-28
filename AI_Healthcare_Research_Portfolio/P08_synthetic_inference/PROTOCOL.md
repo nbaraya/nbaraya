@@ -7,7 +7,7 @@ NHANES prevalences and the true value of every contrast (a property of the popul
 ## Question
 A health dataset of n real people is used to train a generator, which is then asked for 1 to 1,000 synthetic records per real person. How much of the resulting false certainty is repaired by a correction any analyst can apply knowing only n, how much is not, and can one extra number published by the data custodian close the gap for analyses the custodian did not anticipate?
 
-The basic failure and the ratio correction are already known (Raab, Nowok and Dibben 2016/2018; Decruyenaere et al. 2024) and are not claimed as findings. See `01_Literature/NOVELTY_ASSESSMENT.md`.
+The basic failure and the ratio correction are already known (Raab, Nowok and Dibben 2016/2018; Decruyenaere et al. 2024) and are not claimed as findings. See `01_Literature/novelty_at_protocol_stage.md`.
 
 ## Superpopulation (fixed truth)
 Survey-weighted joint distribution of nine categorised variables in NHANES 2017-2018 examined adults aged >=20 with complete data (n = 4,671): sex, age (4), race/ethnicity (4), education (3), BMI class (3), current smoking, measured blood pressure >=140/90, HbA1c >=6.5%, urine albumin-creatinine ratio >=300 mg/g. Crossed with an independent fair-coin "arm", which gives exact null contrasts. 9,216 cells. Real samples are independent draws from it. The survey's clusters are not simulated, so inference is to this superpopulation, not to the US.
@@ -48,3 +48,9 @@ Undefined estimates (empty comparison group) count as non-coverage and are repor
 
 ## Known limitations
 One population, categorical variables, no deep generator, no differential privacy, no survey clustering, risk differences only. Releasing d2 discloses a function of the real data; privacy of that release is not evaluated.
+
+## Deviations and addenda
+- **2026-12-28 02:55 UTC, reduced replicates (compute limit).** The adversarial-forest run at n = 1,000 was stopped by the job time limit before anything was saved, so none of its results had been seen. It was rerun with the same seed and 1,000 replicates, but multiple synthesis in 200 (planned 500) and the pipeline bootstrap in 100 (planned 250) of them. These two comparisons for that generator are imprecise. The primary analysis is unaffected.
+- **2026-12-28, post hoc analyses** (`04_Code/posthoc.py`), added after the main results were seen, to answer objections: (a) the label recalculated from the 24 subgroup contrasts themselves, own term left out; (b) a check of each requested contrast by the custodian, passing if the generator-implied value lies within half a real standard error of the real estimate; (c) how often the generator-implied primary contrast was close to zero.
+- **2026-12-28, verification.** A second end-to-end script for the two main failures (`verify_failures.py`) was added after the results were seen. On its first run both coverage comparisons agreed but the overall flag read "failed", because the known population value was compared, at a tolerance of 1e-9, with a table rounded to six decimals. The tolerance was changed to 1e-6 and the script rerun.
+- **Hypotheses.** H1 supported. H2 (the ratio correction fails under CART) was wrong.

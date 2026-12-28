@@ -1,7 +1,7 @@
 # Master progress
-Updated 2026-12-28 03:12 UTC. Regenerate with `python shared/build_master.py` after editing `shared/status.json`.
+Updated 2026-12-28 03:45 UTC. Regenerate with `python shared/build_master.py` after editing `shared/status.json`.
 
-**Summary:** 8 AWAITING AUTHOR REVIEW; 4 BLOCKED; 3 ANALYSIS RUNNING; 2 RETIRED; 2 NOT STARTED; 1 MERGED. No manuscript is submission-ready. Every drafted paper needs the author's own verification first.
+**Summary:** 9 AWAITING AUTHOR REVIEW; 4 BLOCKED; 2 RETIRED; 2 NOT STARTED; 2 ANALYSIS RUNNING; 1 MERGED. No manuscript is submission-ready. Every drafted paper needs the author's own verification first.
 
 | Project | Title | Status | Main result or reason | Next action |
 |---|---|---|---|---|
@@ -12,7 +12,7 @@ Updated 2026-12-28 03:12 UTC. Regenerate with `python shared/build_master.py` af
 | P05 | Recovery after sensor interruption | AWAITING AUTHOR REVIEW | After a 60-minute sensor outage, interpolating once the sensor returned made 30-minute forecasts reliable again in 5 minutes; waiting for a full window was worse once missing forecasts were counted (difference 1.03 mg/dL-hours) | Author review |
 | P06 | Phenotype discordance, FHIR vs CSV | NOT STARTED | Low priority: findings might describe only Synthea's exporters | Decide whether it is worth doing |
 | P07 | Test suites for quality-measure software | AWAITING AUTHOR REVIEW | Constructed patients found 97% of systematic and 92% of realistic faults; equal numbers of random patients 51% and 25% | Author review |
-| P08 | Inference from enlarged synthetic datasets | ANALYSIS RUNNING | Protocol committed; simulation in progress | Finish |
+| P08 | Inference from enlarged synthetic datasets | AWAITING AUTHOR REVIEW | With 1,000 synthetic records per real person, ordinary 95% intervals held the truth 5% of the time; correcting for the real sample size restored 94%, unless the generator had lost the association (22%) | Author review |
 | P09 | Real-data equivalent of synthetic examples | ANALYSIS RUNNING | Protocol committed; main run in progress | Finish |
 | P10 | Temporal fidelity of synthetic NHANES | NOT STARTED | Low priority: crowded field; survey-weighted contrasts are the only distinct part | Decide whether it is worth doing |
 | P11 | Transportability of alert suppression | MERGED | Combined with P12: same data, model and simulator | See P12 |
@@ -36,3 +36,4 @@ Updated 2026-12-28 03:12 UTC. Regenerate with `python shared/build_master.py` af
 - 2026-12-28 02:50 UTC: P13 completed to draft; post hoc remedy did not solve the main failure
 - 2026-12-28 03:00 UTC: P12 completed to draft. Lapse: the protocols of P02, P05, P12 and P20 were committed only after some results existed; their order rests on file records, and each paper must say so
 - 2026-12-28 03:12 UTC: P05 completed to draft; P15 started
+- 2026-12-28 03:45 UTC: P08 completed to draft

@@ -1,0 +1,9 @@
+Generator,Comparison,Untreated,Ratio,Label,"Combining rule, Raghunathan",Bootstrap
+Sequential trees,Primary,5.0,94.1,95.9,95.6,95.8
+,Subgroups,5.2,95.1,96.5,96.8,96.0
+Logistic regression,Primary,4.2,96.1,96.3,96.1,95.9
+,Subgroups,6.8,96.8,96.9,87.3,85.2
+Chow-Liu tree,Primary,0.4,21.6,35.6,59.3,41.6
+,Subgroups,1.1,76.0,97.9,30.3,24.4
+Adversarial forest,Primary,4.3,95.2,95.8,97.5,93.0
+,Subgroups,5.9,97.9,98.4,94.1,93.9

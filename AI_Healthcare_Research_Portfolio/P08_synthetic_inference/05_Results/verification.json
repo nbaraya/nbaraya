@@ -1,0 +1,127 @@
+{
+ "all_passed": true,
+ "passed": 20,
+ "total": 20,
+ "checks": [
+  {
+   "check": "population truth, primary contrast",
+   "passed": true,
+   "recomputed": 0.08145857788359195,
+   "reported": 0.08145857788359197,
+   "persons": 4671
+  },
+  {
+   "check": "end-to-end replication naive_1",
+   "passed": true,
+   "independent": 0.839,
+   "reported": 0.8244,
+   "z": 1.05,
+   "reps": 1000
+  },
+  {
+   "check": "end-to-end replication ratio_1",
+   "passed": true,
+   "independent": 0.953,
+   "reported": 0.948,
+   "z": 0.62,
+   "reps": 1000
+  },
+  {
+   "check": "end-to-end replication naive_100",
+   "passed": true,
+   "independent": 0.154,
+   "reported": 0.1584,
+   "z": -0.32,
+   "reps": 1000
+  },
+  {
+   "check": "end-to-end replication ratio_100",
+   "passed": true,
+   "independent": 0.943,
+   "reported": 0.9416,
+   "z": 0.16,
+   "reps": 1000
+  },
+  {
+   "check": "end-to-end replication real",
+   "passed": true,
+   "independent": 0.956,
+   "reported": 0.9484,
+   "z": 0.97,
+   "reps": 1000
+  },
+  {
+   "check": "end-to-end replication bias, r=100",
+   "passed": true,
+   "independent": -0.001442455962221506,
+   "reported": -0.0005550134735445994
+  },
+  {
+   "check": "loop re-scoring of primary-contrast coverage, 4 generators",
+   "passed": true,
+   "max_abs_difference": 0
+  },
+  {
+   "check": "saturated generator n=500: naive coverage equals theory at r=1000",
+   "passed": true,
+   "theory": 0.0493970915281261,
+   "observed": 0.043
+  },
+  {
+   "check": "saturated generator n=500: ratio correction nominal",
+   "passed": true,
+   "observed": 0.947
+  },
+  {
+   "check": "saturated generator n=1000: naive coverage equals theory at r=1000",
+   "passed": true,
+   "theory": 0.0493970915281261,
+   "observed": 0.048
+  },
+  {
+   "check": "saturated generator n=1000: ratio correction nominal",
+   "passed": true,
+   "observed": 0.956
+  },
+  {
+   "check": "saturated generator n=5000: naive coverage equals theory at r=1000",
+   "passed": true,
+   "theory": 0.0493970915281261,
+   "observed": 0.046
+  },
+  {
+   "check": "saturated generator n=5000: ratio correction nominal",
+   "passed": true,
+   "observed": 0.942
+  },
+  {
+   "check": "saturated generator reproduces the real estimate exactly (label = 0)",
+   "passed": true
+  },
+  {
+   "check": "MSE = generator variance + bias^2 + synthesis noise (CART, r=1000)",
+   "passed": true,
+   "ratio": 0.9995472984089542
+  },
+  {
+   "check": "broken: generator halves every association -> ratio correction must fail",
+   "passed": true,
+   "coverage": 0.4368
+  },
+  {
+   "check": "broken: same generator -> label must exceed 0.25",
+   "passed": true,
+   "d2": 1.8219648283536305
+  },
+  {
+   "check": "broken: analyst told n is 4x too large -> undercoverage",
+   "passed": true,
+   "coverage": 0.698
+  },
+  {
+   "check": "broken: wrong truth (0) -> coverage collapses",
+   "passed": true,
+   "coverage": 0.006
+  }
+ ]
+}

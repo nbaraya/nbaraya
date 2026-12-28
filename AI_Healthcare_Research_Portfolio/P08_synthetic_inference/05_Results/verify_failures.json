@@ -1,0 +1,24 @@
+[
+ {
+  "check": "Chow-Liu, primary contrast",
+  "truth": 0.08145857788359195,
+  "truth_reported": 0.081459,
+  "independent_coverage": 0.21333333333333335,
+  "reported_coverage": 0.216,
+  "independent_bias": -0.05781234407417746,
+  "reported_bias": -0.057749,
+  "reps": 300,
+  "passed": true
+ },
+ {
+  "check": "Logistic, hypertension by obesity under 50",
+  "truth": 0.06302177962352722,
+  "truth_reported": 0.063022,
+  "independent_coverage": 0.023333333333333334,
+  "reported_coverage": 0.02,
+  "independent_bias": -0.035000145369515186,
+  "reported_bias": -0.035112,
+  "reps": 300,
+  "passed": true
+ }
+]

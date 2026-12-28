@@ -1,0 +1,12 @@
+# What you need to check yourself
+- [ ] Read the manuscript in full and be able to explain Table 3.
+- [ ] Work through one correction by hand: 1,000 real people, 100,000 synthetic records, so multiply the standard error by √101, about 10.
+- [ ] Read Raab 2018 and Decruyenaere 2023 in full. Confirm that the paper credits them correctly.
+- [ ] Read Tan and Zrnic 2026 and El Emam 2024, the next closest.
+- [ ] Repeat the literature search in at least one medical and one statistical database.
+- [ ] Ask a statistician to review the label formula and `04_Code/generators.py`.
+- [ ] Run `sh run_all.sh` once.
+- [ ] Trace ten numbers through `NUMERICAL_AUDIT.csv`.
+- [ ] Check every reference against its DOI or arXiv page, and whether preprints have since been published.
+- [ ] Complete funding, interests, contributions, ethics determination, ORCID and code link.
+- [ ] Check the target journal's current rules, including those on AI use.

@@ -20,7 +20,7 @@ rec = pd.DataFrame(dict(female=(D.RIAGENDR == 2) * 1, age=np.select([D.RIDAGEYR 
 def wrd(y, x): return np.average(y[x], weights=w[x]) - np.average(y[~x], weights=w[~x])
 truth = wrd((rec.dm == 1).values, (rec.bmi == 2).values)
 check("population truth, primary contrast", abs(truth - RES["primary"]["truth"]) < 1e-10, recomputed=truth, reported=RES["primary"]["truth"], persons=len(rec))
-tr = wrd((rec.macro == 1).values, (rec.dm == 1).values); z0 = np.load(f"{runs}/cart_1000.npz")
+tr = wrd((rec.macro == 1).values, (rec.dm == 1).values); z0 = dict(np.load(f"{runs}/cart_1000.npz"))
 A = rec.values
 
 # ---- 2. independent end-to-end replication: hand-written CART on records, materialised synthetic people
@@ -69,7 +69,7 @@ kp = names.index("dm|obese"); panel = [i for i, r in enumerate(names) if "@" not
 assert len(panel) == 22
 worst = 0
 for g in ("cart", "logit", "chowliu", "arf"):
-    z = np.load(f"{runs}/{g}_1000.npz"); th = z["truth"]; R = [1, 5, 10, 100, 1000]; tab = {}
+    z = dict(np.load(f"{runs}/{g}_1000.npz")); th = z["truth"]; R = [1, 5, 10, 100, 1000]; tab = {}
     for rr in range(len(z["syn_e"])):
         gp = [((z["gen_e"][rr, k] - z["real_e"][rr, k])**2 / (z["real_v"][rr, k] / 1000)) if z["real_v"][rr, k] > 0 else None for k in panel] if rr < 1000 else None
         if rr >= 1000 and g != "cart": break
@@ -91,8 +91,8 @@ for n_ in ("500", "1000", "5000"):
     k = s[n_]; exp = 2 * Phi(1.96 / math.sqrt(1001)) - 1
     check(f"saturated generator n={n_}: naive coverage equals theory at r=1000", abs(k["naive"]["coverage"] - exp) < 3 * math.sqrt(exp * (1 - exp) / 1000), theory=exp, observed=k["naive"]["coverage"])
     check(f"saturated generator n={n_}: ratio correction nominal", abs(k["ratio"]["coverage"] - .95) < 3 * math.sqrt(.95 * .05 / 1000) + .005, observed=k["ratio"]["coverage"])
-z = np.load(f"{runs}/saturated_1000.npz"); check("saturated generator reproduces the real estimate exactly (label = 0)", np.nanmax(abs(z["gen_e"] - z["real_e"])) < 1e-6)
-z = np.load(f"{runs}/cart_1000.npz"); e = z["syn_e"][:, 4, kp] - th[kp]
+z = dict(np.load(f"{runs}/saturated_1000.npz")); check("saturated generator reproduces the real estimate exactly (label = 0)", np.nanmax(abs(z["gen_e"] - z["real_e"])) < 1e-6)
+z = dict(np.load(f"{runs}/cart_1000.npz")); e = z["syn_e"][:, 4, kp] - th[kp]
 lhs = (e**2).mean(); rhs = z["gen_e"][:, kp].var() + (z["gen_e"][:, kp].mean() - th[kp])**2 + (z["syn_v"][:, 4, kp] / 1e6).mean()
 check("MSE = generator variance + bias^2 + synthesis noise (CART, r=1000)", abs(lhs / rhs - 1) < .02, ratio=lhs / rhs)
 
@@ -100,7 +100,7 @@ check("MSE = generator variance + bias^2 + synthesis noise (CART, r=1000)", abs(
 b = th[kp] * .5; ge = z["real_e"][:, kp] * .5; V = z["real_v"][:, kp]; cov = (abs(ge - th[kp]) <= 1.96 * np.sqrt(V / 1000)).mean()
 check("broken: generator halves every association -> ratio correction must fail", cov < .7, coverage=cov)
 gz = (.5 * z["real_e"][:, panel] - z["real_e"][:, panel])**2 / (z["real_v"][:, panel] / 1000); check("broken: same generator -> label must exceed 0.25", np.nanmean(gz) > .25, d2=float(np.nanmean(gz)))
-sz = np.load(f"{runs}/saturated_1000.npz"); e = abs(sz["syn_e"][:, 3, kp] - th[kp]); v = sz["syn_v"][:, 3, kp] / 1e5
+sz = dict(np.load(f"{runs}/saturated_1000.npz")); e = abs(sz["syn_e"][:, 3, kp] - th[kp]); v = sz["syn_v"][:, 3, kp] / 1e5
 c4 = (e <= 1.96 * np.sqrt(v * (1 + 100 / 4))).mean(); check("broken: analyst told n is 4x too large -> undercoverage", c4 < .75, coverage=c4)
 c0 = (abs(sz["syn_e"][:, 3, kp] - 0) <= 1.96 * np.sqrt(v * 101)).mean(); check("broken: wrong truth (0) -> coverage collapses", c0 < .3, coverage=c0)
 json.dump(dict(all_passed=all(c["passed"] for c in checks), passed=sum(c["passed"] for c in checks), total=len(checks), checks=checks), open(outf, "w"), indent=1, default=float)

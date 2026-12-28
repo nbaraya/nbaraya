@@ -10,6 +10,6 @@ run $1 $2 $3 chowliu 1000 1000 10 1000 100 1000
 for g in cart logit chowliu; do for n in 500 5000; do run $1 $2 $3 $g $n 1000 10 1000 0 0; done; done
 run $1 $2 $3 arf 500 1000 0 0 0 0
 run $1 $2 $3 arf 5000 1000 0 0 0 0
-run $1 $2 $3 arf 1000 1000 10 500 50 250
-$1 numeric_sensitivity.py $2 $3 1000 1000 $S
+run $1 $2 $3 arf 1000 1000 10 200 50 100
+[ -f "$3/numeric_1000.npz" ] || $1 numeric_sensitivity.py $2 $3 1000 1000 $S
 echo ALLDONE

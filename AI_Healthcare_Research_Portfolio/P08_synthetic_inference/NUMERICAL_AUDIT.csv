@@ -1,0 +1,237 @@
+location,context,reported,source_file,source_path,raw_value
+line 19,peline bootstrap. **Results.** Untreated coverage fell from ,82.4,05_Results/derived,primary/cart/1000/naive/1/est,0.8244
+line 19,ary/cart/1000/naive/1/est|p1}}% at one record per person to ,5.0,05_Results/derived,primary/cart/1000/naive/1000/est,0.05
+line 19,er person to #% (95% CI ,4.2 to 5.9,05_Results/derived,primary/cart/1000/naive/1000/ci,"[0.042126, 0.059255]"
+line 19,"00/ci|p1}}) at 1,000. Ratio-corrected coverage at 1,000 was ",94.1,05_Results/derived,primary/cart/1000/ratio/1000/est,0.9408
+line 19,"verage at 1,000 was #% (",93.1 to 94.9,05_Results/derived,primary/cart/1000/ratio/1000/ci,"[0.930855, 0.949392]"
+line 19,"With a generator that often dropped the association, it was ",21.6,05_Results/derived,primary/chowliu/1000/ratio/1000/est,0.216
+line 19,"howliu/1000/ratio/1000/est|p1}}%, and the bootstrap reached ",41.6,05_Results/derived,primary/chowliu/1000/boot/1000/est,0.416
+line 19," it always indicated safety, yet subgroup coverage averaged ",82.0,05_Results/derived,family/logit/5000/label/subgroup/mean,0.820208
+line 19,"e averaged #%, and ",10,05_Results/derived,family/logit/5000/label/subgroup/below90,10
+line 19,"|p1}}%, and # of ",24,05_Results/derived,family/logit/5000/label/subgroup/contrasts,24
+line 54,eople with obesity minus people without; its true value was ,8.1,05_Results/results,primary/truth,0.08145857788359197
+line 80,## Results ### Primary outcome Untreated coverage fell from ,82.4,05_Results/derived,primary/cart/1000/naive/1/est,0.8244
+line 80,ve/1/est|p1}}% with one synthetic record per real person to ,5.0,05_Results/derived,primary/cart/1000/naive/1000/est,0.05
+line 80,al person to #% (95% CI ,4.2 to 5.9,05_Results/derived,primary/cart/1000/naive/1000/ci,"[0.042126, 0.059255]"
+line 80," 1,000 (Table 1, Figure 1). The untreated interval was then ",3.2,05_Results/derived,naive_width_fraction,0.0316477512096105
+line 82,the real sample. The ratio correction kept coverage between ,93.6,05_Results/derived,primary/cart/1000/ratio/10/est,0.936
+line 82,t coverage between #% and ,94.8,05_Results/derived,primary/cart/1000/ratio/1/est,0.948
+line 82,"cart/1000/ratio/1/est|p1}}% at every ratio. At 1,000 it was ",94.1,05_Results/derived,primary/cart/1000/ratio/1000/est,0.9408
+line 82,"io. At 1,000 it was #% (",93.1 to 94.9,05_Results/derived,primary/cart/1000/ratio/1000/ci,"[0.930855, 0.949392]"
+line 82,"ction that it would fail was wrong. Nearly all of the loss, ",89.9,05_Results/derived,decomp/cart/1000/1000/variance_shortfall,0.8987999999999999
+line 82,"tage points, came from the standard error; bias contributed ",0.1,05_Results/derived,decomp/cart/1000/1000/bias_shortfall,0.0011999999999999789
+line 88," 1 | 10 | 100 | 1,000 | |---|---|---|---|---| | Untreated | ",82.4,05_Results/derived,primary/cart/1000/naive/1/est,0.8244
+line 88,|---|---| | Untreated | # (,80.9 to 83.9,05_Results/derived,primary/cart/1000/naive/1/ci,"[0.808991, 0.838814]"
+line 88,1000/naive/1/est|p1}} (#) | ,44.4,05_Results/derived,primary/cart/1000/naive/10/est,0.4436
+line 88,000/naive/1/ci|p1}}) | # (,42.4 to 46.3,05_Results/derived,primary/cart/1000/naive/10/ci,"[0.424226, 0.463147]"
+line 88,00/naive/10/est|p1}} (#) | ,15.8,05_Results/derived,primary/cart/1000/naive/100/est,0.1584
+line 88,0/naive/10/ci|p1}}) | # (,14.5 to 17.3,05_Results/derived,primary/cart/1000/naive/100/ci,"[0.144613, 0.173235]"
+line 88,/naive/100/est|p1}} (#) | ,5.0,05_Results/derived,primary/cart/1000/naive/1000/est,0.05
+line 88,naive/100/ci|p1}}) | # (,4.2 to 5.9,05_Results/derived,primary/cart/1000/naive/1000/ci,"[0.042126, 0.059255]"
+line 89,#) | | Ratio-corrected | ,94.8,05_Results/derived,primary/cart/1000/ratio/1/est,0.948
+line 89,) | | Ratio-corrected | # (,93.9 to 95.6,05_Results/derived,primary/cart/1000/ratio/1/ci,"[0.938589, 0.956037]"
+line 89,1000/ratio/1/est|p1}} (#) | ,93.6,05_Results/derived,primary/cart/1000/ratio/10/est,0.936
+line 89,000/ratio/1/ci|p1}}) | # (,92.6 to 94.5,05_Results/derived,primary/cart/1000/ratio/10/ci,"[0.925721, 0.944941]"
+line 89,00/ratio/10/est|p1}} (#) | ,94.2,05_Results/derived,primary/cart/1000/ratio/100/est,0.9416
+line 89,0/ratio/10/ci|p1}}) | # (,93.2 to 95.0,05_Results/derived,primary/cart/1000/ratio/100/ci,"[0.931712, 0.950133]"
+line 89,/ratio/100/est|p1}} (#) | ,94.1,05_Results/derived,primary/cart/1000/ratio/1000/est,0.9408
+line 89,ratio/100/ci|p1}}) | # (,93.1 to 94.9,05_Results/derived,primary/cart/1000/ratio/1000/ci,"[0.930855, 0.949392]"
+line 90,#) | | Label-corrected | ,96.0,05_Results/derived,primary/cart/1000/label/1/est,0.96
+line 90,) | | Label-corrected | # (,95.2 to 96.7,05_Results/derived,primary/cart/1000/label/1/ci,"[0.951586, 0.967002]"
+line 90,1000/label/1/est|p1}} (#) | ,95.6,05_Results/derived,primary/cart/1000/label/10/est,0.9556
+line 90,000/label/1/ci|p1}}) | # (,94.7 to 96.3,05_Results/derived,primary/cart/1000/label/10/ci,"[0.946802, 0.963]"
+line 90,00/label/10/est|p1}} (#) | ,96.0,05_Results/derived,primary/cart/1000/label/100/est,0.9604
+line 90,0/label/10/ci|p1}}) | # (,95.2 to 96.7,05_Results/derived,primary/cart/1000/label/100/ci,"[0.952022, 0.967365]"
+line 90,/label/100/est|p1}} (#) | ,95.9,05_Results/derived,primary/cart/1000/label/1000/est,0.9592
+line 90,label/100/ci|p1}}) | # (,95.1 to 96.6,05_Results/derived,primary/cart/1000/label/1000/ci,"[0.950715, 0.966276]"
+line 91,"/1000/label/1000/ci|p1}}) | | Combining rule, Raghunathan | ",99.5,05_Results/derived,primary/cart/1000/mi_Tf/1/est,0.9952
+line 91,"ing rule, Raghunathan | # (",99.2 to 99.7,05_Results/derived,primary/cart/1000/mi_Tf/1/ci,"[0.991628, 0.997252]"
+line 91,1000/mi_Tf/1/est|p1}} (#) | ,96.0,05_Results/derived,primary/cart/1000/mi_Tf/10/est,0.9604
+line 91,000/mi_Tf/1/ci|p1}}) | # (,95.2 to 96.7,05_Results/derived,primary/cart/1000/mi_Tf/10/ci,"[0.952022, 0.967365]"
+line 91,00/mi_Tf/10/est|p1}} (#) | ,95.7,05_Results/derived,primary/cart/1000/mi_Tf/100/est,0.9568
+line 91,0/mi_Tf/10/ci|p1}}) | # (,94.8 to 96.4,05_Results/derived,primary/cart/1000/mi_Tf/100/ci,"[0.948105, 0.964093]"
+line 91,/mi_Tf/100/est|p1}} (#) | ,95.6,05_Results/derived,primary/cart/1000/mi_Tf/1000/est,0.9556
+line 91,mi_Tf/100/ci|p1}}) | # (,94.7 to 96.3,05_Results/derived,primary/cart/1000/mi_Tf/1000/ci,"[0.946802, 0.963]"
+line 92,mary/cart/1000/mi_Tf/1000/ci|p1}}) | | Pipeline bootstrap | ,96.5,05_Results/derived,primary/cart/1000/boot/1/est,0.965
+line 92,| | Pipeline bootstrap | # (,95.2 to 97.5,05_Results/derived,primary/cart/1000/boot/1/ci,"[0.951713, 0.974728]"
+line 92,t/1000/boot/1/est|p1}} (#) | ,96.4,05_Results/derived,primary/cart/1000/boot/10/est,0.964
+line 92,/1000/boot/1/ci|p1}}) | # (,95.1 to 97.4,05_Results/derived,primary/cart/1000/boot/10/ci,"[0.950564, 0.973885]"
+line 92,1000/boot/10/est|p1}} (#) | ,96.1,05_Results/derived,primary/cart/1000/boot/100/est,0.961
+line 92,000/boot/10/ci|p1}}) | # (,94.7 to 97.1,05_Results/derived,primary/cart/1000/boot/100/ci,"[0.94713, 0.971341]"
+line 92,00/boot/100/est|p1}} (#) | ,95.8,05_Results/derived,primary/cart/1000/boot/1000/est,0.958
+line 92,0/boot/100/ci|p1}}) | # (,94.4 to 96.9,05_Results/derived,primary/cart/1000/boot/1000/ci,"[0.943715, 0.968779]"
+line 93,/cart/1000/boot/1000/ci|p1}}) | | Independent real people | ,94.7,05_Results/derived,primary/cart/1000/independent/1/est,0.9472
+line 93,ent real people | # (,93.8 to 95.5,05_Results/derived,primary/cart/1000/independent/1/ci,"[0.937727, 0.9553]"
+line 93,dent/1/est|p1}} (#) | ,95.0,05_Results/derived,primary/cart/1000/independent/10/est,0.9504
+line 93,ent/1/ci|p1}}) | # (,94.1 to 95.8,05_Results/derived,primary/cart/1000/independent/10/ci,"[0.941176, 0.958241]"
+line 93,nt/10/est|p1}} (#) | ,95.1,05_Results/derived,primary/cart/1000/independent/100/est,0.9512
+line 93,t/10/ci|p1}}) | # (,94.2 to 95.9,05_Results/derived,primary/cart/1000/independent/100/ci,"[0.94204, 0.958975]"
+line 93,/100/est|p1}} (#) | ,94.3,05_Results/derived,primary/cart/1000/independent/1000/est,0.9432
+line 93,100/ci|p1}}) | # (,93.3 to 95.2,05_Results/derived,primary/cart/1000/independent/1000/ci,"[0.933428, 0.951612]"
+line 94,/cart/1000/independent/1000/ci|p1}}) | | Real sample only | ,94.8,05_Results/derived,primary/cart/1000/real/1000/est,0.9484
+line 94, | Real sample only | # (,93.9 to 95.6,05_Results/derived,primary/cart/1000/real/1000/ci,"[0.93902, 0.956404]"
+line 100,ced on average only a fraction of the true difference (bias ,−5.8,05_Results/derived,primary/chowliu/1000/naive/1000/bias,-0.057771
+line 100,0/naive/1000/bias|d1}} percentage points against a truth of ,8.1,05_Results/results,primary/truth,0.08145857788359197
+line 100,"e points against a truth of #), because in ",74,05_Results/posthoc,selection/chowliu_1000/share_near_zero,0.736
+line 100,"ly absent (post hoc). Ratio-corrected coverage at 1,000 was ",21.6,05_Results/derived,primary/chowliu/1000/ratio/1000/est,0.216
+line 100,"age at 1,000 was #% (",19.2 to 24.3,05_Results/derived,primary/chowliu/1000/ratio/1000/ci,"[0.191607, 0.242567]"
+line 100,#). The label reached ,35.6,05_Results/derived,primary/chowliu/1000/label/1000/est,0.356
+line 100,"ed #%, the bootstrap ",41.6,05_Results/derived,primary/chowliu/1000/boot/1000/est,0.416
+line 100,ary/chowliu/1000/boot/1000/est|p1}}% and Raghunathan's rule ,59.3,05_Results/derived,primary/chowliu/1000/mi_Tf/1000/est,0.593
+line 100,u/1000/mi_Tf/1000/est|p1}}%. The conservative label reached ,91.9,05_Results/derived,primary/chowliu/1000/union/1000/est,0.919
+line 100,"u/1000/union/1000/est|p1}}% with 1,000 real people but only ",30.7,05_Results/derived,primary/chowliu/5000/union/1000/est,0.307
+line 100,"stic regression trained on 5,000 people, where the mean was ",89.1,05_Results/derived,family/logit/5000/union/subgroup/mean,0.891292
+line 100,y/logit/5000/union/subgroup/mean|p1}}% and the lowest value ,9.5,05_Results/derived,family/logit/5000/union/subgroup/min,0.095
+line 106,---|---|---|---|---|---|---| | Sequential trees | Primary | ,5.0,05_Results/derived,primary/cart/1000/naive/1000/est,0.05
+line 106,l trees | Primary | # | ,94.1,05_Results/derived,primary/cart/1000/ratio/1000/est,0.9408
+line 106,ive/1000/est|p1}} | # | ,95.9,05_Results/derived,primary/cart/1000/label/1000/est,0.9592
+line 106,tio/1000/est|p1}} | # | ,95.6,05_Results/derived,primary/cart/1000/mi_Tf/1000/est,0.9556
+line 106,bel/1000/est|p1}} | # | ,95.8,05_Results/derived,primary/cart/1000/boot/1000/est,0.958
+line 107,}} | # | | | Subgroups | ,5.2,05_Results/derived,family/cart/1000/naive/subgroup/mean,0.05215
+line 107,| | Subgroups | # | ,95.1,05_Results/derived,family/cart/1000/ratio/subgroup/mean,0.951383
+line 107,oup/mean|p1}} | # | ,96.5,05_Results/derived,family/cart/1000/label/subgroup/mean,0.96545
+line 107,oup/mean|p1}} | # | ,96.8,05_Results/derived,family/cart/1000/mi_Tf/subgroup/mean,0.968167
+line 107,oup/mean|p1}} | # | ,96.0,05_Results/derived,family/cart/1000/boot/subgroup/mean,0.959625
+line 108,boot/subgroup/mean|p1}} | | Logistic regression | Primary | ,4.2,05_Results/derived,primary/logit/1000/naive/1000/est,0.042
+line 108,ession | Primary | # | ,96.1,05_Results/derived,primary/logit/1000/ratio/1000/est,0.961
+line 108,ve/1000/est|p1}} | # | ,96.3,05_Results/derived,primary/logit/1000/label/1000/est,0.963
+line 108,io/1000/est|p1}} | # | ,96.1,05_Results/derived,primary/logit/1000/mi_Tf/1000/est,0.961
+line 108,el/1000/est|p1}} | # | ,95.9,05_Results/derived,primary/logit/1000/boot/1000/est,0.959
+line 109,} | # | | | Subgroups | ,6.8,05_Results/derived,family/logit/1000/naive/subgroup/mean,0.068208
+line 109, | Subgroups | # | ,96.8,05_Results/derived,family/logit/1000/ratio/subgroup/mean,0.967708
+line 109,up/mean|p1}} | # | ,96.9,05_Results/derived,family/logit/1000/label/subgroup/mean,0.968917
+line 109,up/mean|p1}} | # | ,87.3,05_Results/derived,family/logit/1000/mi_Tf/subgroup/mean,0.873375
+line 109,up/mean|p1}} | # | ,85.2,05_Results/derived,family/logit/1000/boot/subgroup/mean,0.851875
+line 110,/1000/boot/subgroup/mean|p1}} | | Chow-Liu tree | Primary | ,0.4,05_Results/derived,primary/chowliu/1000/naive/1000/est,0.004
+line 110,tree | Primary | # | ,21.6,05_Results/derived,primary/chowliu/1000/ratio/1000/est,0.216
+line 110,/1000/est|p1}} | # | ,35.6,05_Results/derived,primary/chowliu/1000/label/1000/est,0.356
+line 110,/1000/est|p1}} | # | ,59.3,05_Results/derived,primary/chowliu/1000/mi_Tf/1000/est,0.593
+line 110,/1000/est|p1}} | # | ,41.6,05_Results/derived,primary/chowliu/1000/boot/1000/est,0.416
+line 111,| # | | | Subgroups | ,1.1,05_Results/derived,family/chowliu/1000/naive/subgroup/mean,0.010833
+line 111, Subgroups | # | ,76.0,05_Results/derived,family/chowliu/1000/ratio/subgroup/mean,0.76
+line 111,/mean|p1}} | # | ,97.9,05_Results/derived,family/chowliu/1000/label/subgroup/mean,0.978917
+line 111,/mean|p1}} | # | ,30.3,05_Results/derived,family/chowliu/1000/mi_Tf/subgroup/mean,0.302625
+line 111,/mean|p1}} | # | ,24.4,05_Results/derived,family/chowliu/1000/boot/subgroup/mean,0.244292
+line 112,/boot/subgroup/mean|p1}} | | Adversarial forest | Primary | ,4.3,05_Results/derived,primary/arf/1000/naive/1000/est,0.043
+line 112,l forest | Primary | # | ,95.2,05_Results/derived,primary/arf/1000/ratio/1000/est,0.952
+line 112,aive/1000/est|p1}} | # | ,95.8,05_Results/derived,primary/arf/1000/label/1000/est,0.958
+line 112,atio/1000/est|p1}} | # | ,97.5,05_Results/derived,primary/arf/1000/mi_Tf/1000/est,0.975
+line 112,abel/1000/est|p1}} | # | ,93.0,05_Results/derived,primary/arf/1000/boot/1000/est,0.93
+line 113,1}} | # | | | Subgroups | ,5.9,05_Results/derived,family/arf/1000/naive/subgroup/mean,0.0585
+line 113, | | Subgroups | # | ,97.9,05_Results/derived,family/arf/1000/ratio/subgroup/mean,0.978833
+line 113,roup/mean|p1}} | # | ,98.4,05_Results/derived,family/arf/1000/label/subgroup/mean,0.984292
+line 113,roup/mean|p1}} | # | ,94.1,05_Results/derived,family/arf/1000/mi_Tf/subgroup/mean,0.941042
+line 113,roup/mean|p1}} | # | ,93.9,05_Results/derived,family/arf/1000/boot/subgroup/mean,0.939167
+line 115," one. Under logistic regression, mean subgroup coverage was ",96.8,05_Results/derived,family/logit/1000/ratio/subgroup/mean,0.967708
+line 115,000/ratio/subgroup/mean|p1}}% with the ratio correction but ,85.2,05_Results/derived,family/logit/1000/boot/subgroup/mean,0.851875
+line 115,an|p1}}% with the bootstrap; under the Chow-Liu tree it was ,76.0,05_Results/derived,family/chowliu/1000/ratio/subgroup/mean,0.76
+line 115,ee it was #% and ,24.4,05_Results/derived,family/chowliu/1000/boot/subgroup/mean,0.244292
+line 117,"r person, sequential trees carried the information of about ",932,05_Results/derived,neff/primary/cart/1000/1000/n_eff,932.4146897224254
+line 117,"the 1,000 real people. For the Chow-Liu tree the figure was ",80,05_Results/derived,neff/primary/chowliu/500/1000/n_eff,80.2486203143206
+line 117,"ree the figure was #, ",70,05_Results/derived,neff/primary/chowliu/1000/1000/n_eff,70.26286167128823
+line 117,"000/n_eff|i}}, # and ",92,05_Results/derived,neff/primary/chowliu/5000/1000/n_eff,91.96129968083065
+line 121,"e trained on 5,000 people, mean subgroup coverage rose from ",50.2,05_Results/derived,family/chowliu/5000/ratio/subgroup/mean,0.502042
+line 121, rose from #% to ,93.7,05_Results/derived,family/chowliu/5000/label/subgroup/mean,0.936917
+line 121,u/5000/label/subgroup/mean|p1}}%. The average hid failures: ,3,05_Results/derived,family/chowliu/5000/label/subgroup/below90,3
+line 121,"w90|i}} of 24 comparisons remained below 90%, the lowest at ",40.8,05_Results/derived,family/chowliu/5000/label/subgroup/min,0.408
+line 123," 5,000 people reproduced the two-variable panel closely (d² ",0.04,05_Results/derived,diag/logit/5000/subgroup/d2,0.039778
+line 123, rated safe in every repetition. Mean subgroup coverage was ,81.2,05_Results/derived,family/logit/5000/ratio/subgroup/mean,0.8125
+line 123,000/ratio/subgroup/mean|p1}}% with the ratio correction and ,82.0,05_Results/derived,family/logit/5000/label/subgroup/mean,0.820208
+line 123,. Hypertension by obesity in adults under 50 was covered in ,2.1,05_Results/derived,htn50/logit/5000/label/est,0.021
+line 129,---|---|---|---|---|---|---|---| | Sequential trees | 500 | ,0.22,05_Results/derived,diag/cart/500/subgroup/d2,0.223801
+line 129,| Sequential trees | 500 | # | ,68,05_Results/derived,diag/cart/500/subgroup/safe,0.675
+line 129,t/500/subgroup/d2|f2}} | # | ,95.3,05_Results/derived,family/cart/500/ratio/subgroup/mean,0.953458
+line 129,roup/safe|p0}} | # | ,97.0,05_Results/derived,family/cart/500/label/subgroup/mean,0.969958
+line 129,roup/mean|p1}} | # | ,0,05_Results/derived,family/cart/500/ratio/subgroup/below90,0
+line 129,up/mean|p1}} | # | ,0,05_Results/derived,family/cart/500/label/subgroup/below90,0
+line 130," | # | | | 1,000 | ",0.16,05_Results/derived,diag/cart/1000/subgroup/d2,0.164603
+line 130,"below90|i}} | | | 1,000 | # | ",91,05_Results/derived,diag/cart/1000/subgroup/safe,0.906
+line 130,1000/subgroup/d2|f2}} | # | ,95.1,05_Results/derived,family/cart/1000/ratio/subgroup/mean,0.951383
+line 130,oup/safe|p0}} | # | ,96.5,05_Results/derived,family/cart/1000/label/subgroup/mean,0.96545
+line 130,oup/mean|p1}} | # | ,0,05_Results/derived,family/cart/1000/ratio/subgroup/below90,0
+line 130,p/mean|p1}} | # | ,0,05_Results/derived,family/cart/1000/label/subgroup/below90,0
+line 131,"| # | | | 5,000 | ",0.06,05_Results/derived,diag/cart/5000/subgroup/d2,0.064922
+line 131,"below90|i}} | | | 5,000 | # | ",100,05_Results/derived,diag/cart/5000/subgroup/safe,0.998
+line 131,5000/subgroup/d2|f2}} | # | ,94.0,05_Results/derived,family/cart/5000/ratio/subgroup/mean,0.940208
+line 131,oup/safe|p0}} | # | ,94.8,05_Results/derived,family/cart/5000/label/subgroup/mean,0.947583
+line 131,oup/mean|p1}} | # | ,0,05_Results/derived,family/cart/5000/ratio/subgroup/below90,0
+line 131,p/mean|p1}} | # | ,0,05_Results/derived,family/cart/5000/label/subgroup/below90,0
+line 132,/label/subgroup/below90|i}} | | Logistic regression | 500 | ,0.02,05_Results/derived,diag/logit/500/subgroup/d2,0.017212
+line 132,gistic regression | 500 | # | ,100,05_Results/derived,diag/logit/500/subgroup/safe,1.0
+line 132,/500/subgroup/d2|f2}} | # | ,97.9,05_Results/derived,family/logit/500/ratio/subgroup/mean,0.979083
+line 132,oup/safe|p0}} | # | ,98.0,05_Results/derived,family/logit/500/label/subgroup/mean,0.98
+line 132,oup/mean|p1}} | # | ,0,05_Results/derived,family/logit/500/ratio/subgroup/below90,0
+line 132,p/mean|p1}} | # | ,0,05_Results/derived,family/logit/500/label/subgroup/below90,0
+line 133,"| # | | | 1,000 | ",0.02,05_Results/derived,diag/logit/1000/subgroup/d2,0.016839
+line 133,"elow90|i}} | | | 1,000 | # | ",100,05_Results/derived,diag/logit/1000/subgroup/safe,1.0
+line 133,000/subgroup/d2|f2}} | # | ,96.8,05_Results/derived,family/logit/1000/ratio/subgroup/mean,0.967708
+line 133,up/safe|p0}} | # | ,96.9,05_Results/derived,family/logit/1000/label/subgroup/mean,0.968917
+line 133,up/mean|p1}} | # | ,2,05_Results/derived,family/logit/1000/ratio/subgroup/below90,2
+line 133,/mean|p1}} | # | ,2,05_Results/derived,family/logit/1000/label/subgroup/below90,2
+line 134," # | | | 5,000 | ",0.04,05_Results/derived,diag/logit/5000/subgroup/d2,0.039778
+line 134,"elow90|i}} | | | 5,000 | # | ",100,05_Results/derived,diag/logit/5000/subgroup/safe,1.0
+line 134,000/subgroup/d2|f2}} | # | ,81.2,05_Results/derived,family/logit/5000/ratio/subgroup/mean,0.8125
+line 134,up/safe|p0}} | # | ,82.0,05_Results/derived,family/logit/5000/label/subgroup/mean,0.820208
+line 134,up/mean|p1}} | # | ,10,05_Results/derived,family/logit/5000/ratio/subgroup/below90,10
+line 134,/mean|p1}} | # | ,10,05_Results/derived,family/logit/5000/label/subgroup/below90,10
+line 135,t/5000/label/subgroup/below90|i}} | | Chow-Liu tree | 500 | ,1.77,05_Results/derived,diag/chowliu/500/subgroup/d2,1.773468
+line 135,| Chow-Liu tree | 500 | # | ,0,05_Results/derived,diag/chowliu/500/subgroup/safe,0.0
+line 135,00/subgroup/d2|f2}} | # | ,88.2,05_Results/derived,family/chowliu/500/ratio/subgroup/mean,0.881792
+line 135,p/safe|p0}} | # | ,99.4,05_Results/derived,family/chowliu/500/label/subgroup/mean,0.994125
+line 135,p/mean|p1}} | # | ,5,05_Results/derived,family/chowliu/500/ratio/subgroup/below90,5
+line 135,mean|p1}} | # | ,0,05_Results/derived,family/chowliu/500/label/subgroup/below90,0
+line 136,"# | | | 1,000 | ",3.08,05_Results/derived,diag/chowliu/1000/subgroup/d2,3.075402
+line 136,"ow90|i}} | | | 1,000 | # | ",0,05_Results/derived,diag/chowliu/1000/subgroup/safe,0.0
+line 136,0/subgroup/d2|f2}} | # | ,76.0,05_Results/derived,family/chowliu/1000/ratio/subgroup/mean,0.76
+line 136,/safe|p0}} | # | ,97.9,05_Results/derived,family/chowliu/1000/label/subgroup/mean,0.978917
+line 136,/mean|p1}} | # | ,8,05_Results/derived,family/chowliu/1000/ratio/subgroup/below90,8
+line 136,ean|p1}} | # | ,3,05_Results/derived,family/chowliu/1000/label/subgroup/below90,3
+line 137,"amily/chowliu/1000/label/subgroup/below90|i}} | | | 5,000 | ",14.10,05_Results/derived,diag/chowliu/5000/subgroup/d2,14.098376
+line 137,"ow90|i}} | | | 5,000 | # | ",0,05_Results/derived,diag/chowliu/5000/subgroup/safe,0.0
+line 137,0/subgroup/d2|f2}} | # | ,50.2,05_Results/derived,family/chowliu/5000/ratio/subgroup/mean,0.502042
+line 137,/safe|p0}} | # | ,93.7,05_Results/derived,family/chowliu/5000/label/subgroup/mean,0.936917
+line 137,/mean|p1}} | # | ,15,05_Results/derived,family/chowliu/5000/ratio/subgroup/below90,15
+line 137,ean|p1}} | # | ,3,05_Results/derived,family/chowliu/5000/label/subgroup/below90,3
+line 138,0/label/subgroup/below90|i}} | | Adversarial forest | 500 | ,0.12,05_Results/derived,diag/arf/500/subgroup/d2,0.122274
+line 138, Adversarial forest | 500 | # | ,100,05_Results/derived,diag/arf/500/subgroup/safe,0.995
+line 138,rf/500/subgroup/d2|f2}} | # | ,98.6,05_Results/derived,family/arf/500/ratio/subgroup/mean,0.985625
+line 138,group/safe|p0}} | # | ,99.0,05_Results/derived,family/arf/500/label/subgroup/mean,0.989542
+line 138,group/mean|p1}} | # | ,0,05_Results/derived,family/arf/500/ratio/subgroup/below90,0
+line 138,oup/mean|p1}} | # | ,0,05_Results/derived,family/arf/500/label/subgroup/below90,0
+line 139,"} | # | | | 1,000 | ",0.10,05_Results/derived,diag/arf/1000/subgroup/d2,0.096561
+line 139,"/below90|i}} | | | 1,000 | # | ",100,05_Results/derived,diag/arf/1000/subgroup/safe,1.0
+line 139,/1000/subgroup/d2|f2}} | # | ,97.9,05_Results/derived,family/arf/1000/ratio/subgroup/mean,0.978833
+line 139,roup/safe|p0}} | # | ,98.4,05_Results/derived,family/arf/1000/label/subgroup/mean,0.984292
+line 139,roup/mean|p1}} | # | ,0,05_Results/derived,family/arf/1000/ratio/subgroup/below90,0
+line 139,up/mean|p1}} | # | ,0,05_Results/derived,family/arf/1000/label/subgroup/below90,0
+line 140," | # | | | 5,000 | ",0.05,05_Results/derived,diag/arf/5000/subgroup/d2,0.05234
+line 140,"/below90|i}} | | | 5,000 | # | ",100,05_Results/derived,diag/arf/5000/subgroup/safe,1.0
+line 140,/5000/subgroup/d2|f2}} | # | ,95.8,05_Results/derived,family/arf/5000/ratio/subgroup/mean,0.958417
+line 140,roup/safe|p0}} | # | ,96.3,05_Results/derived,family/arf/5000/label/subgroup/mean,0.963167
+line 140,roup/mean|p1}} | # | ,0,05_Results/derived,family/arf/5000/ratio/subgroup/below90,0
+line 140,up/mean|p1}} | # | ,0,05_Results/derived,family/arf/5000/label/subgroup/below90,0
+line 144,e dotted line marks 95%.](../07_Figures/figure2.png) Across ,24,05_Results/derived,diag_summary/conditions,24
+line 144,predicted from the label differed from observed coverage by ,4.4,05_Results/derived,diag_summary/mae,0.043951353778528095
+line 144,_summary/mae|p1}} percentage points on average and by up to ,13.3,05_Results/derived,diag_summary/max,0.13291407754868734
+line 144,average and by up to # (Figure 3b). All ,6,05_Results/derived,diag_summary/unsafe,6
+line 144,"above 0.25 had mean coverage below 92.5%, as did one of the ",18,05_Results/derived,diag_summary/safe,18
+line 148,"s themselves was large for logistic regression at 5,000 (d² ",2.27,05_Results/posthoc,subgroup_label/logit_5000/d2,2.2728013319252884
+line 148,group_label/logit_5000/d2|f2}}) and raised mean coverage to ,97.6,05_Results/posthoc,subgroup_label/logit_5000/mean,0.9756250000000001
+line 148,"el/logit_5000/mean|p1}}%, although one comparison still had ",56.0,05_Results/posthoc,subgroup_label/logit_5000/min,0.56
+line 148,in half a standard error of the real estimate. Coverage was ,95.2,05_Results/posthoc,contrast_check/logit_5000/coverage_passed,0.9524460033228724
+line 148,ast_check/logit_5000/coverage_passed|p1}}% for approved and ,76.9,05_Results/posthoc,contrast_check/logit_5000/coverage_failed,0.7690192968543484
+line 148,"it_5000/coverage_failed|p1}}% for rejected comparisons, and ",93.0,05_Results/posthoc,contrast_check/chowliu_5000/coverage_passed,0.9304763013858157
+line 148,", and #% and ",29.7,05_Results/posthoc,contrast_check/chowliu_5000/coverage_failed,0.29668831689519687
+line 152,f sequential-tree data declared a significant difference in ,17.8,05_Results/derived,null/cart/naive/1/reject,0.178
+line 152,/1/reject|p1}}% of repetitions at one record per person and ,94.9,05_Results/derived,null/cart/naive/1000/reject,0.9488
+line 152,"naive/1000/reject|p1}}% at 1,000. The ratio correction gave ",5.9,05_Results/derived,null/cart/ratio/1000/reject,0.0592
+line 152,"r macroalbuminuria by diabetes, the real sample itself gave ",93.0,05_Results/derived,rare/cart/real/1000/est,0.93
+line 152,"utcomes [@brown2001]. Ratio-corrected coverage at 1,000 was ",91.4,05_Results/derived,rare/cart/ratio/1000/est,0.9136
+line 152,"0 was #% with sequential trees, ",87.4,05_Results/derived,rare/arf/ratio/1000/est,0.874
+line 152,re/arf/ratio/1000/est|p1}}% with the adversarial forest and ,74.2,05_Results/derived,rare/chowliu/ratio/1000/est,0.742
+line 154,age of the primary comparison at 100 records per person was ,94.4,05_Results/derived,numeric/primary/ratio_100/est,0.944
+line 154,records per person was #% (,92.8 to 95.7,05_Results/derived,numeric/primary/ratio_100/ci,"[0.9279763237468875, 0.9566253903083978]"
+line 154,o_100/est|p1}}% (#). One of ,19,05_Results/derived,numeric/contrasts,19
+line 154," pressure in Black participants against all others, fell to ",79.3,05_Results/derived,numeric/min,0.793
+line 168,re poorly covered even by the real sample of 500 (as low as ,78.2,05_Results/derived,family/cart/500/real/subgroup/min,0.782
+line 168,nly one synthetic record per person was released (as low as ,68.9,05_Results/derived,flexible_ratio/min,0.689
