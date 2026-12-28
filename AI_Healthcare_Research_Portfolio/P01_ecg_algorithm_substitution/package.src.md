@@ -85,7 +85,7 @@ Needs about 400 MB of disk, internet for the first run, pandoc for the DOCX, and
 | 07_harmonised.py | harmonised.json |
 | 03_figures.py | Figures 1 to 3 |
 
-Independent check: `python 06_Validation/independent_check.py`. Multithreaded tree fitting may change the last digits. The steps were run individually; `run_all.sh` as a single command from an empty folder has not been tested.
+Independent check: `python 06_Validation/independent_check.py`. Multithreaded tree fitting may change the last digits. `run_all.sh` was run as a single command on 2026-12-28 from a fresh copy with a newly installed environment and the saved results deleted. Every value in the regenerated result files matched (relative tolerance 1e-6), and the manuscript text was identical. It ran on the same computer, by the same AI system. The first attempt failed at the hash check of the download script, which has been corrected.
 === VALIDATION_REPORT.md
 # Validation report
 **Who checked.** A separate AI agent wrote `06_Validation/independent_check.py` from the protocol without using the study code. This is not verification by a second person.
