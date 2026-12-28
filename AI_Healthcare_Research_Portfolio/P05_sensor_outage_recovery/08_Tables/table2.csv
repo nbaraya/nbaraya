@@ -1,0 +1,8 @@
+Strategy,"Excess error, mg/dL·h (95% CI)",Difference from waiting (95% CI),"Error of first forecast, mg/dL",Minutes to recovery,"Times without a forecast, %"
+Interpolation,0.21 (0.19 to 0.23),−1.03 (−1.16 to −0.91),8.7,5,0
+Revised Gaussian process,0.16 (0.15 to 0.18),−1.07 (−1.21 to −0.95),8.5,5,0
+Missingness indicators,0.24 (0.22 to 0.27),−1.00 (−1.13 to −0.86),8.6,5,0
+Retrained with outages,0.28 (0.25 to 0.31),−0.96 (−1.09 to −0.84),8.5,5,0
+Online Gaussian process,0.84 (0.80 to 0.88),−0.40 (−0.52 to −0.29),12.2,20,0
+Forward fill,0.86 (0.82 to 0.91),−0.38 (−0.49 to −0.27),12.3,20,0
+Waiting,1.24 (1.10 to 1.38),reference,none given,55,46

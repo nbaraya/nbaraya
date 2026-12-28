@@ -1,0 +1,167 @@
+location,context,reported,source_file,source_path,raw_value
+line 17,els used the last 60 minutes of glucose and were trained on ,128,05_Results/data_summary,train_n,128
+line 17,"urs after a 60-minute outage, relative to complete data, in ",161,05_Results/results,primary/participants,161
+line 19,as internal and unregistered. **Results.** Excess error was ,0.21,05_Results/results,primary/arms/interp/integrated/est,0.2067616695449466
+line 19,"terpolation between the readings on either side of the gap, ",0.86,05_Results/results,primary/arms/ffill/integrated/est,0.8613306656634091
+line 19,rimary/arms/ffill/integrated/est|f2}} with forward fill and ,1.24,05_Results/results,primary/arms/wait/integrated/est,1.2388544286259953
+line 19,il a full window was available (interpolation minus waiting ,−1.03,05_Results/results,primary/arms/interp/minus_wait/est,-1.0320927590810487
+line 19,"nus waiting #, 95% CI ",−1.16 to −0.91,05_Results/results,primary/arms/interp/minus_wait/ci,"[-1.158650094577213, -0.9085844729954247]"
+line 19,"terpolation, excess error fell below 10% of the usual error ",5,05_Results/results,primary/arms/interp/recovery_min/est,5
+line 19,"_min/est|i}} minutes after reconnection; with forward fill, ",20,05_Results/results,primary/arms/ffill/recovery_min/est,20
+line 19,ecast was no better than the current reading (post hoc). In ,105,05_Results/natural,gb_all/gaps,105
+line 47,| Test: D1NAMO | |---|---|---|---|---|---| | Participants | ,128,05_Results/data_summary,train_n,128
+line 47,--|---|---|---|---|---| | Participants | # | ,35,05_Results/data_summary,hall_test/participants,35
+line 47,ata_summary:train_n|i}} | # | ,102,05_Results/data_summary,colas_test/participants,102
+line 47,_test/participants|i}} | # | ,16,05_Results/data_summary,bigideas_test/participants,16
+line 47,st/participants|i}} | # | ,9,05_Results/data_summary,d1namo_test/participants,9
+line 48,ants|i}} | # | | Readings | ,"99,788",05_Results/data_summary,train_readings,99788
+line 48,t/participants|i}} | | Readings | # | ,"64,703",05_Results/data_summary,hall_test/readings,64703
+line 48,_summary:train_readings|i}} | # | ,"55,188",05_Results/data_summary,colas_test/readings,55188
+line 48,ary:hall_test/readings|i}} | # | ,"36,898",05_Results/data_summary,bigideas_test/readings,36898
+line 48,colas_test/readings|i}} | # | ,"8,055",05_Results/data_summary,d1namo_test/readings,8055
+line 49, # | | Median days per person | ,2.0,05_Results/data_summary,train_days,1.9965393518518517
+line 49,ngs|i}} | | Median days per person | # | ,6.8,05_Results/data_summary,hall_test/median_days,6.7809606481472855
+line 49,summary:train_days|f1}} | # | ,2.0,05_Results/data_summary,colas_test/median_days,1.9965335648148148
+line 49,_test/median_days|f1}} | # | ,8.0,05_Results/data_summary,bigideas_test/median_days,7.959884259257362
+line 49,st/median_days|f1}} | # | ,3.7,05_Results/data_summary,d1namo_test/median_days,3.6597453703689906
+line 50,"d1namo_test/median_days|f1}} | | Mean glucose (SD), mg/dL | ",103,05_Results/data_summary,train_mean,103.21301158455927
+line 50,"s|f1}} | | Mean glucose (SD), mg/dL | # (",23,05_Results/data_summary,train_sd,22.972018463652102
+line 50,/dL | # (#) | ,101,05_Results/data_summary,hall_test/mean,101.19410228273804
+line 50, (#) | # (,22,05_Results/data_summary,hall_test/sd,22.40165993542377
+line 50,data_summary:hall_test/mean|f0}} (#) | ,101,05_Results/data_summary,colas_test/mean,101.38087990142785
+line 50,ata_summary:hall_test/sd|f0}}) | # (,22,05_Results/data_summary,colas_test/sd,21.664216682345124
+line 50,ta_summary:colas_test/mean|f0}} (#) | ,114,05_Results/data_summary,bigideas_test/mean,114.48211285164507
+line 50,summary:colas_test/sd|f0}}) | # (,23,05_Results/data_summary,bigideas_test/sd,23.110597173661088
+line 50,mary:bigideas_test/mean|f0}} (#) | ,166,05_Results/data_summary,d1namo_test/mean,165.87833832402234
+line 50,ummary:bigideas_test/sd|f0}}) | # (,76,05_Results/data_summary,d1namo_test/sd,76.1028412405957
+line 51,test/sd|f0}}) | | Participants in primary analysis | none | ,35,05_Results/results,ds_hall/participants,35
+line 51,nts in primary analysis | none | # | ,102,05_Results/results,ds_colas/participants,102
+line 51,ults:ds_hall/participants|i}} | # | ,16,05_Results/results,ds_bigideas/participants,16
+line 51,:ds_colas/participants|i}} | # | ,8,05_Results/results,ds_d1namo/participants,8
+line 102, analysis from the raw files. The study code was also given ,38,05_Results/known,cases,38
+line 106,gy built to cheat. ## Results The primary analysis included ,161,05_Results/results,primary/participants,161
+line 106,analysis included # participants and ,"40,708",05_Results/results,primary/episodes,40708
+line 106,"plete data, the average error of the 30-minute forecast was ",7.34,05_Results/results,primary/reference_mae/est,7.335399562373419
+line 106,e forecast was # mg/dL (95% CI ,6.99 to 7.69,05_Results/results,primary/reference_mae/ci,"[6.993165862682869, 7.689564804349462]"
+line 106,ae/ci|f2}}). Using the current reading as the forecast gave ,8.72,05_Results/posthoc,usual_last_value_error_all_test/est,8.715529388954426
+line 110,w the primary results. Interpolation had an excess error of ,0.21,05_Results/results,primary/arms/interp/integrated/est,0.2067616695449466
+line 110,# mg/dL·h and waiting ,1.24,05_Results/results,primary/arms/wait/integrated/est,1.2388544286259953
+line 110,"ting #, a difference of ",−1.03,05_Results/results,primary/arms/interp/minus_wait/est,-1.0320927590810487
+line 110,fference of # (95% CI ,−1.16 to −0.91,05_Results/results,primary/arms/interp/minus_wait/ci,"[-1.158650094577213, -0.9085844729954247]"
+line 110,nus_wait/ci|s2}}). Interpolation did better than waiting in ,89,05_Results/results,primary/arms/interp/participants_better_than_wait,0.8944099378881988
+line 112,"s, but its advantage over the straight line was very small (",−0.04,05_Results/results,primary/arms/gp_revised/minus_interp/est,-0.042900069900180984
+line 112,imary/arms/gp_revised/minus_interp/est|s2}} mg/dL·h; 95% CI ,−0.05 to −0.04,05_Results/results,primary/arms/gp_revised/minus_interp/ci,"[-0.050798195522437736, -0.03579516549076262]"
+line 118,"a forecast, % | |---|---|---|---|---|---| | Interpolation | ",0.21,05_Results/results,primary/arms/interp/integrated/est,0.2067616695449466
+line 118, | Interpolation | # (,0.19 to 0.23,05_Results/results,primary/arms/interp/integrated/ci,"[0.18949476642167665, 0.2259642445253138]"
+line 118,egrated/est|f2}} (#) | ,−1.03,05_Results/results,primary/arms/interp/minus_wait/est,-1.0320927590810487
+line 118,egrated/ci|f2}}) | # (,−1.16 to −0.91,05_Results/results,primary/arms/interp/minus_wait/ci,"[-1.158650094577213, -0.9085844729954247]"
+line 118,us_wait/est|s2}} (#) | ,8.7,05_Results/results,primary/arms/interp/mae_first/est,8.712434050459299
+line 118,us_wait/ci|s2}}) | # | ,5,05_Results/results,primary/arms/interp/recovery_min/est,5
+line 118,first/est|f1}} | # | ,0,05_Results/results,primary/arms/interp/share_no_forecast,0.0
+line 119,nterp/share_no_forecast|p0}} | | Revised Gaussian process | ,0.16,05_Results/results,primary/arms/gp_revised/integrated/est,0.16386159964476557
+line 119,sian process | # (,0.15 to 0.18,05_Results/results,primary/arms/gp_revised/integrated/ci,"[0.15132915407434552, 0.1779593455909619]"
+line 119,ted/est|f2}} (#) | ,−1.07,05_Results/results,primary/arms/gp_revised/minus_wait/est,-1.0749928289812298
+line 119,ted/ci|f2}}) | # (,−1.21 to −0.95,05_Results/results,primary/arms/gp_revised/minus_wait/ci,"[-1.2051289739660782, -0.9485471906031805]"
+line 119,ait/est|s2}} (#) | ,8.5,05_Results/results,primary/arms/gp_revised/mae_first/est,8.475287412264333
+line 119,ait/ci|s2}}) | # | ,5,05_Results/results,primary/arms/gp_revised/recovery_min/est,5
+line 119,t/est|f1}} | # | ,0,05_Results/results,primary/arms/gp_revised/share_no_forecast,0.0
+line 120,revised/share_no_forecast|p0}} | | Missingness indicators | ,0.24,05_Results/results,primary/arms/indicators/integrated/est,0.24353843014185964
+line 120,s indicators | # (,0.22 to 0.27,05_Results/results,primary/arms/indicators/integrated/ci,"[0.2216017688404226, 0.26724846927495416]"
+line 120,ted/est|f2}} (#) | ,−1.00,05_Results/results,primary/arms/indicators/minus_wait/est,-0.9953159984841358
+line 120,ted/ci|f2}}) | # (,−1.13 to −0.86,05_Results/results,primary/arms/indicators/minus_wait/ci,"[-1.130749014880399, -0.8648887949816866]"
+line 120,ait/est|s2}} (#) | ,8.6,05_Results/results,primary/arms/indicators/mae_first/est,8.571632201627175
+line 120,ait/ci|s2}}) | # | ,5,05_Results/results,primary/arms/indicators/recovery_min/est,5
+line 120,t/est|f1}} | # | ,0,05_Results/results,primary/arms/indicators/share_no_forecast,0.0
+line 121,icators/share_no_forecast|p0}} | | Retrained with outages | ,0.28,05_Results/results,primary/arms/retrained/integrated/est,0.27694483992969515
+line 121, with outages | # (,0.25 to 0.31,05_Results/results,primary/arms/retrained/integrated/ci,"[0.24943355632542535, 0.3059425520234477]"
+line 121,ated/est|f2}} (#) | ,−0.96,05_Results/results,primary/arms/retrained/minus_wait/est,-0.9619095886963003
+line 121,ated/ci|f2}}) | # (,−1.09 to −0.84,05_Results/results,primary/arms/retrained/minus_wait/ci,"[-1.0875126944067617, -0.8362086147212138]"
+line 121,wait/est|s2}} (#) | ,8.5,05_Results/results,primary/arms/retrained/mae_first/est,8.521146082730027
+line 121,wait/ci|s2}}) | # | ,5,05_Results/results,primary/arms/retrained/recovery_min/est,5
+line 121,st/est|f1}} | # | ,0,05_Results/results,primary/arms/retrained/share_no_forecast,0.0
+line 122,rained/share_no_forecast|p0}} | | Online Gaussian process | ,0.84,05_Results/results,primary/arms/gp_online/integrated/est,0.8388287620021198
+line 122,ssian process | # (,0.80 to 0.88,05_Results/results,primary/arms/gp_online/integrated/ci,"[0.7955053686721218, 0.8826726455407606]"
+line 122,ated/est|f2}} (#) | ,−0.40,05_Results/results,primary/arms/gp_online/minus_wait/est,-0.4000256666238757
+line 122,ated/ci|f2}}) | # (,−0.52 to −0.29,05_Results/results,primary/arms/gp_online/minus_wait/ci,"[-0.5151452436339452, -0.28760460895414924]"
+line 122,wait/est|s2}} (#) | ,12.2,05_Results/results,primary/arms/gp_online/mae_first/est,12.185135503733381
+line 122,wait/ci|s2}}) | # | ,20,05_Results/results,primary/arms/gp_online/recovery_min/est,20
+line 122,st/est|f1}} | # | ,0,05_Results/results,primary/arms/gp_online/share_no_forecast,0.0
+line 123,ry/arms/gp_online/share_no_forecast|p0}} | | Forward fill | ,0.86,05_Results/results,primary/arms/ffill/integrated/est,0.8613306656634091
+line 123, | | Forward fill | # (,0.82 to 0.91,05_Results/results,primary/arms/ffill/integrated/ci,"[0.8173493515160101, 0.9064175209011094]"
+line 123,tegrated/est|f2}} (#) | ,−0.38,05_Results/results,primary/arms/ffill/minus_wait/est,-0.3775237629625861
+line 123,tegrated/ci|f2}}) | # (,−0.49 to −0.27,05_Results/results,primary/arms/ffill/minus_wait/ci,"[-0.49147898101382215, -0.2673236354104678]"
+line 123,nus_wait/est|s2}} (#) | ,12.3,05_Results/results,primary/arms/ffill/mae_first/est,12.255879923423626
+line 123,nus_wait/ci|s2}}) | # | ,20,05_Results/results,primary/arms/ffill/recovery_min/est,20
+line 123,_first/est|f1}} | # | ,0,05_Results/results,primary/arms/ffill/share_no_forecast,0.0
+line 124,} | # | | Waiting | ,1.24,05_Results/results,primary/arms/wait/integrated/est,1.2388544286259953
+line 124,t|p0}} | | Waiting | # (,1.10 to 1.38,05_Results/results,primary/arms/wait/integrated/ci,"[1.1041809325339516, 1.376147597064053]"
+line 124,ry/arms/wait/integrated/ci|f2}}) | reference | none given | ,55,05_Results/results,primary/arms/wait/recovery_min/est,55
+line 124,nce | none given | # | ,46,05_Results/results,primary/arms/wait/share_no_forecast,0.4583333333333333
+line 126,}} | *The first forecast with complete data had an error of ,7.3,05_Results/results,primary/arms/complete/mae_first/est,7.257328773877635
+line 132,wer depends on counting silence Waiting gave no forecast at ,46,05_Results/results,primary/arms/wait/share_no_forecast,0.4583333333333333
+line 132,aiting would be equal if each missing forecast were charged ,7.5,05_Results/results,primary/arms/interp/mae_before_window/est,7.525786773287463
+line 132,rimary/arms/interp/mae_before_window/est|f1}} mg/dL (95% CI ,7.2 to 7.9,05_Results/results,primary/arms/interp/mae_before_window/ci,"[7.169579985918343, 7.8896425555556045]"
+line 132,asts during that time. Relying on the current reading costs ,8.7,05_Results/results,primary/arms/last_value/mae_before_window/est,8.651706146830426
+line 136,most of the excess was in the first forecast. Its error was ,8.7,05_Results/results,primary/arms/interp/mae_first/est,8.712434050459299
+line 136,"r was # mg/dL, against ",7.3,05_Results/results,primary/arms/complete/mae_first/est,7.257328773877635
+line 136,|f1}} with complete data. That one time point accounted for ,59,05_Results/posthoc,share_of_interp_excess_at_first_reading,0.5864664050901964
+line 136, of the usual error; with a stricter 5% limit recovery took ,10,05_Results/results,primary/arms/interp/recovery_margin5,10
+line 136,inutes. Forward fill and the online Gaussian process needed ,20,05_Results/results,primary/arms/ffill/recovery_min/est,20
+line 138,olated forecast was slightly worse than the reading itself (,+0.11,05_Results/posthoc,first_forecast_interp_minus_last_value/est,0.11278150762830462
+line 138,rst_forecast_interp_minus_last_value/est|s2}} mg/dL; 95% CI ,+0.05 to +0.18,05_Results/posthoc,first_forecast_interp_minus_last_value/ci,"[0.048896578343018235, 0.17681045895037448]"
+line 138,st_interp_minus_last_value/ci|s2}}). The second was better (,−0.97,05_Results/posthoc,second_forecast_interp_minus_last_value/est,-0.9714131362689948
+line 138,s better (#; ,−1.12 to −0.83,05_Results/posthoc,second_forecast_interp_minus_last_value/ci,"[-1.1159044012704993, -0.8293802345576493]"
+line 138,. Holding back only the first forecast lowered the total by ,0.01,05_Results/posthoc,hold_back_one_minus_none/abs,0.009398458969025384
+line 142,"e mattered greatly for forward fill, whose excess rose from ",0.29,05_Results/results,L12_gb_15_30_all/arms/ffill/integrated/est,0.29273495544131395
+line 142,/arms/ffill/integrated/est|f2}} mg/dL·h after 15 minutes to ,1.16,05_Results/results,L12_gb_120_30_all/arms/ffill/integrated/est,1.1620209803804755
+line 142,} after 120 (Figure 2). It mattered less for interpolation (,0.09,05_Results/results,L12_gb_15_30_all/arms/interp/integrated/est,0.09348222772770948
+line 142,lation (# to ,0.22,05_Results/results,L12_gb_120_30_all/arms/interp/integrated/est,0.21973850733290115
+line 142,"_30_all/arms/interp/integrated/est|f2}}), and recovery took ",5,05_Results/results,L12_gb_120_30_all/arms/interp/recovery_min/est,5
+line 146,95% confidence intervals.](../07_Figures/figure2.png) About ,9,05_Results/results,rapid_share,0.08823818414070944
+line 146,% of 60-minute outages began during rapid change. Among the ,139,05_Results/results,rapid_minus_steady/60/participants,139
+line 146,"pants|i}} participants with both kinds, these outages added ",0.93,05_Results/results,rapid_minus_steady/60/wait/est,0.9290907240519635
+line 146,ady/60/wait/est|f2}} mg/dL·h to the cost of waiting (95% CI ,0.61 to 1.27,05_Results/results,rapid_minus_steady/60/wait/ci,"[0.6070530478619386, 1.2676956089774687]"
+line 146,"ost of waiting (95% CI #), ",0.30,05_Results/results,rapid_minus_steady/60/ffill/est,0.30006857652985436
+line 146,pid_minus_steady/60/ffill/est|f2}} to that of forward fill (,0.18 to 0.42,05_Results/results,rapid_minus_steady/60/ffill/ci,"[0.182306823287536, 0.4234185071473112]"
+line 146,t of forward fill (#) and ,0.08,05_Results/results,rapid_minus_steady/60/interp/est,0.07936605780298332
+line 146,d_minus_steady/60/interp/est|f2}} to that of interpolation (,0.03 to 0.13,05_Results/results,rapid_minus_steady/60/interp/ci,"[0.02785074594918938, 0.13403410468652538]"
+line 146,h time. For 15-minute outages the added cost of waiting was ,2.16,05_Results/results,rapid_minus_steady/15/wait/est,2.164426354061571
+line 146,f2}}; for 120-minute outages there was no clear difference (,−0.25 to 0.26,05_Results/results,rapid_minus_steady/120/wait/ci,"[-0.25407547238726524, 0.2616066254374148]"
+line 150,gure 3). The advantage was smaller for 60-minute forecasts (,−0.69,05_Results/results,L12_gb_60_60_all/arms/interp/minus_wait/est,-0.686782721653735
+line 150,ndow means a longer wait. It was smallest in the Hall data (,−0.28,05_Results/results,ds_hall/arms/interp/minus_wait/est,-0.2782509383701142
+line 150, Hall data (#; 95% CI ,−0.51 to −0.06,05_Results/results,ds_hall/arms/interp/minus_wait/ci,"[-0.5075570996759489, -0.05999315459937434]"
+line 150,ms/interp/minus_wait/ci|s2}}) and larger in the Colás data (,−1.29,05_Results/results,ds_colas/arms/interp/minus_wait/est,-1.288309355576833
+line 150,. In the Hall data forward fill did no better than waiting (,+0.16,05_Results/results,ds_hall/arms/ffill/minus_wait/est,0.1591724588757469
+line 150,etter than waiting (#; ,−0.05 to +0.36,05_Results/results,ds_hall/arms/ffill/minus_wait/ci,"[-0.05161459435957134, 0.3562551203831784]"
+line 150,t/ci|s2}}). With the four data sets weighted equally it was ,−0.97,05_Results/posthoc,primary_contrast_datasets_equal/est,-0.9657629990861529
+line 150,ed equally it was # (,−1.15 to −0.78,05_Results/posthoc,primary_contrast_datasets_equal/ci,"[-1.1530762122257372, -0.7751265643511995]"
+line 154,in the ridge model. Forward fill became worse than waiting (,+0.68,05_Results/results,L12_ridge_60_30_all/arms/ffill/minus_wait/est,0.6843063124218343
+line 154,(#; 95% CI ,+0.60 to +0.77,05_Results/results,L12_ridge_60_30_all/arms/ffill/minus_wait/ci,"[0.5957375212756164, 0.7720098209091386]"
+line 154,"s/ffill/minus_wait/ci|s2}}), with a first-forecast error of ",23.6,05_Results/results,L12_ridge_60_30_all/arms/ffill/mae_first/est,23.61555368411615
+line 154,all/arms/ffill/mae_first/est|f1}} mg/dL. So did indicators (,+0.40,05_Results/results,L12_ridge_60_30_all/arms/indicators/minus_wait/est,0.3971057769921502
+line 154,s (#; ,+0.30 to +0.50,05_Results/results,L12_ridge_60_30_all/arms/indicators/minus_wait/ci,"[0.2962635983427719, 0.5008845200452567]"
+line 154,eadings. Separate submodels had the lowest excess in ridge (,0.04,05_Results/results,L12_ridge_60_30_all/arms/submodels/integrated/est,0.035665918828044124
+line 154,"ubmodels/integrated/est|f2}}), just ahead of interpolation (",0.09,05_Results/results,L12_ridge_60_30_all/arms/interp/integrated/est,0.0922145532525104
+line 156,12_ridge_60_30_all/arms/interp/integrated/est|f2}}). In the ,8,05_Results/results,ds_d1namo/participants,8
+line 156,"e 1 diabetes, retraining did much worse than interpolation (",1.13,05_Results/results,ds_d1namo/arms/retrained/integrated/est,1.1326099981864293
+line 156,ation (# against ,0.13,05_Results/results,ds_d1namo/arms/interp/integrated/est,0.12647707760334015
+line 160,of the training data came from that study. ### Real gaps Of ,387,05_Results/natural,gaps_total_12.5_185,387
+line 160,"f # real gaps of 12.5 to 185 minutes, ",105,05_Results/natural,gb_all/gaps,105
+line 160,"85|i}} real gaps of 12.5 to 185 minutes, # in ",51,05_Results/natural,gb_all/participants,51
+line 160,people had enough unbroken data around them. The median was ,45,05_Results/natural,gb_all/median_missing_min,45.0
+line 160,ssing readings. Interpolation again lost less than waiting (,−0.73,05_Results/natural,gb_all/arms/interp/integrated_minus_wait/est,-0.7321211099624634
+line 160,/arms/interp/integrated_minus_wait/est|s2}} mg/dL·h; 95% CI ,−1.48 to −0.01,05_Results/natural,gb_all/arms/interp/integrated_minus_wait/ci,"[-1.4807240813970566, -0.008266868849750458]"
+line 160,hed zero. Forward fill did not differ clearly from waiting (,+0.14,05_Results/natural,gb_all/arms/ffill/integrated_minus_wait/est,0.1387912482023239
+line 160, waiting (#; ,−0.64 to +0.95,05_Results/natural,gb_all/arms/ffill/integrated_minus_wait/ci,"[-0.6358077108860016, 0.9477961942553521]"
+line 160,; #). For the ,33,05_Results/natural,gb_10_25min_missing/gaps,33
+line 162,ugh imprecisely estimated. With interpolation the error was ,8.3,05_Results/natural,gb_all/arms/interp/mae_2h/est,8.29206371307373
+line 162,rms/interp/mae_2h/est|f1}} mg/dL over the two hours (95% CI ,7.4 to 9.2,05_Results/natural,gb_all/arms/interp/mae_2h/ci,"[7.408797299861908, 9.229055166244507]"
+line 162,"o hours (95% CI #), against ",7.5,05_Results/natural,gb_all/usual_error_complete/est,7.500778188892439
+line 162,"_2h/ci|f1}}), against # (",7.1 to 8.0,05_Results/natural,gb_all/usual_error_complete/ci,"[7.0593497064768105, 7.960745437706218]"
+line 166,"e the same number of participants and outages, an excess of ",0.21,05_Results/independent,interpolation/est,0.2067615742595907
+line 166," an excess of # for interpolation, ",0.86,05_Results/independent,forward_fill/est,0.8613306040093042
+line 166,"terpolation, # for forward fill and ",1.24,05_Results/independent,wait/est,1.2388544013489193
+line 166,"nd # for waiting, and a primary contrast of ",−1.03,05_Results/independent,interpolation_minus_wait/est,-1.0320928270893281
+line 166, primary contrast of # (,−1.15 to −0.91,05_Results/independent,interpolation_minus_wait/ci,"[-1.1506522789009652, -0.9065690393964586]"
+line 166,s_wait/est|s2}} (#). All ,38,05_Results/known,passed,38
+line 184,"ne. ### Limitations Few participants had diabetes, and only ",8,05_Results/results,ds_d1namo/participants,8

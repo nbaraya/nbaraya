@@ -1,0 +1,12 @@
+# What you need to check yourself
+- [ ] **Protocol timing.** The protocol was locked at 02:41 UTC on 2026-12-28 according to the project's own file. It was not in git before the results existed. Do not write that version control, registration or any outside record shows that it came first. The Methods say this plainly; keep that wording.
+- [ ] Decide whether you agree with scoring a missing forecast as the current reading. The main conclusion depends on it. Be ready to defend it.
+- [ ] Read the manuscript in full and `04_Code/outage.py` in outline. Be able to explain why interpolation uses no future data after reconnection.
+- [ ] Read Jeon 2019 in full (abstract only was read here). It is the closest forecasting paper.
+- [ ] Repeat the literature search in at least one more database, such as Embase or IEEE Xplore.
+- [ ] Ask someone who treats type 1 diabetes whether a difference of this size matters. The draft says it is small.
+- [ ] Consider requesting a large type 1 diabetes data set yourself (for example Weinstock/JAEB, which needs your name, email and agreement) and rerunning the code.
+- [ ] Trace ten numbers through `NUMERICAL_AUDIT.csv`.
+- [ ] Check every reference against its DOI.
+- [ ] Check the Dexcom statement on filling in missed readings on the day of submission.
+- [ ] Complete funding, interests, contributions, ethics determination, ORCID and code link.

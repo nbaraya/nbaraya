@@ -1,0 +1,110 @@
+{
+ "hall/s010": {
+  "sha256": "47e837a8622dd5763106de943a7849e265ce9f9ab3d0ac1970b5d4166a85f484",
+  "bytes": 765074
+ },
+ "colas/s001": {
+  "sha256": "4a40842cfc44473e54f05ece12b970f4c85e41e7ec11df0b1b943ac84eb2611b",
+  "bytes": 688340
+ },
+ "big/Dexcom_001.csv": {
+  "sha256": "6333b21185f23834ab929e5d8bf9045bbed6268cdfd5030adab3c7d5ef689ef5",
+  "bytes": 154574
+ },
+ "big/Dexcom_002.csv": {
+  "sha256": "16a0112fa293a1be19b6cd45743faad5ec978eb36fd277781b1cbd6b8d0bf358",
+  "bytes": 130596
+ },
+ "big/Dexcom_003.csv": {
+  "sha256": "d0cb046839157b4a1823505b99823c2f2535d1c1a080b8aad3a05883800bcf37",
+  "bytes": 138945
+ },
+ "big/Dexcom_004.csv": {
+  "sha256": "c0dc4ee5f8b3501a18d91ee6b117a518cf9bd1332f49a4281bd69e5ac841e927",
+  "bytes": 132982
+ },
+ "big/Dexcom_005.csv": {
+  "sha256": "ae6762720b52b3a179d1a8d308e8568fea4a832b199111ca3a2b57bad4da109a",
+  "bytes": 156847
+ },
+ "big/Dexcom_006.csv": {
+  "sha256": "be7742cfa6755e6a200056497bae930c8a0b52f467184d1ce14ecbc4b66dd806",
+  "bytes": 172562
+ },
+ "big/Dexcom_007.csv": {
+  "sha256": "c8488406134a6eefcb944058e8fb256e0d4db669920f129708e039250f7caf6b",
+  "bytes": 134440
+ },
+ "big/Dexcom_008.csv": {
+  "sha256": "d188eec4a740f5f5cfdccfeceeaadb78da983f83cede2872dc3de5a6b1e05104",
+  "bytes": 154141
+ },
+ "big/Dexcom_009.csv": {
+  "sha256": "2609121bf35dce40477fe710ef9bc5a656276ed4624b44e821dca51d08e0487e",
+  "bytes": 139795
+ },
+ "big/Dexcom_010.csv": {
+  "sha256": "7b0d819632b9d8def7b22a10fb03829d7bb2648eaed464b6884697e7b1cdfc87",
+  "bytes": 129618
+ },
+ "big/Dexcom_011.csv": {
+  "sha256": "6cb15f7def679c0a526f32939fd07bef9458059938c2c169b0a5587e450f71c5",
+  "bytes": 172103
+ },
+ "big/Dexcom_012.csv": {
+  "sha256": "00b9a16f43eaf62118c15b23e751b34c844e8a9da0416480dde4af1c65fafa8b",
+  "bytes": 133644
+ },
+ "big/Dexcom_013.csv": {
+  "sha256": "bed694aee354620e5d6c8e598dd81e37d5eca49b598d0d35e44dc45cff066ee9",
+  "bytes": 119879
+ },
+ "big/Dexcom_014.csv": {
+  "sha256": "92cc01a2322b6a9b98846e30ee1eb9493a7567be938696bc705293ac9fc90f90",
+  "bytes": 137821
+ },
+ "big/Dexcom_015.csv": {
+  "sha256": "a7023af9bae77133292c4a6123ec35cb8a97f58fc8b8a44c89b0850095960456",
+  "bytes": 102853
+ },
+ "big/Dexcom_016.csv": {
+  "sha256": "79e5861107b3fd010694268bcd564ea9af5f434d0eda3c890495ff2e504851dc",
+  "bytes": 137315
+ },
+ "d1/diabetes_subset_pictures-glucose-food-insulin__001__glucose.csv": {
+  "sha256": "88957cfde653ac1db69dbf50da9a3f26f473bb527a12428454bcd5ff05ab6a67",
+  "bytes": 42172
+ },
+ "d1/diabetes_subset_pictures-glucose-food-insulin__002__glucose.csv": {
+  "sha256": "473a13999c75ff9999eac26fdf654256cc4ef8fce03872611863cfc23ea8365f",
+  "bytes": 31449
+ },
+ "d1/diabetes_subset_pictures-glucose-food-insulin__003__glucose.csv": {
+  "sha256": "278ec54e31fff052211770f719a47e4f966e9ba6d71c9aa244380d77d5bc3fc3",
+  "bytes": 5395
+ },
+ "d1/diabetes_subset_pictures-glucose-food-insulin__004__glucose.csv": {
+  "sha256": "678c84dde7f88596b690b472d2da287d3c2da0718bdec83596ed9293877a7159",
+  "bytes": 28992
+ },
+ "d1/diabetes_subset_pictures-glucose-food-insulin__005__glucose.csv": {
+  "sha256": "51080900ac3d03a3fb02245a52541c76bc3aa356f1313414c767eaba0cd91284",
+  "bytes": 27119
+ },
+ "d1/diabetes_subset_pictures-glucose-food-insulin__006__glucose.csv": {
+  "sha256": "4caaa06c3b0cc56b53c71cd29417bd6ab5b86ca95502d48c462ccc6bfed60d6f",
+  "bytes": 38001
+ },
+ "d1/diabetes_subset_pictures-glucose-food-insulin__007__glucose.csv": {
+  "sha256": "ec43f2e89ad75a0bf99a77f2470df68e137961fe4878d3a3f038755132e3abef",
+  "bytes": 29401
+ },
+ "d1/diabetes_subset_pictures-glucose-food-insulin__008__glucose.csv": {
+  "sha256": "4c776ffec4b2445c1a9a2d4e9f0b5318eef56a5835bd5507e148da52c0c21d79",
+  "bytes": 34264
+ },
+ "d1/diabetes_subset_pictures-glucose-food-insulin__009__glucose.csv": {
+  "sha256": "940e1ef3a8b82d99e404c3f2dd2506c80c8e8df04728c096e34a0616aaabbdd8",
+  "bytes": 3867
+ }
+}

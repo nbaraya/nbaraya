@@ -1,0 +1,443 @@
+[
+ {
+  "key": "battelino",
+  "authors": [
+   "Battelino T",
+   "Danne T",
+   "Bergenstal RM",
+   "Amiel SA",
+   "Beck R",
+   "Biester T",
+   "Bosi E",
+   "Buckingham BA",
+   "Cefalu WT",
+   "Close KL",
+   "Cobelli C",
+   "Dassau E",
+   "DeVries JH",
+   "Donaghue KC",
+   "Dovc K",
+   "Doyle FJ",
+   "Garg S",
+   "Grunberger G",
+   "Heller S",
+   "Heinemann L",
+   "Hirsch IB",
+   "Hovorka R",
+   "Jia W",
+   "Kordonouri O",
+   "Kovatchev B",
+   "Kowalski A",
+   "Laffel L",
+   "Levine B",
+   "Mayorov A",
+   "Mathieu C",
+   "Murphy HR",
+   "Nimri R",
+   "Nørgaard K",
+   "Parkin CG",
+   "Renard E",
+   "Rodbard D",
+   "Saboo B",
+   "Schatz D",
+   "Stoner K",
+   "Urakami T",
+   "Weinzimer SA",
+   "Phillip M"
+  ],
+  "title": "Clinical Targets for Continuous Glucose Monitoring Data Interpretation: Recommendations From the International Consensus on Time in Range",
+  "journal": "Diabetes Care",
+  "year": 2019,
+  "volume": "42",
+  "pages": "1593-1603",
+  "doi_or_arxiv": "10.2337/dci19-0028",
+  "verified": true,
+  "read": "record only"
+ },
+ {
+  "key": "drecogna",
+  "authors": [
+   "Drecogna M",
+   "Vettoretti M",
+   "Favero SD",
+   "Facchinetti A",
+   "Sparacino G"
+  ],
+  "title": "Data Gap Modeling in Continuous Glucose Monitoring Sensor Data",
+  "journal": "2021 43rd Annual International Conference of the IEEE Engineering in Medicine & Biology Society (EMBC)",
+  "year": 2021,
+  "volume": "",
+  "pages": "4379-4382",
+  "doi_or_arxiv": "10.1109/EMBC46164.2021.9629588",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "emami",
+  "authors": [
+   "Emami A",
+   "Rabasa-Lhoret R",
+   "Haidar A"
+  ],
+  "title": "Enhancing Glucose Sensor Models: Modeling the Drop-Outs",
+  "journal": "Diabetes Technology & Therapeutics",
+  "year": 2015,
+  "volume": "17",
+  "pages": "420-426",
+  "doi_or_arxiv": "10.1089/dia.2014.0309",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "akturk",
+  "authors": [
+   "Akturk HK",
+   "Herrero P",
+   "Oliver N",
+   "Wise H",
+   "Eikermann E",
+   "Snell-Bergeon J",
+   "Shah VN"
+  ],
+  "title": "Impact of Different Types of Data Loss on Optimal Continuous Glucose Monitoring Sampling Duration",
+  "journal": "Diabetes Technology & Therapeutics",
+  "year": 2022,
+  "volume": "24",
+  "pages": "749-753",
+  "doi_or_arxiv": "10.1089/dia.2022.0093",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "cichosz",
+  "authors": [
+   "Cichosz SL",
+   "Kronborg T",
+   "Hangaard S",
+   "Vestergaard P",
+   "Jensen MH"
+  ],
+  "title": "Assessing the Accuracy of Continuous Glucose Monitoring Metrics: The Role of Missing Data and Imputation Strategies",
+  "journal": "Diabetes Technology & Therapeutics",
+  "year": 2025,
+  "volume": "27",
+  "pages": "790-800",
+  "doi_or_arxiv": "10.1089/dia.2025.0102",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "jeon",
+  "authors": [
+   "Jeon J",
+   "Leimbigler PJ",
+   "Baruah G",
+   "Li MH",
+   "Fossat Y",
+   "Whitehead AJ"
+  ],
+  "title": "Predicting Glycaemia in Type 1 Diabetes Patients: Experiments in Feature Engineering and Data Imputation",
+  "journal": "Journal of Healthcare Informatics Research",
+  "year": 2019,
+  "volume": "4",
+  "pages": "71-90",
+  "doi_or_arxiv": "10.1007/s41666-019-00063-2",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "zhu",
+  "authors": [
+   "Zhu T",
+   "Li K",
+   "Chen J",
+   "Herrero P",
+   "Georgiou P"
+  ],
+  "title": "Dilated Recurrent Neural Networks for Glucose Forecasting in Type 1 Diabetes",
+  "journal": "Journal of Healthcare Informatics Research",
+  "year": 2020,
+  "volume": "4",
+  "pages": "308-324",
+  "doi_or_arxiv": "10.1007/s41666-020-00068-2",
+  "verified": true,
+  "read": "open full text, searched for handling of gaps"
+ },
+ {
+  "key": "onlineimp",
+  "authors": [
+   "Sanchez OD",
+   "Mendez-Palos E",
+   "Pascoe DA",
+   "Hernandez HM",
+   "Alvarez JG",
+   "Alanis AY"
+  ],
+  "title": "Online Imputation of Corrupted Glucose Sensor Data Using Deep Neural Networks and Physiological Inputs",
+  "journal": "Algorithms",
+  "year": 2025,
+  "volume": "18",
+  "pages": "688",
+  "doi_or_arxiv": "10.3390/a18110688",
+  "verified": true,
+  "read": "abstract and parts of open full text"
+ },
+ {
+  "key": "stationarity",
+  "authors": [
+   "Fathkouhi AD",
+   "Namazi A",
+   "Shakeri H"
+  ],
+  "title": "The Stationarity Bias: Stratified Stress-Testing for Time-Series Imputation in Regulated Dynamical Systems",
+  "journal": "arXiv",
+  "year": 2026,
+  "volume": "",
+  "pages": "arXiv:2602.15637",
+  "doi_or_arxiv": "arXiv:2602.15637",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "cair",
+  "authors": [
+   "Huang Y",
+   "Zhang H",
+   "Konz N",
+   "Chen T"
+  ],
+  "title": "Curriculum-Aware Interpolate-then-Refine: Learned Physiological Time-Series Imputation under Realistic Missingness",
+  "journal": "arXiv",
+  "year": 2026,
+  "volume": "",
+  "pages": "arXiv:2608.21207",
+  "doi_or_arxiv": "arXiv:2608.21207",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "taskaware",
+  "authors": [
+   "Namazi A",
+   "Shakeri H"
+  ],
+  "title": "From Prediction to Practice: A Task-Aware Evaluation Framework for Blood Glucose Forecasting",
+  "journal": "arXiv",
+  "year": 2026,
+  "volume": "",
+  "pages": "arXiv:2605.00645",
+  "doi_or_arxiv": "arXiv:2605.00645",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "foundation",
+  "authors": [
+   "Zhang B",
+   "Cheng H",
+   "Yang H",
+   "Shen EL",
+   "Vansomphone J",
+   "Li Y",
+   "Zhou K",
+   "Qu Z",
+   "Zhao S",
+   "Deng X",
+   "Zhou H",
+   "Zhou JJ"
+  ],
+  "title": "Evaluating Time-Series Foundation Models and Multimodal Dietary Context for CGM Forecasting",
+  "journal": "arXiv",
+  "year": 2026,
+  "volume": "",
+  "pages": "arXiv:2609.11872",
+  "doi_or_arxiv": "arXiv:2609.11872",
+  "verified": true,
+  "read": "search excerpt"
+ },
+ {
+  "key": "glucobench",
+  "authors": [
+   "Sergazinov R",
+   "Chun E",
+   "Rogovchenko V",
+   "Fernandes N",
+   "Kasman N",
+   "Gaynanova I"
+  ],
+  "title": "GlucoBench: Curated List of Continuous Glucose Monitoring Datasets with Prediction Benchmarks",
+  "journal": "arXiv",
+  "year": 2024,
+  "volume": "",
+  "pages": "arXiv:2410.05780",
+  "doi_or_arxiv": "arXiv:2410.05780",
+  "verified": true,
+  "read": "full text, data sections"
+ },
+ {
+  "key": "hall",
+  "authors": [
+   "Hall H",
+   "Perelman D",
+   "Breschi A",
+   "Limcaoco P",
+   "Kellogg R",
+   "McLaughlin T",
+   "Snyder M"
+  ],
+  "title": "Glucotypes reveal new patterns of glucose dysregulation",
+  "journal": "PLOS Biology",
+  "year": 2018,
+  "volume": "16",
+  "pages": "e2005143",
+  "doi_or_arxiv": "10.1371/journal.pbio.2005143",
+  "verified": true,
+  "read": "full text, data sections"
+ },
+ {
+  "key": "colas",
+  "authors": [
+   "Colás A",
+   "Vigil L",
+   "Vargas B",
+   "Cuesta–Frau D",
+   "Varela M"
+  ],
+  "title": "Detrended Fluctuation Analysis in the prediction of type 2 diabetes mellitus in patients at risk: Model optimization and comparison with other metrics",
+  "journal": "PLOS ONE",
+  "year": 2019,
+  "volume": "14",
+  "pages": "e0225817",
+  "doi_or_arxiv": "10.1371/journal.pone.0225817",
+  "verified": true,
+  "read": "full text, data sections"
+ },
+ {
+  "key": "dubosson",
+  "authors": [
+   "Dubosson F",
+   "Ranvier JE",
+   "Bromuri S",
+   "Calbimonte JP",
+   "Ruiz J",
+   "Schumacher M"
+  ],
+  "title": "The open D1NAMO dataset: A multi-modal dataset for research on non-invasive type 1 diabetes management",
+  "journal": "Informatics in Medicine Unlocked",
+  "year": 2018,
+  "volume": "13",
+  "pages": "92-100",
+  "doi_or_arxiv": "10.1016/j.imu.2018.09.003",
+  "verified": true,
+  "read": "repository description"
+ },
+ {
+  "key": "bent",
+  "authors": [
+   "Bent B",
+   "Cho PJ",
+   "Henriquez M",
+   "Wittmann A",
+   "Thacker C",
+   "Feinglos M",
+   "Crowley MJ",
+   "Dunn JP"
+  ],
+  "title": "Engineering digital biomarkers of interstitial glucose from noninvasive smartwatches",
+  "journal": "npj Digital Medicine",
+  "year": 2021,
+  "volume": "4",
+  "pages": "89",
+  "doi_or_arxiv": "10.1038/s41746-021-00465-w",
+  "verified": true,
+  "read": "record only"
+ },
+ {
+  "key": "physionet",
+  "authors": [
+   "Goldberger AL",
+   "Amaral LAN",
+   "Glass L",
+   "Hausdorff JM",
+   "Ivanov PC",
+   "Mark RG",
+   "Mietus JE",
+   "Moody GB",
+   "Peng CK",
+   "Stanley HE"
+  ],
+  "title": "PhysioBank, PhysioToolkit, and PhysioNet",
+  "journal": "Circulation",
+  "year": 2000,
+  "volume": "101",
+  "pages": "",
+  "doi_or_arxiv": "10.1161/01.CIR.101.23.e215",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "fletcher",
+  "authors": [
+   "Fletcher Mercaldo S",
+   "Blume JD"
+  ],
+  "title": "Missing data and prediction: the pattern submodel",
+  "journal": "Biostatistics",
+  "year": 2018,
+  "volume": "21",
+  "pages": "236-252",
+  "doi_or_arxiv": "10.1093/biostatistics/kxy040",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "grud",
+  "authors": [
+   "Che Z",
+   "Purushotham S",
+   "Cho K",
+   "Sontag D",
+   "Liu Y"
+  ],
+  "title": "Recurrent Neural Networks for Multivariate Time Series with Missing Values",
+  "journal": "Scientific Reports",
+  "year": 2018,
+  "volume": "8",
+  "pages": "6085",
+  "doi_or_arxiv": "10.1038/s41598-018-24271-9",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "lipton",
+  "authors": [
+   "Lipton ZC",
+   "Kale DC",
+   "Wetzel R"
+  ],
+  "title": "Modeling Missing Data in Clinical Time Series with RNNs",
+  "journal": "arXiv",
+  "year": 2016,
+  "volume": "",
+  "pages": "arXiv:1606.04130",
+  "doi_or_arxiv": "arXiv:1606.04130",
+  "verified": true,
+  "read": "abstract"
+ },
+ {
+  "key": "wind",
+  "authors": [
+   "Tawn R",
+   "Browell J",
+   "Dinwoodie I"
+  ],
+  "title": "Missing data in wind farm time series: Properties and effect on forecasts",
+  "journal": "Electric Power Systems Research",
+  "year": 2020,
+  "volume": "189",
+  "pages": "106640",
+  "doi_or_arxiv": "10.1016/j.epsr.2020.106640",
+  "verified": true,
+  "read": "record only"
+ }
+]

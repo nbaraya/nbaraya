@@ -1,0 +1,22 @@
+battelino	10.2337/dci19-0028	Clinical Targets for Continuous Glucose Monitoring	record only
+drecogna	10.1109/EMBC46164.2021.9629588	Data Gap Modeling	abstract
+emami	10.1089/dia.2014.0309	Enhancing Glucose Sensor Models	abstract
+akturk	10.1089/dia.2022.0093	Impact of Different Types of Data Loss	abstract
+cichosz	10.1089/dia.2025.0102	Assessing the Accuracy of Continuous Glucose Monitoring Metrics	abstract
+jeon	10.1007/s41666-019-00063-2	Predicting Glycaemia in Type 1 Diabetes	abstract
+zhu	10.1007/s41666-020-00068-2	Dilated Recurrent Neural Networks	open full text, searched for handling of gaps
+onlineimp	10.3390/a18110688	Online Imputation of Corrupted Glucose Sensor Data	abstract and parts of open full text
+stationarity	arXiv:2602.15637	Stationarity Bias	abstract
+cair	arXiv:2608.21207	Curriculum-Aware Interpolate-then-Refine	abstract
+taskaware	arXiv:2605.00645	From Prediction to Practice	abstract
+foundation	arXiv:2609.11872	Time-Series Foundation Models	search excerpt
+glucobench	arXiv:2410.05780	GlucoBench	full text, data sections
+hall	10.1371/journal.pbio.2005143	Glucotypes	full text, data sections
+colas	10.1371/journal.pone.0225817	Detrended	full text, data sections
+dubosson	10.1016/j.imu.2018.09.003	D1NAMO	repository description
+bent	10.1038/s41746-021-00465-w	Engineering digital biomarkers	record only
+physionet	10.1161/01.CIR.101.23.e215	PhysioBank	abstract
+fletcher	10.1093/biostatistics/kxy040	Missing data and prediction	abstract
+grud	10.1038/s41598-018-24271-9	Recurrent Neural Networks for Multivariate Time Series	abstract
+lipton	arXiv:1606.04130	Modeling Missing Data in Clinical Time Series	abstract
+wind	10.1016/j.epsr.2020.106640	Missing data in wind farm time series	record only

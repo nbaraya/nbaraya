@@ -6,6 +6,7 @@
 |---|---|---|---|
 | P01 ECG measurement-algorithm substitution | JAMIA | Computers in Biology and Medicine | Journal of Electrocardiology |
 | P02 Signal-quality filtering and selection bias | Physiological Measurement | Biomedical Signal Processing and Control | International Journal of Medical Informatics |
+| P05 Recovery after sensor interruption | IEEE Journal of Biomedical and Health Informatics | Biomedical Signal Processing and Control | Physiological Measurement |
 | P07 Test suites for quality-measure software | JAMIA | Applied Clinical Informatics | International Journal of Medical Informatics |
 | P12 Capacity-constrained evaluation | JAMIA | Journal of Biomedical Informatics | International Journal of Medical Informatics |
 | P13 Monitoring with delayed, incomplete outcomes | JAMIA | Journal of Biomedical Informatics | Artificial Intelligence in Medicine |
@@ -35,6 +36,7 @@
 | [Physiological Measurement](https://iopscience.iop.org/journal/0967-3334) | Not in DOAJ: probably hybrid | Not confirmed | Not confirmed | No |
 | [Research Synthesis Methods](https://www.cambridge.org/core/journals/research-synthesis-methods) | Unclear: recently changed publisher | Not confirmed | Not confirmed | No |
 | [Clinical Trials](https://journals.sagepub.com/home/ctj) | Not in DOAJ: probably hybrid | Not confirmed | Not confirmed | No |
+| [IEEE Journal of Biomedical and Health Informatics](https://www.embs.org/jbhi/prepare-and-submit-your-manuscript) | Not in DOAJ: probably hybrid | Not confirmed | Not confirmed | No |
 
 ## Advice
 - Choose the subscription route at hybrid journals to avoid a charge.

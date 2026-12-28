@@ -1,0 +1,115 @@
+{
+ "bigideas_test": {
+  "participants": 16,
+  "readings": 36898,
+  "median_days": 7.959884259257362,
+  "mean": 114.48211285164507,
+  "sd": 23.110597173661088,
+  "below70": 0.005718467125589463,
+  "above180": 0.017778741395197573,
+  "gaps": 27,
+  "gaps_10_180": 16,
+  "gap_minutes_quartiles": [
+   27.5,
+   76.39999999850988,
+   229.9833333324641
+  ],
+  "participants_with_gap": 13,
+  "longest_run_h": 111.33333333333333
+ },
+ "colas_test": {
+  "participants": 102,
+  "readings": 55188,
+  "median_days": 1.9965335648148148,
+  "mean": 101.38087990142785,
+  "sd": 21.664216682345124,
+  "below70": 0.04426686960933536,
+  "above180": 0.006360078277886497,
+  "gaps": 42,
+  "gaps_10_180": 42,
+  "gap_minutes_quartiles": [
+   46.80000000000001,
+   48.42500000000001,
+   49.908333333333275
+  ],
+  "participants_with_gap": 19,
+  "longest_run_h": 48.0
+ },
+ "colas_train": {
+  "participants": 106,
+  "readings": 59065,
+  "median_days": 1.9965393518518517,
+  "mean": 103.1981376449674,
+  "sd": 21.901374193740462,
+  "below70": 0.03033945653094049,
+  "above180": 0.005383899094218234,
+  "gaps": 24,
+  "gaps_10_180": 24,
+  "gap_minutes_quartiles": [
+   47.80416666666656,
+   48.89999999999998,
+   50.524999999999935
+  ],
+  "participants_with_gap": 15,
+  "longest_run_h": 48.0
+ },
+ "d1namo_test": {
+  "participants": 9,
+  "readings": 8055,
+  "median_days": 3.6597453703689906,
+  "mean": 165.87833832402234,
+  "sd": 76.1028412405957,
+  "below70": 0.07361887026691497,
+  "above180": 0.3669770328988206,
+  "gaps": 2,
+  "gaps_10_180": 0,
+  "gap_minutes_quartiles": [
+   568.75,
+   797.5,
+   1026.25
+  ],
+  "participants_with_gap": 2,
+  "longest_run_h": 80.75
+ },
+ "hall_test": {
+  "participants": 35,
+  "readings": 64703,
+  "median_days": 6.7809606481472855,
+  "mean": 101.19410228273804,
+  "sd": 22.40165993542377,
+  "below70": 0.04902400197826994,
+  "above180": 0.005053861490193654,
+  "gaps": 1021,
+  "gaps_10_180": 329,
+  "gap_minutes_quartiles": [
+   10.0,
+   10.0,
+   15.0
+  ],
+  "participants_with_gap": 35,
+  "longest_run_h": 31.75
+ },
+ "hall_train": {
+  "participants": 22,
+  "readings": 40723,
+  "median_days": 7.142077546295089,
+  "mean": 103.23458487832428,
+  "sd": 24.441950993876247,
+  "below70": 0.03128453208260688,
+  "above180": 0.012253517668148221,
+  "gaps": 546,
+  "gaps_10_180": 168,
+  "gap_minutes_quartiles": [
+   10.0,
+   10.0,
+   15.0
+  ],
+  "participants_with_gap": 22,
+  "longest_run_h": 30.125
+ },
+ "train_n": 128,
+ "train_readings": 99788,
+ "train_days": 1.9965393518518517,
+ "train_mean": 103.21301158455927,
+ "train_sd": 22.972018463652102
+}
