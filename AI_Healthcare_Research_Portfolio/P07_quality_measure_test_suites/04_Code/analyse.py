@@ -5,7 +5,7 @@ SIZES = [1,2,5,10,20,50,100,200,500,1000,2000,5000,10000]
 def prep(kind):
     d = pickle.load(open(f"{sys.argv[1]}/{kind}.pkl","rb")); rows=[]
     for k,(x,o) in enumerate(zip(d["meta"],d["out"])):
-        r = dict(id=k, **{a:x[a] for a in ("measure","operator","function","line","change","category","description") if a in x}, trivial=o is None)
+        r = dict(id=k, label=x.get("id",k), **{a:x[a] for a in ("measure","operator","function","line","change","category","description") if a in x}, trivial=o is None)
         if o is not None:
             for n in o: r["n_"+n] = int((o[n]!=d["ref"][x["measure"]][n]).sum())
         rows.append(r)
@@ -34,6 +34,9 @@ def study(kind):
     res["C_all_including_unwitnessed"]={c:float(M[c].sum()/(~T.trivial).sum()) for c in cols}
     # witnesses found only by the boundary suite would inflate C: repeat with faults witnessed independently of it
     I=V[(V.n_synthea>0)|(V.n_witness>0)]; res["independent_witness_only"]={"n":len(I),**{c:float(I[c].mean()) for c in cols}}
+    if kind=="heldout":     # addendum v1.2: faults close to single-token edits, removed as a sensitivity analysis
+        near={"M1-H01","M2-H01","M3-H01","M4-H01","M6-H01","M1-H15","M4-H02","M5-H11","M5-H16","M6-H07"}; assert near<=set(V.label), near-set(V.label)
+        K=V[~V.label.isin(near)]; res["without_near_single_token"]={"n":len(K),**{c:float(K[c].mean()) for c in cols}}
     res["found_by"]={"boundary_only_vs_full_synthea":int(((V.C==1)&(V.Afull==0)).sum()),"full_synthea_only":int(((V.C==0)&(V.Afull==1)).sum()),"neither":int(((V.C==0)&(V.Afull==0)).sum())}
     V.groupby("measure")[cols].mean().assign(n=V.groupby("measure").size(),suite=pd.Series(C)).to_csv(f"{OUT}/{kind}_by_measure.csv")
     key="operator" if kind=="systematic" else "category"; V.groupby(key)[cols].mean().assign(n=V.groupby(key).size()).sort_values("n",ascending=False).to_csv(f"{OUT}/{kind}_by_{key}.csv")

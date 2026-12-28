@@ -37,3 +37,8 @@ Artificial faults are not a sample of real defects; six simplified measures; sam
 ## Addendum v1.2 (2026-12-28, still before any fault was evaluated)
 - The second implementation agreed with the reference on 3,000 and then 50,000 random patients per measure. Inputs the specification leaves undefined (reversed dates, open inpatient stays, null laboratory values) are outside scope.
 - The held-out corpus has 112 faults. Ten are close to single-token edits (H01 age anchors in M1-M4 and M6, M1-H15, M4-H02, M5-H11, M5-H16, M6-H07); held-out results are repeated without them.
+
+## Deviations and additions (2026-12-28, after results were seen)
+1. Detection by random draws is computed exactly (hypergeometric) and not from 500 simulated draws. The independent check used 500 draws and agreed.
+2. The description of what constructed patients missed is post hoc.
+3. Two held-out faults were not exposed by any study pool, although their author had shown that they change results. They are excluded under the protocol's definition of "verified" and reported as misses in a sensitivity analysis.

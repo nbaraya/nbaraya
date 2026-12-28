@@ -1,0 +1,7 @@
+Measure,Constructed patients,Systematic faults,"Detected, constructed, %","Detected, random (same number), %","Detected, all random, %",Realistic faults,"Detected, constructed, %","Detected, random (same number), %","Detected, all random, %"
+Poor glycaemic control,96,73,97,47,77,19,95,12,53
+Blood pressure control,179,112,100,61,87,18,100,22,50
+Statin therapy,214,70,99,59,81,16,94,47,69
+Colorectal cancer screening,92,74,99,60,80,17,94,38,65
+30-day readmission,41,91,95,34,86,21,95,9,67
+Statin adherence,76,77,94,42,71,19,74,25,53

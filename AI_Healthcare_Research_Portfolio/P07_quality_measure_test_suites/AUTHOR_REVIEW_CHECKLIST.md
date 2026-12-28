@@ -1,0 +1,12 @@
+# What you need to check yourself
+- [ ] Read the manuscript in full and be able to explain mutation testing without notes.
+- [ ] Read `04_Code/SPECIFICATION.md` as a clinician. Are the six measures sensible?
+- [ ] Work five cases in `06_Validation/known_answers.py` by hand.
+- [ ] Read 20 of the realistic faults in `04_Code/heldout_faults.py`. Would a developer plausibly make them?
+- [ ] Review the Cypress certification tool and measure developers' test decks. This prior art was not covered.
+- [ ] Read Chen 2019, Laaber 2023 and 2024, and Just 2014 in full.
+- [ ] Rerun at least `experiment.py` and `analyse.py`.
+- [ ] Trace ten numbers through `NUMERICAL_AUDIT.csv`.
+- [ ] Consider asking two developers to write 20 to 30 faults each. This would answer the strongest objection.
+- [ ] Check every reference against its DOI.
+- [ ] Complete funding, interests, contributions, ORCID and code link.

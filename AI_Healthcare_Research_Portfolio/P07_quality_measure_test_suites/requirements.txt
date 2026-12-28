@@ -1,0 +1,1 @@
+See ../shared/requirements.lock. Direct imports: numpy pandas scipy matplotlib. Synthea needs Java 17 or later.

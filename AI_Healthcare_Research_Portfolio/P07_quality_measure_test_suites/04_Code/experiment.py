@@ -27,6 +27,7 @@ if __name__ == "__main__":
     path, out, kind = sys.argv[1:4]; nproc = int(sys.argv[4]) if len(sys.argv)>4 else 3
     items = list(mutate.mutants()) if kind=="systematic" else __import__("heldout_faults").FAULTS
     init(path); ref = {m: {n: run(REF[m], q) for n, q in POOLS[m].items()} for m in MS}
-    with Pool(nproc, init, (path,)) as p: R = dict(p.imap_unordered(job, [(kind,k,x) for k,x in enumerate(items)], chunksize=4))
+    with Pool(nproc) as p:   # forked workers share the pools read-only
+        R = dict(p.imap_unordered(job, [(kind,k,x) for k,x in enumerate(items)], chunksize=4))
     meta = [{a:b for a,b in x.items() if a!="source"} for x in items]
     pickle.dump(dict(meta=meta, ref=ref, out=[R[k] for k in range(len(items))]), open(f"{out}/{kind}.pkl","wb")); print(kind, len(items), "failed to load:", sum(R[k] is None for k in R))

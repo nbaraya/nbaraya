@@ -1,0 +1,111 @@
+id,label,measure,category,description,n_synthea,n_boundary,n_witness,n_eligible,C,A,B,E,D,Afull
+0,M1-H01,M1,age_anchor,Age taken on the first day of the measurement year,9,8,276,0,1.0,0.06915266868920789,0.0,0.7374271707341415,0.9971542526262964,1.0
+1,M1-H02,M1,age_arithmetic,"Age computed as days divided by 365, ignoring leap days",0,4,49,0,1.0,0.0,0.0,0.21025909413908928,0.9414261460101847,0.0
+2,M1-H03,M1,condition_status,Resolved diabetes still counts: end date never checked,0,4,319,0,1.0,0.0,0.0,0.7871675807141034,0.9414261460101847,0.0
+3,M1-H04,M1,condition_status,Diabetes must still be active on the last day of the year,0,6,766,0,1.0,0.0,0.0,0.976673648148694,0.9867628127390439,0.0
+4,M1-H05,M1,open_ended_record,"Diabetes records with no end date are dropped, as by an SQL comparison with NULL",549,56,924,549,1.0,0.9885778418217802,1.0,0.989453931940049,1.0,1.0
+5,M1-H06,M1,count_records_not_days,"Counts outpatient encounter records, not distinct days",1,2,20,0,1.0,0.007927987481640808,0.0,0.09178758431377698,0.7526315789473742,1.0
+6,M1-H07,M1,category_mixup,Any encounter class counts as a qualifying visit,8,2,2231,0,1.0,0.061708991573033334,0.0,0.9999886160610266,0.7526315789473742,1.0
+7,M1-H08,M1,period_anchor,Visits counted over a two-year lookback,38,2,314,0,1.0,0.2613484527709736,0.0,0.7819007928147013,0.7526315789473742,1.0
+8,M1-H09,M1,exclusion_period,Hospice at any time in the record excludes,26,4,59,26,1.0,0.1871135878608935,0.9940673695176149,0.24745560826203827,0.9948815069739356,1.0
+9,M1-H10,M1,exclusion_period,"Hospice tested by overlap with the year, not by start day",0,2,2,0,1.0,0.0,0.0,0.009577198869731962,0.7526315789473742,0.0
+10,M1-H11,M1,exclusion_order,Exclusion checked before eligibility (hospice patients outside the denominator reported as excluded),84,0,933,0,0.0,0.48875996775380337,0.0,0.9899221829042658,0.0,1.0
+11,M1-H12,M1,period_anchor,"HbA1c lookback has no lower limit, so an old result stands in for a missing one",9,1,110,9,1.0,0.06915266868920789,0.8251652386239321,0.4118200384240054,0.7819279028548383,1.0
+12,M1-H13,M1,missing_data,Missing HbA1c treated as good control,9,5,766,9,1.0,0.06915266868920789,0.8251652386239321,0.976673648148694,0.9877820386998457,1.0
+13,M1-H14,M1,missing_data,Patients with no HbA1c dropped from the denominator,9,5,766,9,1.0,0.06915266868920789,0.8251652386239321,0.976673648148694,0.9877820386998457,1.0
+14,M1-H15,M1,result_selection,Uses the first HbA1c of the year,0,4,344,0,1.0,0.0,0.0,0.8116716641220578,0.9414261460101847,0.0
+15,M1-H16,M1,result_selection,"Takes the last row in file order, assuming sorted input",0,3,185,0,1.0,0.0,0.0,0.5910932019067286,0.8789473684210586,0.0
+16,M1-H17,M1,result_selection,Uses the worst HbA1c of the year instead of the latest,0,2,179,0,1.0,0.0,0.0,0.579004718299794,0.7526315789473742,0.0
+17,M1-H18,M1,result_selection,Same-day results averaged,0,2,1,0,1.0,0.0,0.0,0.004800000012533667,0.7526315789473742,0.0
+18,M1-H19,M1,rounding,"HbA1c stored in an integer column, truncating the decimal",0,1,455,0,1.0,0.0,0.0,0.890797491050338,0.5000000000000435,0.0
+19,M2-H01,M2,age_anchor,Age taken on the first day of the measurement year,2,8,334,0,1.0,0.029347470239359796,0.0,0.9515949975778044,0.9968336441252668,1.0
+20,M2-H02,M2,condition_status,June cutoff for hypertension onset not implemented,36,8,2068,0,1.0,0.4154546244784637,0.0,0.9999999970144416,0.9968336441252668,1.0
+21,M2-H03,M2,condition_status,Onset and activity tested on different hypertension records,0,2,159,0,1.0,0.0,0.0,0.7619223730143618,0.7541899441341222,0.0
+22,M2-H04,M2,condition_status,Hypertension resolved before the year still qualifies,0,6,962,0,1.0,0.0,0.0,0.9998586617408274,0.9861566139570122,0.0
+23,M2-H05,M2,period_anchor,Hypertension must predate the measurement year,40,8,2477,40,1.0,0.4493623357532336,0.9791697553115455,0.9999999999529747,0.9995159031738178,1.0
+24,M2-H06,M2,swallowed_exclusion,Pregnancy exclusion only applied to pregnancies starting in the year,9,6,32,9,1.0,0.12547929061516505,0.5784331278126424,0.2501735804402151,0.9908962315091862,1.0
+25,M2-H07,M2,exclusion_period,"Any past pregnancy or ESRD record excludes, even if ended before the year",862,8,83,862,1.0,0.9999983596258047,1.0,0.5265623602037992,1.0,1.0
+27,M2-H09,M2,category_mixup,"Encounter class not filtered, so readings on outpatient visit days are also masked",1245,48,7,1245,1.0,0.9999999968405054,1.0,0.061001622131684474,1.0,1.0
+28,M2-H10,M2,inpatient_filter,Inpatient readings not removed,0,8,7,0,1.0,0.0,0.0,0.061001622131684474,0.9968336441252668,0.0
+29,M2-H11,M2,inpatient_filter,Stay treated as half-open: discharge-day readings kept,0,4,3,0,1.0,0.0,0.0,0.026611728085259245,0.9409620301107955,0.0
+30,M2-H12,M2,inpatient_filter,"Only the admission day is masked, not the whole stay",0,4,4,0,1.0,0.0,0.0,0.0353248600901932,0.9409620301107955,0.0
+31,M2-H13,M2,period_anchor,Blood pressure lookback has no lower limit,14,1,99,14,1.0,0.1882892531267949,0.7395805062452272,0.5902616812785457,0.7411660022177411,1.0
+32,M2-H14,M2,missing_data,Patients with no usable blood pressure dropped from the denominator,20,10,1409,20,1.0,0.25776584745147246,0.8541535098195401,0.9999980301109197,0.9997226502998556,1.0
+33,M2-H15,M2,result_selection,Latest systolic and latest diastolic taken from different days,0,2,16,0,1.0,0.0,0.0,0.1340246911310229,0.7541899441341222,0.0
+34,M2-H16,M2,missing_data,Latest day with any reading used; a missing component is assumed normal,0,4,32,0,1.0,0.0,0.0,0.2501735804402151,0.9409620301107955,0.0
+35,M2-H17,M2,result_selection,Same-day readings averaged instead of taking the lowest,0,3,85,0,1.0,0.0,0.0,0.5350341812737411,0.8791781081337235,0.0
+36,M2-H18,M2,result_selection,Last reading in file order on the day used instead of the lowest,0,1,95,0,1.0,0.0,0.0,0.5751844731540168,0.502793296089427,0.0
+37,M2-H19,M2,result_selection,Lowest reading of the whole year used,42,2,137,42,1.0,0.4655753183550575,0.9828735958820867,0.7094256699941743,0.9658228860246691,1.0
+38,M3-H01,M3,age_anchor,Age taken on the first day of the measurement year,10,12,867,7,1.0,0.1633715664352996,0.4501607965686715,0.9999277949507663,0.999868505202996,1.0
+39,M3-H02,M3,condition_status,ASCVD must be active in the year; resolved events lost,54,4,450,54,1.0,0.6190158333506417,0.9905151064922385,0.992526677927729,0.993779523750433,1.0
+40,M3-H03,M3,period_anchor,ASCVD must predate the measurement year,77,6,2221,77,1.0,0.7477513672278082,0.9987357416562997,0.9999999999900585,0.9994442499398635,1.0
+41,M3-H04,M3,condition_status,Ever-diagnosed diabetes used instead of diabetes active in the year,0,4,448,0,1.0,0.0,0.0,0.9923603544356301,0.9392563914291404,0.0
+42,M3-H05,M3,pathway_logic,Diabetes age band applied to both pathways,1040,10,1978,1040,1.0,0.9999999962306699,1.0,0.9999999998152047,1.0,1.0
+43,M3-H06,M3,pathway_logic,"Diabetes branch evaluated first, so patients with both conditions lose the ASCVD pathway",220,2,1001,220,1.0,0.9809181433255727,0.9999999970680322,0.9999840891625185,0.9999832209772027,1.0
+44,M3-H07,M3,pathway_logic,Single adult age floor for both pathways; no upper limit for diabetes,67,8,2448,0,1.0,0.6981916369996568,0.0,0.9999999999993749,0.9965891698184337,1.0
+45,M3-H08,M3,exclusion_order,"Numerator tested before exclusions, so treated patients are never excluded",77,34,1062,77,1.0,0.7477513672278082,0.9987357416562997,0.999992036145314,0.9999999999999024,1.0
+46,M3-H09,M3,swallowed_exclusion,Pregnancy exclusion missing (list copied from the adherence measure),6,28,451,6,1.0,0.10148088347826645,0.401051618968832,0.9926084830898766,0.9999999996208694,1.0
+47,M3-H10,M3,swallowed_exclusion,"ESRD looked up in encounters instead of conditions, so it never matches",37,28,578,37,1.0,0.4835270524944819,0.9584417354317745,0.9981817622531681,0.9999999998972255,1.0
+48,M3-H11,M3,medication_status,Only statins started in the year count; ongoing prescriptions missed,1435,57,436,1435,1.0,0.999999999998536,1.0,0.991282145076412,1.0,1.0
+49,M3-H12,M3,medication_status,"Any past statin counts, even if stopped before the year",0,2,461,0,1.0,0.0,0.0,0.9933790729255442,0.7511737089201334,0.0
+50,M3-H13,M3,medication_status,Statin must be active on 31 December,0,3,1337,0,1.0,0.0,0.0,0.9999996581033956,0.876760563380264,0.0
+51,M3-H14,M3,open_ended_record,Statin records without an end date ignored,1519,58,1505,1519,1.0,0.9999999999997347,1.0,0.9999999511756694,1.0,1.0
+52,M3-H15,M3,period_anchor,"Prescriptions starting after the year count, since only the end date is compared",0,2,149,0,1.0,0.0,0.0,0.7998890656547558,0.7511737089201334,0.0
+53,M3-H16,M3,result_selection,Only the most recently started statin record is examined,0,0,282,0,0.0,0.0,0.0,0.9528909420773098,5.684341886080802e-14,0.0
+54,M4-H01,M4,age_anchor,Age taken on the first day of the measurement year,177,8,1058,126,1.0,0.7433044256512558,0.9615376064240189,0.9933423045977552,0.999444402658573,1.0
+55,M4-H02,M4,outdated_specification,Older age band 50-75 still in place,488,6,1185,488,1.0,0.977607463300728,0.9999983532389874,0.9964199762187314,0.9999823584227868,1.0
+56,M4-H03,M4,category_mixup,Any encounter class satisfies the visit requirement,1,2,1253,0,1.0,0.007597654629293182,0.0,0.9974362863611533,0.7527472527472716,1.0
+57,M4-H04,M4,period_anchor,Visit requirement checked without a year limit,687,6,715,0,1.0,0.9954580800665486,0.0,0.9651608950052437,0.9868640658063375,1.0
+58,M4-H05,M4,condition_status,"Colorectal cancer excludes only while active, so past cancer is missed",79,4,55,79,1.0,0.45363218393947435,0.8685630323814558,0.2242519157137497,0.9786882963192183,1.0
+59,M4-H06,M4,period_anchor,Colorectal cancer diagnosed during the year not excluded,12,6,227,12,1.0,0.08749500597263271,0.2631483625931751,0.6509643741997266,0.9887131479162686,1.0
+60,M4-H07,M4,period_anchor,Colorectal cancer excluded only if diagnosed during the year,106,10,106,106,1.0,0.5560154192861186,0.9349860420590592,0.38738300744926035,0.9998545795933289,1.0
+61,M4-H08,M4,period_anchor,Colorectal cancer diagnosed after the year also excludes,0,2,14,0,1.0,0.0,0.0,0.06252914728926251,0.7527472527472716,0.0
+62,M4-H09,M4,lookback_arithmetic,"Ten-year lookback computed as 3650 days, ignoring leap days",0,2,28,0,1.0,0.0,0.0,0.1211882549981782,0.7527472527472716,0.0
+63,M4-H10,M4,lookback_arithmetic,"Lookback computed by subtracting ten from the year, giving eleven calendar years",0,1,21,0,1.0,0.0,0.0,0.09232729301006648,0.5000000000000293,0.0
+64,M4-H11,M4,period_anchor,Colonoscopy accepted only during the measurement year,1649,22,159,1649,1.0,0.9999986598428604,1.0,0.5209763166526933,1.0,1.0
+65,M4-H12,M4,period_anchor,"Colonoscopy dated after the year (for example, scheduled) counts",0,1,17,0,1.0,0.0,0.0,0.07541644659934554,0.5000000000000293,0.0
+66,M4-H13,M4,category_mixup,Ten-year window applied to FIT as well as colonoscopy,0,2,120,0,1.0,0.0,0.0,0.4258875021193491,0.7527472527472716,0.0
+67,M4-H14,M4,period_anchor,FIT accepted in the current or previous year,0,1,42,0,1.0,0.0,0.0,0.17621437673824825,0.5000000000000293,0.0
+68,M4-H15,M4,result_selection,Only the most recent procedure is examined,10,0,78,10,0.0,0.07345726049519563,0.2246211139555968,0.30254931010420716,0.11873133865008978,1.0
+69,M4-H16,M4,missing_data,Patients with no screening procedure on file dropped from the denominator,1383,20,1637,1383,1.0,0.9999863587917762,1.0,0.9996198757294172,1.0,1.0
+70,M4-H17,M4,exclusion_order,Exclusions applied only to unscreened patients,137,12,225,137,1.0,0.6503377982533374,0.9712196576951473,0.6476938216794442,0.9999815963230541,1.0
+71,M5-H01,M5,unsorted_input,"Stays processed in file order, assuming sorted input",0,1,2772,0,1.0,0.0,0.0,0.9978095650209121,0.5121951219512133,0.0
+72,M5-H02,M5,unsorted_input,Stays sorted by discharge instead of admission,0,0,59,0,0.0,0.0,0.0,0.11418772054275839,0.0,0.0
+73,M5-H03,M5,period_anchor,"Stays limited to those admitted in the year before merging, losing stays begun in 2024",5,4,194,5,1.0,0.016818059302964317,0.5714776653089926,0.3297091462777043,0.9677848456632947,1.0
+74,M5-H04,M5,category_mixup,Hospice stays treated as inpatient stays,1187,2,2019,95,1.0,0.9855540586872685,0.9999999983055392,0.9873195272069535,0.9999789513958613,1.0
+75,M5-H05,M5,transfer_merge,Transfers merged only when they start on the discharge day,10,3,1543,10,1.0,0.03336005676461262,0.8196317427427852,0.9629417335890365,0.9518966376893707,1.0
+76,M5-H06,M5,transfer_merge,"Merged stay takes the discharge of the last component, even when it is earlier",0,2,41,0,1.0,0.0,0.0,0.0807715534152188,0.7682926829268295,0.0
+77,M5-H07,M5,transfer_merge,Transfers not merged; only exact duplicates removed,39,4,2171,39,1.0,0.12408212895185355,0.9991981448161182,0.9910503666539842,0.9982610655371125,1.0
+78,M5-H08,M5,transfer_merge,Two-night gap allowed between merged stays,0,1,797,0,1.0,0.0,0.0,0.8115645998303607,0.5121951219512133,0.0
+79,M5-H09,M5,index_anchor,Index window applied to admission day instead of discharge day,8,6,580,7,1.0,0.0267761007781524,0.6961907736439963,0.7011481847202118,0.9950557176497042,1.0
+80,M5-H10,M5,follow_up,Index stays accepted to year end without 30 days of follow-up,31,4,1245,9,1.0,0.09992036422367179,0.7852359355448782,0.928486781143467,0.9766563522774417,1.0
+81,M5-H11,M5,age_anchor,Age taken at discharge,0,2,7,0,1.0,0.0,0.0,0.014264175045243577,0.7682926829268295,0.0
+82,M5-H12,M5,age_anchor,Age taken at the end of the year,0,2,213,0,1.0,0.0,0.0,0.35559879212152423,0.7682926829268295,0.0
+83,M5-H13,M5,ignored_death,In-hospital deaths kept as index stays,6,3,840,2,1.0,0.020148401302229724,0.28599199542607745,0.8281283875149856,0.9086194523378185,1.0
+84,M5-H14,M5,ignored_death,Death on the discharge day treated as discharged alive,5,2,829,2,1.0,0.016818059302964317,0.28599199542607745,0.8240316379119262,0.802008813398608,1.0
+85,M5-H15,M5,ignored_death,Deaths within 30 days after discharge also remove the index stay,4,3,118,4,1.0,0.013476675056500409,0.4916166847530161,0.21561875113764817,0.9220136927724438,1.0
+86,M5-H16,M5,index_anchor,Thirty days counted from admission instead of discharge,11,3,1156,11,1.0,0.036635719041949955,0.8486321292037595,0.9131493153980716,0.9556694504196046,1.0
+87,M5-H17,M5,double_count,"Every later stay within 30 days counted, not just the first",0,1,392,0,1.0,0.0,0.0,0.556208537189357,0.5121951219512133,0.0
+88,M5-H18,M5,transfer_merge,"Readmission looked up in raw encounters, so transfers count as readmissions",35,2,1414,35,1.0,0.11208142387546616,0.9982313342755685,0.9506784339691974,0.9878511616621357,1.0
+89,M5-H19,M5,category_mixup,"Any encounter after discharge, including clinic visits, counts as a readmission",127,2,665,127,1.0,0.3514401520158672,0.9999999999999165,0.7503864519157545,0.9999997552987265,1.0
+90,M5-H20,M5,follow_up,Readmission counted only if it also ends within 30 days,11,3,1187,11,1.0,0.036635719041949955,0.8486321292037595,0.9188244167452674,0.9556694504196046,1.0
+91,M5-H21,M5,index_chain,A readmission is not allowed to be an index stay itself,20,14,3083,20,1.0,0.06563347728022206,0.9698143614537237,0.9989630025600225,0.999999784744596,1.0
+92,M6-H01,M6,age_anchor,Age taken on the first day of the measurement year,0,4,394,0,1.0,0.0,0.0,0.7801951066873374,0.942465753424657,0.0
+93,M6-H02,M6,period_anchor,Patients with only prescriptions from before the year admitted; period begins at 1 January for them,1266,3,1810,0,1.0,0.999779635170745,0.0,0.9992708261844867,0.8799999999999992,1.0
+94,M6-H03,M6,period_anchor,Treatment period always starts on 1 January,314,16,5096,65,1.0,0.8650782544616064,0.9988926687268568,0.9999999998131414,0.9999999252975061,1.0
+95,M6-H04,M6,unsorted_input,First record in file order used as the earliest start,0,0,1021,0,0.0,0.0,0.0,0.9815007052840883,1.4210854715202004e-14,0.0
+96,M6-H05,M6,ignored_death,Treatment period not shortened at death,1,3,1269,0,1.0,0.006276323429863839,0.0,0.9932056192066293,0.8799999999999992,1.0
+97,M6-H06,M6,period_anchor,"Treatment period ends when the last supply runs out, hiding late discontinuation",0,29,2173,0,1.0,0.0,0.0,0.9998429258952246,0.9999999999998023,0.0
+98,M6-H07,M6,off_by_one,"Period length is a plain date difference, so the first day is lost",1,4,20,1,1.0,0.006276323429863839,0.09535759096660978,0.07335155808269755,0.9452089170003978,1.0
+99,M6-H08,M6,eligibility_rule,Minimum 91-day treatment period not implemented; only empty periods rejected,249,5,2482,0,1.0,0.7948591920372206,0.0,0.999958528286554,0.9728310502283117,1.0
+100,M6-H09,M6,exclusion_order,Exclusions checked before the treatment-period requirement,6,0,506,0,0.0,0.03707951452717706,0.0,0.8579036467732402,1.4210854715202004e-14,1.0
+101,M6-H10,M6,category_mixup,Pregnancy exclusion copied from the statin therapy measure,5,0,431,5,0.0,0.03099521480094214,0.3949266239077075,0.8096425228586199,0.21721336761081533,1.0
+102,M6-H11,M6,exclusion_period,ESRD counted only if it began during the year,3,6,96,3,1.0,0.018712576451227037,0.259954991453865,0.30675192390489436,0.9890957252599905,1.0
+103,M6-H12,M6,double_count,"Days of supply summed, so overlapping prescriptions are counted twice",0,1,52,0,1.0,0.0,0.0,0.1798185893657307,0.4999999999999938,0.0
+105,M6-H14,M6,open_ended_record,Prescriptions without an end date skipped when building coverage,773,21,3514,773,1.0,0.993457884902413,1.0,0.9999995933182387,1.0,1.0
+106,M6-H15,M6,open_ended_record,Prescriptions without an end date assumed to last 30 days,773,21,3488,773,1.0,0.993457884902413,1.0,0.999999541450215,1.0,1.0
+107,M6-H16,M6,period_anchor,Coverage from prescriptions started before the year ignored,0,0,444,0,0.0,0.0,0.0,0.8190353144490611,1.4210854715202004e-14,0.0
+108,M6-H17,M6,period_anchor,Covered days not clipped to the end of the treatment period,0,0,132,0,0.0,0.0,0.0,0.3960185210023349,1.4210854715202004e-14,0.0
+109,M6-H18,M6,period_anchor,Covered days before the first in-year start added to the numerator,0,1,7,0,1.0,0.0,0.0,0.026302573972100785,0.4999999999999938,0.0
+110,M6-H19,M6,off_by_one,Last day of each prescription not counted as covered,0,1,7,0,1.0,0.0,0.0,0.026302573972100785,0.4999999999999938,0.0
+111,M6-H20,M6,rounding,Proportion rounded to a whole percentage before comparison,0,1,8,0,1.0,0.0,0.0,0.030003919655539057,0.4999999999999938,0.0

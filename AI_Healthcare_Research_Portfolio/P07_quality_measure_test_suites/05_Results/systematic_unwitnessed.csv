@@ -1,0 +1,28 @@
+id,label,measure,operator,function,line,change,trivial,n_synthea,n_boundary,n_witness,verified
+72,72,M1,branch removed,age_on,14,"if (w.month, w.day) < (b.month, b.day)",False,0.0,0.0,0.0,False
+73,73,M2,branch removed,age_on,14,"if (w.month, w.day) < (b.month, b.day)",False,0.0,0.0,0.0,False
+74,74,M3,branch removed,age_on,14,"if (w.month, w.day) < (b.month, b.day)",False,0.0,0.0,0.0,False
+75,75,M4,branch removed,age_on,14,"if (w.month, w.day) < (b.month, b.day)",False,0.0,0.0,0.0,False
+77,77,M6,branch removed,age_on,14,"if (w.month, w.day) < (b.month, b.day)",False,0.0,0.0,0.0,False
+90,90,M1,arithmetic,age_on,15,Sub->Add,False,0.0,0.0,0.0,False
+91,91,M2,arithmetic,age_on,15,Sub->Add,False,0.0,0.0,0.0,False
+92,92,M3,arithmetic,age_on,15,Sub->Add,False,0.0,0.0,0.0,False
+93,93,M4,arithmetic,age_on,15,Sub->Add,False,0.0,0.0,0.0,False
+95,95,M6,arithmetic,age_on,15,Sub->Add,False,0.0,0.0,0.0,False
+96,96,M1,constant,age_on,15,1->2,False,0.0,0.0,0.0,False
+97,97,M2,constant,age_on,15,1->2,False,0.0,0.0,0.0,False
+98,98,M3,constant,age_on,15,1->2,False,0.0,0.0,0.0,False
+99,99,M4,constant,age_on,15,1->2,False,0.0,0.0,0.0,False
+101,101,M6,constant,age_on,15,1->2,False,0.0,0.0,0.0,False
+102,102,M1,constant,age_on,15,1->0,False,0.0,0.0,0.0,False
+103,103,M2,constant,age_on,15,1->0,False,0.0,0.0,0.0,False
+104,104,M3,constant,age_on,15,1->0,False,0.0,0.0,0.0,False
+105,105,M4,constant,age_on,15,1->0,False,0.0,0.0,0.0,False
+107,107,M6,constant,age_on,15,1->0,False,0.0,0.0,0.0,False
+196,196,M2,deduplication,outpatient_days,25,set->list,False,0.0,0.0,0.0,False
+197,197,M4,deduplication,outpatient_days,25,set->list,False,0.0,0.0,0.0,False
+312,312,M2,condition dropped,m2,63,operand 1: usable(d),False,0.0,0.0,0.0,False
+316,316,M2,condition dropped,m2,64,operand 1: usable(d),False,0.0,0.0,0.0,False
+419,419,M4,condition dropped,m4,96,operand 0: c == 'FIT',False,0.0,0.0,0.0,False
+512,512,M6,condition dropped,m6,125,operand 0: c == 'STATIN',False,0.0,0.0,0.0,False
+523,523,M6,relational,m6,130,Lt->LtE,False,0.0,0.0,0.0,False

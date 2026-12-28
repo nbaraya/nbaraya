@@ -1,0 +1,3 @@
+id,label,measure,category,description,trivial,n_synthea,n_boundary,n_witness,verified
+26,M2-H08,M2,inpatient_filter,Only stays admitted in the year mask readings; stays carried over from 2024 are missed,False,0,0,0,False
+104,M6-H13,M6,category_mixup,Drug category not filtered when building coverage,False,0,0,0,False

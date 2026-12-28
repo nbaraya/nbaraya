@@ -33,7 +33,7 @@
   ],
   "title": "Synthea: An approach, method, and software mechanism for generating synthetic patients and the synthetic electronic health care record",
   "journal": "Journal of the American Medical Informatics Association",
-  "year": 2017,
+  "year": 2018,
   "volume": "25",
   "pages": "230-238",
   "doi_or_arxiv": "10.1093/jamia/ocx079",
@@ -136,14 +136,14 @@
   "authors": [
    "Kern LM",
    "Malhotra S",
-   "Barrón Y",
+   "Barr\u00f3n Y",
    "Quaresimo J",
    "Dhopeshwarkar R",
    "Pichardo M",
    "Edwards AM",
    "Kaushal R"
   ],
-  "title": "Accuracy of Electronically Reported “Meaningful Use” Clinical Quality Measures",
+  "title": "Accuracy of Electronically Reported \u201cMeaningful Use\u201d Clinical Quality Measures",
   "journal": "Annals of Internal Medicine",
   "year": 2013,
   "volume": "158",
@@ -159,7 +159,7 @@
    "Yue T",
    "Ali S",
    "Schwitalla T",
-   "Nygård JF"
+   "Nyg\u00e5rd JF"
   ],
   "title": "Automated Test Generation for Medical Rules Web Services: A Case Study at the Cancer Registry of Norway",
   "journal": "Proceedings of the 31st ACM Joint European Software Engineering Conference and Symposium on the Foundations of Software Engineering",
@@ -176,7 +176,7 @@
    "Laaber C",
    "Ali S",
    "Schwitalla T",
-   "Nygård JF"
+   "Nyg\u00e5rd JF"
   ],
   "title": "Testing Medical Rules Web Services in Practice",
   "journal": "arXiv",
@@ -209,7 +209,7 @@
   ],
   "title": "An empirical analysis of equivalence partitioning, boundary value analysis and random testing",
   "journal": "Proceedings Fourth International Software Metrics Symposium",
-  "year": null,
+  "year": 1997,
   "volume": "",
   "pages": "64-73",
   "doi_or_arxiv": "10.1109/metric.1997.637166",
@@ -280,6 +280,6 @@
   "pages": "ooac067",
   "doi_or_arxiv": "10.1093/jamiaopen/ooac067",
   "verified": true,
-  "read": "metadata only"
+  "read": "abstract"
  }
 ]

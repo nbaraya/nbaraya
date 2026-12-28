@@ -1,0 +1,39 @@
+{
+ "patients": 12109,
+ "living": 10500,
+ "M1": {
+  "denominator": 540,
+  "numerator": 10,
+  "rate": 0.018518518518518517,
+  "excluded": 9
+ },
+ "M2": {
+  "denominator": 1848,
+  "numerator": 1245,
+  "rate": 0.6737012987012987,
+  "excluded": 112
+ },
+ "M3": {
+  "denominator": 2522,
+  "numerator": 2009,
+  "rate": 0.7965900079302141,
+  "excluded": 94
+ },
+ "M4": {
+  "denominator": 3473,
+  "numerator": 2089,
+  "rate": 0.6014972646127268,
+  "excluded": 194
+ },
+ "M5": {
+  "denominator": 374,
+  "numerator": 48,
+  "rate": 0.12834224598930483
+ },
+ "M6": {
+  "denominator": 774,
+  "numerator": 774,
+  "rate": 1.0,
+  "excluded": 23
+ }
+}
